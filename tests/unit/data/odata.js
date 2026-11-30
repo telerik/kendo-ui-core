@@ -174,6 +174,29 @@ describe("Odata", function() {
         assert.equal(result.$orderby, "bar desc,foo");
     });
 
+    it("$orderby omits sort descriptor with injected field name", function() {
+        let result = parameterMap({ sort: [{ field: "startswith(Secret,'a')", dir: "desc" }, { field: "Category.Name", dir: "asc" }] });
+
+        assert.equal(result.$orderby, "Category/Name");
+    });
+
+    it("$orderby keeps allowed function call field", function() {
+        let result = parameterMap({ sort: [{ field: "year(Order.Date)", dir: "desc" }] });
+
+        assert.equal(result.$orderby, "year(Order/Date) desc");
+    });
+
+    it("$orderby omits function call field followed by comma", function() {
+        assert.isUndefined(parameterMap({ sort: [{ field: "year(X),Secret", dir: "asc" }] }).$orderby);
+        assert.isUndefined(parameterMap({ sort: [{ field: "year(X) desc,Secret", dir: "asc" }] }).$orderby);
+    });
+
+    it("$orderby keeps function call field with comma between arguments", function() {
+        let result = parameterMap({ sort: [{ field: "concat(A, B)", dir: "desc" }] });
+
+        assert.equal(result.$orderby, "concat(A, B) desc");
+    });
+
     it("parametterMap does not add $filter if no filters is applied", function() {
         let result = parameterMap({ filter: null });
         assert.equal(typeof result["$filter"], "undefined");
@@ -260,6 +283,155 @@ describe("Odata", function() {
         let result = parameterMap({ filter: { filters: [{ field: "foo.bar", operator: "neq", value: "bar" }] } });
 
         assert.equal(result.$filter, "foo/bar ne 'bar'");
+    });
+
+    it("$filter does not emit field name that injects boolean logic", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "Secret eq 'x' or 1 eq 1 or Price", operator: "eq", value: 10 }] } });
+
+        assert.isUndefined(result.$filter);
+    });
+
+    it("$filter does not emit field name that breaks out of parentheses", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "1 eq 1) or (1", operator: "eq", value: 1 }] } });
+
+        assert.isUndefined(result.$filter);
+    });
+
+    it("$filter keeps valid clause and drops invalid sibling clause", function() {
+        let result = parameterMap({ filter: { logic: "and", filters: [{ field: "OwnerId", operator: "eq", value: "u1" }, { field: "Secret eq 'x' or 1 eq 1 or Price", operator: "eq", value: 10 }] } });
+
+        assert.equal(result.$filter, "OwnerId eq 'u1'");
+    });
+
+    it("$filter drops contains clause with injected field name", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "Secret eq 'x' or 1 eq 1 or Price", operator: "contains", value: "a" }] } });
+
+        assert.isUndefined(result.$filter);
+    });
+
+    it("$filter drops startswith clause with injected field name", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "1 eq 1) or (1", operator: "startswith", value: "a" }] } });
+
+        assert.isUndefined(result.$filter);
+    });
+
+    it("$orderby is omitted when only sort field is injected", function() {
+        let result = parameterMap({ sort: [{ field: "Price desc,Secret", dir: "asc" }] });
+
+        assert.isUndefined(result.$orderby);
+    });
+
+    it("$filter uses and for logic other than or", function() {
+        let result = parameterMap({ filter: { logic: "or 1 eq 1 or", filters: [{ field: "A", operator: "eq", value: 1 }, { field: "B", operator: "eq", value: 2 }] } });
+
+        assert.equal(result.$filter, "(A eq 1 and B eq 2)");
+    });
+
+    it("$filter drops clause with array value", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "A", operator: "eq", value: ["1) or (1 eq 1"] }] } });
+
+        assert.isUndefined(result.$filter);
+    });
+
+    it("$filter converts nested unicode field to property path", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "Kategorie.Gr\u00f6\u00dfe", operator: "eq", value: 5 }] } });
+
+        assert.equal(result.$filter, "Kategorie/Gr\u00f6\u00dfe eq 5");
+    });
+
+    it("$filter keeps field already written as property path", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "Category/Name", operator: "eq", value: "Beverages" }] } });
+
+        assert.equal(result.$filter, "Category/Name eq 'Beverages'");
+    });
+
+    it("$filter keeps trailing $count segment", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "Orders.$count", operator: "gt", value: 2 }] } });
+
+        assert.equal(result.$filter, "Orders/$count gt 2");
+    });
+
+    it("$filter keeps allowed function call field with property path arguments", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "year(Order.Date)", operator: "eq", value: 2020 }, { field: "concat(FirstName, LastName)", operator: "eq", value: "ab" }] } });
+
+        assert.equal(result.$filter, "(year(Order/Date) eq 2020 and concat(FirstName, LastName) eq 'ab')");
+    });
+
+    it("$filter drops function call field with unknown function or non-path arguments", function() {
+        let result = parameterMap({
+            filter: {
+                logic: "or",
+                filters: [
+                    { field: "foo(Name)", operator: "eq", value: 1 },
+                    { field: "startswith(Name,'a')", operator: "eq", value: true },
+                    { field: "tolower(trim(Name))", operator: "eq", value: "a" },
+                    { field: "year(OrderDate) or 1 eq 1 or year(OrderDate)", operator: "eq", value: 2020 }
+                ]
+            }
+        });
+
+        assert.isUndefined(result.$filter);
+    });
+
+    it("$filter drops function call field with unbalanced or nested parentheses", function() {
+        assert.isUndefined(parameterMap({ filter: { filters: [{ field: "year(X)) or ((1", operator: "eq", value: 1 }] } }).$filter);
+        assert.isUndefined(parameterMap({ filter: { filters: [{ field: "year((X))", operator: "eq", value: 1 }] } }).$filter);
+        assert.isUndefined(parameterMap({ filter: { filters: [{ field: "year(X", operator: "eq", value: 1 }] } }).$filter);
+    });
+
+    it("$filter drops function call field with literal argument", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "substringof('x',Name)", operator: "eq", value: true }] } });
+
+        assert.isUndefined(result.$filter);
+    });
+
+    it("$filter drops clause with object value", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "OwnerId", operator: "eq", value: "u1" }, { field: "A", operator: "eq", value: { a: "1) or (1 eq 1" } }] } });
+
+        assert.equal(result.$filter, "OwnerId eq 'u1'");
+    });
+
+    it("$filter drops ignoreCase clause with invalid field name", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "OwnerId", operator: "eq", value: "u1" }, { field: "Name) or (1 eq 1", operator: "contains", value: "a", ignoreCase: true }] } });
+
+        assert.equal(result.$filter, "OwnerId eq 'u1'");
+    });
+
+    it("$filter drops isnullorempty and isempty clauses with injected field name", function() {
+        assert.isUndefined(parameterMap({ filter: { filters: [{ field: "1 eq 1) or (1", operator: "isnullorempty" }] } }).$filter);
+        assert.isUndefined(parameterMap({ filter: { filters: [{ field: "1 eq 1) or (1", operator: "isempty" }] } }).$filter);
+    });
+
+    it("$filter drops isnull clause with injected field name", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "1 eq 1) or (1", operator: "isnull" }] } });
+
+        assert.isUndefined(result.$filter);
+    });
+
+    it("$filter drops clause without field instead of throwing", function() {
+        let result = parameterMap({ filter: { filters: [{ operator: "eq", value: 1 }] } });
+
+        assert.isUndefined(result.$filter);
+    });
+
+    it("$filter omits nested group whose clauses are all dropped", function() {
+        let result = parameterMap({
+            filter: {
+                logic: "and",
+                filters: [
+                    { logic: "or", filters: [{ field: "1 eq 1) or (1", operator: "eq", value: 1 }, { field: "A", operator: "eq", value: [1] }, { field: "Orders/$filter", operator: "eq", value: 1 }] },
+                    { field: "OwnerId", operator: "eq", value: "user-123" }
+                ]
+            }
+        });
+
+        assert.equal(result.$filter, "OwnerId eq 'user-123'");
+    });
+
+    it("$filter emits boolean and bigint values", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "Active", operator: "eq", value: true }, { field: "Big", operator: "eq", value: BigInt(5) }] } });
+
+        assert.equal(result.$filter, "(Active eq true and Big eq 5)");
     });
 
     it("$filter does not quote apostrophe when numberic value is specifed", function() {

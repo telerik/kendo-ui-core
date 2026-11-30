@@ -36,8 +36,8 @@ export const __meta__ = {
             options = $.extend(true, {}, options);
 
             that.options.value = options.value || that.element.val();
-            that.options.readonly = options.readonly !== undefined ? options.readonly : Boolean(that.element.attr("readonly"));
-            that.options.enable = options.enable !== undefined ? options.enable : !(Boolean(that.element.attr("disabled")));
+            that.options.readonly = options.readonly !== undefined ? options.readonly : that.element.is("[readonly]");
+            that.options.enable = options.enable !== undefined ? options.enable : !that.element.is("[disabled]");
             that.options.placeholder = options.placeholder || that.element.attr("placeholder");
             that.options.maxLength = options.maxLength || that.element.attr("maxlength");
             that.options.inputMode = options.inputMode || that.element.attr("inputmode") || "text";

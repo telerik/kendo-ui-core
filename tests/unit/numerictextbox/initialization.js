@@ -247,6 +247,26 @@ describe("kendo.ui.NumericTextBox initialization", function() {
         assert.equal(numerictextbox.value(), null);
     });
 
+    it("NumericTextBox honors a bare readonly attribute", function() {
+        input = $("<input readonly />").appendTo(Mocha.fixture);
+
+        let numerictextbox = input.kendoNumericTextBox().data("kendoNumericTextBox");
+
+        assert.isOk(numerictextbox.element.is("[readonly]"));
+        assert.isOk(numerictextbox._text.is("[readonly]"));
+
+        numerictextbox._upArrowEventHandler.notify("press");
+
+        assert.equal(numerictextbox.value(), null);
+    });
+
+    it("NumericTextBox is not readonly without a readonly attribute", function() {
+        let numerictextbox = input.kendoNumericTextBox().data("kendoNumericTextBox");
+
+        assert.isNotOk(numerictextbox.element.is("[readonly]"));
+        assert.isNotOk(numerictextbox._text.is("[readonly]"));
+    });
+
     it("NumericTextBox uses disabled attr over the readonly", function() {
         let numerictextbox = input.attr("readonly", true).attr("disabled", true)
             .kendoNumericTextBox().data("kendoNumericTextBox");

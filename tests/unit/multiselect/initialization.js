@@ -608,6 +608,23 @@ import { asyncTest } from '../../helpers/unit/async-utils.js';
         assert.equal(multiselect.element.attr("disabled"), undefined);
     });
 
+    it("MultiSelect honors a bare readonly attribute", function() {
+        select = $("<select multiple readonly />").appendTo(Mocha.fixture);
+
+        let multiselect = new MultiSelect(select);
+
+        assert.equal(multiselect.options.readonly, true);
+        assert.isOk(multiselect.element.is("[readonly]"));
+        assert.isOk(multiselect.wrapper.hasClass('k-no-click'));
+    });
+
+    it("MultiSelect is not readonly without a readonly attribute", function() {
+        let multiselect = new MultiSelect(select);
+
+        assert.equal(multiselect.options.readonly, false);
+        assert.isNotOk(multiselect.element.is("[readonly]"));
+    });
+
     it("MultiSelect adds k-no-click to wrapper element when readonly", function() {
         let multiselect = new MultiSelect(select.attr("readonly", true));
 

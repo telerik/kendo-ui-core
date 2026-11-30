@@ -81,11 +81,39 @@ describe("kendo.ui.TextArea initialization", function() {
         assert.equal(widget.options.enable, false);
     });
 
+    it("TextArea gets the disabled state from a bare disabled attribute", function() {
+        textarea = $("<textarea disabled />").appendTo(Mocha.fixture);
+        let widget = new TextArea(textarea);
+
+        assert.equal(widget.options.enable, false);
+        assert.isOk(widget.wrapper.hasClass("k-disabled"));
+    });
+
+    it("TextArea is enabled without a disabled attribute", function() {
+        let widget = new TextArea(textarea);
+
+        assert.equal(widget.options.enable, true);
+    });
+
     it("TextArea gets the readonly state from the element", function() {
         textarea.attr("readonly", true);
         let widget = new TextArea(textarea);
 
         assert.equal(widget.options.readonly, true);
+    });
+
+    it("TextArea gets the readonly state from a bare readonly attribute", function() {
+        textarea = $("<textarea readonly />").appendTo(Mocha.fixture);
+        let widget = new TextArea(textarea);
+
+        assert.equal(widget.options.readonly, true);
+        assert.isOk(widget.wrapper.hasClass("k-readonly"));
+    });
+
+    it("TextArea is not readonly without a readonly attribute", function() {
+        let widget = new TextArea(textarea);
+
+        assert.equal(widget.options.readonly, false);
     });
 
     it("copy textarea className to the wrapper", function() {

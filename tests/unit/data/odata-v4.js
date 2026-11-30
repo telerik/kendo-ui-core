@@ -66,6 +66,67 @@ describe("OData v4", function() {
         assert.equal(result.$filter, "Name eq 'foo'");
     });
 
+    it("odata-v4 parameterMap does not emit filter field name that breaks out of parentheses", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "1 eq 1) or (1", operator: "eq", value: 1 }] } }, "read");
+        assert.isUndefined(result.$filter);
+    });
+
+    it("odata-v4 parameterMap does not emit filter field name that injects boolean logic", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "Secret eq 'x' or 1 eq 1 or Price", operator: "eq", value: 10 }] } }, "read");
+        assert.isUndefined(result.$filter);
+    });
+
+    it("odata-v4 parameterMap keeps valid clause and drops invalid sibling clause", function() {
+        let result = parameterMap({ filter: { logic: "and", filters: [{ field: "OwnerId", operator: "eq", value: "u1" }, { field: "1 eq 1) or (1", operator: "eq", value: 1 }] } }, "read");
+        assert.equal(result.$filter, "OwnerId eq 'u1'");
+    });
+
+    it("odata-v4 parameterMap drops contains clause with injected field name", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "Secret eq 'x' or 1 eq 1 or Price", operator: "contains", value: "a" }] } }, "read");
+        assert.isUndefined(result.$filter);
+    });
+
+    it("odata-v4 parameterMap converts nested field to property path", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "Category.Name", operator: "contains", value: "ch", ignoreCase: true }] } }, "read");
+        assert.equal(result.$filter, "contains(tolower(Category/Name),'ch')");
+    });
+
+    it("odata-v4 parameterMap keeps allowed function call field", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "year(OrderDate)", operator: "eq", value: 2020 }] } }, "read");
+        assert.equal(result.$filter, "year(OrderDate) eq 2020");
+    });
+
+    it("odata-v4 parameterMap wraps function call field with tolower when ignoreCase is true", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "tolower(Name)", operator: "contains", value: "Ab", ignoreCase: true }] } }, "read");
+        assert.equal(result.$filter, "contains(tolower(tolower(Name)),'Ab')");
+    });
+
+    it("odata-v4 parameterMap converts nested function call argument to property path", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "year(Order.Date)", operator: "eq", value: 2020 }] } }, "read");
+        assert.equal(result.$filter, "year(Order/Date) eq 2020");
+    });
+
+    it("odata-v4 parameterMap drops function call field that injects boolean logic", function() {
+        let result = parameterMap({ filter: { logic: "and", filters: [{ field: "OwnerId", operator: "eq", value: "u1" }, { field: "year(OrderDate) or 1 eq 1 or year(OrderDate)", operator: "eq", value: 2020 }] } }, "read");
+        assert.equal(result.$filter, "OwnerId eq 'u1'");
+    });
+
+    it("odata-v4 parameterMap drops function call field with unbalanced or nested parentheses", function() {
+        assert.isUndefined(parameterMap({ filter: { filters: [{ field: "year(X)) or ((1", operator: "eq", value: 1 }] } }, "read").$filter);
+        assert.isUndefined(parameterMap({ filter: { filters: [{ field: "year((X))", operator: "eq", value: 1 }] } }, "read").$filter);
+        assert.isUndefined(parameterMap({ filter: { filters: [{ field: "year(X", operator: "eq", value: 1 }] } }, "read").$filter);
+    });
+
+    it("odata-v4 parameterMap drops nested function call and literal argument fields", function() {
+        assert.isUndefined(parameterMap({ filter: { filters: [{ field: "tolower(trim(Name))", operator: "eq", value: "a" }] } }, "read").$filter);
+        assert.isUndefined(parameterMap({ filter: { filters: [{ field: "substringof('x',Name)", operator: "eq", value: true }] } }, "read").$filter);
+    });
+
+    it("odata-v4 parameterMap keeps or logic", function() {
+        let result = parameterMap({ filter: { logic: "or", filters: [{ field: "A", operator: "eq", value: 1 }, { field: "B", operator: "eq", value: 2 }] } }, "read");
+        assert.equal(result.$filter, "(A eq 1 or B eq 2)");
+    });
+
     it("odata-v4 parameterMap adds $skip when skip is specified", function() {
         let result = parameterMap({ skip: 5 }, "read");
         assert.equal(result.$skip, 5);
@@ -79,6 +140,26 @@ describe("OData v4", function() {
     it("odata-v4 parameterMap adds $orderby when sort is specified", function() {
         let result = parameterMap({ sort: [{ field: "Name", dir: "asc" }] }, "read");
         assert.equal(result.$orderby, "Name");
+    });
+
+    it("odata-v4 parameterMap omits $orderby for injected sort field", function() {
+        let result = parameterMap({ sort: [{ field: "Price desc,Secret", dir: "asc" }] }, "read");
+        assert.isUndefined(result.$orderby);
+    });
+
+    it("odata-v4 parameterMap keeps function call sort field with desc direction", function() {
+        let result = parameterMap({ sort: [{ field: "year(OrderDate)", dir: "desc" }] }, "read");
+        assert.equal(result.$orderby, "year(OrderDate) desc");
+    });
+
+    it("odata-v4 parameterMap omits function call sort field followed by comma", function() {
+        let result = parameterMap({ sort: [{ field: "year(X),Secret", dir: "asc" }] }, "read");
+        assert.isUndefined(result.$orderby);
+    });
+
+    it("odata-v4 parameterMap keeps function call sort field with comma between arguments", function() {
+        let result = parameterMap({ sort: [{ field: "concat(A, B)", dir: "desc" }] }, "read");
+        assert.equal(result.$orderby, "concat(A, B) desc");
     });
 
     it("odata-v4 parameterMap stringifies model for update type", function() {
@@ -144,5 +225,10 @@ describe("OData v4", function() {
         let result = parameterMap({ filter: { filters: [{ field: "Name", operator: "doesnotcontain", value: "bar" }] } }, "read");
         assert.include(result.$filter, "indexof");
         assert.include(result.$filter, "-1");
+    });
+
+    it("odata-v4 parameterMap drops doesnotcontain clause with array value", function() {
+        let result = parameterMap({ filter: { filters: [{ field: "Name", operator: "doesnotcontain", value: ["') eq -1 or (1 eq 1"] }] } }, "read");
+        assert.isUndefined(result.$filter);
     });
 });

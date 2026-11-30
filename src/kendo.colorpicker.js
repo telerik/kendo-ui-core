@@ -91,7 +91,7 @@ export const __meta__ = {
 
             that._tabIndex = element.attr("tabIndex") || 0;
 
-            that.enable(!element.attr("disabled"));
+            that.enable(!element.is("[disabled]"));
 
             var accesskey = element.attr("accesskey");
             if (accesskey) {

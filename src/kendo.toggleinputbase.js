@@ -110,7 +110,7 @@ export const __meta__ = {
 
             that.check(options.checked);
 
-            options.enabled = options.enabled && !that.element.attr(DISABLED);
+            options.enabled = options.enabled && !that.element.is("[disabled]");
             that.enable(options.enabled);
         },
 

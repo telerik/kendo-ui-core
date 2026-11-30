@@ -1372,6 +1372,57 @@ import { stub } from '../../helpers/unit/stub.js';
             assert.equal(combobox.options.readonly, true);
         });
 
+        it ("Should set readonly state from a bare readonly attribute", function() {
+            input = $("<input readonly />").appendTo(Mocha.fixture);
+
+            let combobox = new ComboBox(input);
+
+            assert.equal(combobox.options.readonly, true);
+            assert.isOk(combobox.input.is("[readonly]"));
+        });
+
+        it ("Should set readonly state from a bare readonly attribute on a select", function() {
+            let select = $("<select readonly></select>").appendTo(Mocha.fixture);
+
+            let combobox = new ComboBox(select);
+
+            assert.equal(combobox.options.readonly, true);
+            assert.isOk(combobox.input.is("[readonly]"));
+        });
+
+        it ("readonly(false) makes a select-backed ComboBox with a readonly attribute editable", function() {
+            let select = $("<select readonly><option value='1'>one</option></select>").appendTo(Mocha.fixture);
+
+            let combobox = new ComboBox(select);
+
+            combobox.readonly(false);
+
+            assert.isNotOk(select.is("[readonly]"));
+            assert.isOk(combobox._isEnabled());
+
+            combobox._arrow.trigger("click");
+
+            assert.isOk(combobox.popup.visible());
+        });
+
+        it ("enable(true) makes a select-backed ComboBox with a readonly attribute editable", function() {
+            let select = $("<select readonly><option value='1'>one</option></select>").appendTo(Mocha.fixture);
+
+            let combobox = new ComboBox(select);
+
+            combobox.enable(true);
+
+            assert.isNotOk(select.is("[readonly]"));
+            assert.isOk(combobox._isEnabled());
+        });
+
+        it ("Should not be readonly without a readonly attribute", function() {
+            let combobox = new ComboBox(input);
+
+            assert.equal(combobox.options.readonly, false);
+            assert.isNotOk(combobox.input.is("[readonly]"));
+        });
+
         it ("Should set readonly state from attribute", function() {
             input = $("<input readonly='readonly' class='test' style='width: 200px' />").appendTo(Mocha.fixture);
 

@@ -66,7 +66,7 @@ export const __meta__ = {
             options = that.options;
             element = that.element.on("focus" + ns, that._focusHandler.bind(that));
 
-            if (!kendo.isPresent(options.readonly) && element.attr("readonly")) {
+            if (!kendo.isPresent(options.readonly) && element.is("[readonly]")) {
                  options.readonly = true;
             }
             else if (!kendo.isPresent(options.readonly)) {
@@ -434,6 +434,7 @@ export const __meta__ = {
 
                 input.prop(DISABLED, false)
                      .prop(READONLY, false)
+                     .removeAttr(READONLY)
                      .attr(ARIA_DISABLED, false)
                      .attr(ARIA_READONLY, false);
 

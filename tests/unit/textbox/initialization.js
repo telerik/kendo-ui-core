@@ -80,11 +80,39 @@ describe("kendo.ui.TextBox initialization", function() {
         assert.equal(textbox.options.enable, false);
     });
 
+    it("TextBox gets the disabled state from a bare disabled attribute", function() {
+        input = $("<input disabled />").appendTo(Mocha.fixture);
+        let textbox = new TextBox(input);
+
+        assert.equal(textbox.options.enable, false);
+        assert.isOk(textbox.wrapper.hasClass("k-disabled"));
+    });
+
+    it("TextBox is enabled without a disabled attribute", function() {
+        let textbox = new TextBox(input);
+
+        assert.equal(textbox.options.enable, true);
+    });
+
     it("TextBox gets the readonly state from the element", function() {
         input.attr("readonly", true);
         let textbox = new TextBox(input);
 
         assert.equal(textbox.options.readonly, true);
+    });
+
+    it("TextBox gets the readonly state from a bare readonly attribute", function() {
+        input = $("<input readonly />").appendTo(Mocha.fixture);
+        let textbox = new TextBox(input);
+
+        assert.equal(textbox.options.readonly, true);
+        assert.isOk(textbox.wrapper.hasClass("k-readonly"));
+    });
+
+    it("TextBox is not readonly without a readonly attribute", function() {
+        let textbox = new TextBox(input);
+
+        assert.equal(textbox.options.readonly, false);
     });
 
     it("copy input className to the wrapper", function() {

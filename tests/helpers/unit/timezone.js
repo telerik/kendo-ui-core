@@ -3,11 +3,17 @@ export function tzTest(tzAlias, testName, expected, callback) {
         "Brazil": ["BRST", "BRT", "South America Daylight Time", "South America Standard Time"],
         "Sofia": ["EET", "EEST", "Eastern European Time", "Eastern European Summer Time", "Eastern European Standard Time", "FLE"],
         "Moscow": ["MSK", "RTZ2", "Russia TZ 2 Standard Time"],
-        "Pacific": ["PDT", "PST"]
+        "Pacific": ["PDT", "PST"],
+        "NewYork": ["America/New_York"],
+        "LordHowe": ["Australia/Lord_Howe"]
     };
 
     function tzMatch(alias) {
         let names = TZ_NAMES[alias];
+
+        if (names[0].indexOf("/") !== -1) {
+            return names.indexOf(Intl.DateTimeFormat().resolvedOptions().timeZone) !== -1;
+        }
 
         let d = new Date().toString();
         for (let i = 0; i < names.length; i++) {

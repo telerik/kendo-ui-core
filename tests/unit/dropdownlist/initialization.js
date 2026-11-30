@@ -1022,6 +1022,33 @@ describe("kendo.ui.DropDownList initialization", function() {
         assert.isOk(!dropdownlist.popup.visible());
     });
 
+    it("DropDownList honors a bare readonly attribute", function() {
+        input = $("<input readonly class='test' />").appendTo(Mocha.fixture);
+
+        let dropdownlist = input.kendoDropDownList().data("kendoDropDownList");
+
+        assert.equal(dropdownlist.options.readonly, true);
+        assert.equal(dropdownlist.wrapper.attr("aria-readonly"), "true");
+
+        dropdownlist.wrapper.click();
+
+        assert.isOk(!dropdownlist.popup.visible());
+    });
+
+    it("DropDownList honors a bare readonly attribute on a select", function() {
+        let readonlySelect = $("<select readonly class='test'></select>").appendTo(Mocha.fixture);
+
+        let dropdownlist = readonlySelect.kendoDropDownList().data("kendoDropDownList");
+
+        assert.equal(dropdownlist.options.readonly, true);
+    });
+
+    it("DropDownList is not readonly without a readonly attribute", function() {
+        let dropdownlist = input.kendoDropDownList().data("kendoDropDownList");
+
+        assert.equal(dropdownlist.options.readonly, false);
+    });
+
     it("DropDownList uses disabled attr over the readonly", function() {
         let dropdownlist = input.attr("readonly", true).attr("disabled", true)
             .kendoDropDownList().data("kendoDropDownList");

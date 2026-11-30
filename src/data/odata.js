@@ -30,6 +30,16 @@ const odataFilters = {
 const odataFiltersVersionFour = extend({}, odataFilters, {
     contains: "contains"
 });
+const odataPropertyPath = /[_\p{L}\p{Nl}][\p{L}\p{Nl}\p{Nd}\p{Mn}\p{Mc}\p{Pc}\p{Cf}]*(?:[./][_\p{L}\p{Nl}][\p{L}\p{Nl}\p{Nd}\p{Mn}\p{Mc}\p{Pc}\p{Cf}]*)*(?:[./]\$count)?/u.source;
+const odataFieldFunctions = [
+    "ceiling", "concat", "contains", "date", "day", "endswith", "floor", "fractionalseconds", "hour", "indexof",
+    "length", "matchesPattern", "minute", "month", "replace", "round", "second", "startswith", "substring",
+    "substringof", "time", "tolower", "totaloffsetminutes", "totalseconds", "toupper", "trim", "year"
+].join("|");
+const validODataFieldRegExp = new RegExp("^(?:" + odataPropertyPath + "|(?:" + odataFieldFunctions + ")\\(" + odataPropertyPath + "(?: *, *" + odataPropertyPath + ")*\\))$", "u");
+function isValidODataField(field) {
+    return typeof field === "string" && validODataFieldRegExp.test(field);
+}
 const mappers = {
     pageSize: $.noop,
     page: $.noop,
@@ -43,6 +53,9 @@ const mappers = {
     },
     sort: function (params, orderby) {
         const expr = $.map((orderby || []), function (value) {
+            if (!isValidODataField(value.field)) {
+                return null;
+            }
             let order = value.field.replace(/\./g, "/");
             if (value.dir === "desc") {
                 order += " desc";
@@ -72,11 +85,14 @@ const defaultDataType = {
 function toOdataFilter(filter, useOdataFour = false) {
     if (isCompositeFilter(filter)) {
         const result = filter.filters.map((item) => toOdataFilter(item, useOdataFour)).filter(Boolean);
-        const expression = result.join(" " + (filter.logic || "and") + " ");
+        const expression = result.join(" " + (filter.logic === "or" ? "or" : "and") + " ");
         if (result.length > 1) {
             return "(" + expression + ")";
         }
         return expression;
+    }
+    if (!isValidODataField(filter.field)) {
+        return "";
     }
     let field = filter.field.replace(/\./g, "/");
     let format = "";
@@ -116,8 +132,11 @@ function toOdataFilter(filter, useOdataFour = false) {
             format = "datetime'{1:yyyy-MM-ddTHH:mm:ss}'";
         }
     }
-    else {
+    else if (valueType === "number" || valueType === "boolean" || valueType === "bigint" || valueType === "null") {
         format = "{1}";
+    }
+    else {
+        return "";
     }
     if (mappedOperator.length > 3) {
         if (mappedOperator !== "substringof") {

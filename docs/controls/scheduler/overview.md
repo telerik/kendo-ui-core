@@ -26,6 +26,16 @@ It supports the display of scheduled events in different views&mdash;single days
 * [Adaptive Rendering]({% slug adaptiverendering_kendoui_scheduler_widget %})&mdash;The Scheduler is adaptive to the dimensions of the device you are using.
 * [Accessibility]({% slug jquery_scheduler_accessibility %})&mdash;The Scheduler is accessible for screen readers and supports keyboard navigation.
 
+## Event Editing
+
+The built-in desktop event editor preserves the current duration when you change the start. Timed events with endpoint timezones use elapsed time; all-day events move by whole calendar days. Changing the end does not move the start. The mobile editor is unchanged.
+
+The editor owns the end-picker minimums: the end date cannot precede the start date, and on the same day the end-time minimum follows the start time within the native picker's range capabilities. On a later end date, the start-derived time minimum is removed. Minimums configured on these built-in end pickers can be overwritten when the editor refreshes them. Use a custom editor for application-owned range composition.
+
+Custom picker maximums remain in place, but the Scheduler does not clamp moved endpoints to fit them. For example, moving a four-hour event to 16:00 produces an end of 20:00 even when the end-time maximum is 18:00. Save is rejected until you correct the endpoint. Pending date/time parts are validated together; unchanged values retain their seconds and milliseconds.
+
+The classic time pickers offer 15-minute choices and accept valid free-form times. Standalone picker defaults and rendering capabilities are unchanged.
+
 ## Next Steps
 
 * [Getting Started with the Kendo UI Scheduler for jQuery]({% slug getting_started_kendoui_scheduler_widget %})

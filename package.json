@@ -43,7 +43,7 @@
     "gulp-sourcemaps": "^2.6.4",
     "gulp-task-listing": "^1.1.0",
     "gulp-terser": "^2.1.0",
-    "jquery": "^4.0.0",
+    "jquery": "^4.1.0",
     "merge2": "~0.3.6",
     "playwright": "1.65.0",
     "require-dir": "~0.3.0",

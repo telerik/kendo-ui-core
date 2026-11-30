@@ -52,7 +52,7 @@ import "./kendo.html.button.js";
                     element.attr("role", "button");
                 }
 
-                options.enable = options.enable && options.enabled && !element.attr(DISABLED);
+                options.enable = options.enable && options.enabled && !element.is("[disabled]");
                 that.enable(options.enable);
 
                 if (options.enable) {

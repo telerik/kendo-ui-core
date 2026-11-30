@@ -280,6 +280,15 @@ describe("initialization", function() {
         assert.isOk(!button.data("kendoButton").element.hasClass("k-disabled"));
     });
 
+    it("a bare disabled attribute disables the button", function() {
+        button = $("<button disabled>Text</button>").appendTo(Mocha.fixture).kendoButton();
+
+        let widget = button.data("kendoButton");
+
+        assert.equal(widget.options.enable, false);
+        assert.isOk(widget.element.hasClass("k-disabled"));
+    });
+
     it("enable:false adds a k-disabled class", function() {
         button = getButton().kendoButton({
             enable: false

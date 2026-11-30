@@ -93,7 +93,7 @@ export const __meta__ = {
             that._customOptions = {};
             that.options.inputMode = that.options.inputMode || that.element.attr("inputmode") || "text";
 
-            if (!kendo.isPresent(that.options.readonly) && that.element.attr("readonly")) {
+            if (!kendo.isPresent(that.options.readonly) && that.element.is("[readonly]")) {
                  that.options.readonly = true;
             }
             else if (!kendo.isPresent(that.options.readonly)) {
