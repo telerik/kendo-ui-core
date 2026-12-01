@@ -47,6 +47,12 @@ class TimezoneService {
         const zone = info.zone;
         const rule = info.rule;
         const base = zone[2];
+        if (base.indexOf("%z") >= 0) {
+            const total = -(Number(zone[0]) - (rule ? Number(rule[6]) : 0));
+            const minutes = Math.round(Math.abs(total));
+            const pad = (value) => (value < 10 ? "0" : "") + value;
+            return base.replace("%z", (total < 0 ? "-" : "+") + pad(Math.floor(minutes / 60)) + (minutes % 60 ? pad(minutes % 60) : ""));
+        }
         if (base.indexOf("/") >= 0) {
             return base.split("/")[rule && +rule[6] ? 1 : 0];
         }
