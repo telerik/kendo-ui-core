@@ -64,7 +64,7 @@ pdf: { 
       </script>
 
       <!-- Load Pako ZLIB library to enable PDF compression -->
-      <script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+      <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 
       <script type="x/kendo-template" id="page-template">
       <div class="page-template">

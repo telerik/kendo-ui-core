@@ -403,6 +403,17 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   },
   "date": "Дата",
   "destroy": "Удалить",
+  "quickCreate": {
+    "save": "Сохранить",
+    "moreOptions": "Дополнительные параметры",
+    "cancel": "Отмена"
+  },
+  "eventOverview": {
+    "edit": "Изменить",
+    "destroy": "Удалить",
+    "editRecurring": "Изменить это событие или весь ряд",
+    "destroyRecurring": "Удалить это событие или весь ряд"
+  },
   "resetSeries": "Сбросить серию",
   "editor": {
     "allDayEvent": "Событие на весь день",

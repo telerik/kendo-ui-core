@@ -801,6 +801,17 @@
         "date": "Datum",
         "search": "Suchen...",
         "destroy": "Löschen",
+        "quickCreate": {
+          "save": "Speichern",
+          "moreOptions": "Weitere Optionen",
+          "cancel": "Abbrechen"
+        },
+        "eventOverview": {
+          "edit": "Bearbeiten",
+          "destroy": "Löschen",
+          "editRecurring": "Diesen Termin oder die Serie bearbeiten",
+          "destroyRecurring": "Diesen Termin oder die Serie löschen"
+        },
         "pdf": "Exportieren als PDF",
         "editable": {
           "confirmation": "Möchten Sie diesen Termin wirklich löschen?"

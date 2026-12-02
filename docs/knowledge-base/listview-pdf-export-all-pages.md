@@ -52,7 +52,7 @@ How can I export all ListView pages to a PDF file?
     </script>
 
     <!-- Load Pako ZLIB library to enable PDF compression -->
-    <script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+    <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 
     <script src="https://demos.telerik.com/kendo-ui/content/shared/js/products.js"></script>
 

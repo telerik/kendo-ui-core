@@ -600,6 +600,17 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   "save": "Ruaj",
   "cancel": "Anulo",
   "destroy": "Fshij",
+  "quickCreate": {
+    "save": "Ruaj",
+    "moreOptions": "Më shumë opsione",
+    "cancel": "Anulo"
+  },
+  "eventOverview": {
+    "edit": "Redakto",
+    "destroy": "Fshij",
+    "editRecurring": "Redakto këtë ngjarje ose serinë",
+    "destroyRecurring": "Fshi këtë ngjarje ose serinë"
+  },
   "resetSeries": "Rivendos serinë",
   "deleteWindowTitle": "Fshij ngjarjen",
   "ariaSlotLabel": "Zgjedhur prej {0:t} deri {1:t}",

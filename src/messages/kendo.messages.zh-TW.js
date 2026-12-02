@@ -693,6 +693,17 @@
         "save": "保存",
         "cancel": "取消",
         "destroy": "刪除",
+        "quickCreate": {
+          "save": "保存",
+          "moreOptions": "更多選項",
+          "cancel": "取消"
+        },
+        "eventOverview": {
+          "edit": "編輯",
+          "destroy": "刪除",
+          "editRecurring": "編輯此事件或整個週期事件",
+          "destroyRecurring": "刪除此事件或整個週期事件"
+        },
         "resetSeries": "重置週期事件",
         "deleteWindowTitle": "刪除事件",
         "next": "往後",

@@ -387,6 +387,17 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   },
   "date": "Dato",
   "destroy": "Slet",
+  "quickCreate": {
+    "save": "Gem",
+    "moreOptions": "Flere indstillinger",
+    "cancel": "Fortryd"
+  },
+  "eventOverview": {
+    "edit": "Redigér",
+    "destroy": "Slet",
+    "editRecurring": "Rediger denne begivenhed eller hele serien",
+    "destroyRecurring": "Slet denne begivenhed eller hele serien"
+  },
   "resetSeries": "Nulstil serie",
   "editor": {
     "allDayEvent": "Hele dagen",

@@ -408,6 +408,17 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   },
   "date": "Datum",
   "destroy": "Ta bort",
+  "quickCreate": {
+    "save": "Spara",
+    "moreOptions": "Fler alternativ",
+    "cancel": "Avbryt"
+  },
+  "eventOverview": {
+    "edit": "Redigera",
+    "destroy": "Ta bort",
+    "editRecurring": "Redigera den här händelsen eller serien",
+    "destroyRecurring": "Ta bort den här händelsen eller serien"
+  },
   "resetSeries": "Återställ serie",
   "editor": {
     "allDayEvent": "Heldagstillfälle",

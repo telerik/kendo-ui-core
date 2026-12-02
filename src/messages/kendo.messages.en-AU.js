@@ -955,6 +955,17 @@
         "save": "Save",
         "cancel": "Cancel",
         "destroy": "Delete",
+        "quickCreate": {
+          "save": "Save",
+          "moreOptions": "More options",
+          "cancel": "Cancel"
+        },
+        "eventOverview": {
+          "edit": "Edit",
+          "destroy": "Delete",
+          "editRecurring": "Edit this event or the series",
+          "destroyRecurring": "Delete this event or the series"
+        },
         "resetSeries": "Reset Series",
         "deleteWindowTitle": "Delete event",
         "ariaSlotLabel": "Selected from {0:t} to {1:t}",

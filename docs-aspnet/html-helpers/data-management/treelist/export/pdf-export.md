@@ -29,7 +29,7 @@ The following example demonstrates how to enable the PDF export functionality of
 ```HtmlHelper
 
     <!-- Load Pako Deflate library to enable PDF compression -->
-    <script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+    <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 
     @(Html.Kendo().TreeList<Kendo.Mvc.Examples.Models.TreeList.EmployeeDirectoryModel>()
         .Name("treelist")
@@ -48,7 +48,7 @@ The following example demonstrates how to enable the PDF export functionality of
 ```TagHelper
 
     <!-- Load Pako Deflate library to enable PDF compression -->
-    <script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+    <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 
     <kendo-treelist name="treelist">
         <toolbar>
@@ -98,7 +98,7 @@ The following example demonstrates how to handle custom fonts.
     </script>
 
     <!-- Load Pako ZLIB library to enable PDF compression -->
-    <script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+    <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 
     @(Html.Kendo().TreeList<Kendo.Mvc.Examples.Models.TreeList.EmployeeDirectoryModel>()
         .Name("treelist")
@@ -136,7 +136,7 @@ The following example demonstrates how to handle custom fonts.
     </script>
 
     <!-- Load Pako ZLIB library to enable PDF compression -->
-    <script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+    <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 
     <kendo-treelist name="treelist">
         <toolbar>

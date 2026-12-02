@@ -315,7 +315,7 @@ public ActionResult Pdf_Export_Save(string contentType, string base64, string fi
 
 //Required Dependencies
 <script src="https://unpkg.com/jszip/dist/jszip.min.js"></script>
-<script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+<script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 ```
 
 
@@ -705,7 +705,7 @@ public IActionResult Pdf_Export_Save(string contentType, string base64, string f
 
 //Required Dependencies
 <script src="https://unpkg.com/jszip/dist/jszip.min.js"></script>
-<script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+<script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 ```
 
 

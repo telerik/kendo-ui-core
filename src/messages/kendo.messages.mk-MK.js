@@ -600,6 +600,17 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   "save": "Зачувај",
   "cancel": "Откажи",
   "destroy": "Избриши",
+  "quickCreate": {
+    "save": "Зачувај",
+    "moreOptions": "Повеќе опции",
+    "cancel": "Откажи"
+  },
+  "eventOverview": {
+    "edit": "Уреди",
+    "destroy": "Избриши",
+    "editRecurring": "Измени го овој настан или серијата",
+    "destroyRecurring": "Избриши го овој настан или серијата"
+  },
   "resetSeries": "Ресетирај серија",
   "deleteWindowTitle": "Избриши настан",
   "ariaSlotLabel": "Избран од {0:t} до {1:t}",

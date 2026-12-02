@@ -27,7 +27,7 @@ The following example demonstrates how to enable the PDF export functionality of
 
 ```dojo
     <!-- Load Pako Deflate library to enable PDF compression -->
-    <script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+    <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 
     <button class='export-pdf k-button'>Save as PDF</button>
 
@@ -130,7 +130,7 @@ The following example demonstrates how to obtain an image from the Chart.
 Internet Explorer 9 and Safari do not support the saving of files and require the implementation of a [server proxy]({% slug overview_savingfiles_kendoui %}#browser-support). To specify the URL of the server proxy, set the [`proxyURL`](/api/ui/grid/configuration/pdf#pdfproxyurl) option.
 
     <!-- Load Pako Deflate library to enable PDF compression -->
-    <script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+    <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 
     <button class='export-pdf k-button'>Save as PDF</button>
 
@@ -195,7 +195,7 @@ To send the generated file to a remote service, set the `proxyUrl` and `forcePro
 The following example demonstrates how to post files to the server.
 
     <!-- Load Pako Deflate library to enable PDF compression -->
-    <script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+    <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 
     <button class='export-pdf k-button'>Save as PDF</button>
 
@@ -279,7 +279,7 @@ The following example demonstrates how to handle custom fonts by embedding a cus
     </script>
 
     <!-- Load Pako ZLIB library to enable PDF compression -->
-    <script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+    <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 
     <button class='export-pdf k-button'>Save as PDF</button>
 

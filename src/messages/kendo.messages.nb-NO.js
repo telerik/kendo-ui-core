@@ -368,6 +368,17 @@ if (kendo.ui.Scheduler) {
         },
         "date": "Dato",
         "destroy": "Slett",
+        "quickCreate": {
+            "save": "Lagre",
+            "moreOptions": "Flere alternativer",
+            "cancel": "Avbryt"
+        },
+        "eventOverview": {
+            "edit": "Rediger",
+            "destroy": "Slett",
+            "editRecurring": "Rediger denne hendelsen eller alle forekomster",
+            "destroyRecurring": "Slett denne hendelsen eller alle forekomster"
+        },
         "resetSeries": "Tilbakestill serie",
         "editor": {
             "allDayEvent": "Heldags oppgave",

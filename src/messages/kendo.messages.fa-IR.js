@@ -488,6 +488,17 @@
             "save": "Save",
             "cancel": "Cancel",
             "destroy": "Delete",
+            "quickCreate": {
+                "save": "ذخیره",
+                "moreOptions": "گزینه‌های بیشتر",
+                "cancel": "انصراف"
+            },
+            "eventOverview": {
+                "edit": "ویرایش",
+                "destroy": "حذف",
+                "editRecurring": "ویرایش این رویداد یا مجموعه",
+                "destroyRecurring": "حذف این رویداد یا مجموعه"
+            },
             "resetSeries": "بازنشانی مجموعه",
             "deleteWindowTitle": "Delete event",
             "ariaSlotLabel": "Selected from {0:t} to {1:t}",

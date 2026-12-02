@@ -4,7 +4,7 @@ page_title: 2024 Releases
 description: "Learn about the breaking changes and backwards compatibility released by {{ site.product }} in 2024."
 components: ["general"]
 slug: breakingchanges_2024
-position: 4
+position: 5
 ---
 
 # 2024 Releases

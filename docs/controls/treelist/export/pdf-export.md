@@ -24,7 +24,7 @@ To enable PDF export:
 The following example adds an **Export to PDF** button to the TreeList toolbar and configures the exported document.
 
 ```dojo
-<script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+<script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 
 <div id="treelist"></div>
 

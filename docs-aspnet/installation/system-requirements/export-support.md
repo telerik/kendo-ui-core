@@ -20,7 +20,7 @@ The [Pako Deflate library](https://nodeca.github.io/pako/#Deflate) enables the c
 
 ```HTML
 <!-- Load Pako Deflate library to enable PDF compression -->
-<script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+<script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 ```
 
 For more information on the available PDF export options by Kendo UI, refer to the articles on [PDF Export](https://docs.telerik.com/kendo-ui/framework/pdf/overview) and [PDF output by the Drawing library](https://docs.telerik.com/kendo-ui/framework/drawing/pdf-output/overview).

@@ -805,6 +805,17 @@
         "save": "حفظ",
         "cancel": "إلغاء",
         "destroy": "حذف",
+        "quickCreate": {
+          "save": "حفظ",
+          "moreOptions": "المزيد من الخيارات",
+          "cancel": "إلغاء"
+        },
+        "eventOverview": {
+          "edit": "تعديل",
+          "destroy": "حذف",
+          "editRecurring": "تحرير هذا الحدث أو السلسلة",
+          "destroyRecurring": "حذف هذا الحدث أو السلسلة"
+        },
         "resetSeries": "إعادة ضبط السلسلة",
         "deleteWindowTitle": "حذف الحدث",
         "ariaSlotLabel": "محدد من{0:t} إلى {1:t}",

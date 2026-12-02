@@ -62382,7 +62382,7 @@ How do I export a Kendo UI chart as a PDF file? Save or export a rendered chart 
 
 #### Example - export the Chart to PDF
     <!-- Load Pako ZLIB library to enable PDF compression -->
-    <script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+    <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
     <button id="exportBtn">Export to PDF</button>
     <div id="chart" style="width: 600px; height: 400px;"></div>
     <script>

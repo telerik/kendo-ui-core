@@ -62,6 +62,11 @@ export const __meta__ = {
         KEYBOARDNAVIGATABLEITEMS = ".k-tabstrip-item",
         HOVERABLEITEMS = ".k-tabstrip-items > " + NAVIGATABLEITEMS + ":not(." + ACTIVESTATE + ")",
         DEFAULTDISTANCE = 200,
+        DEFAULT_SCROLLABLE_CONFIG = {
+            distance: DEFAULTDISTANCE,
+            scrollButtonsPosition: "split",
+            scrollButtons: "auto",
+        },
         ARIA_HIDDEN = "aria-hidden",
         ARIA_CONTROLS = "aria-controls",
         ARIA_DISABLED = "aria-disabled",
@@ -313,11 +318,7 @@ export const __meta__ = {
             navigatable: true,
             contentUrls: false,
             applyMinHeight: true,
-            scrollable: {
-                distance: DEFAULTDISTANCE,
-                scrollButtonsPosition: "split",
-                scrollButtons: "auto",
-            },
+            scrollable: DEFAULT_SCROLLABLE_CONFIG,
             sortable: false,
             _enableDOMDataSource: false,
         },
@@ -1607,6 +1608,7 @@ export const __meta__ = {
 
         _scrollable: function() {
             const that = this,
+                scrollableAllowed = that._scrollableAllowed(),
                 options = that.options,
                 scrollButtonsPosition = options.scrollable.scrollButtonsPosition,
                 scrollButtonsVisibility = options.scrollable.scrollButtons,
@@ -1619,7 +1621,7 @@ export const __meta__ = {
                 scrollPrevButton,
                 scrollNextButton;
 
-            if (that._scrollableAllowed()) {
+            if (scrollableAllowed) {
 
                 that.wrapper.addClass("k-tabstrip-scrollable");
 
@@ -1715,9 +1717,12 @@ export const __meta__ = {
         _scrollableAllowed: function() {
             var options = this.options;
 
-            if (options.scrollable && !options.scrollable.distance) {
-                options.scrollable = { distance: DEFAULTDISTANCE };
+            if (options.scrollable === true) {
+                options.scrollable = $.extend({}, DEFAULT_SCROLLABLE_CONFIG);
+            } else if (options.scrollable && !options.scrollable.distance) {
+                options.scrollable = $.extend({}, DEFAULT_SCROLLABLE_CONFIG, options.scrollable, { distance: DEFAULTDISTANCE });
             }
+
             return options.scrollable && !isNaN(options.scrollable.distance);
         },
 

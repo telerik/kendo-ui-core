@@ -17,7 +17,9 @@ The component supports multiple resources. Multiple instances of the same resour
 
 A single instance resource is a resource of which only one instance can be assigned to a Scheduler event, for example, a Scheduler which displays a list of meetings (Scheduler events) which are held in two rooms (resources). Since a meeting can be held in one room, it can be considered a single resource.
 
-The following example demonstrates how to use a single instance resource. If a resource instance has its `color` field set, the Scheduler will use this value as a background for all events that are assigned to that instance.
+The following example demonstrates how to use a single instance resource. If a resource instance has its `color` field set, the Scheduler will use this value as the event color for all events that are assigned to that instance. The color is applied through the `--kendo-scheduler-event-color` CSS variable, from which the theme derives the event background, a contrast-safe text color, and any theme-specific accents.
+
+> Resource colors require a Kendo UI theme version that supports the `--kendo-scheduler-event-color` CSS variable. With older theme versions, the events use the default theme colors.
 
     <div id="scheduler"></div>
     <script>
@@ -47,7 +49,7 @@ The following example demonstrates how to use a single instance resource. If a r
              {
                 text: "Meeting Room 101", // The text of the resource instance.
                 value: 1, // The identifier of the resource instance. Use that value to assign an event to this instance.
-                color: "#1c9ec4" // Used as the background of events that are assigned to this resource.
+                color: "#1c9ec4" // Used as the event color of events that are assigned to this resource.
              },
              { text: "Meeting Room 102", value: 2, color: "#ff7663" }
           ]
@@ -60,7 +62,7 @@ The following example demonstrates how to use a single instance resource. If a r
 
 A multiple instance resource is a resource of which more than one instance can be assigned to a Scheduler event, for example, a Scheduler which displays a list of meetings and meeting attendees. Since more than one attendee can participate in a meeting, it can be considered a multiple instance resource.
 
-The following example demonstrates how to use multiple instance resources. The Scheduler will use the `color` of the first resource instance as a background for the Scheduler events.
+The following example demonstrates how to use multiple instance resources. The Scheduler will use the `color` of the first resource instance as the event color for the Scheduler events.
 
     <div id="scheduler"></div>
     <script>
@@ -90,7 +92,7 @@ The following example demonstrates how to use multiple instance resources. The S
             {
                 text: "Alex", // The text of the resource instance.
                 value: 1, // The identifier of the resource instance. Use that value to assign an event to this instance.
-                color: "#ef701d" // Used as the background of events assigned to this resource.
+                color: "#ef701d" // Used as the event color of events assigned to this resource.
             },
             { text: "Bob", value: 2, color: "#5fb1f7" },
             { text: "Charlie", value: 3, color: "#35a964" }
@@ -136,7 +138,7 @@ The Scheduler supports unlimited resource types. For instance, you can combine t
              {
                 text: "Meeting Room 101", // The text of the resource instance.
                 value: 1, // The identifier of the resource instance. Use that value to assign an event to this instance.
-                color: "#1c9ec4" // Used as the background of events assigned to this resource.
+                color: "#1c9ec4" // Used as the event color of events assigned to this resource.
              },
              { text: "Meeting Room 102", value: 2, color: "#ff7663" }
           ]
@@ -149,7 +151,7 @@ The Scheduler supports unlimited resource types. For instance, you can combine t
             {
                 text: "Alex", // The text of the resource instance.
                 value: 1, // The identifier of the resource instance. Use that value to assign an event to this instance.
-                color: "#ef701d" // Used as the background of events assigned to this resource.
+                color: "#ef701d" // Used as the event color of events assigned to this resource.
             },
             { text: "Bob", value: 2, color: "#5fb1f7" },
             { text: "Charlie", value: 3, color: "#35a964" }

@@ -694,6 +694,17 @@
         "save": "Guardar",
         "cancel": "Cancelar",
         "destroy": "Eliminar",
+        "quickCreate": {
+          "save": "Guardar",
+          "moreOptions": "Más opciones",
+          "cancel": "Cancelar"
+        },
+        "eventOverview": {
+          "edit": "Editar",
+          "destroy": "Eliminar",
+          "editRecurring": "Editar este evento o la serie",
+          "destroyRecurring": "Eliminar este evento o la serie"
+        },
         "deleteWindowTitle": "Eliminar evento",
         "ariaSlotLabel": "Seleccionado desde {0:t} hasta {1:t}",
         "ariaEventLabel": "{0} en {1:D} al {2:t}",

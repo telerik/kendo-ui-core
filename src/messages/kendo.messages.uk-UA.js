@@ -366,6 +366,17 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   },
   "date": "Date",
   "destroy": "Delete",
+  "quickCreate": {
+    "save": "Зберегти",
+    "moreOptions": "Додаткові параметри",
+    "cancel": "Скасувати"
+  },
+  "eventOverview": {
+    "edit": "Редагувати",
+    "destroy": "Видалити",
+    "editRecurring": "Редагувати цю подію або серію",
+    "destroyRecurring": "Видалити цю подію або серію"
+  },
   "resetSeries": "Скинути серію",
   "editor": {
     "allDayEvent": "All day event",

@@ -39,7 +39,7 @@ You can export a hidden Grid when the PDF document has to contain different data
 The following example demonstrates the full implementation of the suggested approach. The visible Grid shows a single page with three columns, while the hidden Grid exports all records with an additional column.
 
 ```dojo
-<script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+<script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 
 <style>
     #grid {

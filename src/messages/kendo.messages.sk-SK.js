@@ -514,6 +514,17 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   "save": "Uložiť",
   "cancel": "Storno",
   "destroy": "Odstrániť",
+  "quickCreate": {
+    "save": "Uložiť",
+    "moreOptions": "Ďalšie možnosti",
+    "cancel": "Storno"
+  },
+  "eventOverview": {
+    "edit": "Upraviť",
+    "destroy": "Odstrániť",
+    "editRecurring": "Upraviť túto udalosť alebo celú sériu",
+    "destroyRecurring": "Odstrániť túto udalosť alebo celú sériu"
+  },
   "resetSeries": "Obnoviť rad",
   "deleteWindowTitle": "Odstránenie udalosti",
   "ariaSlotLabel": "Vybraté od {0:t} do {1:t}",

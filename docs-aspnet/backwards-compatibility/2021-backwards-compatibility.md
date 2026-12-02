@@ -4,7 +4,7 @@ page_title: 2021 Releases
 description: "Learn about the breaking changes and backwards compatibility released by {{ site.product }} in 2021."
 components: ["general"]
 slug: breakingchanges_2021
-position: 7
+position: 8
 ---
 
 # 2021 Releases

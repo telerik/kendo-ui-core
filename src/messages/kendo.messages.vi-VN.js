@@ -615,6 +615,17 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   "save": "Lưu",
   "cancel": "Hủy",
   "destroy": "Xóa",
+  "quickCreate": {
+    "save": "Lưu",
+    "moreOptions": "Tùy chọn khác",
+    "cancel": "Hủy"
+  },
+  "eventOverview": {
+    "edit": "Sửa",
+    "destroy": "Xóa",
+    "editRecurring": "Sửa sự kiện này hoặc chuỗi",
+    "destroyRecurring": "Xóa sự kiện này hoặc chuỗi"
+  },
   "resetSeries": "Thiết lập lại Chuỗi",
   "deleteWindowTitle": "Xóa Sự kiện",
   "ariaSlotLabel": "Được chọn từ {0:t} đến {1:t}",

@@ -4,7 +4,7 @@ page_title: 2026 Releases - Kendo UI Backwards Compatibility
 description: "Learn about the breaking changes and backwards compatibility released by Kendo UI in 2026."
 slug: breakingchanges2026_kendoui
 components: ["general"]
-position: 0
+position: 1
 ---
 
 # 2026 Releases

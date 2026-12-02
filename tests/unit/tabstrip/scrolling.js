@@ -128,6 +128,16 @@ describe('tabstrip scrolling', function() {
         assert.isOk(buttons.eq(1).is(".k-tabstrip-next"));
     });
 
+    it('scrolling buttons are rendered if tabs do not fit and scrollable is true', function() {
+        createTabStrip({ scrollable: true });
+
+        let buttons = tabstrip.tabWrapper.children(".k-button");
+
+        assert.equal(buttons.length, 2);
+        assert.isOk(buttons.eq(0).is(".k-tabstrip-prev"));
+        assert.isOk(buttons.eq(1).is(".k-tabstrip-next"));
+    });
+
     it('scrolling buttons are not rendered if tabs fit', function() {
         createNonScrollableTabStrip();
 

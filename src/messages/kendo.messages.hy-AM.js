@@ -361,6 +361,17 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   },
   "date": "Ամսաթիվ",
   "destroy": "Հեռացնել",
+  "quickCreate": {
+    "save": "Պահպանել",
+    "moreOptions": "Լրացուցիչ ընտրանքներ",
+    "cancel": "Չեղարկել"
+  },
+  "eventOverview": {
+    "edit": "Խմբագրել",
+    "destroy": "Հեռացնել",
+    "editRecurring": "Խմբագրել այս իրադարձությունը կամ շարքը",
+    "destroyRecurring": "Ջնջել այս իրադարձությունը կամ շարքը"
+  },
   "resetSeries": "Վերակայել շարքը",
   "editor": {
     "allDayEvent": "Ամենօրյա իրադարձություն",

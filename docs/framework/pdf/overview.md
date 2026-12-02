@@ -59,7 +59,7 @@ The Gauges and Barcodes can be exported to PDF by using the `exportPDF()` method
 The PDF generator supports compression through the JavaScript [Pako library](https://github.com/nodeca/pako). To automatically enable the compression, load Pako with a `<script>` tag (`window.pako` is available). Compression can make a big difference in the output file size when you are using custom TTF fonts or images with alpha channel, such as PNGs with transparency.
 
 ```html
-<script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+<script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 ```
 
 >note Besides drastically reducing the output size, Pako enables the browser to use less memory while rendering the PDF. Chrome often crashes on generating very large PDF files and including this library will mitigate the problem.

@@ -374,6 +374,17 @@ if (kendo.ui.Scheduler) {
       },
       "date": "Data",
       "destroy": "Ștergeți",
+      "quickCreate": {
+        "save": "Salvați",
+        "moreOptions": "Mai multe opțiuni",
+        "cancel": "Anulați"
+      },
+      "eventOverview": {
+        "edit": "Modificați",
+        "destroy": "Ștergeți",
+        "editRecurring": "Editați acest eveniment sau toată seria",
+        "destroyRecurring": "Ștergeți acest eveniment sau toată seria"
+      },
       "resetSeries": "Resetați seria",
       "editor": {
         "allDayEvent": "Eveniment pe întreaga zi",

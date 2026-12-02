@@ -1142,6 +1142,17 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   "cancel": "Откажи",
   "date": "Дата",
   "destroy": "Изтрий",
+  "quickCreate": {
+    "save": "Запази",
+    "moreOptions": "Още опции",
+    "cancel": "Откажи"
+  },
+  "eventOverview": {
+    "edit": "Редактирай",
+    "destroy": "Изтрий",
+    "editRecurring": "Промяна на това събитие или серията",
+    "destroyRecurring": "Изтриване на това събитие или серията"
+  },
   "editable": {
     "confirmation": "Сигурен ли сте че искате да изтриете това събитие?"
   },

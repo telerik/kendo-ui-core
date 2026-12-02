@@ -538,7 +538,12 @@ class DomUtilsService {
             styleProps.forEach((styleProp) => {
                 const kendoAttr = this.attr(`style-${styleProp}`);
                 if ($currentElement.attr(kendoAttr)) {
-                    $currentElement.css(styleProp, $currentElement.attr(kendoAttr));
+                    if (styleProp.startsWith("--")) {
+                        currentElement.style.setProperty(styleProp, $currentElement.attr(kendoAttr));
+                    }
+                    else {
+                        $currentElement.css(styleProp, $currentElement.attr(kendoAttr));
+                    }
                     $currentElement.removeAttr(kendoAttr);
                 }
             });

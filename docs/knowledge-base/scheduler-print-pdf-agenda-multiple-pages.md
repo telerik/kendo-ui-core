@@ -32,7 +32,7 @@ How can I print the Kendo UI Scheduler on multiple pages when agenda view is sel
 ````dojo
 	<script src="https://unpkg.com/jszip/dist/jszip.min.js"></script>
     <!-- Load Pako ZLIB library to enable PDF compression -->
-    <script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+    <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
     <div id="example">
       <button id="export" class="k-button">Export to PDF</button>
       <div id="scheduler"></div>

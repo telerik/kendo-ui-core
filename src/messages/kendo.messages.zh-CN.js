@@ -798,6 +798,17 @@
                 "save": "保存",
                 "cancel": "取消",
                 "destroy": "删除",
+                "quickCreate": {
+                    "save": "保存",
+                    "moreOptions": "更多选项",
+                    "cancel": "取消"
+                },
+                "eventOverview": {
+                    "edit": "编辑",
+                    "destroy": "删除",
+                    "editRecurring": "编辑此事件或整个周期事件",
+                    "destroyRecurring": "删除此事件或整个周期事件"
+                },
                 "resetSeries": "重置周期事件",
                 "deleteWindowTitle": "删除事件",
                 "next": "往后",

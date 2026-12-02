@@ -881,6 +881,17 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
     "save": "Salvesta",
     "cancel": "Tühista",
     "destroy": "Kustuta",
+    "quickCreate": {
+        "save": "Salvesta",
+        "moreOptions": "Rohkem valikuid",
+        "cancel": "Tühista"
+    },
+    "eventOverview": {
+        "edit": "Muuda",
+        "destroy": "Kustuta",
+        "editRecurring": "Redigeeri seda sündmust või sarja",
+        "destroyRecurring": "Kustuta see sündmus või sari"
+    },
     "resetSeries": "Lähtesta sarjad",
     "deleteWindowTitle": "Kustuta üritus",
     "ariaSlotLabel": "Valitud alates {0:t} kuni {1:t}",

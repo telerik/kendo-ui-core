@@ -594,6 +594,17 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   "save": "Mentés",
   "cancel": "Mégse",
   "destroy": "Törlés",
+  "quickCreate": {
+    "save": "Mentés",
+    "moreOptions": "További beállítások",
+    "cancel": "Mégse"
+  },
+  "eventOverview": {
+    "edit": "Szerkesztés",
+    "destroy": "Törlés",
+    "editRecurring": "Az esemény vagy az összes ismétlődés szerkesztése",
+    "destroyRecurring": "Az esemény vagy az összes ismétlődés törlése"
+  },
   "resetSeries": "Sorozat visszaállítása",
   "deleteWindowTitle": "Esemény törlése",
   "ariaSlotLabel": "Kiválasztva {0:t}-tól {1:t}-ig",

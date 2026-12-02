@@ -405,6 +405,17 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   "date": "Tarih",
   "deleteWindowTitle": "Etkinliği sil",
   "destroy": "Sil",
+  "quickCreate": {
+    "save": "Kaydet",
+    "moreOptions": "Daha fazla seçenek",
+    "cancel": "İptal Et"
+  },
+  "eventOverview": {
+    "edit": "Düzenle",
+    "destroy": "Sil",
+    "editRecurring": "Bu etkinliği veya seriyi düzenle",
+    "destroyRecurring": "Bu etkinliği veya seriyi sil"
+  },
   "resetSeries": "Seriyi sıfırla",
   "editor": {
     "allDayEvent": "Tüm gün süren olay",

@@ -5,7 +5,7 @@ description: "Learn about the breaking changes and backwards compatibility relea
 previous_url: /changes-and-backward-compatibility, /install/changes-and-backward-compatibility, /backwards-compatibility/2016/2016-backward-compatibility
 slug: breakingchanges2016_kendoui
 components: ["general"]
-position: 10
+position: 11
 ---
 
 # 2016 Releases

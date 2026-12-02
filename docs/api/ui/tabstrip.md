@@ -1114,7 +1114,11 @@ How do I enable keyboard navigation in Kendo UI TabStrip? Enable keyboard naviga
 
 If enabled, the TabStrip will display buttons that will scroll the tabs horizontally, when they cannot fit the TabStrip width. By default scrolling is enabled.
 
-Unless disabled, `scrollable` must be set to a JavaScript object, which represents the scrolling configuration.
+The `scrollable` option accepts the following values:
+
+* `true`&mdash;Enables scrolling with the default configuration.
+* `Object`&mdash;Enables scrolling and lets you configure the [`distance`](/api/javascript/ui/tabstrip/configuration/scrollable.distance), [`scrollButtons`](/api/javascript/ui/tabstrip/configuration/scrollable.scrollbuttons), and [`scrollButtonsPosition`](/api/javascript/ui/tabstrip/configuration/scrollable.scrollbuttonsposition) settings.
+* `false`&mdash;Disables scrolling.
 
 See [Scrollable Tabs](/controls/tabstrip/overview#configuration-Scrollable) for more information.
 

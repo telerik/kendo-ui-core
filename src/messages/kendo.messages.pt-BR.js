@@ -587,6 +587,17 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   "save": "Salvar",
   "cancel": "Cancelar",
   "destroy": "Excluir",
+  "quickCreate": {
+    "save": "Salvar",
+    "moreOptions": "Mais opções",
+    "cancel": "Cancelar"
+  },
+  "eventOverview": {
+    "edit": "Editar",
+    "destroy": "Excluir",
+    "editRecurring": "Editar este evento ou a série",
+    "destroyRecurring": "Excluir este evento ou a série"
+  },
   "resetSeries": "Redefinir série",
   "deleteWindowTitle": "Excluir evento",
   "ariaSlotLabel": "Selecionar de {0:t} à {1:t}",

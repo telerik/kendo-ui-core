@@ -485,6 +485,17 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   "save": "保存",
   "cancel": "キャンセル",
   "destroy": "削除",
+  "quickCreate": {
+    "save": "保存",
+    "moreOptions": "その他のオプション",
+    "cancel": "キャンセル"
+  },
+  "eventOverview": {
+    "edit": "編集",
+    "destroy": "削除",
+    "editRecurring": "この予定または系列を編集",
+    "destroyRecurring": "この予定または系列を削除"
+  },
   "resetSeries": "シリーズをリセット",
   "deleteWindowTitle": "イベントを削除",
   "ariaSlotLabel": "{0:t} ～ {1:t} 時の範囲から選択",

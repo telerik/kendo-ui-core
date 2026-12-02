@@ -827,6 +827,31 @@ How to limit maximum visible time boundary for daily calendar view in Kendo UI S
     });
     </script>
 
+### eventOverview `Boolean` *(default: true)*
+
+In desktop rendering mode, clicking or tapping an event opens an overview of its details and the available Edit and Delete actions. When [`selectable`](#configuration-selectable) is enabled, pressing `Enter` on a focused event also opens the popover. Double-clicking an editable event still opens the editor.
+
+For recurring events, the available actions let users choose a single occurrence or the whole series, regardless of [`editable.editRecurringMode`](#configuration-editable.editRecurringMode). Deleting a recurring event from the popover proceeds without a confirmation dialog. Deleting a non-recurring event still honors [`editable.confirmation`](#configuration-editable.confirmation).
+
+Set `eventOverview` to `false` to keep the previous desktop interactions. This option does not affect adaptive phone or tablet rendering.
+
+<div class="meta-api-description">
+How do I disable the event details popover in the desktop Scheduler? Configure whether clicking, tapping, or pressing Enter on an appointment opens an event preview with Edit and Delete actions, or restore the previous desktop click and keyboard behavior without changing adaptive mobile editing.
+</div>
+
+#### Example - disable the event overview popover
+
+    <div id="scheduler"></div>
+    <script>
+    $("#scheduler").kendoScheduler({
+        date: new Date(2026, 5, 13),
+        eventOverview: false,
+        dataSource: [
+            { id: 1, title: "Interview", start: new Date(2026, 5, 13, 9), end: new Date(2026, 5, 13, 10) }
+        ]
+    });
+    </script>
+
 ### eventTemplate `String|Function`
 
 The [template](/api/kendo/methods/template) used to render the scheduler events.
@@ -2758,6 +2783,97 @@ How do I customize the title of the event editor in Kendo UI Scheduler? Customiz
     });
     </script>
 
+### messages.eventOverview `Object`
+
+Configures the button labels in the desktop [event overview popover](#configuration-eventOverview). Recurring events use the same labels for their Edit and Delete menu buttons, and [`editRecurring`](#configuration-messages.eventOverview.editRecurring) and [`destroyRecurring`](#configuration-messages.eventOverview.destroyRecurring) as their accessible names. The occurrence and series menu items use [`messages.recurrenceMessages`](#configuration-messages.recurrenceMessages).
+
+<div class="meta-api-description">
+How do I translate the Edit and Delete buttons in the Scheduler event preview? Localize both event overview controls or replace their labels with custom text, including the dropdown buttons for recurring appointments.
+</div>
+
+#### Example - customize both event overview labels
+
+    <div id="scheduler"></div>
+    <script>
+    $("#scheduler").kendoScheduler({
+        date: new Date(2026, 5, 13),
+        messages: {
+            eventOverview: { edit: "Modify", destroy: "Remove" }
+        },
+        dataSource: [
+            { id: 1, title: "Interview", start: new Date(2026, 5, 13, 9), end: new Date(2026, 5, 13, 10) }
+        ]
+    });
+    </script>
+
+### messages.eventOverview.edit `String` *(default: "Edit")*
+
+The label of the Edit action in the event overview popover.
+
+<div class="meta-api-description">
+How can I change the Edit button label in the Scheduler event details popover? Set the text for the edit action, including the recurring-event edit dropdown.
+</div>
+
+#### Example - rename the Edit action
+
+    <div id="scheduler"></div>
+    <script>
+    $("#scheduler").kendoScheduler({
+        messages: { eventOverview: { edit: "Modify" } }
+    });
+    </script>
+
+### messages.eventOverview.destroy `String` *(default: "Delete")*
+
+The label of the Delete action in the event overview popover.
+
+<div class="meta-api-description">
+How can I rename the Delete button in the Scheduler event details popover? Customize the remove action label for regular appointments and recurring-event delete dropdowns.
+</div>
+
+#### Example - rename the Delete action
+
+    <div id="scheduler"></div>
+    <script>
+    $("#scheduler").kendoScheduler({
+        messages: { eventOverview: { destroy: "Remove" } }
+    });
+    </script>
+
+### messages.eventOverview.editRecurring `String` *(default: "Edit this event or the series")*
+
+The accessible name of the Edit menu button that the event overview popover displays for recurring events.
+
+<div class="meta-api-description">
+How do I localize the screen reader label of the recurring event Edit menu in the Scheduler event details popover? Set the accessible name that announces editing a single occurrence or the whole series of a repeating appointment.
+</div>
+
+#### Example - localize the recurring Edit menu name
+
+    <div id="scheduler"></div>
+    <script>
+    $("#scheduler").kendoScheduler({
+        messages: { eventOverview: { editRecurring: "Modify this occurrence or the series" } }
+    });
+    </script>
+
+### messages.eventOverview.destroyRecurring `String` *(default: "Delete this event or the series")*
+
+The accessible name of the Delete menu button that the event overview popover displays for recurring events.
+
+<div class="meta-api-description">
+How do I localize the screen reader label of the recurring event Delete menu in the Scheduler event details popover? Set the accessible name that announces removing a single occurrence or the whole series of a repeating appointment.
+</div>
+
+#### Example - localize the recurring Delete menu name
+
+    <div id="scheduler"></div>
+    <script>
+    $("#scheduler").kendoScheduler({
+        messages: { eventOverview: { destroyRecurring: "Remove this occurrence or the series" } }
+    });
+    </script>
+
 ### messages.moreEventsPopover `Object`
 
 Configures the messages in the Month view overflow popover. These messages are processed only when the Month view has [moreEventsPopover](/api/ui/scheduler#configuration-views.moreEventsPopover) set to `true`.
@@ -2832,6 +2948,91 @@ How do I customize the empty message in the Kendo UI Scheduler Month view event 
     });
     var scheduler = $("#scheduler").data("kendoScheduler");
     $("#configured-message").text(scheduler.options.messages.moreEventsPopover.noEvents);
+    </script>
+
+### messages.quickCreate `Object`
+
+Configures the button labels in the desktop [quick-create popover](#configuration-quickCreate). The popover title and the title field placeholder use [`messages.editor.newEvent`](#configuration-messages.editor.newEvent), and the title field's accessible name uses [`messages.editor.title`](#configuration-messages.editor.title). Click an empty slot in the example to see the new labels.
+
+<div class="meta-api-description">
+How do I localize the Scheduler quick-create buttons? Customize the Save, More options, and Cancel labels in the desktop slot popover independently of the full event editor.
+</div>
+
+#### Example - customize all quick-create button labels
+
+    <div id="scheduler"></div>
+    <script>
+    $("#scheduler").kendoScheduler({
+        date: new Date(2026, 5, 15),
+        views: ["day"],
+        messages: {
+            quickCreate: {
+                save: "Save booking",
+                moreOptions: "Edit booking details",
+                cancel: "Discard draft"
+            }
+        },
+        dataSource: [
+            { id: 1, title: "Warehouse pickup", start: new Date(2026, 5, 15, 9), end: new Date(2026, 5, 15, 10) }
+        ]
+    });
+    </script>
+
+### messages.quickCreate.cancel `String` *(default: "Cancel")*
+
+The label of the button that closes the quick-create popover without creating an event.
+
+<div class="meta-api-description">
+How do I rename the Cancel button in the Scheduler quick-create popover? Set or translate the label for dismissing the slot popover and discarding the draft.
+</div>
+
+#### Example - change the quick-create Cancel button label
+
+    <div id="scheduler"></div>
+    <script>
+    $("#scheduler").kendoScheduler({
+        views: ["day"],
+        messages: { quickCreate: { cancel: "Discard draft" } },
+        dataSource: []
+    });
+    </script>
+
+### messages.quickCreate.moreOptions `String` *(default: "More options")*
+
+The label of the button that opens the full event editor from the quick-create popover.
+
+<div class="meta-api-description">
+How do I change the More options button text in the Scheduler quick-create popover? Set or translate the label for opening the full event editor from a slot.
+</div>
+
+#### Example - change the quick-create More options button label
+
+    <div id="scheduler"></div>
+    <script>
+    $("#scheduler").kendoScheduler({
+        views: ["day"],
+        messages: { quickCreate: { moreOptions: "Edit booking details" } },
+        dataSource: []
+    });
+    </script>
+
+### messages.quickCreate.save `String` *(default: "Save")*
+
+The label of the button that saves a new event from the quick-create popover.
+
+<div class="meta-api-description">
+How do I change the Save button text in the Scheduler quick-create popover? Set or translate the label for saving a new appointment or booking without opening the full editor.
+</div>
+
+#### Example - change the quick-create Save button label
+
+    <div id="scheduler"></div>
+    <script>
+    $("#scheduler").kendoScheduler({
+        views: ["day"],
+        messages: { quickCreate: { save: "Save booking" } },
+        dataSource: []
+    });
     </script>
 
 ### messages.recurrenceEditor `Object`
@@ -6537,6 +6738,30 @@ How do I customize the title in the exported Kendo UI Scheduler PDF? Control the
           title: "Interview"
         }
       ]
+    });
+    </script>
+
+
+### quickCreate `Boolean` *(default: true)*
+
+In desktop rendering mode, clicking or double-clicking an empty slot opens the quick-create popover. When [`selectable`](#configuration-selectable) is enabled, pressing `Enter` on a focused slot also opens it. The active view's effective settings must allow event creation: editing must be enabled and `create` must not be `false` after applying any [`views.editable`](#configuration-views.editable) overrides to [`editable`](#configuration-editable).
+
+The Scheduler fires the cancelable [`add`](/api/ui/scheduler/events/add) event before opening the popover. Preventing `add` keeps the popover from opening. **Save** (or `Enter` in the title field) accepts an empty title and fires the cancelable [`save`](/api/ui/scheduler/events/save) event before adding and syncing the new event. **More options** opens the full editor with the slot's start and end dates and times, without firing `add` again. It does not carry over the title typed in the popover.
+
+Set `quickCreate` to `false` to restore the previous desktop behavior: a slot double-click opens the full editor when creation is allowed, and a slot click or `Enter` does not open creation UI. This option does not change adaptive phone or tablet behavior.
+
+<div class="meta-api-description">
+How do I disable the desktop Scheduler quick-create popover and restore double-click to open the full editor? Enable or disable fast event creation from an empty slot by click, double-click, or Enter, respect active-view creation permissions, and keep adaptive phone and tablet behavior unchanged.
+</div>
+
+#### Example - open the full editor on slot double-click
+
+    <div id="scheduler"></div>
+    <script>
+    $("#scheduler").kendoScheduler({
+        views: ["day"],
+        quickCreate: false,
+        dataSource: []
     });
     </script>
 

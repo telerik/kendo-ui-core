@@ -717,6 +717,17 @@ if (kendo.ui.PivotGrid) {
         },
         "date": "Date",
         "destroy": "Effacer",
+        "quickCreate": {
+          "save": "Sauvegarder",
+          "moreOptions": "Plus d'options",
+          "cancel": "Annuler"
+        },
+        "eventOverview": {
+          "edit": "Modifier",
+          "destroy": "Effacer",
+          "editRecurring": "Modifier cet événement ou la série",
+          "destroyRecurring": "Supprimer cet événement ou la série"
+        },
         "event": "Evènement",
         "save": "Sauvegarder",
         "time": "Heure",

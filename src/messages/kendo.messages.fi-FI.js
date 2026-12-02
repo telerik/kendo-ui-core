@@ -489,6 +489,17 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   "save": "Tallenna",
   "cancel": "Peruuta",
   "destroy": "Poista",
+  "quickCreate": {
+    "save": "Tallenna",
+    "moreOptions": "Lisää vaihtoehtoja",
+    "cancel": "Peruuta"
+  },
+  "eventOverview": {
+    "edit": "Muokkaa",
+    "destroy": "Poista",
+    "editRecurring": "Muokkaa tätä tapahtumaa tai koko sarjaa",
+    "destroyRecurring": "Poista tämä tapahtuma tai koko sarja"
+  },
   "resetSeries": "Palauta sarja",
   "deleteWindowTitle": "Poista tapahtuma",
   "ariaSlotLabel": "Valittuna {0:t} - {1:t}",

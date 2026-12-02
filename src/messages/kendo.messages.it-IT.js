@@ -458,6 +458,17 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   },
   "date": "Data",
   "destroy": "Rimuovi",
+  "quickCreate": {
+    "save": "Salva",
+    "moreOptions": "Altre opzioni",
+    "cancel": "Annulla"
+  },
+  "eventOverview": {
+    "edit": "Modifica",
+    "destroy": "Rimuovi",
+    "editRecurring": "Modifica questo evento o la serie",
+    "destroyRecurring": "Elimina questo evento o la serie"
+  },
   "resetSeries": "Reimposta serie",
   "editor": {
     "allDayEvent": "Giornata intera",

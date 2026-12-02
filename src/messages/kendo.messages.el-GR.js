@@ -592,6 +592,17 @@
         "save": "Αποθήκευση",
         "cancel": "Άκυρο",
         "destroy": "Διαγραφή",
+        "quickCreate": {
+          "save": "Αποθήκευση",
+          "moreOptions": "Περισσότερες επιλογές",
+          "cancel": "Άκυρο"
+        },
+        "eventOverview": {
+          "edit": "Επεξεργασία",
+          "destroy": "Διαγραφή",
+          "editRecurring": "Επεξεργασία αυτού του συμβάντος ή της σειράς",
+          "destroyRecurring": "Διαγραφή αυτού του συμβάντος ή της σειράς"
+        },
         "deleteWindowTitle": "Διαγραφή γεγονότος",
         "ariaSlotLabel": "Επιλογή από {0:t} έως {1:t}",
         "ariaEventLabel": "{0} από {1:D} την {2:t}",

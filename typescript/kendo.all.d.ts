@@ -11993,9 +11993,22 @@ declare namespace kendo.ui {
         timelineWeek?: string;
     }
 
+    interface SchedulerMessagesEventOverview {
+        edit?: string | undefined;
+        destroy?: string | undefined;
+        editRecurring?: string | undefined;
+        destroyRecurring?: string | undefined;
+    }
+
     interface SchedulerMessagesMoreEventsPopover {
         eventsLabel?: string | undefined;
         noEvents?: string | undefined;
+    }
+
+    interface SchedulerMessagesQuickCreate {
+        cancel?: string | undefined;
+        moreOptions?: string | undefined;
+        save?: string | undefined;
     }
 
     interface SchedulerMessages {
@@ -12022,7 +12035,9 @@ declare namespace kendo.ui {
         today?: string | undefined;
         editable?: SchedulerMessagesEditable | undefined;
         editor?: SchedulerMessagesEditor | undefined;
+        eventOverview?: SchedulerMessagesEventOverview | undefined;
         moreEventsPopover?: SchedulerMessagesMoreEventsPopover | undefined;
+        quickCreate?: SchedulerMessagesQuickCreate | undefined;
         recurrenceEditor?: SchedulerMessagesRecurrenceEditor | undefined;
         recurrenceMessages?: SchedulerMessagesRecurrenceMessages | undefined;
         views?: SchedulerMessagesViews | undefined;
@@ -12152,6 +12167,7 @@ declare namespace kendo.ui {
         dateHeaderTemplate?: string | Function | undefined;
         editable?: boolean | SchedulerEditable | undefined;
         endTime?: Date | undefined;
+        eventOverview?: boolean | undefined;
         eventTemplate?: string | Function | undefined;
         footer?: boolean | SchedulerFooter | undefined;
         group?: SchedulerGroup | undefined;
@@ -12168,6 +12184,7 @@ declare namespace kendo.ui {
         ongoingEvents?: boolean | SchedulerOngoing | undefined;
         pdf?: SchedulerPdf | undefined;
         recurrenceSummaryTemplate?: string | Function | undefined;
+        quickCreate?: boolean | undefined;
         resources?: SchedulerResource[] | undefined;
         selectable?: boolean | undefined;
         showWorkHours?: boolean | undefined;

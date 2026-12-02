@@ -586,6 +586,17 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   "cancel": "בטל",
   "date": "תאריך",
   "destroy": "מחק",
+  "quickCreate": {
+    "save": "שמור",
+    "moreOptions": "אפשרויות נוספות",
+    "cancel": "בטל"
+  },
+  "eventOverview": {
+    "edit": "ערוך",
+    "destroy": "מחק",
+    "editRecurring": "עריכת אירוע זה או סדרת האירועים",
+    "destroyRecurring": "מחיקת אירוע זה או סדרת האירועים"
+  },
   "resetSeries": "איפוס סדרה",
   "editable": {
     "confirmation": "האם הנך בטוח כי ברצונך למחוק אירוע זה ?"

@@ -4,7 +4,7 @@ page_title: 2018 Releases
 description: "Learn about the breaking changes and backwards compatibility released by {{ site.product }} in 2018."
 components: ["general"]
 slug: breakingchanges_aspnetcore_2018
-position: 9
+position: 10
 ---
 
 # 2018 Releases

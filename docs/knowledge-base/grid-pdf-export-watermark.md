@@ -39,7 +39,7 @@ Use the [`pdf.template`](/api/ui/grid/configuration/pdf#pdftemplate) option of t
 The following example demonstrates the full implementation of the suggested approach.
 
 ```dojo
-<script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+<script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 
 <style>
     .page-template {

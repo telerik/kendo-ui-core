@@ -51,7 +51,7 @@ To handle this issue, [make the fonts available for embedding]({% slug pdfderawi
 </script>
 
 <!-- Load the Pako ZLIB library to enable PDF compression. -->
-<script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+<script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 
 <script>
     $(".export-pdf").click(function() {

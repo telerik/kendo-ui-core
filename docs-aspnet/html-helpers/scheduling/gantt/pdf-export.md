@@ -27,7 +27,7 @@ The following example demonstrates how to enable the PDF export functionality of
 {% if site.core %}
 ```HtmlHelper
     <!-- Load Pako Deflate library to enable PDF compression -->
-    <script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+    <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 
     @(Html.Kendo().Gantt<TaskViewModel, DependencyViewModel>()
         .Name("gantt")
@@ -43,7 +43,7 @@ The following example demonstrates how to enable the PDF export functionality of
 ```
 ```TagHelper
     <!-- Load Pako Deflate library to enable PDF compression -->
-    <script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+    <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
     
     <kendo-gantt name="gantt">
         <toolbars>
@@ -58,7 +58,7 @@ The following example demonstrates how to enable the PDF export functionality of
 {% else %}
 ```HtmlHelper
     <!-- Load Pako Deflate library to enable PDF compression -->
-    <script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+    <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 
     @(Html.Kendo().Gantt<TaskViewModel, DependencyViewModel>()
         .Name("gantt")
@@ -81,7 +81,7 @@ To send the generated file to a remote endpoint, use the `ProxyURL()` and `Force
 {% if site.core %}
 ```HtmlHelper
     <!-- Load Pako Deflate library to enable PDF compression -->
-    <script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+    <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 
     @(Html.Kendo().Gantt<TaskViewModel, DependencyViewModel>()
         .Name("gantt")
@@ -99,7 +99,7 @@ To send the generated file to a remote endpoint, use the `ProxyURL()` and `Force
 ```
 ```TagHelper
     <!-- Load Pako Deflate library to enable PDF compression -->
-    <script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+    <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
     
     <kendo-gantt name="gantt">
         <toolbars>
@@ -115,7 +115,7 @@ To send the generated file to a remote endpoint, use the `ProxyURL()` and `Force
 {% else %}
 ```HtmlHelper
     <!-- Load Pako Deflate library to enable PDF compression -->
-    <script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+    <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 
     @(Html.Kendo().Gantt<TaskViewModel, DependencyViewModel>()
         .Name("gantt")

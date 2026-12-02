@@ -1315,7 +1315,7 @@ Configures the PDF export settings of the PropertyGrid.
 > Chrome is known to crash when generating very large PDF-s.  A solution to this is to include the
 > [Pako](http://nodeca.github.io/pako/) library. Simply loading this library with a `<script>` tag enables compression in the PDF, e.g.:
 >
-> `<script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>`
+> `<script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>`
 
 
 <div class="meta-api-description">

@@ -392,6 +392,17 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   "date": "Datum",
   "deleteWindowTitle": "Afspraak verwijderen",
   "destroy": "Verwijderen",
+  "quickCreate": {
+    "save": "Bewaren",
+    "moreOptions": "Meer opties",
+    "cancel": "Annuleren"
+  },
+  "eventOverview": {
+    "edit": "Bewerken",
+    "destroy": "Verwijderen",
+    "editRecurring": "Deze gebeurtenis of de reeks bewerken",
+    "destroyRecurring": "Deze gebeurtenis of de reeks verwijderen"
+  },
   "resetSeries": "Reeks opnieuw instellen",
   "editor": {
     "allDayEvent": "Duurt hele dag",

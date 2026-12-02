@@ -79,7 +79,7 @@ The usage of the `showColumn()` and `hideColumn()` methods [is known for causing
   <body>
 
     <!-- Load Pako Deflate library to enable PDF compression -->
-    <script src="https://unpkg.com/pako/dist/pako_deflate.min.js"></script>
+    <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 
     <div id="grid"></div>
     <script type="x/kendo-template" id="page-template">
