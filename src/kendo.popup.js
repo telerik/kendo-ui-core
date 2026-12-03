@@ -56,6 +56,61 @@ export const __meta__ = {
         return container === target || $.contains(container, target);
     }
 
+    function anchorBox(anchor) {
+        var element = $(anchor)[0],
+            foreignObject = element && $(element).closest("foreignObject")[0];
+
+        if (!foreignObject) {
+            return { top: 0, left: 0, width: outerWidth(anchor), height: outerHeight(anchor) };
+        }
+
+        var rect = element.getBoundingClientRect(),
+            clip = foreignObject.getBoundingClientRect(),
+            style = $(foreignObject),
+            clipX = style.css("overflow-x") !== "visible",
+            clipY = style.css("overflow-y") !== "visible",
+            left = clipX ? Math.max(rect.left, clip.left) : rect.left,
+            right = clipX ? Math.min(rect.right, clip.right) : rect.right,
+            top = clipY ? Math.max(rect.top, clip.top) : rect.top,
+            bottom = clipY ? Math.min(rect.bottom, clip.bottom) : rect.bottom;
+
+        if (right - left <= 0) {
+            left = rect.left;
+            right = rect.right;
+        }
+
+        if (bottom - top <= 0) {
+            top = rect.top;
+            bottom = rect.bottom;
+        }
+
+        return {
+            top: top - rect.top,
+            left: left - rect.left,
+            width: right - left,
+            height: bottom - top
+        };
+    }
+
+    function elementScale(element) {
+        var rect, width, height;
+
+        element = $(element);
+
+        if (!element.closest("foreignObject")[0]) {
+            return { x: 1, y: 1 };
+        }
+
+        rect = element[0].getBoundingClientRect();
+        width = outerWidth(element);
+        height = outerHeight(element);
+
+        return {
+            x: width && rect.width ? rect.width / width : 1,
+            y: height && rect.height ? rect.height / height : 1
+        };
+    }
+
     var Popup = Widget.extend({
         init: function(element, options) {
             var that = this, parentPopup;
@@ -589,11 +644,14 @@ export const __meta__ = {
                 origins = options.origin.toLowerCase().split(" "),
                 positions = options.position.toLowerCase().split(" "),
                 collisions = that.collisions,
+                anchorDimensions = anchorBox(anchor),
+                scale = that._scale(),
+                isScaled = scale.x !== 1 || scale.y !== 1,
                 siblingContainer, parents,
                 parentZIndex, zIndex = 10002,
                 idx = 0,
                 docEl = document.documentElement,
-                length, viewportOffset, viewportWidth, viewportHeight;
+                length, viewportOffset, viewportWidth, viewportHeight, viewportScale;
 
             if (options.viewport === window) {
                 viewportOffset = {
@@ -610,6 +668,12 @@ export const __meta__ = {
             } else {
                 viewportWidth = viewport.width();
                 viewportHeight = viewport.height();
+
+                if (options.viewport !== window) {
+                    viewportScale = elementScale(viewport);
+                    viewportWidth *= viewportScale.x;
+                    viewportHeight *= viewportScale.y;
+                }
             }
 
             if (isWindow && docEl.scrollHeight - docEl.clientHeight > 0) {
@@ -643,7 +707,7 @@ export const __meta__ = {
             if (fixed && fixed.isFixed) {
                 wrapper.css({ left: fixed.x, top: fixed.y });
             } else {
-                wrapper.css(that._align(origins, positions));
+                wrapper.css(that._align(origins, positions, scale));
             }
 
             var pos = getOffset(wrapper, POSITION, anchor[0] === wrapper.offsetParent()[0]),
@@ -653,6 +717,13 @@ export const __meta__ = {
             if (anchorParent.length) {
                 pos = getOffset(wrapper, POSITION, true);
                 offset = getOffset(wrapper);
+            }
+
+            if (isScaled) {
+                pos = {
+                    top: parseFloat(wrapper.css(TOP)) || 0,
+                    left: parseFloat(wrapper.css(LEFT)) || 0
+                };
             }
 
             offset.top -= viewportOffset.top;
@@ -667,11 +738,11 @@ export const __meta__ = {
                 adjustSize = options.adjustSize;
 
             if (collisions[0] === "fit") {
-                location.top += that._fit(offsets.top, outerHeight(wrapper) + adjustSize.height, viewportHeight / zoomLevel);
+                location.top += that._fit(offsets.top, (outerHeight(wrapper) + adjustSize.height) * scale.y, viewportHeight / zoomLevel) / scale.y;
             }
 
             if (collisions[1] === "fit") {
-                location.left += that._fit(offsets.left, outerWidth(wrapper) + adjustSize.width, viewportWidth / zoomLevel);
+                location.left += that._fit(offsets.left, (outerWidth(wrapper) + adjustSize.width) * scale.x, viewportWidth / zoomLevel) / scale.x;
             }
 
             var flipPos = extend({}, location);
@@ -683,11 +754,11 @@ export const __meta__ = {
             }
 
             if (collisions[0] === "flip") {
-                location.top += that._flip(offsets.top, elementHeight, outerHeight(anchor), viewportHeight / zoomLevel, origins[0], positions[0], wrapperHeight);
+                location.top += that._flip(offsets.top, elementHeight * scale.y, anchorDimensions.height, viewportHeight / zoomLevel, origins[0], positions[0], wrapperHeight * scale.y) / scale.y;
             }
 
             if (collisions[1] === "flip") {
-                location.left += that._flip(offsets.left, outerWidth(element), outerWidth(anchor), viewportWidth / zoomLevel, origins[1], positions[1], outerWidth(wrapper));
+                location.left += that._flip(offsets.left, outerWidth(element) * scale.x, anchorDimensions.width, viewportWidth / zoomLevel, origins[1], positions[1], outerWidth(wrapper) * scale.x) / scale.x;
             }
 
             wrapper.css(location);
@@ -695,7 +766,32 @@ export const __meta__ = {
             return (location.left != flipPos.left || location.top != flipPos.top);
         },
 
-        _align: function(origin, position) {
+        _scale: function() {
+            var wrapper = this.wrapper,
+                element = wrapper[0],
+                style, start, end;
+
+            if (!element || !$(this.options.appendTo).closest("foreignObject")[0]) {
+                return { x: 1, y: 1 };
+            }
+
+            style = { left: element.style.left, top: element.style.top };
+
+            wrapper.css({ left: 0, top: 0 });
+            start = element.getBoundingClientRect();
+            wrapper.css({ left: 100, top: 100 });
+            end = element.getBoundingClientRect();
+            wrapper.css(style);
+
+            return {
+                x: (end.left - start.left) / 100 || 1,
+                y: (end.top - start.top) / 100 || 1
+            };
+        },
+
+        _align: function(origin, position, scale) {
+            scale = scale || this._scale();
+
             var that = this,
                 element = that.wrapper,
                 anchor = $(that.options.anchor),
@@ -708,10 +804,11 @@ export const __meta__ = {
                 appendToOffset,
                 width = outerWidth(element) || outerWidth(element.find(".k-child-animation-container").children().first()),
                 height = outerHeight(element) || outerHeight(element.find(".k-child-animation-container").children().first()),
-                anchorWidth = outerWidth(anchor),
-                anchorHeight = outerHeight(anchor),
-                top = that.options.omitOriginOffsets ? 0 : anchorOffset.top,
-                left = that.options.omitOriginOffsets ? 0 : anchorOffset.left,
+                anchorDimensions = anchorBox(anchor),
+                anchorWidth = anchorDimensions.width / scale.x,
+                anchorHeight = anchorDimensions.height / scale.y,
+                top = that.options.omitOriginOffsets ? 0 : anchorOffset.top + anchorDimensions.top,
+                left = that.options.omitOriginOffsets ? 0 : anchorOffset.left + anchorDimensions.left,
                 round = Math.round;
 
             if (appendTo[0] != document.body) {
@@ -719,6 +816,9 @@ export const __meta__ = {
                 top -= appendToOffset.top;
                 left -= appendToOffset.left;
             }
+
+            top /= scale.y;
+            left /= scale.x;
 
 
             if (verticalOrigin === BOTTOM) {
@@ -865,6 +965,7 @@ export const __meta__ = {
         }
     });
     ui.Popup.TabKeyTrap = TabKeyTrap;
+    ui.Popup.anchorBox = anchorBox;
 })(window.kendo.jQuery);
 export default kendo;
 

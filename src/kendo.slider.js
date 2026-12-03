@@ -615,10 +615,10 @@ export const __meta__ = {
         }
 
         var result = "<div class='k-slider-track'><div class='k-slider-selection'><!-- --></div>" +
-               "<span tabindex='0' class='k-draghandle' title='" + firstDragHandleTitle + "' role='slider' " +
+               "<span tabindex='0' class='k-draghandle' title='" + kendo.htmlEncode(firstDragHandleTitle) + "' role='slider' " +
                (isHorizontal === false ? "aria-orientation='vertical' " : "") +
                "aria-valuemin='" + options.min + "' aria-valuemax='" + options.max + "' aria-valuenow='" + (dragHandleCount > 1 ? (min || options.min) : value || options.min) + "'></span>" +
-               (dragHandleCount > 1 ? "<span tabindex='0' class='k-draghandle' title='" + options.rightDragHandleTitle + "'role='slider' " +
+               (dragHandleCount > 1 ? "<span tabindex='0' class='k-draghandle' title='" + kendo.htmlEncode(options.rightDragHandleTitle) + "'role='slider' " +
                (isHorizontal === false ? "aria-orientation='vertical' " : "") +
                "aria-valuemin='" + options.min + "' aria-valuemax='" + options.max + "' aria-valuenow='" + (max || options.max) + "'></span>" : "") +
                "</div>";

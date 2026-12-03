@@ -13,6 +13,86 @@ This article lists the breaking or important changes in the 2026 releases of {{ 
 
 ## {{ site.product }} 2026 Q4
 
+### Scheduler Quick Create and Event Overview Popovers
+
+Starting with the **2026 Q4** release in December 2026, the Scheduler uses quick-create and event-overview popovers by default in desktop rendering mode. These changes do not affect adaptive phone or tablet rendering.
+
+Clicking or double-clicking an empty slot now opens the quick-create popover instead of opening the full editor on double-click. When `Selectable` is enabled, pressing `Enter` on a focused slot also opens the popover. The popover is available when event creation is enabled for the current view. The Scheduler fires the `Add` event before opening it.
+
+To open the full editor, select **More options**. The editor keeps the selected date and time, but not the title entered in the popover. To restore the previous desktop slot interactions, set `QuickCreate` to `false`.
+
+Clicking or tapping an event now opens an overview of its details and the available Edit and Delete actions. When `Selectable` is enabled, pressing `Enter` on a focused event opens the overview instead of the editor. Double-clicking an editable event still opens the editor. To restore the previous desktop event interactions, set `EventOverview` to `false`.
+
+For recurring events, the overview actions offer a choice between the occurrence and the series, regardless of `Editable.EditRecurringMode`. Deleting a recurring event from the overview does not show a confirmation dialog. Deleting a non-recurring event still honors `Editable.Confirmation`.
+
+To disable both popovers:
+
+```HtmlHelper
+@(Html.Kendo().Scheduler<TaskViewModel>()
+    .Name("scheduler")
+    .QuickCreate(false)
+    .EventOverview(false)
+)
+```
+
+{% if site.core %}
+```TagHelper
+<kendo-scheduler name="scheduler" quick-create="false" event-overview="false">
+</kendo-scheduler>
+```
+{% endif %}
+
+### Scheduler Recurrence Button and Summary
+
+Starting with the **2026 Q4** release in December 2026, the Scheduler Create/Edit Event dialog displays a dedicated recurrence button and summary. Custom CSS or DOM queries that depend on the previous recurrence control markup may need to be updated.
+
+The recurrence editor labels `Repeats every`, `On`, and `Ends` no longer include a trailing colon. The built-in translations use the updated text in both client-side and server-side rendered Scheduler instances. If you override these messages in a custom translation, remove the trailing colon from the corresponding values.
+
+The `RecurrenceRuleLabelTemplate` setting is removed and replaced with `RecurrenceSummaryTemplate`. Update Scheduler configurations that use the old setting. The new setting customizes the recurrence summary and retains the existing template context:
+
+```HtmlHelper
+@(Html.Kendo().Scheduler<TaskViewModel>()
+    .Name("scheduler")
+    .RecurrenceSummaryTemplate("Schedule: #= recurrenceRule #")
+)
+```
+
+{% if site.core %}
+```TagHelper
+<kendo-scheduler name="scheduler"
+                 recurrence-summary-template="Schedule: #= recurrenceRule #">
+</kendo-scheduler>
+```
+{% endif %}
+
+Similarly, replace `RecurrenceRuleLabelTemplateId`, `RecurrenceRuleLabelTemplateView`, and `RecurrenceRuleLabelTemplateHandler` with their `RecurrenceSummaryTemplate` equivalents.
+
+{% if site.core %}
+For the TagHelper, replace the `recurrence-rule-label-template` attributes with the corresponding `recurrence-summary-template` attributes.
+{% endif %}
+
+The recurrence button now has a label for each state. It uses the recurrence editor `MakeRecurring` message (`"Make recurring"`) when the event does not repeat. When the event already repeats, it uses the new `EditRecurring` message (`"Edit recurrence"`). Set either message to customize the corresponding label.
+
+{% if site.core %}
+### MultiSelect TagHelper `tag-mode` Is Now Enum-Typed
+
+Starting with the **2026 Q4** release in December 2026, the MultiSelect TagHelper `tag-mode` attribute accepts a `MultiSelectTagMode` enum value instead of a plain string. Replace string values such as `single` and `multiple` with the corresponding enum members.
+
+**Before:**
+
+```TagHelper
+<kendo-multiselect name="products" tag-mode="single"></kendo-multiselect>
+```
+
+**After:**
+
+```TagHelper
+<kendo-multiselect name="products" tag-mode="MultiSelectTagMode.Single"></kendo-multiselect>
+```
+
+The HtmlHelper `TagMode()` configuration is unchanged. This TagHelper change applies to ASP.NET Core.
+{% endif %}
+
 ### Kendo CDN Services Are Deprecated
 
 Starting with the 2026 Q4 release, the legacy Kendo CDN services (`kendo.cdn.telerik.com` and `cdn.kendostatic.com`) are deprecated. Use an npm-compatible CDN provider, such as `jsDelivr` or `unpkg`, to load client-side resources. For more details, see [Using CDN]({% slug cdnservices_core %}).

@@ -20,6 +20,22 @@ describe("horizontal rangeslider", function() {
         return new RangeSlider((newDiv || div).appendTo(Mocha.fixture)[0], options);
     }
 
+    it("encodes both drag handle title attributes", function() {
+        let leftTitle = "' onmouseover='void(0)",
+            rightTitle = "' onfocus='void(0)",
+            rangeSlider = newRangeSlider({
+                tooltip: { enabled: false },
+                leftDragHandleTitle: leftTitle,
+                rightDragHandleTitle: rightTitle
+            }),
+            dragHandles = rangeSlider.wrapper.find(".k-draghandle");
+
+        assert.isUndefined(dragHandles.eq(0).attr("onmouseover"));
+        assert.equal(dragHandles.eq(0).attr("title"), leftTitle);
+        assert.isUndefined(dragHandles.eq(1).attr("onfocus"));
+        assert.equal(dragHandles.eq(1).attr("title"), rightTitle);
+    });
+
     it("range slider should properly round decimals in the change event when using the keyboard", function() {
         let upArrow = "38", // up arrow
             downArrow = "40", // down arrow

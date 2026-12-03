@@ -28,6 +28,10 @@ It supports the display of scheduled events in different views&mdash;single days
 
 ## Event Editing
 
+Starting with the **2026 Q4** release in December 2026, the Scheduler opens a quick-create popover by default in desktop rendering mode when users click or double-click an empty slot and event creation is allowed. The popover creates an event or opens the full editor through **More options**. Clicking or tapping an event opens an overview with the available Edit and Delete actions; double-clicking an editable event opens the full editor.
+
+When `selectable` is enabled, pressing `Enter` on a focused slot or event opens the corresponding popover. Set `quickCreate` or `eventOverview` to `false` to disable the respective popover and restore the previous desktop interactions. Adaptive phone and tablet rendering is unchanged. For migration details, see the [2026 breaking changes]({% slug breakingchanges2026_kendoui %}).
+
 The built-in desktop event editor preserves the current duration when you change the start. Timed events with endpoint timezones use elapsed time; all-day events move by whole calendar days. Changing the end does not move the start. The mobile editor is unchanged.
 
 The editor owns the end-picker minimums: the end date cannot precede the start date, and on the same day the end-time minimum follows the start time within the native picker's range capabilities. On a later end date, the start-derived time minimum is removed. Minimums configured on these built-in end pickers can be overwritten when the editor refreshes them. Use a custom editor for application-owned range composition.

@@ -283,6 +283,12 @@ The following example demonstrates the basic configuration of the Scheduler.
 ```
 {% endif %}
 
+## Event Editing
+
+Starting with the **2026 Q4** release in December 2026, the Scheduler opens a quick-create popover by default in desktop rendering mode when users click or double-click an empty slot and event creation is allowed. The popover creates an event or opens the full editor through **More options**. Clicking or tapping an event opens an overview with the available Edit and Delete actions; double-clicking an editable event opens the full editor.
+
+When `Selectable` is enabled, pressing `Enter` on a focused slot or event opens the corresponding popover. Set `QuickCreate` or `EventOverview` to `false` to disable the respective popover and restore the previous desktop interactions. Adaptive phone and tablet rendering is unchanged. For migration details, see the [2026 breaking changes]({% slug breakingchanges_2026 %}).
+
 ## Functionality and Features
 
 * [Binding]({% slug htmlhelpers_scheduler_ajaxbinding_aspnetcore %})&mdash;You can use Ajax, server, or SignalR data-binding with the Scheduler.

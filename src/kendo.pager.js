@@ -210,7 +210,7 @@ export const __meta__ = {
                             return "<option value='all'>" + encode(options.messages.allPages) + "</option>";
                         }
 
-                        return "<option>" + size + "</option>";
+                        return "<option>" + encode(size) + "</option>";
                     });
 
                     $('<span class="k-pager-sizes"><select></select><span>' + encode(options.messages.itemsPerPage) + "</span></span>")

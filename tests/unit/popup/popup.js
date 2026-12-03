@@ -871,3 +871,305 @@ describe("kendo.ui.Popup (multiple bodies)", function() {
         assert.equal(div.closest("body")[0], document.body);
     });
 });
+
+describe("kendo.ui.Popup (anchor in a scaled svg foreignObject)", function() {
+    let svg;
+
+    beforeEach(function() {
+        svg = $('<svg width="400" height="300" viewBox="0 0 200 200" style="position:absolute;left:100px;top:50px"><foreignObject x="50" y="100" width="80" height="20"><div class="svg-anchor" style="background:blue">anchor</div></foreignObject></svg>').appendTo(Mocha.fixture);
+        anchor = svg.find(".svg-anchor");
+        div = $("<div style='background:red;width:40px;height:20px'>popup</div>");
+    });
+
+    afterEach(function() {
+        if (popup) {
+            popup.destroy();
+        }
+
+        div.remove();
+        svg.remove();
+    });
+
+    it("centers the popup horizontally on the rendered size of the anchor", function() {
+        popup = new Popup(div, {
+            animation: false,
+            anchor: anchor,
+            origin: "bottom center",
+            position: "top center",
+            collision: "none"
+        });
+
+        popup.open();
+
+        let anchorRect = anchor[0].getBoundingClientRect();
+        let popupRect = div[0].getBoundingClientRect();
+
+        assert.closeTo(popupRect.left + popupRect.width / 2, anchorRect.left + anchorRect.width / 2, 1);
+    });
+
+    it("aligns the popup vertically to the rendered size of the anchor", function() {
+        popup = new Popup(div, {
+            animation: false,
+            anchor: anchor,
+            origin: "center right",
+            position: "center left",
+            collision: "none"
+        });
+
+        popup.open();
+
+        let anchorRect = anchor[0].getBoundingClientRect();
+        let popupRect = div[0].getBoundingClientRect();
+
+        assert.closeTo(popupRect.top + popupRect.height / 2, anchorRect.top + anchorRect.height / 2, 1);
+        assert.closeTo(popupRect.left, anchorRect.right, 1);
+    });
+
+    it("places the popup at the bottom of the visible foreignObject when the anchor content overflows it", function() {
+        anchor.text("Some text goes here and wraps over several lines inside the foreignObject");
+
+        popup = new Popup(div, {
+            animation: false,
+            anchor: anchor,
+            origin: "bottom center",
+            position: "top center",
+            collision: "none"
+        });
+
+        popup.open();
+
+        let foreignObjectRect = svg.find("foreignObject")[0].getBoundingClientRect();
+        let popupRect = div[0].getBoundingClientRect();
+
+        assert.isAbove(anchor[0].getBoundingClientRect().bottom, foreignObjectRect.bottom + 1);
+        assert.closeTo(popupRect.top, foreignObjectRect.bottom, 1);
+    });
+
+    it("places the popup at the bottom of the overflowing anchor when the foreignObject overflow is visible", function() {
+        svg.find("foreignObject").css("overflow", "visible");
+        anchor.text("Some text goes here and wraps over several lines inside the foreignObject");
+
+        popup = new Popup(div, {
+            animation: false,
+            anchor: anchor,
+            origin: "bottom center",
+            position: "top center",
+            collision: "none"
+        });
+
+        popup.open();
+
+        let foreignObjectRect = svg.find("foreignObject")[0].getBoundingClientRect();
+        let anchorRect = anchor[0].getBoundingClientRect();
+        let popupRect = div[0].getBoundingClientRect();
+
+        assert.isAbove(anchorRect.bottom, foreignObjectRect.bottom + 1);
+        assert.closeTo(popupRect.top, anchorRect.bottom, 1);
+    });
+
+    it("centers the popup horizontally on the visible part of an anchor clipped at the left of the foreignObject", function() {
+        anchor.css({ position: "relative", left: "-30px", width: "60px" });
+
+        popup = new Popup(div, {
+            animation: false,
+            anchor: anchor,
+            origin: "bottom center",
+            position: "top center",
+            collision: "none"
+        });
+
+        popup.open();
+
+        let foreignObjectRect = svg.find("foreignObject")[0].getBoundingClientRect();
+        let anchorRect = anchor[0].getBoundingClientRect();
+        let popupRect = div[0].getBoundingClientRect();
+        let visibleRight = Math.min(anchorRect.right, foreignObjectRect.right);
+
+        assert.isBelow(anchorRect.left, foreignObjectRect.left - 1);
+        assert.closeTo(popupRect.left + popupRect.width / 2, (foreignObjectRect.left + visibleRight) / 2, 1);
+    });
+
+    it("centers the popup on the foreignObject when the anchor is clipped at both its left and right edges", function() {
+        anchor.css({ position: "relative", left: "-20px", width: "120px" });
+
+        popup = new Popup(div, {
+            animation: false,
+            anchor: anchor,
+            origin: "bottom center",
+            position: "top center",
+            collision: "none"
+        });
+
+        popup.open();
+
+        let foreignObjectRect = svg.find("foreignObject")[0].getBoundingClientRect();
+        let anchorRect = anchor[0].getBoundingClientRect();
+        let popupRect = div[0].getBoundingClientRect();
+
+        assert.isBelow(anchorRect.left, foreignObjectRect.left - 1);
+        assert.isAbove(anchorRect.right, foreignObjectRect.right + 1);
+        assert.closeTo(popupRect.left + popupRect.width / 2, foreignObjectRect.left + foreignObjectRect.width / 2, 1);
+    });
+
+    it("centers the popup vertically on the visible part of an anchor clipped at the top of the foreignObject", function() {
+        anchor.css({ position: "relative", top: "-10px", height: "40px" });
+
+        popup = new Popup(div, {
+            animation: false,
+            anchor: anchor,
+            origin: "center right",
+            position: "center left",
+            collision: "none"
+        });
+
+        popup.open();
+
+        let foreignObjectRect = svg.find("foreignObject")[0].getBoundingClientRect();
+        let anchorRect = anchor[0].getBoundingClientRect();
+        let popupRect = div[0].getBoundingClientRect();
+        let visibleBottom = Math.min(anchorRect.bottom, foreignObjectRect.bottom);
+
+        assert.isBelow(anchorRect.top, foreignObjectRect.top - 1);
+        assert.closeTo(popupRect.top + popupRect.height / 2, (foreignObjectRect.top + visibleBottom) / 2, 1);
+    });
+});
+
+describe("kendo.ui.Popup (appendTo inside a scaled svg foreignObject)", function() {
+    let svg, holder;
+
+    function rect(element) {
+        return $(element)[0].getBoundingClientRect();
+    }
+
+    beforeEach(function() {
+        svg = $('<svg width="400" height="400" viewBox="0 0 200 200" style="position:absolute;left:0;top:0"><foreignObject x="0" y="0" width="200" height="200"><div class="svg-holder" style="position:relative;width:200px;height:200px"></div></foreignObject></svg>').appendTo(Mocha.fixture);
+        holder = svg.find(".svg-holder");
+        anchor = $("<div style='position:absolute;width:80px;height:20px;background:blue'></div>").appendTo(holder);
+        div = $("<div style='background:red;width:40px;height:20px'>popup</div>");
+    });
+
+    afterEach(function() {
+        if (popup) {
+            popup.destroy();
+            popup = null;
+        }
+
+        div.remove();
+        svg.remove();
+    });
+
+    it("centers the popup on the anchor in the local coordinates of the scaled container", function() {
+        anchor.css({ left: 0, top: 0 });
+
+        popup = new Popup(div, {
+            animation: false,
+            anchor: anchor,
+            appendTo: holder,
+            origin: "bottom center",
+            position: "top center",
+            collision: "none"
+        });
+
+        popup.open();
+
+        let anchorRect = rect(anchor);
+        let popupRect = rect(popup.wrapper);
+
+        assert.closeTo(parseFloat(popup.wrapper.css("left")), (80 - popup.wrapper.outerWidth()) / 2, 0.5);
+        assert.closeTo(parseFloat(popup.wrapper.css("top")), 20, 0.5);
+        assert.closeTo(popupRect.left + popupRect.width / 2, anchorRect.left + anchorRect.width / 2, 1);
+        assert.closeTo(popupRect.top, anchorRect.bottom, 1);
+    });
+
+    it("flips the popup above the anchor when it overflows the bottom of a scaled viewport", function() {
+        anchor.css({ left: "10px", top: "170px" });
+
+        popup = new Popup(div, {
+            animation: false,
+            anchor: anchor,
+            appendTo: holder,
+            viewport: holder,
+            origin: "bottom left",
+            position: "top left",
+            collision: "flip"
+        });
+
+        popup.open();
+
+        let anchorRect = rect(anchor);
+        let popupRect = rect(popup.wrapper);
+
+        assert.isTrue(popup.flipped);
+        assert.closeTo(popupRect.bottom, anchorRect.top, 1);
+        assert.closeTo(popupRect.left, anchorRect.left, 1);
+    });
+
+    it("fits the popup inside the right edge of a scaled viewport", function() {
+        anchor.css({ left: "150px", top: "10px" });
+        div.css("width", "60px");
+
+        popup = new Popup(div, {
+            animation: false,
+            anchor: anchor,
+            appendTo: holder,
+            viewport: holder,
+            origin: "bottom left",
+            position: "top left",
+            collision: "fit"
+        });
+
+        popup.open();
+
+        let anchorRect = rect(anchor);
+        let popupRect = rect(popup.wrapper);
+
+        assert.closeTo(popupRect.right, rect(holder).right, 1);
+        assert.closeTo(popupRect.top, anchorRect.bottom, 1);
+    });
+
+    it("aligns the popup below the anchor when the appendTo holder counter-scales the svg", function() {
+        holder.css({ transform: "scale(.5)", transformOrigin: "0 0" });
+        anchor.css({ left: 0, top: 0 });
+
+        popup = new Popup(div, {
+            animation: false,
+            anchor: anchor,
+            appendTo: holder,
+            origin: "bottom left",
+            position: "top left",
+            collision: "none"
+        });
+
+        popup.open();
+
+        let anchorRect = rect(anchor);
+        let popupRect = rect(popup.wrapper);
+
+        assert.closeTo(parseFloat(popup.wrapper.css("top")), 20, 0.5);
+        assert.closeTo(popupRect.top, anchorRect.bottom, 1);
+        assert.closeTo(popupRect.left, anchorRect.left, 1);
+    });
+
+    it("flips the popup above the anchor inside a viewport that counter-scales the svg", function() {
+        holder.css({ transform: "scale(.5)", transformOrigin: "0 0" });
+        anchor.css({ left: "10px", top: "170px" });
+
+        popup = new Popup(div, {
+            animation: false,
+            anchor: anchor,
+            appendTo: holder,
+            viewport: holder,
+            origin: "bottom left",
+            position: "top left",
+            collision: "flip"
+        });
+
+        popup.open();
+
+        let anchorRect = rect(anchor);
+        let popupRect = rect(popup.wrapper);
+
+        assert.isTrue(popup.flipped);
+        assert.closeTo(popupRect.bottom, anchorRect.top, 1);
+    });
+});

@@ -1122,4 +1122,46 @@ describe("kendo.ui.tooltip", function() {
             "callout should remain centred on the anchor (unclamped offset) when already within the popup's bounds");
     });
 
+    it("centers the tooltip and its callout on the rendered size of an anchor in a scaled svg foreignObject (JMC-9051)", function() {
+        let svg = $('<svg width="400" height="300" viewBox="0 0 200 200" style="position:absolute;left:100px;top:50px"><foreignObject x="50" y="100" width="80" height="20"><div class="svg-anchor">Some text</div></foreignObject></svg>').appendTo(Mocha.fixture);
+        let tooltip = new Tooltip(svg, {
+            filter: ".svg-anchor",
+            content: "this is a tooltip!",
+            animation: false
+        });
+        let anchor = svg.find(".svg-anchor");
+
+        tooltip.show(anchor);
+
+        let anchorRect = anchor[0].getBoundingClientRect();
+        let popupRect = tooltip.popup.element[0].getBoundingClientRect();
+        let calloutRect = tooltip.arrow[0].getBoundingClientRect();
+        let anchorCenter = anchorRect.left + anchorRect.width / 2;
+
+        assert.closeTo(popupRect.left + popupRect.width / 2, anchorCenter, 1);
+        assert.closeTo(calloutRect.left + calloutRect.width / 2, anchorCenter, 1);
+    });
+
+    it("centers the tooltip and its callout on the visible part of an anchor clipped at the left of the svg foreignObject (JMC-9051)", function() {
+        let svg = $('<svg width="400" height="300" viewBox="0 0 200 200" style="position:absolute;left:100px;top:50px"><foreignObject x="50" y="100" width="80" height="20"><div class="svg-anchor" style="position:relative;left:-30px;width:60px">Some text</div></foreignObject></svg>').appendTo(Mocha.fixture);
+        let tooltip = new Tooltip(svg, {
+            filter: ".svg-anchor",
+            content: "this is a tooltip!",
+            animation: false
+        });
+        let anchor = svg.find(".svg-anchor");
+
+        tooltip.show(anchor);
+
+        let foreignObjectRect = svg.find("foreignObject")[0].getBoundingClientRect();
+        let anchorRect = anchor[0].getBoundingClientRect();
+        let popupRect = tooltip.popup.element[0].getBoundingClientRect();
+        let calloutRect = tooltip.arrow[0].getBoundingClientRect();
+        let visibleCenter = (foreignObjectRect.left + Math.min(anchorRect.right, foreignObjectRect.right)) / 2;
+
+        assert.isBelow(anchorRect.left, foreignObjectRect.left - 1);
+        assert.closeTo(popupRect.left + popupRect.width / 2, visibleCenter, 1);
+        assert.closeTo(calloutRect.left + calloutRect.width / 2, visibleCenter, 1);
+    });
+
 });

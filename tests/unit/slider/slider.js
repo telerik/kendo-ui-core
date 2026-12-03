@@ -31,6 +31,15 @@ describe("horizontal slider", function() {
         return new Slider((newInput || input).appendTo(Mocha.fixture)[0], options);
     }
 
+    it("encodes the drag handle title attribute", function() {
+        let title = "' onmouseover='void(0)",
+            slider = newSlider({ dragHandleTitle: title }),
+            dragHandle = slider.wrapper.find(".k-draghandle");
+
+        assert.isUndefined(dragHandle.attr("onmouseover"));
+        assert.equal(dragHandle.attr("title"), title);
+    });
+
     it("slider should decrease value with a small step when down and left arrow keys are pressed", function() {
         let downArrow = "40", // down arrow
             leftArrow = "37", // left arrow

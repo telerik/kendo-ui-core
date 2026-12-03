@@ -86,8 +86,8 @@ export const __meta__ = {
             center: "n"
         },
         DIMENSIONS = {
-            "horizontal": { offset: "top", size: "outerHeight" },
-            "vertical": { offset: "left", size: "outerWidth" }
+            "horizontal": { offset: "top", size: "outerHeight", anchorSize: "height" },
+            "vertical": { offset: "left", size: "outerWidth", anchorSize: "width" }
         },
         CORNERRADIUS = {
             n: [ "border-top-left-radius", "border-top-right-radius" ],
@@ -277,6 +277,7 @@ export const __meta__ = {
                 popup = that.popup,
                 anchor = popup.options.anchor,
                 anchorOffset = $(anchor).offset(),
+                anchorBox = Popup.anchorBox(anchor),
                 elementOffset = $(popup.element).offset(),
                 cssClass = DIRCLASSES[popup.flipped ? REVERSE[position] : position],
                 arrowInset = kendo._outerWidth(that.arrow) / 2,
@@ -293,7 +294,7 @@ cornerRadiusProps = CORNERRADIUS[cssClass],
                 },
                 nearCornerRadius = parseCornerRadius(cornerRadii[cornerRadiusProps[0]]),
                 farCornerRadius = parseCornerRadius(cornerRadii[cornerRadiusProps[1]]),
-                offsetAmount = anchorOffset[offset] - elementOffset[offset] + ($(anchor)[dimensions.size]() / 2),
+                offsetAmount = anchorOffset[offset] + anchorBox[offset] - elementOffset[offset] + (anchorBox[dimensions.anchorSize] / 2),
                 minOffset = Math.min(arrowInset + nearCornerRadius, popupSize - arrowInset - farCornerRadius),
                 maxOffset = Math.max(arrowInset + nearCornerRadius, popupSize - arrowInset - farCornerRadius);
 

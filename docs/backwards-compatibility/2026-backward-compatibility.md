@@ -13,6 +13,45 @@ This article lists the breaking or important changes in the 2026 releases of Ken
 
 ## Kendo UI 2026 Q4
 
+### Scheduler Quick Create and Event Overview Popovers
+
+Starting with the **2026 Q4** release in December 2026, the Scheduler uses quick-create and event-overview popovers by default in desktop rendering mode. These changes do not affect adaptive phone or tablet rendering.
+
+Clicking or double-clicking an empty slot now opens the quick-create popover instead of opening the full editor on double-click. When `selectable` is enabled, pressing `Enter` on a focused slot also opens the popover. The popover is available when event creation is enabled for the current view. The Scheduler fires the `add` event before opening it.
+
+To open the full editor, select **More options**. The editor keeps the selected date and time, but not the title entered in the popover. To restore the previous desktop slot interactions, set `quickCreate` to `false`.
+
+Clicking or tapping an event now opens an overview of its details and the available Edit and Delete actions. When `selectable` is enabled, pressing `Enter` on a focused event opens the overview instead of the editor. Double-clicking an editable event still opens the editor. To restore the previous desktop event interactions, set `eventOverview` to `false`.
+
+For recurring events, the overview actions offer a choice between the occurrence and the series, regardless of `editable.editRecurringMode`. Deleting a recurring event from the overview does not show a confirmation dialog. Deleting a non-recurring event still honors `editable.confirmation`.
+
+To disable both popovers:
+
+```javascript
+$("#scheduler").kendoScheduler({
+    quickCreate: false,
+    eventOverview: false
+});
+```
+
+### Scheduler Recurrence Button and Summary
+
+Starting with the **2026 Q4** release in December 2026, the Scheduler Create/Edit Event dialog displays a dedicated recurrence button and summary. Custom CSS or DOM queries that depend on the previous recurrence control markup may need to be updated.
+
+The recurrence editor labels `Repeats every`, `On`, and `Ends` no longer include a trailing colon. The built-in translations use the updated text in both client-side and server-side rendered Scheduler instances. If you override these messages in a custom translation, remove the trailing colon from the corresponding values.
+
+The `recurrenceRuleLabelTemplate` option is removed and replaced with `recurrenceSummaryTemplate`. Update Scheduler configurations that use the old option. The new option customizes the recurrence summary and retains the existing template context:
+
+```javascript
+$("#scheduler").kendoScheduler({
+    recurrenceSummaryTemplate: function(data) {
+        return "Schedule: " + data.recurrenceRule;
+    }
+});
+```
+
+The recurrence button now has a label for each state. It uses `messages.recurrenceEditor.makeRecurring` (`"Make recurring"`) when the event does not repeat. When the event already repeats, it uses the new `messages.recurrenceEditor.editRecurring` key (`"Edit recurrence"`). Set either message to customize the corresponding label.
+
 ### Kendo CDN Services Are Deprecated
 
 Starting with the 2026 Q4 release, the legacy Kendo CDN services (`kendo.cdn.telerik.com` and `cdn.kendostatic.com`) are deprecated. Use an npm-compatible CDN provider, such as `jsDelivr` or `unpkg`, to load client-side resources. For more details, see [Using CDN]({% slug kendoui_cdn_services_installation %}).

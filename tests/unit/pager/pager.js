@@ -632,6 +632,15 @@ describe('pager', function() {
         assert.equal(pager.find(".k-pager-sizes select option").text(), "12");
     });
 
+    it("encodes custom page size labels as option text", function() {
+        let pageSize = "<option value='injected'>Injected</option>";
+        let pager = setup({}, { pageSizes: [pageSize] });
+        let options = pager.find(".k-pager-sizes select option");
+
+        assert.equal(options.length, 1);
+        assert.equal(options.text(), pageSize);
+    });
+
     it("the page size of the data source is selected", function() {
         let pager = setup({ pageSize: 2 }, { pageSizes: [1, 2] });
 
