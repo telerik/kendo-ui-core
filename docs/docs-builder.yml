@@ -54,7 +54,7 @@ kendo-api-path: ./api
 dojo-scripts:
   kendoCdnVersion: 2026.4.1202
   themesCdnVersion: 14.11.1
-  pdfJsVersion: 5.5.207
+  pdfJsVersion: 6.5.438
   jQueryVersion: 3.7.1
 
 demos:
