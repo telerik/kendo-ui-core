@@ -922,3 +922,105 @@ redirects:
 - from: "^/tag-helpers/(.*)$"
   to: "/html-helpers/$1"
 
+- from: "^/api/kendo.mvc.taghelpers/([^/]+)$"
+  to: "/api/kendo.mvc.taghelpers.$1"
+
+- from: "^/api/kendo.mvc.ui/([^/]+)$"
+  to: "/api/kendo.mvc.ui.$1"
+
+- from: "^/api/kendo.mvc.ui.fluent/([^/]+)$"
+  to: "/api/kendo.mvc.ui.fluent.$1"
+
+api-child-tag-overrides:
+-
+    property: Series
+    parent: ChartWizardMessagesDataConfigurationSettingsTagHelper
+    tags: [series-item]
+-
+    property: CategoryAxis
+    parent: ChartWizardMessagesFormatSettingsTagHelper
+    tags: [category-axis-item]
+-
+    property: Series
+    parent: ChartWizardMessagesFormatSettingsTagHelper
+    tags: [series-item]
+-
+    property: ValueAxis
+    parent: ChartWizardMessagesFormatSettingsTagHelper
+    tags: [value-axis-item]
+-
+    property: XAxis
+    parent: ChartWizardMessagesFormatSettingsTagHelper
+    tags: [x-axis-item]
+-
+    property: YAxis
+    parent: ChartWizardMessagesFormatSettingsTagHelper
+    tags: [y-axis-item]
+-
+    property: YAxis
+    parent: ChartWizardMessagesFormatSettingsTagHelper
+    tags: [y-axis-item]
+-
+    property: Month
+    parent: DatePickerTagHelper
+    tags: [month-template]
+-
+    property: Month
+    parent: datetimepickertaghelper
+    tags: [month-template]
+-
+    property: Messages
+    parent: dialogtaghelper
+    tags: [kendo-dialog-messages-settings]
+-
+    property: ModalSettings
+    parent: dialogtaghelper
+    tags: [modal]
+-
+    property: TitleSettings
+    parent: dialogtaghelper
+    tags: [dialog-title]
+-
+    property: ValidationSummarySettings
+    parent: formvalidatablesettingstaghelper
+    tags: [validation-summary]
+-
+    property: CellSettings
+    parent: gridcolumnfilterablesettingstaghelper
+    tags: [cell]
+-
+    property: ContextMenuSettings
+    parent: gridtaghelper
+    tags: [context-menu]
+-
+    property: SelectableSettings
+    parent: gridtaghelper
+    tags: [selectable]
+-
+    property: Pointer
+    parent: lineargaugetaghelper
+    tags: [lineargauge-pointers]
+-
+    property: DeclaredItems
+    parent: panelbaritemtaghelper
+    tags: [items]
+-
+    property: Pointer
+    parent: radialgaugetaghelper
+    tags: [radialgauge-pointers]
+-
+    property: CellSettings
+    parent: treelistcolumnfilterablesettingstaghelper
+    tags: [cell]
+-
+    property: DraggableSettings
+    parent: windowtaghelper
+    tags: [draggable]
+-
+    property: ModalSettings
+    parent: windowtaghelper
+    tags: [modal]
+-
+    property: TitleSettings
+    parent: windowtaghelper
+    tags: [window-title]
