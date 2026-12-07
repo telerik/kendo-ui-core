@@ -12,6 +12,8 @@ position: 40
 
 Use jsDelivr to load Kendo UI for jQuery from its NPM packages without hosting the assets locally. Pin the Kendo UI and theme package versions in each URL and use the matching Subresource Integrity (SRI) value.
 
+>important The Telerik-hosted Kendo CDN is discontinued for new releases. Starting with the 2026 Q4 release, new versions are no longer published to `kendo.cdn.telerik.com` or `cdn.kendostatic.com`. Previously published resources remain available. For newer versions, use an npm-compatible CDN such as jsDelivr or unpkg, or host the resources yourself. For more information, see [Using Legacy Kendo CDNs](#using-legacy-kendo-cdns).
+
 >note As of the R3 2022 release, you must activate the CDN distribution by [adding your script license key]({% slug using-license-code %}).
 
 ## Installation Steps
@@ -92,7 +94,7 @@ Use jsDelivr to load Kendo UI for jQuery from its NPM packages without hosting t
 
 ## Using Legacy Kendo CDNs
 
-Up to Kendo UI version `<DEPRICATION_VERSION>`, client-side resources were also hosted on the legacy Kendo CDN services:
+Before the 2026 Q4 release, client-side resources were also hosted on the legacy Kendo CDN services:
 
 * `https://kendo.cdn.telerik.com`&mdash;The Kendo CDN.
 * `https://cdn.kendostatic.com`&mdash;The cookieless Kendo CDN host.

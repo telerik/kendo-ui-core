@@ -31,7 +31,9 @@ A missing, expired, or invalid license will result in:
 
 * A watermark appearing on application startup.
 * A [banner](#banner) appearing on pages that use the {{ site.product_short }} components.
-* A warning message in the build log
+* A warning message in the build log.
+
+The Telerik licensing MSBuild task writes its build-time validation messages under the `[Telerik and Kendo UI Licensing]` prefix. For more information about the validation, enable [build-time diagnostics](#build-time-diagnostics). To investigate the validation performed by the running application, use [runtime diagnostics](#runtime-diagnostics).
 
 Activating a valid license removes the banner and the watermark.
 
@@ -62,6 +64,150 @@ The following simulated example illustrates a client-side trial notice for {{ si
 {% endif %}
 
 The message and available action vary with the trial stage. A trial notice does not indicate that license activation has failed.
+
+## Build-Time Diagnostics
+
+To obtain a detailed licensing build log, add `TelerikLicensingVerbosity` to a `PropertyGroup` in the project file (`.csproj`) of each project that uses the Telerik components:
+
+```xml
+<PropertyGroup>
+  <TelerikLicensingVerbosity>diagnostic</TelerikLicensingVerbosity>
+</PropertyGroup>
+```
+
+The available verbosity levels are:
+
+* `quiet` or `q`&mdash;minimum detail.
+* `verbose` or `v`&mdash;intermediate detail.
+* `diagnostics`, `diagnostic`, `diag`, or `d`&mdash;maximum detail.
+
+If the property is not set, the default output falls between `quiet` and `verbose`.
+
+Clean and rebuild the project, then inspect the **Build** output in the Visual Studio **Output** window. Diagnostic output includes:
+
+* The Telerik assemblies detected in the project and their versions.
+* The locations and environment variables checked for a license key.
+* The licenses found in the key and the validation results.
+* The duration of the licensing MSBuild task.
+
+The diagnostic section starts with `Resolve Telerik Products` and ends with `Resolve Telerik Products. Done`. The following example illustrates its output for an application that uses {{ site.product }}. The output varies with the application, target framework, environment, and license.
+
+#### Telerik licensing build-time diagnostic log
+
+{% if site.core %}
+{% assign licensing_package = "Telerik.UI.for.AspNet.Core" %}
+{% assign licensing_product_code = "UIASPCORE" %}
+{% assign licensing_framework = "net8.0" %}
+{% else %}
+{% assign licensing_package = "Telerik.UI.for.AspNet.Mvc5" %}
+{% assign licensing_product_code = "KENDOUIMVC" %}
+{% assign licensing_framework = "net462" %}
+{% endif %}
+
+```text
+Resolve Telerik Products.
+
+  MSBuildProjectName=MyProjectName
+  ...
+
+  PackageReferences
+  - {{ licensing_package }} *
+  - Telerik.Licensing *
+  ...
+
+  Looking for Telerik product metadata in referenced assemblies
+      ...
+
+      Unique Products:
+      - "{{ site.product }}" ...
+      Found a total of 1 referenced Telerik products for {{ licensing_framework }}
+
+  Provision Licensing
+        Looking up license file...
+        - EnvironmentVariablePath: TELERIK_LICENSE_PATH (NotAvailable)
+        - EnvironmentVariable: TELERIK_LICENSE (NotAvailable)
+        - EnvironmentVariable: KENDO_UI_LICENSE (NotAvailable)
+        - RecursiveFilePath: C:\Projects\MyProjectName\telerik-license.txt (NotAvailable)
+        - RecursiveFilePath: C:\Projects\MyProjectName\kendo-ui-license.txt (NotAvailable)
+        ...
+        - UserDirectory: C:\Users\Example\AppData\Roaming\Telerik\telerik-license.txt (LicenseFound)
+        - UserDirectory: C:\Users\Example\AppData\Roaming\Telerik\kendo-ui-license.txt (Skip)
+
+        LicenseKey
+        - AUD: ...
+        - UserId: ...
+        - LicenseId: ...
+        - IssuedAt: ...
+        - Licenses
+          0) Perpetual {{ licensing_product_code }}, expiration ..., type: 'perpetual'
+          1) Subscription {{ licensing_product_code }}, expiration ..., type: 'subscription'
+          2) Usage UserId: ..., LicenseId: ..., type: 'usage'
+
+  License Resolution
+        Messages
+          - License OK for "{{ site.product }}" ...
+
+        Licenses
+          - License OK for "{{ site.product }}" ...
+
+[Telerik and Kendo UI Licensing]
+      Telerik and Kendo UI License Key found at: C:\Users\Example\AppData\Roaming\Telerik\telerik-license.txt (UserDirectory)
+      License issued at ... to ...
+[Telerik and Kendo UI Licensing]
+      Your {{ site.product }} subscription is active. Expiration in 68 days.
+Resolve Telerik Products. Done (00:00:00.1695430) for {{ licensing_framework }}
+```
+
+## Runtime Diagnostics
+
+Runtime diagnostics are available starting with `Telerik.Licensing` version 1.6.24.
+
+1. Install the `Telerik.Licensing` NuGet package version 1.6.24 or later. We recommend using the latest version.
+
+1. To enable runtime diagnostics, call `Telerik.Licensing.TelerikLicensing.EnableDiagnostics()` as early as possible, before using {{ site.product }} components. Add the call to the application startup code:
+
+{% if site.core %}
+   In `Program.cs`, add the call before `WebApplication.CreateBuilder(args)`:
+    ```csharp
+    Telerik.Licensing.TelerikLicensing.EnableDiagnostics();
+    ```
+{% else %}
+   In `Global.asax.cs`, add the call at the beginning of `Application_Start`, before `KendoMvc.Setup`:
+    ```csharp
+    Telerik.Licensing.TelerikLicensing.EnableDiagnostics();
+    ```
+{% endif %}
+
+1. (Optional) If you call `TelerikLicensing.Register()`, do so after enabling diagnostics.
+
+1. Collect the accumulated licensing diagnostics from `Telerik.Licensing.TelerikLicensing.Diagnostics` after loading a page that uses {{ site.product }} components:
+{% if site.core %}
+   Immediately after `var app = builder.Build();`, temporarily add middleware that writes the diagnostics to the application console after the home page request:
+    ```csharp
+    app.Use(async (context, next) =>
+    {
+        await next();
+
+        if (context.Request.Path == "/")
+        {
+            System.Console.WriteLine(Telerik.Licensing.TelerikLicensing.Diagnostics);
+        }
+    });
+    ```
+   Run the application and open `/`. Check the application console or terminal after the page loads. If your components are on another page, change the path check accordingly.
+{% else %}
+   Temporarily add this method to the `MvcApplication` class to write the diagnostics to the Visual Studio Debug output after each request:
+    ```csharp
+    protected void Application_EndRequest()
+    {
+        var diagnostics = Telerik.Licensing.TelerikLicensing.Diagnostics;
+        System.Diagnostics.Debug.WriteLine(diagnostics);
+    }
+    ```
+   Run the application in Debug mode and open a page that uses {{ site.product }} components. Inspect **Output > Debug** after the page loads. You can also set a breakpoint on `Debug.WriteLine` and inspect `diagnostics`.
+{% endif %}
+
+Remove the diagnostic code and restart the application after the investigation.
 
 ## Error Messages
 
@@ -129,16 +275,14 @@ This is a known issue in version {{ site.product }} 2025.1.211 in scenarios rela
 The following workaround can be applied to remove the banner and watermark.
 
 1. Go to the [License Keys page](https://www.telerik.com/account/your-licenses/license-keys) in your Telerik account.
-2. On the `Progress® Kendo UI® for jQuery` row, click the **View key** link in the **SCRIPT KEY** column.
-
-![Get License Key](../images/get-license-key.png)
-
-3. Copy the JavaScript code snippet into a new file, for example, `telerik-license.js`.
-4. Save the file using ASCII or UTF-8 encoding.
+2. Click **View Script Keys**.
+3. In the dialog, select **Progress Kendo UI for jQuery**.
+4. Copy the JavaScript code snippet into a new file, for example, `telerik-license.js`.
+5. Save the file using ASCII or UTF-8 encoding.
 
 {% if site.core %}
-5. Add the script file to your project, for example, in the `wwwroot\js` folder.
-6. Add the file as a script reference right after the `kendo.aspnetmvc.min.js` reference or the Kendo UI scripts you are using.
+6. Add the script file to your project, for example, in the `wwwroot\js` folder.
+7. Add the file as a script reference right after the `kendo.aspnetmvc.min.js` reference or the Kendo UI scripts you are using.
 
 ```html
 <script src="https://cdn.jsdelivr.net/npm/@progress/kendo-ui@2024.4.1112/umd/kendo.all.min.js"></script>
@@ -148,8 +292,8 @@ The following workaround can be applied to remove the banner and watermark.
 <!-- Rest of the HTML -->
 ```
 {% else %}
-5. Add the script file to your project, for example, in the `Scripts` folder.
-6. Add the file as a script reference right after the `kendo.aspnetmvc.min.js` reference or the Kendo UI scripts you are using.
+6. Add the script file to your project, for example, in the `Scripts` folder.
+7. Add the file as a script reference right after the `kendo.aspnetmvc.min.js` reference or the Kendo UI scripts you are using.
 
 ```html
 <script src="https://cdn.jsdelivr.net/npm/@progress/kendo-ui@2024.4.1112/umd/kendo.all.min.js"></script>

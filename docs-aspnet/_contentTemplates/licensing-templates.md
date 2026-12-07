@@ -15,7 +15,8 @@
 To download and install your Telerik license key:
 
 1. Go to the <a href="https://www.telerik.com/account/your-licenses/license-keys" target="_blank">License Keys page</a> in your Telerik account.
-1. Click the **Download License Key** button.
+1. Select the **Manual Setup** tab and click **Set Up License Key**.
+1. In the dialog, click **Download License Key**.
 1. Save the `telerik-license.txt` file to:
     * (on Windows) `%AppData%\Telerik\telerik-license.txt`, for example, `C:\Users\...\AppData\Roaming\Telerik\telerik-license.txt`
     * (on Mac or Linux) `~/.telerik/telerik-license.txt`, for example, `/Users/.../.telerik/telerik-license.txt`

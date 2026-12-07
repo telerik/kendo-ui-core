@@ -12,9 +12,11 @@ position: 2
 
 The client-side JavaScript and CSS resources for {{ site.product }} are published as `npm` packages. You can load them from an npm-compatible CDN, such as `jsDelivr` or `unpkg`. Including these resources in your project is essential because the Telerik UI helpers are wrappers over the [Kendo UI widgets](https://docs.telerik.com/kendo-ui/intro/first-steps).
 
-> As of the R3 2022 release, you must install a license file in your application to use {{ site.product }}. For more information, check [Installing a License File]({% slug installation_license_key_aspnetcore %}).
+> The Telerik-hosted Kendo CDN is discontinued for new releases. Starting with the 2026 Q4 release, new versions are no longer published to `kendo.cdn.telerik.com` or `cdn.kendostatic.com`. Previously published resources remain available. For newer versions, use an npm-compatible CDN such as jsDelivr or unpkg, or host the resources yourself. For more information, see [Using Legacy Kendo CDNs](#using-legacy-kendo-cdns).
 
 The public npm CDN endpoints shown in this article serve package versions published to the `npm` registry. To use a private package or an internal build, host the files in a location your application can access.
+
+> As of the R3 2022 release, you must install a license file in your application to use {{ site.product }}. For more information, check [Installing a License File]({% slug installation_license_key_aspnetcore %}).
 
 For production, it is advisable to pin the package version in the URL. If your CDN provider provides Subresource Integrity (SRI) metadata, it is also advisable to use the hash for the exact file and version and include the `integrity` and `crossorigin` attributes.
 

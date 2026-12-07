@@ -12,11 +12,11 @@ position: 2
 
 Follow the steps in this article to download a license key script and include a JS file containing the license snippet in your application.
 
-To add a Kendo UI license file to your application:
+To add a script license key to your application:
 
 1. Go to the [License Keys page](https://www.telerik.com/account/your-licenses/license-keys) in your Telerik account.
-2. Click the `View Script Keys` button.
-3. In the dialog, `Progress® Kendo UI® for jQuery` should be preselected.
+2. Click **View Script Keys**.
+3. In the dialog, select **Progress Kendo UI for jQuery**.
 4. Copy the JavaScript code snippet into a new file, for example, `telerik-license.js`.
 5. Load the script in your project, after loading the Kendo UI for jQuery scripts, but before creating any components.
 

@@ -561,7 +561,7 @@ export const __meta__ = {
         }
 
         return "<button class='k-button k-icon-button k-rounded-full k-button-" + type + "' " +
-                "title='" + options[type + "ButtonTitle"] + "' " +
+                "title='" + kendo.htmlEncode(options[type + "ButtonTitle"]) + "' " +
                 `aria-hidden="true" tabindex="-1">` +
                     kendo.ui.icon({ icon: buttonIconName, iconClass: "k-button-icon" }) +
                 "</button>";

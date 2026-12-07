@@ -53,7 +53,12 @@ To download the license key file to a different location, use the `--output` par
 npx -y @progress/kendo-licensing refresh --output kendo-ui-license.txt
 ```
 
-Alternatively, visit the [License Keys page](https://www.telerik.com/account/your-licenses/license-keys), download the license key file using your browser, and place it in your home directory.
+Alternatively, download the license key file using your browser:
+
+1. Go to the [License Keys page](https://www.telerik.com/account/your-licenses/license-keys) in your Telerik account.
+2. Select the **Manual Setup** tab and click **Set Up License Key**.
+3. In the dialog, click **Download License Key**.
+4. Save the `telerik-license.txt` file in the user location for your operating system listed above.
 
 >note Starting with the 2025 Q1 release, the name of the downloaded file changes from `kendo-ui-license.txt` to `telerik-license.txt`. This change is required because all Telerik UI and Kendo UI products now use the same licensing mechanism with a common license key. See the [Handling License Key File Name and Environment Variable Name Changes in the 2025 Q1 Release](https://docs.telerik.com/kendo-ui/knowledge-base/license-key-file-name-and-environment-variable) KB article for more information.
 

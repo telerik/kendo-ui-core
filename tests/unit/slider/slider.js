@@ -40,6 +40,22 @@ describe("horizontal slider", function() {
         assert.equal(dragHandle.attr("title"), title);
     });
 
+    it("encodes the increase and decrease button title attributes", function() {
+        let title = "' onmouseover='alert(1)",
+            slider = newSlider({
+                showButtons: true,
+                increaseButtonTitle: title,
+                decreaseButtonTitle: title
+            }),
+            buttons = slider.wrapper.find(".k-button-increase, .k-button-decrease");
+
+        assert.equal(buttons.length, 2);
+        buttons.each(function() {
+            assert.isUndefined($(this).attr("onmouseover"));
+            assert.equal($(this).attr("title"), title);
+        });
+    });
+
     it("slider should decrease value with a small step when down and left arrow keys are pressed", function() {
         let downArrow = "40", // down arrow
             leftArrow = "37", // left arrow

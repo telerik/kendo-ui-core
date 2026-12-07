@@ -17,15 +17,13 @@ position: 1
 Follow the steps in this article to download a script key and add it to your application.
 
 1. Go to the [License Keys page](https://www.telerik.com/account/your-licenses/license-keys) in your Telerik account.
-2. On the `Progress® Kendo UI® for jQuery` row, click the **View key** link in the **SCRIPT KEY** column.
-
-![Get License Key](../images/get-license-key.png)
-
-3.  Copy the JavaScript code snippet into a new file, for example, `telerik-license.js`.
+2. Click **View Script Keys**.
+3. In the dialog, select **Progress Kendo UI for jQuery**.
+4. Copy the JavaScript code snippet into a new file, for example, `telerik-license.js`.
 
 {% if site.core %}
-4. Add the script file to your project, for example, in the `wwwroot\js` folder.
-5. Add the file as a script reference right after the `kendo.aspnetmvc.min.js` reference or the Kendo UI scripts you are using.
+5. Add the script file to your project, for example, in the `wwwroot\js` folder.
+6. Add the file as a script reference right after the `kendo.aspnetmvc.min.js` reference or the Kendo UI scripts you are using.
 
 ```html
 <script src="https://cdn.jsdelivr.net/npm/@progress/kendo-ui@2024.4.1112/umd/kendo.all.min.js"></script>
@@ -35,8 +33,8 @@ Follow the steps in this article to download a script key and add it to your app
 <!-- Rest of the HTML -->
 ```
 {% else %}
-4. Add the script file to your project, for example, in the `Scripts` folder.
-5. Add the file as a script reference right after the `kendo.aspnetmvc.min.js` reference or the Kendo UI scripts you are using.
+5. Add the script file to your project, for example, in the `Scripts` folder.
+6. Add the file as a script reference right after the `kendo.aspnetmvc.min.js` reference or the Kendo UI scripts you are using.
 
 ```html
 <script src="https://cdn.jsdelivr.net/npm/@progress/kendo-ui@2024.4.1112/umd/kendo.all.min.js"></script>
