@@ -113,6 +113,63 @@ describe("kendo.ui.DropTarget", function() {
         assert.isOk(draggable.dropped);
     });
 
+    describe("with a hint under the cursor", function() {
+        let inner;
+
+        function setupWithHint(dropTargetOptions) {
+            targetElement.css({ position: "absolute", left: 100, top: 100, width: 100, height: 100 });
+            inner = $("<span>bar</span>").css({ display: "block", width: 100, height: 100 }).appendTo(targetElement);
+
+            setup(dropTargetOptions, {
+                hint: function() {
+                    return $("<div><span>hint</span></div>");
+                }
+            });
+
+            let targetOffset = targetElement.offset();
+            draggable.hint.css({ left: targetOffset.left, top: targetOffset.top, width: 100, height: 100 });
+        }
+
+        function cursorOverTarget() {
+            let rect = inner[0].getBoundingClientRect(),
+                x = rect.left + rect.width / 2,
+                y = rect.top + rect.height / 2;
+
+            return { pageX: x + window.scrollX, pageY: y + window.scrollY, clientX: x, clientY: y };
+        }
+
+        it("drop event target is the element under the hint", function() {
+            let dropEventTarget;
+
+            setupWithHint({
+                drop: function(e) {
+                    dropEventTarget = e.target;
+                }
+            });
+
+            let hintContent = draggable.hint.find("span");
+
+            trigger("mousemove", cursorOverTarget(), hintContent);
+            trigger("mouseup", cursorOverTarget(), hintContent);
+
+            assert.equal(dropEventTarget, inner[0]);
+        });
+
+        it("dragenter event target is the element under the hint", function() {
+            let dragenterTarget;
+
+            setupWithHint({
+                dragenter: function(e) {
+                    dragenterTarget = e.target;
+                }
+            });
+
+            trigger("mousemove", cursorOverTarget(), draggable.hint.find("span"));
+
+            assert.equal(dragenterTarget, inner[0]);
+        });
+    });
+
     it("destroy removes droptarget from droptargets object", function() {
         target = new DropTarget(targetElement, {
             group: "foobarbaz"

@@ -23,7 +23,7 @@ When the ImageEditor is focused and the user presses a key, the `kendoKeydown` e
 
 ## Overriding a Built-In Key Combination
 
-The ImageEditor uses `Escape` to close dialogs. The following example replaces `Escape` with `Q`.
+The ImageEditor uses `Escape` to deselect the active annotation or to cancel the active tool pane. The following example replaces `Escape` with `Q`.
 
 ```dojo
     <div id="imageeditor"></div>
@@ -45,15 +45,18 @@ The ImageEditor uses `Escape` to close dialogs. The following example replaces `
 
 ## Adding a Custom Key Combination
 
-The following example adds a `Ctrl+Z` shortcut to undo.
+The following example adds a `Ctrl+Shift+H` shortcut that flips the image horizontally.
 
 ```dojo
     <div id="imageeditor"></div>
     <script>
     $("#imageeditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
         kendoKeydown: function(e) {
-            if (e.ctrlKey && e.keyCode === 90) {
-                e.sender.executeCommand({ command: "UndoImageEditorCommand" });
+            if (e.ctrlKey && e.shiftKey && e.keyCode === 72) {
+                e.preventKendoKeydown = true;
+                e.preventDefault();
+                e.sender.executeCommand({ command: "flip", options: "horizontal" });
             }
         }
     });

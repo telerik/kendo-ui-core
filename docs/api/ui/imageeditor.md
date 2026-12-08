@@ -14,7 +14,7 @@ Represents the Kendo UI ImageEditor. Inherits from [Widget](/api/ui/widget).
 
 ### width `Number | String` *(default: "100%")*
 
-Configures the width of the ImageEditor.
+Configures the outer width of the ImageEditor, including its border.
 
 
 <div class="meta-api-description">
@@ -31,9 +31,9 @@ How do I set the width of the image editor canvas in Kendo UI for jQuery? Adjust
     });
     </script>
 
-### height `Number | String` *(default: 500)*
+### height `Number | String` *(default: 570)*
 
-Configures the width of the ImageEditor.
+Configures the outer height of the ImageEditor, including its border. The content area below the toolbar fills the remaining height.
 
 
 <div class="meta-api-description">
@@ -54,7 +54,7 @@ How do I set the height of an image in a Kendo UI ImageEditor? Adjust or configu
 
 Sets the url (or base64 string) for the image to open.
 
-> If imageUrl sets image hosted on another domain, the image editing tools will be disabled.
+> If `imageUrl` points to an image hosted on another domain that does not allow cross-origin access, the canvas cannot be read and the Save, Crop, and Resize toolbar tools are disabled.
 
 
 <div class="meta-api-description">
@@ -89,10 +89,234 @@ How do I set alternative text for an image editing canvas in Kendo UI ImageEdito
     });
     </script>
 
+### adaptive `Boolean` *(default: false)*
+
+Configures whether the ImageEditor uses responsive adaptive rendering optimized for smaller mobile screens and touch devices. When enabled, the sidebar, tool pane, and canvas are reordered for a mobile-friendly layout and the tool pane header switches to a mobile-style Close/Confirm button layout instead of the default footer buttons.
+
+
+<div class="meta-api-description">
+How do I enable responsive adaptive layout for Kendo UI ImageEditor on mobile screens? Enable adaptive mobile rendering mode, activate responsive layouts for compact screens and touch devices, toggle mobile friendly toolbars and bottom sheets, configure responsive behavior for handheld viewports, dock toolbars and action panes for mobile usability, reorder the sidebar, tool pane, and canvas layout for small screens, switch the tool pane header to a mobile Close and Confirm button layout, and optimize canvas manipulation controls across phones and tablets.
+</div>
+
+#### Example - enable adaptive mode
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
+        adaptive: true
+    });
+    </script>
+
+### historyLimit `Number` *(default: 50)*
+
+Specifies the maximum depth of the undo and redo history stacks managed by the editing engine.
+
+
+<div class="meta-api-description">
+How can I change the maximum number of undo steps in Kendo UI ImageEditor? Configure the history stack depth, set the undo redo capacity, control how many image editing operations can be reverted, limit memory usage by adjusting history buffer size, set the maximum command history limit, and adjust the number of reversible modifications preserved during an image editing session.
+</div>
+
+#### Example - configure the history limit
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
+        historyLimit: 25
+    });
+    </script>
+
+### proxyMaxEdge `Number` *(default: 1600)*
+
+Defines the maximum edge dimension in pixels used when generating downsampled proxy canvases for continuous real-time preview adjustments.
+
+
+<div class="meta-api-description">
+How do I adjust the proxy canvas resolution for interactive previews in Kendo UI ImageEditor? Configure the maximum proxy edge size in pixels, control preview rendering performance for large images, set the resolution boundary for live slider adjustments and interactive filters, fine-tune responsiveness during continuous transformations, and balance memory consumption against visual fidelity when scrubbing adjustment controls.
+</div>
+
+#### Example - configure the proxy max edge
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
+        proxyMaxEdge: 1200
+    });
+    </script>
+
+### limits `Object`
+
+Defines constraints on the maximum allowed canvas edge dimensions and surface pixel counts to protect against browser memory limits.
+
+
+<div class="meta-api-description">
+How can I restrict maximum canvas size and resolution in Kendo UI ImageEditor? Configure canvas dimensional boundaries, set surface pixel limits, enforce maximum edge constraints to prevent browser out-of-memory errors, control maximum editable image dimensions, and protect client performance when manipulating very large images.
+</div>
+
+#### Example - configure canvas limits
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
+        limits: {
+            maxEdge: 3000,
+            maxSurfacePixels: 9000000
+        }
+    });
+    </script>
+
+### limits.maxEdge `Number` *(default: 4096)*
+
+Sets the maximum allowed pixel length for any single dimension (width or height) of the canvas surface.
+
+
+<div class="meta-api-description">
+How do I cap the maximum canvas width or height in Kendo UI ImageEditor? Limit the maximum edge length in pixels for the editable canvas, restrict single-axis canvas dimensions, enforce upper bounds on image width and height, prevent oversized canvas allocation, and configure edge boundaries for image editing operations.
+</div>
+
+#### Example - set maximum canvas edge
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
+        limits: {
+            maxEdge: 2048
+        }
+    });
+    </script>
+
+### limits.maxSurfacePixels `Number` *(default: 16777216)*
+
+Sets the maximum total pixel count (`width * height`) allowed for the editable image canvas surface.
+
+
+<div class="meta-api-description">
+How do I limit the total pixel count of the ImageEditor canvas in Kendo UI? Restrict total surface pixel capacity, prevent high-resolution canvas allocation crashes, control memory limits for image surfaces, set maximum width multiplied by height boundaries, and configure maximum allowable canvas pixel area.
+</div>
+
+#### Example - set maximum surface pixels
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
+        limits: {
+            maxSurfacePixels: 8000000
+        }
+    });
+    </script>
+
+### fileLimits `Object`
+
+Defines constraints and validation rules applied when loading images through file uploads, drag-and-drop, or the `open` method.
+
+
+<div class="meta-api-description">
+How do I validate and restrict uploaded files in Kendo UI ImageEditor? Configure file upload constraints, validate image dimensions, file size, and permitted formats, reject invalid or oversized files before decoding, control input file boundaries, and enforce upload safety guards in the image editing workflow.
+</div>
+
+#### Example - configure file limits
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        fileLimits: {
+            allowedExtensions: [".jpg", ".png"],
+            maxFileSize: 10485760,
+            maxSourceDimension: 8192,
+            maxSourcePixels: 20000000
+        }
+    });
+    </script>
+
+### fileLimits.allowedExtensions `Array` *(default: [".jpg", ".jpeg", ".png", ".webp"])*
+
+Specifies the list of allowed file extensions for image uploads and opened files.
+
+
+<div class="meta-api-description">
+How do I restrict allowed image file formats in Kendo UI ImageEditor? Restrict acceptable file extensions, permit only JPEG, PNG, or WebP files, filter imported file formats, reject unsupported file types, and configure permitted image extension lists for file upload validation.
+</div>
+
+#### Example - specify allowed extensions
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        fileLimits: {
+            allowedExtensions: [".png", ".jpg"]
+        }
+    });
+    </script>
+
+### fileLimits.maxFileSize `Number` *(default: 20971520)*
+
+Sets the maximum permitted file size in bytes for loaded images (defaults to 20 MiB).
+
+
+<div class="meta-api-description">
+How do I set the maximum upload file size in Kendo UI ImageEditor? Configure file size limits in bytes, block oversized image files, set maximum upload payload capacity, prevent uploading large image files exceeding byte thresholds, and control maximum file size for image imports.
+</div>
+
+#### Example - set maximum file size
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        fileLimits: {
+            maxFileSize: 5242880
+        }
+    });
+    </script>
+
+### fileLimits.maxSourceDimension `Number` *(default: 16384)*
+
+Sets the maximum allowed width or height in pixels for imported source images.
+
+
+<div class="meta-api-description">
+How do I limit the maximum width or height of imported images in Kendo UI ImageEditor? Restrict source image dimensions, cap maximum pixel width and height on import, reject excessively high-resolution image files, and configure dimensional guards for incoming image sources.
+</div>
+
+#### Example - set maximum source dimension
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        fileLimits: {
+            maxSourceDimension: 4096
+        }
+    });
+    </script>
+
+### fileLimits.maxSourcePixels `Number` *(default: 40000000)*
+
+Sets the maximum total pixel count (`width * height`) allowed for imported source images.
+
+
+<div class="meta-api-description">
+How do I set a total pixel limit on uploaded images in Kendo UI ImageEditor? Limit total source pixels, protect memory against massive megapixel image uploads, validate image surface area before decoding, and configure maximum allowable image resolution for imports.
+</div>
+
+#### Example - set maximum source pixels
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        fileLimits: {
+            maxSourcePixels: 16000000
+        }
+    });
+    </script>
+
 
 ### saveAs `Object`
 
-Sets the saveAs options for the save command. Utilizes the [kendo.saveAs](/api/kendo/methods/saveas) method.
+Sets the default export settings. The Save tool in the toolbar opens the Export Image dialog, which is pre-populated with these settings. Confirming the dialog downloads the edited image through the [kendo.saveAs](/api/kendo/methods/saveas) method. Executing the `SaveImageEditorCommand` through the [executeCommand](/api/ui/imageeditor/methods/executecommand) method skips the dialog and downloads the edited image directly with these settings. The settings also serve as defaults for the [exportImage](/api/ui/imageeditor/methods/exportimage) method.
 
 
 <div class="meta-api-description">
@@ -113,7 +337,7 @@ How do I configure file download options for edited images using Kendo UI ImageE
 
 ### saveAs.fileName `String` *(default: "image.png")*
 
-Sets the filename of the saved file.
+Sets the default file name displayed in the Export Image dialog and used for the downloaded file.
 
 
 <div class="meta-api-description">
@@ -128,6 +352,50 @@ How do I set a default filename for images saved with Kendo UI ImageEditor? Conf
         imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
         saveAs: {
             fileName: "download.png"
+        }
+    });
+    </script>
+
+### saveAs.format `String` *(default: "png")*
+
+Specifies the output image format when saving or exporting. Supported formats are `"png"`, `"jpeg"`, and `"webp"`.
+
+
+<div class="meta-api-description">
+How do I set the default export file format in Kendo UI ImageEditor? Configure the default export image format, switch between PNG, JPEG, and WebP outputs, set image file extension and encoding type for download, and control output image format when saving edited files.
+</div>
+
+#### Example - specify default export format
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
+        saveAs: {
+            fileName: "export.webp",
+            format: "webp"
+        }
+    });
+    </script>
+
+### saveAs.quality `Number` *(default: 0.92)*
+
+Specifies the compression quality factor between `0` and `1` when saving images in lossy formats such as JPEG and WebP. The export dialog uses this value for the JPEG and WebP formats and does not display a quality field.
+
+
+<div class="meta-api-description">
+How do I adjust image compression quality when exporting in Kendo UI ImageEditor? Set export compression quality for JPEG and WebP images, configure lossy quality ratio between zero and one, control output file size and visual fidelity on export, and tune image encoding quality settings.
+</div>
+
+#### Example - set export quality
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
+        saveAs: {
+            format: "jpeg",
+            quality: 0.8
         }
     });
     </script>
@@ -193,6 +461,92 @@ How do I control where edited images save in Kendo UI ImageEditor using proxyTar
             proxyURL: "/save-proxy",
             proxyTarget: "_blank",
             fileName: "image.png"
+        }
+    });
+    </script>
+
+### sidebar `Object`
+
+Configures the tool sidebar docked alongside the ImageEditor content area. The sidebar tools are disabled until an image is loaded.
+
+
+<div class="meta-api-description">
+How do I configure the tool sidebar in Kendo UI ImageEditor? Configure the tool sidebar docked on the side of the editor, customize sidebar tools and actions, choose which editing panes are available, control sidebar scrolling and layout, and set up the editing tool panel next to the canvas.
+</div>
+
+#### Example - configure the sidebar
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
+        sidebar: {
+            scrollable: true,
+            items: ["crop", "resize", "rotate", "filters"]
+        }
+    });
+    </script>
+
+### sidebar.scrollable `Boolean` *(default: false)*
+
+Specifies whether the tool list inside the sidebar enables vertical scrolling when items exceed the container height.
+
+
+<div class="meta-api-description">
+How do I make the ImageEditor sidebar scrollable in Kendo UI? Enable scrolling for sidebar tool buttons, make vertical tool list scrollable on smaller screens or with many custom tools, configure sidebar overflow scrolling, and ensure all sidebar tools remain accessible.
+</div>
+
+#### Example - enable scrollable sidebar
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
+        sidebar: {
+            scrollable: true
+        }
+    });
+    </script>
+
+### sidebar.scrollingPosition `String` *(default: undefined)*
+
+Specifies which edge of a scrollable sidebar (`sidebar.scrollable: true`) displays a scroll-shadow modifier class. Accepted values are `"start"`, `"end"`, and `"both"`. Setting it to `"start"` adds the `k-imageeditor-sidebar-scrollable-start` class, `"end"` adds the `k-imageeditor-sidebar-scrollable-end` class, while `"both"` or leaving the option unset applies only the base scrollable class without an edge-specific shadow modifier.
+
+
+<div class="meta-api-description">
+How do I show a scroll shadow indicator on the ImageEditor sidebar? Control or configure the scroll shadow indicator shown at the top, bottom, or both edges of a scrollable sidebar, toggle the visual cue that hints more tool buttons are available above or below the visible area, set the scrollable edge indicator to start, end, or both, enable or disable edge-specific shadow classes on a scrolling tool panel, and customize how overflow scrolling is visually signaled in the sidebar when the list of tools exceeds the container height.
+</div>
+
+#### Example - configure the sidebar scrolling position
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
+        sidebar: {
+            scrollable: true,
+            scrollingPosition: "start"
+        }
+    });
+    </script>
+
+### sidebar.items `Array`
+
+Configures the items collection rendered inside the tool sidebar. Can contain tool names (e.g. `"crop"`, `"resize"`, `"rotate"`, `"text"`, `"shapes"`, `"redaction"`, `"adjustments"`, `"filters"`, `"frames"`, `"shadow"`) or tool item descriptor objects.
+
+
+<div class="meta-api-description">
+How do I customize the tools displayed in the Kendo UI ImageEditor sidebar? Configure the collection of tools in the editor sidebar, define which tool buttons appear, reorder sidebar items, insert separators, specify custom sidebar commands and icons, and control available image manipulation panes.
+</div>
+
+#### Example - customize sidebar tools
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
+        sidebar: {
+            items: ["crop", "resize", "rotate", "adjustments", "filters"]
         }
     });
     </script>
@@ -1003,7 +1357,7 @@ How to customize the content of an ImageEditor toolbar overflow menu before it o
     </script>
 
 ### messages `Object`
-Defines the text of the localizable UI parts of the FileManager.
+Defines the text of the localizable UI parts of the ImageEditor.
 
 
 <div class="meta-api-description">
@@ -1026,37 +1380,49 @@ How do I customize the UI text in Kendo UI's ImageEditor component? Customize an
                     zoomIn: "Zoom In",
                     zoomOut: "Zoom Out",
                     zoomDropdown: "Zoom options",
-                    zoomActualSize: "Show actual size",
-                    zoomFitToScreen: "Fit to screen"
+                    zoomFit: "Fit",
+                    zoomFill: "Fill"
                 },
                 panes: {
                     crop: {
-                        title: "Crop Image",
-                        aspectRatio: "Aspect Ratio:",
+                        title: "Crop",
+                        aspectRatio: "Aspect Ratio",
                         aspectRatioItems: {
-                            "originalRatio": "Original ratio",
-                            "1:1": "1:1 (Square)",
-                            "4:5": "4:5 (8:10)",
-                            "5:7": "5:7",
-                            "2:3": "2:3 (4:6)",
-                            "16:9": "16:9"
+                            "originalRatio": "Original",
+                            "1:1": "1:1",
+                            "3:2": "3:2",
+                            "4:3": "4:3",
+                            "5:4": "5:4",
+                            "7:5": "7:5",
+                            "16:9": "16:9",
+                            "custom": "Custom"
                         },
-                        orientation: "Orientation:",
+                        orientation: "Orientation",
                         portrait: "Portrait",
                         landscape: "Landscape"
                     },
                     resize: {
-                        title: "Resize image",
-                        pixels: "Pixels",
-                        percents: "Percents"
+                        title: "Resize",
+                        scaleUnit: "Scale Unit",
+                        pixels: "Pixel",
+                        percents: "Percentage"
                     }
                 },
                 common: {
-                    width: "Width:",
-                    height: "Height:",
+                    width: "Width",
+                    height: "Height",
                     cancel: "Cancel",
                     confirm: "Confirm",
-                    lockAspectRatio: "Lock aspect ratio"
+                    apply: "Apply",
+                    reset: "Reset",
+                    delete: "Delete",
+                    lockAspectRatio: "Lock Aspect Ratio"
+                },
+                deleteAnnotation: {
+                    title: "Delete annotation",
+                    text: "You are about to delete this annotation.",
+                    cancel: "Cancel",
+                    confirm: "Delete"
                 }
             }
         });
@@ -1275,8 +1641,52 @@ How do I customize zoom dropdown menu messages in Kendo UI ImageEditor? Customiz
     });
     </script>
 
-### messages.toolbar.zoomActualSize  `String` *(default: "Show actual size")*
+### messages.toolbar.zoomFit  `String` *(default: "Fit")*
+Defines the text of the zoom list item that fits the image to the canvas area. The zoom input displays this text while the Fit zoom is active.
+
+
+<div class="meta-api-description">
+How do I customize the Fit zoom option label in Kendo UI ImageEditor's toolbar? Customize, translate, or localize the Fit item of the zoom list and the text the zoom input shows while the image is fitted to the canvas area, set the wording of the fit to screen zoom mode, and adapt the zoom options for different languages.
+</div>
+
+#### Example
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            toolbar: {
+                zoomFit: "Einpassen"
+            }
+        }
+    });
+    </script>
+
+### messages.toolbar.zoomFill  `String` *(default: "Fill")*
+Defines the text of the zoom list item that fills the canvas area with the image. The zoom input displays this text while the Fill zoom is active.
+
+
+<div class="meta-api-description">
+How do I customize the Fill zoom option label in Kendo UI ImageEditor's toolbar? Customize, translate, or localize the Fill item of the zoom list and the text the zoom input shows while the image fills the canvas area, set the wording of the fill screen zoom mode, and adapt the zoom options for different languages.
+</div>
+
+#### Example
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            toolbar: {
+                zoomFill: "Ausfüllen"
+            }
+        }
+    });
+    </script>
+
+### messages.toolbar.zoomActualSize  `String`
 Defines the localization tool.
+
+> **Note:** This property is deprecated and is not displayed. The zoom list offers a `100%` item instead.
 
 
 <div class="meta-api-description">
@@ -1296,8 +1706,10 @@ How do I customize the "zoom to actual size" button label in Kendo UI ImageEdito
     });
     </script>
 
-### messages.toolbar.zoomFitToScreen  `String` *(default: "Fit to screen")*
+### messages.toolbar.zoomFitToScreen  `String`
 Defines the localization tool.
+
+> **Note:** This property is deprecated. Use the [`messages.toolbar.zoomFit`](/api/ui/imageeditor/configuration/messages.toolbar.zoomfit) configuration instead. When `zoomFit` is not customized, a set `zoomFitToScreen` value is used as the text of the Fit zoom item.
 
 
 <div class="meta-api-description">
@@ -1360,15 +1772,15 @@ How to customize crop pane messages in Kendo UI ImageEditor? Customize, translat
             panes: {
                 crop: {
                     title: "Bild zuschneiden",
-                    aspectRatio: "Seitenverhältnis:",
-                    orientation: "Ausrichtung:"
+                    aspectRatio: "Seitenverhältnis",
+                    orientation: "Ausrichtung"
                 }
             }
         }
     });
     </script>
 
-### messages.panes.crop.title  `String` *(default: "Crop Image")*
+### messages.panes.crop.title  `String` *(default: "Crop")*
 Defines the localization for the crop pane field.
 
 
@@ -1391,7 +1803,7 @@ How do I customize the title in Kendo UI ImageEditor's crop pane? Set or customi
     });
     </script>
 
-### messages.panes.crop.aspectRatio  `String` *(default: "Aspect Ratio:")*
+### messages.panes.crop.aspectRatio  `String` *(default: "Aspect Ratio")*
 Defines the localization for the crop pane field.
 
 
@@ -1407,7 +1819,7 @@ How do I customize the aspect ratio label in Kendo UI's ImageEditor? Customize, 
         messages: {
             panes: {
                 crop: {
-                    aspectRatio: "Seitenverhältnis:"
+                    aspectRatio: "Seitenverhältnis"
                 }
             }
         }
@@ -1415,7 +1827,7 @@ How do I customize the aspect ratio label in Kendo UI's ImageEditor? Customize, 
     </script>
 
 ### messages.panes.crop.aspectRatioItems `Object`
-Defines the localization for the crop pane field.
+Defines the localization for the aspect ratio presets of the crop pane. The object keys are the preset values and the object values are the displayed texts. The crop pane displays the `"originalRatio"` ("Original"), `"1:1"` ("1:1"), `"3:2"` ("3:2"), `"4:3"` ("4:3"), `"5:4"` ("5:4"), `"7:5"` ("7:5"), `"16:9"` ("16:9"), and `"custom"` ("Custom") presets in this order. Keys of other presets are ignored. The `"custom"` preset allows free-form cropping. In Portrait orientation, the pane swaps the numbers of the ratio texts, for example, `16:9` is displayed as `9:16`.
 
 
 <div class="meta-api-description">
@@ -1431,10 +1843,10 @@ How do I customize the labels for aspect ratio options in the Kendo UI image edi
             panes: {
                 crop: {
                     aspectRatioItems: {
-                        "originalRatio": "Ursprüngliches Verhältnis",
+                        "originalRatio": "Ursprünglich",
                         "1:1": "1:1 (Quadrat)",
-                        "4:5": "4:5 (8:10)",
-                        "16:9": "16:9 (Widescreen)"
+                        "16:9": "16:9 (Breitbild)",
+                        "custom": "Benutzerdefiniert"
                     }
                 }
             }
@@ -1442,7 +1854,7 @@ How do I customize the labels for aspect ratio options in the Kendo UI image edi
     });
     </script>
 
-### messages.panes.crop.aspectRatioItems.originalRatio  `String` *(default: "Original ratio")*
+### messages.panes.crop.aspectRatioItems.originalRatio  `String` *(default: "Original")*
 Defines the localization for the crop pane originalRatio field.
 
 
@@ -1459,12 +1871,14 @@ How to customize original aspect ratio label in Kendo UI Image Editor? Customize
                 panes: {
                     crop: {
                         aspectRatioItems: {
-                            "originalRatio": "Original ratio",
-                            "1:1": "1:1 (Square)",
-                            "4:5": "4:5 (8:10)",
-                            "5:7": "5:7",
-                            "2:3": "2:3 (4:6)",
-                            "16:9": "16:9"
+                            "originalRatio": "Original",
+                            "1:1": "1:1",
+                            "3:2": "3:2",
+                            "4:3": "4:3",
+                            "5:4": "5:4",
+                            "7:5": "7:5",
+                            "16:9": "16:9",
+                            "custom": "Custom"
                         }
                     }
                 }
@@ -1472,7 +1886,7 @@ How to customize original aspect ratio label in Kendo UI Image Editor? Customize
         });
     </script>
 
-### messages.panes.crop.orientation  `String` *(default: "Orientation:")*
+### messages.panes.crop.orientation  `String` *(default: "Orientation")*
 Defines the localization for the crop pane field.
 
 
@@ -1488,7 +1902,7 @@ How do I customize the crop orientation label in Kendo UI ImageEditor? Customize
         messages: {
             panes: {
                 crop: {
-                    orientation: "Ausrichtung:"
+                    orientation: "Ausrichtung"
                 }
             }
         }
@@ -1558,6 +1972,7 @@ How do I customize the text for the resize controls in the Kendo UI ImageEditor?
             panes: {
                 resize: {
                     title: "Bildgröße ändern",
+                    scaleUnit: "Maßeinheit",
                     pixels: "Pixel",
                     percents: "Prozent"
                 }
@@ -1566,7 +1981,7 @@ How do I customize the text for the resize controls in the Kendo UI ImageEditor?
     });
     </script>
 
-### messages.panes.resize.title  `String` *(default: "Resize image")*
+### messages.panes.resize.title  `String` *(default: "Resize")*
 Defines the localization for the resize pane field.
 
 
@@ -1589,7 +2004,30 @@ How do I customize the title of the resize panel in Kendo UI's Image Editor? Cus
     });
     </script>
 
-### messages.panes.resize.pixels  `String` *(default: "Pixels")*
+### messages.panes.resize.scaleUnit  `String` *(default: "Scale Unit")*
+Defines the localization for the label of the scale unit selector in the resize pane.
+
+
+<div class="meta-api-description">
+How do I translate the scale unit label in the Kendo UI ImageEditor resize pane? Localize or rename the label of the unit switch that toggles between pixels and percents when resizing, customize the measurement unit caption shown above the resize mode selector, and set translated wording for choosing absolute or relative image scaling.
+</div>
+
+#### Example
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                resize: {
+                    scaleUnit: "Maßeinheit"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.resize.pixels  `String` *(default: "Pixel")*
 Defines the localization for the resize pane field.
 
 
@@ -1612,7 +2050,7 @@ How to customize the label text for the pixel input field in Kendo UI ImageEdito
     });
     </script>
 
-### messages.panes.resize.percents  `String` *(default: "Percents")*
+### messages.panes.resize.percents  `String` *(default: "Percentage")*
 Defines the localization for the resize pane field.
 
 
@@ -1635,6 +2073,2593 @@ How to customize percentage labels for resizing dimensions in Kendo UI ImageEdit
     });
     </script>
 
+### messages.panes.resize.widthShort  `String` *(default: "W")*
+
+Defines the abbreviated width label of the size tooltip that the Resize pane displays at the top-left corner of the image. The tooltip shows the output size in pixels, for example, `W: 960`.
+
+
+<div class="meta-api-description">
+How do I localize the width label of the resize size tooltip in Kendo UI ImageEditor? Translate or customize the short width caption shown next to the live output pixel width while the image is resized with the canvas handles or the Width and Height fields.
+</div>
+
+#### Example
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                resize: {
+                    widthShort: "B"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.resize.heightShort  `String` *(default: "H")*
+
+Defines the abbreviated height label of the size tooltip that the Resize pane displays at the top-left corner of the image. The tooltip shows the output size in pixels, for example, `H: 640`.
+
+
+<div class="meta-api-description">
+How do I localize the height label of the resize size tooltip in Kendo UI ImageEditor? Translate or customize the short height caption shown next to the live output pixel height while the image is resized with the canvas handles or the Width and Height fields.
+</div>
+
+#### Example
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                resize: {
+                    heightShort: "Hoe"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.rotate `Object`
+
+Defines localization messages for the Rotate and Flip tool pane.
+
+
+<div class="meta-api-description">
+How do I translate rotate and flip labels in Kendo UI ImageEditor? Localize rotation tool strings, translate rotate right, rotate left, flip horizontal, and flip vertical options, customize wording for rotation angle controls, and set localized text for image orientation tools.
+</div>
+
+#### Example - localize rotate pane messages
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                rotate: {
+                    title: "Drehung",
+                    rotation: "Winkel",
+                    rotateRight: "Rechts drehen",
+                    rotateLeft: "Links drehen",
+                    flipHorizontal: "Horizontal spiegeln",
+                    flipVertical: "Vertikal spiegeln",
+                    rotateOptions: "Drehoptionen",
+                    flipOptions: "Spiegeloptionen"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.rotate.rotateOptions `String` *(default: "Rotate Options")*
+
+Defines the label of the field in the Rotate pane that contains the Rotate Right and Rotate Left buttons.
+
+
+<div class="meta-api-description">
+How do I localize the Rotate Options label in the ImageEditor Rotate pane? Translate or customize the caption of the group with the rotate right and rotate left buttons, set the label for 90 degree rotation controls, and adjust the wording of image rotation options for different languages.
+</div>
+
+#### Example - customize the Rotate Options label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                rotate: {
+                    rotateOptions: "Drehoptionen"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.rotate.flipOptions `String` *(default: "Flip Options")*
+
+Defines the label of the field in the Rotate pane that contains the Flip Horizontal and Flip Vertical buttons.
+
+
+<div class="meta-api-description">
+How do I translate the Flip Options label in the ImageEditor Rotate pane? Customize the caption of the group with the flip horizontal and flip vertical toggle buttons, localize mirror image controls, and set language-specific wording for image flipping options.
+</div>
+
+#### Example - customize the Flip Options label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                rotate: {
+                    flipOptions: "Spiegeloptionen"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.adjustments `Object`
+
+Defines localization messages for the Color Adjustments tool pane.
+
+
+<div class="meta-api-description">
+How do I localize color adjustment slider labels in Kendo UI ImageEditor? Customize and translate labels for brightness, contrast, saturation, hue, exposure, blur, and opacity adjustments, configure internationalized text for photo adjustments, and set localized captions in the adjustments pane.
+</div>
+
+#### Example - localize adjustments pane messages
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                adjustments: {
+                    title: "Anpassungen",
+                    brightness: "Helligkeit",
+                    contrast: "Kontrast",
+                    saturation: "Sättigung",
+                    hue: "Farbton",
+                    exposure: "Belichtung",
+                    blur: "Unschärfe",
+                    opacity: "Deckkraft"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.filters `Object`
+
+Defines localization messages for the Filter presets tool pane.
+
+
+<div class="meta-api-description">
+How do I customize filter preset names in Kendo UI ImageEditor? Localize filter preset options such as Black and White, Greyscale, Sepia, Warm, Cold, Chrome, and Invert, translate photo effect titles, and configure internationalized labels for the filters panel.
+</div>
+
+#### Example - localize filter pane messages
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                filters: {
+                    title: "Filter",
+                    none: "Keiner",
+                    blackAndWhite: "Schwarz-Weiß",
+                    greyscale: "Graustufen",
+                    sepia: "Sepia",
+                    warm: "Warm",
+                    cold: "Kalt",
+                    chrome: "Chrom",
+                    invert: "Invertieren",
+                    monochrome: "Monochrom",
+                    colorTemperature: "Farbtemperatur und Stimmung",
+                    colorReversal: "Farbumkehr"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.filters.monochrome `String` *(default: "Monochrome")*
+
+Defines the label of the filter group in the Filters pane that contains the Black and White, Greyscale, and Sepia filters.
+
+
+<div class="meta-api-description">
+How do I rename the Monochrome filter group in the ImageEditor Filters pane? Localize or customize the heading above the black and white, greyscale, and sepia filter thumbnails, translate the monochrome category label, and set language-specific captions for grayscale photo effects.
+</div>
+
+#### Example - customize the Monochrome group label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                filters: {
+                    monochrome: "Monochrom"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.filters.colorTemperature `String` *(default: "Color Temperature & Mood")*
+
+Defines the label of the filter group in the Filters pane that contains the Warm, Cold, and Chrome filters.
+
+
+<div class="meta-api-description">
+How do I translate the Color Temperature and Mood filter group in the ImageEditor? Customize the heading above the warm, cold, and chrome filter thumbnails, localize the color temperature category of photo filters, and set custom wording for mood filter presets.
+</div>
+
+#### Example - customize the Color Temperature & Mood group label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                filters: {
+                    colorTemperature: "Farbtemperatur und Stimmung"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.filters.colorReversal `String` *(default: "Color Reversal")*
+
+Defines the label of the filter group in the Filters pane that contains the Invert filter.
+
+
+<div class="meta-api-description">
+How do I localize the Color Reversal filter group in the ImageEditor Filters pane? Translate or customize the heading above the invert filter thumbnail, rename the negative or inverted colors category, and set language-specific captions for color inversion presets.
+</div>
+
+#### Example - customize the Color Reversal group label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                filters: {
+                    colorReversal: "Farbumkehr"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.redaction `Object`
+
+Defines localization messages for the Blur and Pixelate redaction tool pane. The `intensity` key is a fallback for the `blurIntensity` and `pixelateIntensity` keys: if only `intensity` is customized, both intensity labels use its value.
+
+
+<div class="meta-api-description">
+How do I localize redaction, blur, and pixelate labels in Kendo UI ImageEditor? Translate text labels for privacy redaction controls, configure marquee tool shape names, customize intensity slider text, and localize blur and pixelate options in the redaction pane.
+</div>
+
+#### Example - localize redaction pane messages
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                redaction: {
+                    titleBlur: "Weichzeichnen",
+                    titlePixelate: "Verpixeln",
+                    blur: "Weichzeichnen",
+                    pixelate: "Verpixeln",
+                    shape: "Auswahlform",
+                    rectangular: "Rechteckig",
+                    elliptical: "Elliptisch",
+                    blurIntensity: "Unschärfestärke",
+                    pixelateIntensity: "Verpixelungsstärke",
+                    rotation: "Drehung",
+                    mode: "Schwärzungswerkzeug"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.redaction.mode `String` *(default: "Redaction Tool")*
+
+Defines the accessible label of the segmented control at the top of the Blur and Pixelate pane that switches between the Blur and Pixelate modes.
+
+
+<div class="meta-api-description">
+How do I set the accessible label of the Blur and Pixelate switch in the ImageEditor? Customize or translate the aria-label of the segmented control that toggles between the blur and pixelate redaction modes, localize the redaction tool selector, and improve screen reader announcements for privacy masking options.
+</div>
+
+#### Example - customize the redaction mode switch label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                redaction: {
+                    mode: "Schwärzungswerkzeug"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.redaction.blurIntensity `String` *(default: "Blur Intensity")*
+
+Defines the label of the intensity field in the Blur and Pixelate pane when the Blur mode is selected. If only the `intensity` key of [`messages.panes.redaction`](/api/ui/imageeditor/configuration/messages.panes.redaction) is customized, the field uses its value.
+
+
+<div class="meta-api-description">
+How do I change the Blur Intensity label in the ImageEditor redaction pane? Translate or customize the caption of the slider and numeric input that control how strongly a blurred region obscures sensitive content, localize blur strength settings, and set language-specific wording for redaction intensity.
+</div>
+
+#### Example - customize the Blur Intensity label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                redaction: {
+                    blurIntensity: "Unschärfestärke"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.redaction.pixelateIntensity `String` *(default: "Pixelate Intensity")*
+
+Defines the label of the intensity field in the Blur and Pixelate pane when the Pixelate mode is selected. If only the `intensity` key of [`messages.panes.redaction`](/api/ui/imageeditor/configuration/messages.panes.redaction) is customized, the field uses its value.
+
+
+<div class="meta-api-description">
+How do I localize the Pixelate Intensity label in the ImageEditor? Customize or translate the caption of the slider and numeric input that set the pixel block size of a pixelated region, rename the mosaic strength setting, and provide multilingual wording for pixelation intensity in the redaction pane.
+</div>
+
+#### Example - customize the Pixelate Intensity label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                redaction: {
+                    pixelateIntensity: "Verpixelungsstärke"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.redaction.rotation `String` *(default: "Rotation")*
+
+Defines the label of the Rotation field in the Blur and Pixelate pane. The field rotates the active blur or pixelate region and is enabled only while a region is active.
+
+
+<div class="meta-api-description">
+How do I translate the Rotation label for blur and pixelate regions in the ImageEditor? Customize the caption of the slider and numeric input that rotate the selected redaction area, localize the angle control for blurred or pixelated regions, and set language-specific wording for redaction rotation.
+</div>
+
+#### Example - customize the redaction Rotation label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                redaction: {
+                    rotation: "Drehung"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.annotations `Object`
+
+Defines legacy localization messages for the Shapes, Lines, and Text annotation tools. The Text pane uses [`messages.panes.text`](/api/ui/imageeditor/configuration/messages.panes.text) and the Shapes and Lines pane uses [`messages.panes.shapes`](/api/ui/imageeditor/configuration/messages.panes.shapes). The `messages.panes.annotations` keys are still honored as fallbacks: a customized `annotations` key is used when the corresponding `text` or `shapes` key keeps its default value. The `titleText` key is the fallback for `messages.panes.text.title`, the `titleShapes` key is the fallback for `messages.panes.shapes.title`, and the other keys are the fallbacks for the keys with the same names.
+
+
+<div class="meta-api-description">
+How do I translate shape and text annotation labels in Kendo UI ImageEditor? Localize annotation pane controls including shapes, lines, text formatting, stroke color, stroke width, fill color, text color, font family, font size, and text alignment options.
+</div>
+
+#### Example - localize annotations pane messages
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                annotations: {
+                    titleShapes: "Formen und Linien",
+                    titleText: "Text",
+                    shape: "Form",
+                    line: "Linie",
+                    strokeColor: "Linienfarbe",
+                    strokeWidth: "Linienstärke",
+                    fillColor: "Füllfarbe",
+                    textColor: "Textfarbe"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text `Object`
+
+Defines localization messages for the Text tool pane. If a key keeps its default value, the pane uses the corresponding customized key of [`messages.panes.annotations`](/api/ui/imageeditor/configuration/messages.panes.annotations).
+
+
+<div class="meta-api-description">
+How do I localize the Text pane of the Kendo UI ImageEditor? Translate and customize the labels, tooltips, and placeholder of the text annotation tool, including font family, font size, alignment, format buttons, fill color, text opacity, align, rotation, and flip options, and configure multilingual messages for adding text to images.
+</div>
+
+#### Example - localize the Text pane messages
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    title: "Beschriftung",
+                    fontFamily: "Schriftart",
+                    fontSize: "Schriftgröße",
+                    alignment: "Ausrichtung",
+                    format: "Formatierung",
+                    fillColor: "Füllfarbe",
+                    textOpacity: "Textdeckkraft",
+                    placeholder: "Text hier eingeben"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.title `String` *(default: "Text")*
+
+Defines the title of the Text pane. If the key keeps its default value and the `titleText` key of [`messages.panes.annotations`](/api/ui/imageeditor/configuration/messages.panes.annotations) is customized, the pane uses the `titleText` value.
+
+
+<div class="meta-api-description">
+How do I change the title of the Text pane in Kendo UI ImageEditor? Customize or translate the heading of the text annotation panel, localize the pane title and its accessible region label, and set the name displayed for the add text tool.
+</div>
+
+#### Example - customize the Text pane title
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    title: "Beschriftung"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.fontFamily `String` *(default: "Font Family")*
+
+Defines the label of the Font Family field in the Text pane.
+
+
+<div class="meta-api-description">
+How do I localize the Font Family label for text annotations in the ImageEditor? Translate or customize the caption of the font picker used to choose the typeface of text added to an image, and set language-specific wording for font selection.
+</div>
+
+#### Example - customize the Font Family label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    fontFamily: "Schriftart"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.fontSize `String` *(default: "Font Size")*
+
+Defines the label of the Font Size field in the Text pane.
+
+
+<div class="meta-api-description">
+How do I translate the Font Size label in the ImageEditor Text pane? Customize the caption of the numeric input that sets the size of text added to an image, localize font size controls, and adjust the wording of text scaling settings.
+</div>
+
+#### Example - customize the Font Size label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    fontSize: "Schriftgröße"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.alignment `String` *(default: "Alignment")*
+
+Defines the label of the Alignment field in the Text pane that sets the alignment of the text inside the text annotation.
+
+
+<div class="meta-api-description">
+How do I change the Alignment label for text annotations in Kendo UI ImageEditor? Customize or translate the caption of the left, center, and right text alignment buttons, localize paragraph alignment controls for image captions, and set language-specific wording.
+</div>
+
+#### Example - customize the Alignment label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    alignment: "Ausrichtung"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.format `String` *(default: "Format")*
+
+Defines the label of the Format field in the Text pane that contains the Bold, Italic, Underline, Strikethrough, Uppercase, and Lowercase buttons.
+
+
+<div class="meta-api-description">
+How do I localize the Format label in the ImageEditor Text pane? Translate the caption of the bold, italic, underline, strikethrough, uppercase, and lowercase toggle buttons, customize text styling group names, and set multilingual wording for text formatting options.
+</div>
+
+#### Example - customize the Format label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    format: "Formatierung"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.fillColor `String` *(default: "Fill Color")*
+
+Defines the label of the Fill Color field in the Text pane that sets the color of the text.
+
+
+<div class="meta-api-description">
+How do I translate the Fill Color label for text in the ImageEditor? Customize the caption of the color picker that sets the font color of text annotations, localize text color settings, and provide language-specific wording for colored captions on images.
+</div>
+
+#### Example - customize the Fill Color label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    fillColor: "Füllfarbe"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.textOpacity `String` *(default: "Text Opacity")*
+
+Defines the label of the Text Opacity field in the Text pane that sets the opacity of the text in percent.
+
+
+<div class="meta-api-description">
+How do I change the Text Opacity label in the Kendo UI ImageEditor? Translate or customize the caption of the percentage input that controls the transparency of text annotations, localize text transparency settings, and set wording for semi-transparent watermark text.
+</div>
+
+#### Example - customize the Text Opacity label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    textOpacity: "Textdeckkraft"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.alignHorizontal `String` *(default: "Align Horizontal")*
+
+Defines the label of the Align Horizontal field in the Text pane. The field aligns the selected text annotation to the left edge, the center, or the right edge of the image.
+
+
+<div class="meta-api-description">
+How do I localize the Align Horizontal label for text annotations in the ImageEditor? Translate the caption of the buttons that position the selected text at the left, center, or right of the image, customize horizontal positioning controls, and set language-specific wording.
+</div>
+
+#### Example - customize the Align Horizontal label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    alignHorizontal: "Horizontal ausrichten"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.alignVertical `String` *(default: "Align Vertical")*
+
+Defines the label of the Align Vertical field in the Text pane. The field aligns the selected text annotation to the top edge, the middle, or the bottom edge of the image.
+
+
+<div class="meta-api-description">
+How do I translate the Align Vertical label in the ImageEditor Text pane? Customize the caption of the buttons that move the selected text to the top, middle, or bottom of the image, localize vertical positioning controls, and set multilingual wording.
+</div>
+
+#### Example - customize the Align Vertical label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    alignVertical: "Vertikal ausrichten"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.rotation `String` *(default: "Rotation")*
+
+Defines the label of the Rotation field in the Text pane that sets the rotation angle of the selected text annotation.
+
+
+<div class="meta-api-description">
+How do I change the Rotation label for text annotations in Kendo UI ImageEditor? Translate or customize the caption of the slider and numeric input that rotate the selected text by an angle in degrees, localize text rotation controls, and set language-specific wording.
+</div>
+
+#### Example - customize the Rotation label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    rotation: "Drehung"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.rotateOptions `String` *(default: "Rotate Options")*
+
+Defines the label of the field in the Text pane that contains the Rotate Right and Rotate Left buttons.
+
+
+<div class="meta-api-description">
+How do I localize the Rotate Options label in the ImageEditor Text pane? Customize the caption of the buttons that turn the selected text by 90 degrees clockwise or counterclockwise, and translate quick rotation controls for text annotations.
+</div>
+
+#### Example - customize the Rotate Options label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    rotateOptions: "Drehoptionen"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.flipOptions `String` *(default: "Flip Options")*
+
+Defines the label of the field in the Text pane that contains the Flip Horizontal and Flip Vertical buttons.
+
+
+<div class="meta-api-description">
+How do I translate the Flip Options label for text annotations in the ImageEditor? Customize the caption of the buttons that mirror the selected text horizontally or vertically, localize flip controls, and set language-specific wording.
+</div>
+
+#### Example - customize the Flip Options label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    flipOptions: "Spiegeloptionen"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.alignLeft `String` *(default: "Align Left")*
+
+Defines the accessible label and tooltip of the Align Left buttons in the Alignment and Align Horizontal fields of the Text pane.
+
+
+<div class="meta-api-description">
+How do I customize the Align Left tooltip in the ImageEditor Text pane? Translate the accessible name and hover text of the left alignment buttons for the text content and the text position, and localize left-align controls for screen readers.
+</div>
+
+#### Example - customize the Align Left button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    alignLeft: "Links ausrichten"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.alignCenter `String` *(default: "Align Center")*
+
+Defines the accessible label and tooltip of the Align Center buttons in the Alignment and Align Horizontal fields of the Text pane.
+
+
+<div class="meta-api-description">
+How do I translate the Align Center button label in the Kendo UI ImageEditor Text pane? Customize the tooltip and accessible name of the center alignment buttons for the text content and the horizontal text position, and localize centering controls.
+</div>
+
+#### Example - customize the Align Center button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    alignCenter: "Zentrieren"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.alignRight `String` *(default: "Align Right")*
+
+Defines the accessible label and tooltip of the Align Right buttons in the Alignment and Align Horizontal fields of the Text pane.
+
+
+<div class="meta-api-description">
+How do I localize the Align Right tooltip for text annotations in the ImageEditor? Customize the accessible label and hover text of the right alignment buttons, translate right-align controls for the text content and position, and improve screen reader support.
+</div>
+
+#### Example - customize the Align Right button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    alignRight: "Rechts ausrichten"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.alignTop `String` *(default: "Align Top")*
+
+Defines the accessible label and tooltip of the Align Top button in the Align Vertical field of the Text pane.
+
+
+<div class="meta-api-description">
+How do I change the Align Top button label in the ImageEditor Text pane? Translate the tooltip and accessible name of the button that moves the selected text to the top edge of the image, and localize vertical alignment controls.
+</div>
+
+#### Example - customize the Align Top button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    alignTop: "Oben ausrichten"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.alignMiddle `String` *(default: "Align Middle")*
+
+Defines the accessible label and tooltip of the Align Middle button in the Align Vertical field of the Text pane.
+
+
+<div class="meta-api-description">
+How do I translate the Align Middle tooltip in the Kendo UI ImageEditor? Customize the accessible label of the button that centers the selected text vertically on the image, and localize middle alignment controls for text annotations.
+</div>
+
+#### Example - customize the Align Middle button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    alignMiddle: "Mittig ausrichten"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.alignBottom `String` *(default: "Align Bottom")*
+
+Defines the accessible label and tooltip of the Align Bottom button in the Align Vertical field of the Text pane.
+
+
+<div class="meta-api-description">
+How do I localize the Align Bottom button in the ImageEditor Text pane? Customize the tooltip and accessible name of the button that moves the selected text to the bottom edge of the image, and translate vertical positioning labels.
+</div>
+
+#### Example - customize the Align Bottom button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    alignBottom: "Unten ausrichten"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.bold `String` *(default: "Bold")*
+
+Defines the accessible label and tooltip of the Bold button in the Format field of the Text pane.
+
+
+<div class="meta-api-description">
+How do I translate the Bold button tooltip in the ImageEditor Text pane? Customize the accessible label of the toggle that makes text annotations bold, localize font weight controls, and set language-specific wording for strong text formatting.
+</div>
+
+#### Example - customize the Bold button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    bold: "Fett"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.italic `String` *(default: "Italic")*
+
+Defines the accessible label and tooltip of the Italic button in the Format field of the Text pane.
+
+
+<div class="meta-api-description">
+How do I customize the Italic button label for text in the Kendo UI ImageEditor? Translate the tooltip and accessible name of the toggle that applies the italic font style to text annotations, and localize slanted text formatting controls.
+</div>
+
+#### Example - customize the Italic button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    italic: "Kursiv"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.underline `String` *(default: "Underline")*
+
+Defines the accessible label and tooltip of the Underline button in the Format field of the Text pane.
+
+
+<div class="meta-api-description">
+How do I localize the Underline button in the ImageEditor Text pane? Customize the tooltip and accessible label of the toggle that underlines text annotations, and translate text decoration controls for different languages.
+</div>
+
+#### Example - customize the Underline button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    underline: "Unterstrichen"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.strikethrough `String` *(default: "Strikethrough")*
+
+Defines the accessible label and tooltip of the Strikethrough button in the Format field of the Text pane.
+
+
+<div class="meta-api-description">
+How do I translate the Strikethrough button tooltip in the Kendo UI ImageEditor? Customize the accessible label of the toggle that draws a line through text annotations, and localize strikeout text decoration controls.
+</div>
+
+#### Example - customize the Strikethrough button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    strikethrough: "Durchgestrichen"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.uppercase `String` *(default: "Uppercase")*
+
+Defines the accessible label and tooltip of the Uppercase button in the Format field of the Text pane. The Uppercase and Lowercase buttons are mutually exclusive.
+
+
+<div class="meta-api-description">
+How do I change the Uppercase button label in the ImageEditor Text pane? Translate the tooltip and accessible name of the toggle that displays text annotations in capital letters, and localize all caps text transform controls.
+</div>
+
+#### Example - customize the Uppercase button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    uppercase: "Großbuchstaben"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.lowercase `String` *(default: "Lowercase")*
+
+Defines the accessible label and tooltip of the Lowercase button in the Format field of the Text pane. The Uppercase and Lowercase buttons are mutually exclusive.
+
+
+<div class="meta-api-description">
+How do I localize the Lowercase button tooltip in the Kendo UI ImageEditor? Customize the accessible label of the toggle that displays text annotations in small letters, and translate lowercase text transform controls.
+</div>
+
+#### Example - customize the Lowercase button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    lowercase: "Kleinbuchstaben"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.rotateRight `String` *(default: "Rotate Right")*
+
+Defines the accessible label and tooltip of the Rotate Right button in the Text pane that rotates the selected text annotation by 90 degrees clockwise.
+
+
+<div class="meta-api-description">
+How do I translate the Rotate Right button for text annotations in the ImageEditor? Customize the tooltip and accessible name of the button that turns the selected text 90 degrees clockwise, and localize quick rotation controls.
+</div>
+
+#### Example - customize the Rotate Right button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    rotateRight: "Rechts drehen"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.rotateLeft `String` *(default: "Rotate Left")*
+
+Defines the accessible label and tooltip of the Rotate Left button in the Text pane that rotates the selected text annotation by 90 degrees counterclockwise.
+
+
+<div class="meta-api-description">
+How do I customize the Rotate Left button label in the Kendo UI ImageEditor Text pane? Translate the tooltip and accessible name of the button that turns the selected text 90 degrees counterclockwise, and localize rotation shortcuts.
+</div>
+
+#### Example - customize the Rotate Left button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    rotateLeft: "Links drehen"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.flipHorizontal `String` *(default: "Flip Horizontal")*
+
+Defines the accessible label and tooltip of the Flip Horizontal button in the Text pane that mirrors the selected text annotation horizontally.
+
+
+<div class="meta-api-description">
+How do I localize the Flip Horizontal button for text in the ImageEditor? Customize the tooltip and accessible label of the button that mirrors the selected text from left to right, and translate horizontal flip controls.
+</div>
+
+#### Example - customize the Flip Horizontal button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    flipHorizontal: "Horizontal spiegeln"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.flipVertical `String` *(default: "Flip Vertical")*
+
+Defines the accessible label and tooltip of the Flip Vertical button in the Text pane that mirrors the selected text annotation vertically.
+
+
+<div class="meta-api-description">
+How do I translate the Flip Vertical button in the Kendo UI ImageEditor Text pane? Customize the tooltip and accessible name of the button that mirrors the selected text upside down, and localize vertical flip controls.
+</div>
+
+#### Example - customize the Flip Vertical button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    flipVertical: "Vertikal spiegeln"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.text.placeholder `String` *(default: "Add your text")*
+
+Defines the initial text of the text annotation that is inserted when the user clicks the image while the Text pane is open, or presses `T` while no input is focused.
+
+
+<div class="meta-api-description">
+How do I change the default text of a new text annotation in Kendo UI ImageEditor? Customize or translate the placeholder caption that appears when users click the image to add a text box, set the initial content of inserted text annotations, and localize the add your text prompt.
+</div>
+
+#### Example - customize the initial text of new text annotations
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                text: {
+                    placeholder: "Text hier eingeben"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes `Object`
+
+Defines localization messages for the Shapes and Lines tool pane. If a key keeps its default value, the pane uses the corresponding customized key of [`messages.panes.annotations`](/api/ui/imageeditor/configuration/messages.panes.annotations).
+
+
+<div class="meta-api-description">
+How do I localize the Shapes and Lines pane of the Kendo UI ImageEditor? Translate and customize the labels and tooltips of the shape and line drawing tool, including the shape and line switch, shape type names, stroke color, stroke width, fill color, stroke type, start and end point markers, opacity, text styling, align, rotation, and flip options.
+</div>
+
+#### Example - localize the Shapes and Lines pane messages
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    title: "Formen und Linien",
+                    shape: "Form",
+                    line: "Linie",
+                    type: "Typ",
+                    strokeColor: "Linienfarbe",
+                    strokeWidth: "Linienstärke",
+                    fillColor: "Füllfarbe",
+                    strokeType: "Linienart"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.title `String` *(default: "Shapes and Lines")*
+
+Defines the title of the Shapes and Lines pane. If the key keeps its default value and the `titleShapes` key of [`messages.panes.annotations`](/api/ui/imageeditor/configuration/messages.panes.annotations) is customized, the pane uses the `titleShapes` value.
+
+
+<div class="meta-api-description">
+How do I change the title of the Shapes and Lines pane in Kendo UI ImageEditor? Customize or translate the heading of the shape and line drawing panel, localize the pane title and its accessible region label, and rename the shapes tool.
+</div>
+
+#### Example - customize the Shapes and Lines pane title
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    title: "Formen und Linien"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.mode `String` *(default: "Shape or Line")*
+
+Defines the accessible label of the segmented control at the top of the Shapes and Lines pane that switches between the Shape and Line modes.
+
+
+<div class="meta-api-description">
+How do I set the accessible label of the Shape and Line switch in the ImageEditor? Customize or translate the aria-label of the segmented control that toggles between drawing shapes and drawing lines, and improve screen reader announcements for the drawing mode selector.
+</div>
+
+#### Example - customize the Shape and Line switch label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    mode: "Form oder Linie"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.shape `String` *(default: "Shape")*
+
+Defines the text of the segmented control option that switches the Shapes and Lines pane to the Shape mode.
+
+
+<div class="meta-api-description">
+How do I rename the Shape option in the ImageEditor Shapes and Lines pane? Translate or customize the text of the switch option that enables drawing rectangles, circles, stars, and other shapes, and localize the shape drawing mode.
+</div>
+
+#### Example - customize the Shape option text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    shape: "Form"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.line `String` *(default: "Line")*
+
+Defines the text of the segmented control option that switches the Shapes and Lines pane to the Line mode.
+
+
+<div class="meta-api-description">
+How do I translate the Line option in the Kendo UI ImageEditor Shapes pane? Customize the text of the switch option that enables drawing straight lines with optional start and end markers, and localize the line drawing mode.
+</div>
+
+#### Example - customize the Line option text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    line: "Linie"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.type `String` *(default: "Type")*
+
+Defines the label of the Type field in the Shape mode of the Shapes and Lines pane that lists the available shape types.
+
+
+<div class="meta-api-description">
+How do I localize the shape Type label in the ImageEditor? Customize or translate the caption of the list of shape tiles such as square, rectangle, circle, oval, triangle, star, heart, diamond, hexagon, pentagon, and arrow, and set the wording of the shape type picker.
+</div>
+
+#### Example - customize the Type label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    type: "Typ"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.square `String` *(default: "Square")*
+
+Defines the label of the Square tile in the Type field of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I translate the Square shape name in the Kendo UI ImageEditor? Customize the label and accessible name of the square tile in the shape type list, and localize shape names for drawing equal-sided boxes on images.
+</div>
+
+#### Example - customize the Square tile label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    square: "Quadrat"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.rectangle `String` *(default: "Rectangle")*
+
+Defines the label of the Rectangle tile in the Type field of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I localize the Rectangle shape label in the ImageEditor Shapes pane? Translate or customize the caption and accessible name of the rectangle tile used to draw boxes and highlight areas on images.
+</div>
+
+#### Example - customize the Rectangle tile label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    rectangle: "Rechteck"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.circle `String` *(default: "Circle")*
+
+Defines the label of the Circle tile in the Type field and the text of the Circle option in the Start Point and End Point fields of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I translate the Circle label in the Kendo UI ImageEditor? Customize the name of the circle shape tile and of the circle line end marker option, and localize round shape and dot marker labels in the Shapes and Lines pane.
+</div>
+
+#### Example - customize the Circle label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    circle: "Kreis"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.oval `String` *(default: "Oval")*
+
+Defines the label of the Oval tile in the Type field of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I change the Oval shape name in the ImageEditor? Translate or customize the caption and accessible label of the oval or ellipse tile, which is the default shape type, and localize elliptical shape names.
+</div>
+
+#### Example - customize the Oval tile label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    oval: "Oval"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.triangle `String` *(default: "Triangle")*
+
+Defines the label of the Triangle tile in the Type field of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I localize the Triangle shape label in the Kendo UI ImageEditor Shapes pane? Customize the caption and accessible name of the triangle tile and translate shape names for drawing triangular markers on images.
+</div>
+
+#### Example - customize the Triangle tile label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    triangle: "Dreieck"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.star `String` *(default: "Star")*
+
+Defines the label of the Star tile in the Type field of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I translate the Star shape name in the ImageEditor? Customize the label and accessible name of the star tile in the shape type list, and localize star shape captions for rating or highlight annotations.
+</div>
+
+#### Example - customize the Star tile label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    star: "Stern"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.heart `String` *(default: "Heart")*
+
+Defines the label of the Heart tile in the Type field of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I customize the Heart shape label in the Kendo UI ImageEditor? Translate the caption and accessible name of the heart tile in the shape type list, and localize decorative shape names.
+</div>
+
+#### Example - customize the Heart tile label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    heart: "Herz"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.diamond `String` *(default: "Diamond")*
+
+Defines the label of the Diamond tile in the Type field and the text of the Diamond option in the Start Point and End Point fields of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I localize the Diamond label in the ImageEditor Shapes and Lines pane? Customize the name of the diamond or rhombus shape tile and of the diamond line end marker option, and translate these labels for different languages.
+</div>
+
+#### Example - customize the Diamond label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    diamond: "Raute"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.hexagon `String` *(default: "Hexagon")*
+
+Defines the label of the Hexagon tile in the Type field of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I translate the Hexagon shape name in the Kendo UI ImageEditor? Customize the caption and accessible label of the six-sided hexagon tile in the shape type list, and localize polygon shape names.
+</div>
+
+#### Example - customize the Hexagon tile label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    hexagon: "Sechseck"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.pentagon `String` *(default: "Pentagon")*
+
+Defines the label of the Pentagon tile in the Type field of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I localize the Pentagon shape label in the ImageEditor Shapes pane? Customize the caption and accessible name of the five-sided pentagon tile, and translate polygon shape names for different languages.
+</div>
+
+#### Example - customize the Pentagon tile label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    pentagon: "Fünfeck"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.arrow `String` *(default: "Arrow")*
+
+Defines the label of the Arrow tile in the Type field and the text of the Arrow option in the Start Point and End Point fields of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I translate the Arrow label in the Kendo UI ImageEditor? Customize the name of the arrow shape tile and of the arrowhead option for the line start and end points, and localize pointer and callout arrow labels.
+</div>
+
+#### Example - customize the Arrow label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    arrow: "Pfeil"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.strokeColor `String` *(default: "Stroke Color")*
+
+Defines the label of the Stroke Color field in the Shapes and Lines pane that sets the outline color of shapes and the color of lines.
+
+
+<div class="meta-api-description">
+How do I localize the Stroke Color label in the ImageEditor Shapes pane? Translate or customize the caption of the color picker that sets the border color of shapes and the color of lines, and set the wording of outline color settings.
+</div>
+
+#### Example - customize the Stroke Color label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    strokeColor: "Linienfarbe"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.strokeWidth `String` *(default: "Stroke Width")*
+
+Defines the label of the Stroke Width field in the Shapes and Lines pane that sets the outline thickness of shapes and the thickness of lines.
+
+
+<div class="meta-api-description">
+How do I translate the Stroke Width label in the Kendo UI ImageEditor? Customize the caption of the numeric input that sets the border thickness of shapes and the thickness of lines, and localize line weight settings.
+</div>
+
+#### Example - customize the Stroke Width label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    strokeWidth: "Linienstärke"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.fillColor `String` *(default: "Fill Color")*
+
+Defines the label of the Fill Color field in the Shape mode of the Shapes and Lines pane that sets the background color of the shape.
+
+
+<div class="meta-api-description">
+How do I change the Fill Color label for shapes in the ImageEditor? Translate or customize the caption of the color picker that fills the inside of rectangles, circles, and other shapes, and localize shape background color settings.
+</div>
+
+#### Example - customize the Fill Color label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    fillColor: "Füllfarbe"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.textColor `String` *(default: "Text Color")*
+
+Defines the label of the Text Color field in the Shape mode of the Shapes and Lines pane that sets the color of the text inside the shape.
+
+
+<div class="meta-api-description">
+How do I localize the Text Color label in the Kendo UI ImageEditor Shapes pane? Customize the caption of the color picker for the text inside shapes, translate shape label color settings, and set language-specific wording.
+</div>
+
+#### Example - customize the Text Color label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    textColor: "Textfarbe"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.strokeType `String` *(default: "Stroke Type")*
+
+Defines the label of the Stroke Type field in the Line mode of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I translate the Stroke Type label for lines in the ImageEditor? Customize the caption of the drop-down list that sets the solid, dashed, or dotted line style, and localize line pattern settings.
+</div>
+
+#### Example - customize the Stroke Type label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    strokeType: "Linienart"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.solid `String` *(default: "Solid")*
+
+Defines the text of the Solid option in the Stroke Type field of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I localize the Solid line style option in the Kendo UI ImageEditor? Translate or customize the text of the continuous line option in the stroke type list, and set language-specific names for line patterns.
+</div>
+
+#### Example - customize the Solid option text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    solid: "Durchgezogen"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.dashed `String` *(default: "Dashed")*
+
+Defines the text of the Dashed option in the Stroke Type field of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I translate the Dashed line style in the ImageEditor Shapes and Lines pane? Customize the text of the dashed stroke option in the stroke type drop-down list, and localize broken line pattern names.
+</div>
+
+#### Example - customize the Dashed option text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    dashed: "Gestrichelt"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.dotted `String` *(default: "Dotted")*
+
+Defines the text of the Dotted option in the Stroke Type field of the Shapes and Lines pane. Dotted is the default stroke type of new lines.
+
+
+<div class="meta-api-description">
+How do I customize the Dotted line style label in the Kendo UI ImageEditor? Translate the text of the dotted stroke option, which is the default style of new lines, and localize dot pattern names in the stroke type list.
+</div>
+
+#### Example - customize the Dotted option text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    dotted: "Gepunktet"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.startPoint `String` *(default: "Start Point")*
+
+Defines the label of the Start Point field in the Line mode of the Shapes and Lines pane that sets the marker at the start of the line.
+
+
+<div class="meta-api-description">
+How do I localize the Start Point label for lines in the ImageEditor? Translate or customize the caption of the drop-down list that sets the start marker of a line, such as none, circle, diamond, or arrow, and set the wording of line cap settings.
+</div>
+
+#### Example - customize the Start Point label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    startPoint: "Startpunkt"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.endPoint `String` *(default: "End Point")*
+
+Defines the label of the End Point field in the Line mode of the Shapes and Lines pane that sets the marker at the end of the line.
+
+
+<div class="meta-api-description">
+How do I translate the End Point label in the Kendo UI ImageEditor Shapes pane? Customize the caption of the drop-down list that sets the end marker of a line, such as an arrowhead, circle, or diamond, and localize line ending settings.
+</div>
+
+#### Example - customize the End Point label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    endPoint: "Endpunkt"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.none `String` *(default: "None")*
+
+Defines the text of the None option in the Start Point and End Point fields of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I change the None option text for line markers in the ImageEditor? Translate or customize the option that removes the start or end marker of a line, and localize the no marker choice in the line cap lists.
+</div>
+
+#### Example - customize the None option text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    none: "Keine"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.opacity `String` *(default: "Opacity")*
+
+Defines the label of the Opacity field in the Line mode of the Shapes and Lines pane that sets the opacity of the line in percent.
+
+
+<div class="meta-api-description">
+How do I localize the Opacity label for lines in the Kendo UI ImageEditor? Customize the caption of the percentage input that controls the line transparency, and translate line opacity settings.
+</div>
+
+#### Example - customize the Opacity label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    opacity: "Deckkraft"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.fontFamily `String` *(default: "Font Family")*
+
+Defines the label of the Font Family field in the Shape mode of the Shapes and Lines pane that sets the font of the text inside the shape.
+
+
+<div class="meta-api-description">
+How do I translate the Font Family label for shape text in the ImageEditor? Customize the caption of the font picker for the text inside shapes, and localize typeface selection in the Shapes and Lines pane.
+</div>
+
+#### Example - customize the Font Family label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    fontFamily: "Schriftart"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.fontSize `String` *(default: "Font Size")*
+
+Defines the label of the Font Size field in the Shape mode of the Shapes and Lines pane that sets the size of the text inside the shape.
+
+
+<div class="meta-api-description">
+How do I localize the Font Size label in the Kendo UI ImageEditor Shapes pane? Customize the caption of the numeric input that sets the size of the text inside shapes, and translate shape label size settings.
+</div>
+
+#### Example - customize the Font Size label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    fontSize: "Schriftgröße"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.alignment `String` *(default: "Alignment")*
+
+Defines the label of the Alignment field in the Shape mode of the Shapes and Lines pane that sets the alignment of the text inside the shape.
+
+
+<div class="meta-api-description">
+How do I change the Alignment label for shape text in the ImageEditor? Translate the caption of the left, center, and right alignment buttons for the text inside shapes, and localize the text alignment settings of the Shapes and Lines pane.
+</div>
+
+#### Example - customize the Alignment label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    alignment: "Ausrichtung"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.format `String` *(default: "Format")*
+
+Defines the label of the Format field in the Shape mode of the Shapes and Lines pane that contains the Bold, Italic, Underline, Strikethrough, Uppercase, and Lowercase buttons for the text inside the shape.
+
+
+<div class="meta-api-description">
+How do I translate the Format label for shape text in the Kendo UI ImageEditor? Customize the caption of the bold, italic, underline, strikethrough, uppercase, and lowercase buttons for the text inside shapes, and localize text styling groups.
+</div>
+
+#### Example - customize the Format label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    format: "Formatierung"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.alignHorizontal `String` *(default: "Align Horizontal")*
+
+Defines the label of the Align Horizontal field in the Shapes and Lines pane. The field aligns the selected shape or line to the left edge, the center, or the right edge of the image.
+
+
+<div class="meta-api-description">
+How do I localize the Align Horizontal label for shapes and lines in the ImageEditor? Translate the caption of the buttons that position the selected shape or line at the left, center, or right of the image, and customize the horizontal alignment wording.
+</div>
+
+#### Example - customize the Align Horizontal label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    alignHorizontal: "Horizontal ausrichten"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.alignVertical `String` *(default: "Align Vertical")*
+
+Defines the label of the Align Vertical field in the Shapes and Lines pane. The field aligns the selected shape or line to the top edge, the middle, or the bottom edge of the image.
+
+
+<div class="meta-api-description">
+How do I translate the Align Vertical label in the Kendo UI ImageEditor Shapes pane? Customize the caption of the buttons that move the selected shape or line to the top, middle, or bottom of the image, and localize vertical alignment controls.
+</div>
+
+#### Example - customize the Align Vertical label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    alignVertical: "Vertikal ausrichten"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.rotation `String` *(default: "Rotation")*
+
+Defines the label of the Rotation field in the Shapes and Lines pane that sets the rotation angle of the selected shape or line.
+
+
+<div class="meta-api-description">
+How do I change the Rotation label for shapes in the ImageEditor? Translate or customize the caption of the slider and numeric input that rotate the selected shape or line by degrees, and localize annotation rotation controls.
+</div>
+
+#### Example - customize the Rotation label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    rotation: "Drehung"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.rotateOptions `String` *(default: "Rotate Options")*
+
+Defines the label of the field in the Shapes and Lines pane that contains the Rotate Right and Rotate Left buttons.
+
+
+<div class="meta-api-description">
+How do I localize the Rotate Options label in the Kendo UI ImageEditor Shapes pane? Customize the caption of the buttons that turn the selected shape or line by 90 degrees, and translate quick rotation controls.
+</div>
+
+#### Example - customize the Rotate Options label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    rotateOptions: "Drehoptionen"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.flipOptions `String` *(default: "Flip Options")*
+
+Defines the label of the field in the Shapes and Lines pane that contains the Flip Horizontal and Flip Vertical buttons.
+
+
+<div class="meta-api-description">
+How do I translate the Flip Options label for shapes and lines in the ImageEditor? Customize the caption of the buttons that mirror the selected shape or line horizontally or vertically, and localize flip controls.
+</div>
+
+#### Example - customize the Flip Options label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    flipOptions: "Spiegeloptionen"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.alignLeft `String` *(default: "Align Left")*
+
+Defines the accessible label and tooltip of the Align Left buttons in the Alignment and Align Horizontal fields of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I customize the Align Left tooltip in the ImageEditor Shapes pane? Translate the accessible name of the left alignment buttons for the shape text and for the position of the selected shape or line, and localize left-align controls.
+</div>
+
+#### Example - customize the Align Left button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    alignLeft: "Links ausrichten"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.alignCenter `String` *(default: "Align Center")*
+
+Defines the accessible label and tooltip of the Align Center buttons in the Alignment and Align Horizontal fields of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I translate the Align Center button in the Kendo UI ImageEditor Shapes and Lines pane? Customize the tooltip and accessible name of the center alignment buttons for the shape text and for centering the selected shape or line horizontally.
+</div>
+
+#### Example - customize the Align Center button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    alignCenter: "Zentrieren"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.alignRight `String` *(default: "Align Right")*
+
+Defines the accessible label and tooltip of the Align Right buttons in the Alignment and Align Horizontal fields of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I localize the Align Right tooltip for shapes in the ImageEditor? Customize the accessible label of the right alignment buttons for the shape text and for moving the selected shape or line to the right edge of the image.
+</div>
+
+#### Example - customize the Align Right button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    alignRight: "Rechts ausrichten"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.alignTop `String` *(default: "Align Top")*
+
+Defines the accessible label and tooltip of the Align Top button in the Align Vertical field of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I change the Align Top button label in the Kendo UI ImageEditor Shapes pane? Translate the tooltip and accessible name of the button that moves the selected shape or line to the top edge of the image.
+</div>
+
+#### Example - customize the Align Top button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    alignTop: "Oben ausrichten"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.alignMiddle `String` *(default: "Align Middle")*
+
+Defines the accessible label and tooltip of the Align Middle button in the Align Vertical field of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I translate the Align Middle tooltip for shapes and lines in the ImageEditor? Customize the accessible label of the button that centers the selected shape or line vertically on the image.
+</div>
+
+#### Example - customize the Align Middle button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    alignMiddle: "Mittig ausrichten"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.alignBottom `String` *(default: "Align Bottom")*
+
+Defines the accessible label and tooltip of the Align Bottom button in the Align Vertical field of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I localize the Align Bottom button in the Kendo UI ImageEditor Shapes and Lines pane? Customize the tooltip and accessible name of the button that moves the selected shape or line to the bottom edge of the image.
+</div>
+
+#### Example - customize the Align Bottom button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    alignBottom: "Unten ausrichten"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.bold `String` *(default: "Bold")*
+
+Defines the accessible label and tooltip of the Bold button in the Format field of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I translate the Bold button tooltip for shape text in the ImageEditor? Customize the accessible label of the toggle that makes the text inside shapes bold, and localize font weight controls.
+</div>
+
+#### Example - customize the Bold button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    bold: "Fett"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.italic `String` *(default: "Italic")*
+
+Defines the accessible label and tooltip of the Italic button in the Format field of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I customize the Italic button label in the Kendo UI ImageEditor Shapes pane? Translate the tooltip and accessible name of the toggle that applies the italic style to the text inside shapes.
+</div>
+
+#### Example - customize the Italic button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    italic: "Kursiv"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.underline `String` *(default: "Underline")*
+
+Defines the accessible label and tooltip of the Underline button in the Format field of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I localize the Underline button for shape text in the ImageEditor? Customize the tooltip and accessible label of the toggle that underlines the text inside shapes, and translate text decoration controls.
+</div>
+
+#### Example - customize the Underline button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    underline: "Unterstrichen"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.strikethrough `String` *(default: "Strikethrough")*
+
+Defines the accessible label and tooltip of the Strikethrough button in the Format field of the Shapes and Lines pane.
+
+
+<div class="meta-api-description">
+How do I translate the Strikethrough button in the Kendo UI ImageEditor Shapes and Lines pane? Customize the accessible label of the toggle that strikes through the text inside shapes.
+</div>
+
+#### Example - customize the Strikethrough button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    strikethrough: "Durchgestrichen"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.uppercase `String` *(default: "Uppercase")*
+
+Defines the accessible label and tooltip of the Uppercase button in the Format field of the Shapes and Lines pane. The Uppercase and Lowercase buttons are mutually exclusive.
+
+
+<div class="meta-api-description">
+How do I change the Uppercase button label for shape text in the ImageEditor? Translate the tooltip and accessible name of the toggle that displays the text inside shapes in capital letters.
+</div>
+
+#### Example - customize the Uppercase button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    uppercase: "Großbuchstaben"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.lowercase `String` *(default: "Lowercase")*
+
+Defines the accessible label and tooltip of the Lowercase button in the Format field of the Shapes and Lines pane. The Uppercase and Lowercase buttons are mutually exclusive.
+
+
+<div class="meta-api-description">
+How do I localize the Lowercase button in the Kendo UI ImageEditor Shapes pane? Customize the accessible label of the toggle that displays the text inside shapes in small letters.
+</div>
+
+#### Example - customize the Lowercase button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    lowercase: "Kleinbuchstaben"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.rotateRight `String` *(default: "Rotate Right")*
+
+Defines the accessible label and tooltip of the Rotate Right button in the Shapes and Lines pane that rotates the selected shape or line by 90 degrees clockwise.
+
+
+<div class="meta-api-description">
+How do I translate the Rotate Right button for shapes in the ImageEditor? Customize the tooltip and accessible name of the button that turns the selected shape or line 90 degrees clockwise.
+</div>
+
+#### Example - customize the Rotate Right button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    rotateRight: "Rechts drehen"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.rotateLeft `String` *(default: "Rotate Left")*
+
+Defines the accessible label and tooltip of the Rotate Left button in the Shapes and Lines pane that rotates the selected shape or line by 90 degrees counterclockwise.
+
+
+<div class="meta-api-description">
+How do I customize the Rotate Left button label in the Kendo UI ImageEditor Shapes and Lines pane? Translate the tooltip and accessible name of the button that turns the selected shape or line 90 degrees counterclockwise.
+</div>
+
+#### Example - customize the Rotate Left button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    rotateLeft: "Links drehen"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.flipHorizontal `String` *(default: "Flip Horizontal")*
+
+Defines the accessible label and tooltip of the Flip Horizontal button in the Shapes and Lines pane that mirrors the selected shape or line horizontally.
+
+
+<div class="meta-api-description">
+How do I localize the Flip Horizontal button for shapes and lines in the ImageEditor? Customize the tooltip and accessible label of the button that mirrors the selected shape or line from left to right.
+</div>
+
+#### Example - customize the Flip Horizontal button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    flipHorizontal: "Horizontal spiegeln"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shapes.flipVertical `String` *(default: "Flip Vertical")*
+
+Defines the accessible label and tooltip of the Flip Vertical button in the Shapes and Lines pane that mirrors the selected shape or line vertically.
+
+
+<div class="meta-api-description">
+How do I translate the Flip Vertical button in the Kendo UI ImageEditor Shapes pane? Customize the tooltip and accessible name of the button that mirrors the selected shape or line upside down.
+</div>
+
+#### Example - customize the Flip Vertical button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shapes: {
+                    flipVertical: "Vertikal spiegeln"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.frames `Object`
+
+Defines localization messages for the decorative Frames tool pane.
+
+
+<div class="meta-api-description">
+How do I localize photo framing controls in Kendo UI ImageEditor? Translate frame style labels, border thickness, image roundness, frame roundness, stroke color, and offset options, and configure multilingual messages for image framing tools.
+</div>
+
+#### Example - localize frames pane messages
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                frames: {
+                    title: "Rahmen",
+                    frameStyle: "Rahmenstil",
+                    single: "Einzeln",
+                    multiple: "Mehrfach",
+                    imageRoundness: "Bildrundung",
+                    framesAmount: "Rahmenanzahl",
+                    frameThickness: "Rahmenstärke"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.frames.framesAmount `String` *(default: "Frames Amount")*
+
+Defines the label of the Frames Amount field in the Frames pane that sets the number of frame rings when the Multiple frame style is selected.
+
+
+<div class="meta-api-description">
+How do I localize the Frames Amount label in the Kendo UI ImageEditor? Translate or customize the caption of the numeric input that sets how many border rings surround the image in the multiple frame style, and set the wording of frame count settings.
+</div>
+
+#### Example - customize the Frames Amount label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                frames: {
+                    framesAmount: "Rahmenanzahl"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.frames.solid `String` *(default: "Solid")*
+
+Defines the text of the Solid option in the Stroke Type field of the Frames pane.
+
+
+<div class="meta-api-description">
+How do I translate the Solid frame stroke option in the ImageEditor? Customize the text of the continuous border option in the frame stroke type list, and localize frame line style names.
+</div>
+
+#### Example - customize the Solid option text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                frames: {
+                    solid: "Durchgezogen"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.frames.dashed `String` *(default: "Dashed")*
+
+Defines the text of the Dashed option in the Stroke Type field of the Frames pane.
+
+
+<div class="meta-api-description">
+How do I localize the Dashed frame stroke option in the Kendo UI ImageEditor Frames pane? Customize the text of the dashed border option in the frame stroke type list, and translate frame line pattern names.
+</div>
+
+#### Example - customize the Dashed option text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                frames: {
+                    dashed: "Gestrichelt"
+                }
+            }
+        }
+    });
+    </script>
+
+### messages.panes.shadow `Object`
+
+Defines localization messages for the Drop Shadow tool pane.
+
+
+<div class="meta-api-description">
+How do I translate drop shadow controls in Kendo UI ImageEditor? Localize drop shadow adjustment labels including shadow position, horizontal and vertical offsets, blur radius, spread, shadow color, and opacity settings.
+</div>
+
+#### Example - localize shadow pane messages
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            panes: {
+                shadow: {
+                    title: "Schatten",
+                    position: "Position",
+                    blur: "Unschärfe",
+                    spread: "Ausbreitung",
+                    color: "Farbe",
+                    opacity: "Deckkraft"
+                }
+            }
+        }
+    });
+    </script>
+
 ### messages.common `Object`
 Defines the localization for the common fields.
 
@@ -1650,8 +4675,8 @@ How to customize the common interface elements in Kendo UI Image Editor? Transla
     $("#imageEditor").kendoImageEditor({
         messages: {
             common: {
-                width: "Breite:",
-                height: "Höhe:",
+                width: "Breite",
+                height: "Höhe",
                 cancel: "Abbrechen",
                 confirm: "Bestätigen",
                 lockAspectRatio: "Seitenverhältnis sperren"
@@ -1660,7 +4685,7 @@ How to customize the common interface elements in Kendo UI Image Editor? Transla
     });
     </script>
 
-### messages.common.width  `String` *(default: "Width:")*
+### messages.common.width  `String` *(default: "Width")*
 Defines the localization for the common field.
 
 
@@ -1675,13 +4700,13 @@ How to customize width dimension label in Kendo UI ImageEditor? Configure or cus
     $("#imageEditor").kendoImageEditor({
         messages: {
             common: {
-                width: "Breite:"
+                width: "Breite"
             }
         }
     });
     </script>
 
-### messages.common.height  `String` *(default: "Height:")*
+### messages.common.height  `String` *(default: "Height")*
 Defines the localization for the common field.
 
 
@@ -1696,7 +4721,7 @@ How do I customize the height label in Kendo UI ImageEditor? Customize or transl
     $("#imageEditor").kendoImageEditor({
         messages: {
             common: {
-                height: "Höhe:"
+                height: "Höhe"
             }
         }
     });
@@ -1723,6 +4748,28 @@ How do I change the default cancel button text in Kendo UI's ImageEditor? Custom
     });
     </script>
 
+### messages.common.close `String` *(default: "Close")*
+
+Defines the accessible label and tooltip of the close button in the header of the tool panes. If only [`messages.common.cancel`](/api/ui/imageeditor/configuration/messages.common.cancel) is customized, the close button uses its value.
+
+
+<div class="meta-api-description">
+How do I change the close button label of an ImageEditor tool pane? Customize, translate, or localize the accessible name and tooltip of the X button in the pane header, set the text announced by screen readers when closing the crop, resize, text, shapes, filters, or shadow panes, and provide multilingual wording for dismissing editing panels.
+</div>
+
+#### Example - customize the pane close button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            common: {
+                close: "Schließen"
+            }
+        }
+    });
+    </script>
+
 ### messages.common.confirm  `String` *(default: "Confirm")*
 Defines the localization for the common field.
 
@@ -1744,7 +4791,7 @@ How can I customize the confirmation message in Kendo UI ImageEditor? Customize 
     });
     </script>
 
-### messages.common.lockAspectRatio  `String` *(default: "Lock aspect ratio")*
+### messages.common.lockAspectRatio  `String` *(default: "Lock Aspect Ratio")*
 Defines the localization for the common field.
 
 
@@ -1765,38 +4812,990 @@ How do I change the label for locking aspect ratio in Kendo UI ImageEditor? Tran
     });
     </script>
 
-## Methods
+### messages.common.apply `String` *(default: "Apply")*
 
-### drawImage
-
-Draws an Image instance
+Defines localization for the "Apply" confirmation button in tool panes.
 
 
 <div class="meta-api-description">
-How do I programmatically draw an image onto a Kendo UI ImageEditor canvas? Draw or render an image onto a canvas by programmatically placing or compositing image elements, updating visuals, layering pictures, painting or redrawing graphics dynamically within an image editing context, triggering rendering updates, setting or controlling image placement on a drawable surface, managing image composition and updates on an interactive editor canvas through code, enabling automated or scripted drawing of images for dynamic content manipulation, image overlay, or programmatic graphic changes within a visual editing environment.
+How do I customize the Apply button label in Kendo UI ImageEditor? Change and translate the Apply button text in tool panes, configure the confirmation button label for applying image edits, and localize commit actions in the editing interface.
+</div>
+
+#### Example - customize apply button text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            common: {
+                apply: "Übernehmen"
+            }
+        }
+    });
+    </script>
+
+### messages.common.reset `String` *(default: "Reset")*
+
+Defines localization for the "Reset" button in tool panes.
+
+
+<div class="meta-api-description">
+How do I change the Reset button text in Kendo UI ImageEditor? Localize the Reset action button label, customize the wording for resetting tool adjustments to default values, and translate the revert button in editor panes.
+</div>
+
+#### Example - customize reset button text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            common: {
+                reset: "Zurücksetzen"
+            }
+        }
+    });
+    </script>
+
+### messages.common.insert `String` *(default: "Insert")*
+
+Defines the text of the confirmation button in the footer of the Text and the Shapes and Lines panes when the panes are opened to add new annotations, for example, from the sidebar. Clicking the button adds the pending annotations and changes as a single undo step and closes the pane.
+
+
+<div class="meta-api-description">
+How do I rename the Insert button in the ImageEditor Text or Shapes pane? Translate or customize the footer button that commits newly drawn shapes, lines, and text boxes to the image, localize the insert action label of the annotation tools, and set custom wording for adding annotations in different languages.
+</div>
+
+#### Example - customize the Insert button text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            common: {
+                insert: "Einfügen"
+            }
+        }
+    });
+    </script>
+
+### messages.common.remove `String` *(default: "Remove")*
+
+Defines the text of the footer button in the Text and the Shapes and Lines panes that discards the pending annotations and changes when the panes are opened to add new annotations. When a placed annotation is edited through the floating toolbar, the footer displays the [`messages.common.reset`](/api/ui/imageeditor/configuration/messages.common.reset) and [`messages.common.apply`](/api/ui/imageeditor/configuration/messages.common.apply) texts instead.
+
+
+<div class="meta-api-description">
+How do I change the Remove button label in the ImageEditor annotation panes? Localize or customize the footer button that discards newly inserted text boxes, shapes, and lines before they are committed, translate the remove or discard action of the Text and Shapes panes, and configure multilingual wording for reverting pending annotation changes.
+</div>
+
+#### Example - customize the Remove button text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            common: {
+                remove: "Entfernen"
+            }
+        }
+    });
+    </script>
+
+### messages.common.delete `String` *(default: "Delete")*
+
+Defines localization for the "Delete" button used for canvas annotations. To change the label of the Delete button in the floating toolbar of the selected annotation, use [`messages.floatingToolbar.delete`](/api/ui/imageeditor/configuration/messages.floatingtoolbar.delete).
+
+
+<div class="meta-api-description">
+How do I customize the Delete annotation button label in Kendo UI ImageEditor? Translate and customize the Delete button text used for deleting annotations, localize deletion commands, and change the remove label on floating toolbars.
+</div>
+
+#### Example - customize delete button text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            common: {
+                delete: "Löschen"
+            }
+        }
+    });
+    </script>
+
+### messages.unsavedChanges `Object`
+
+Defines localization messages for the Unsaved changes dialog. The dialog opens when the active tool pane has pending changes and the user selects a tool in the sidebar or clicks the close button of the pane.
+
+
+<div class="meta-api-description">
+How do I localize the unsaved changes confirmation dialog in Kendo UI ImageEditor? Translate the title, message, discard, and confirm buttons of the prompt that appears when switching tools or closing a pane with pending edits, and customize the wording of the save or discard changes warning.
+</div>
+
+#### Example - localize the Unsaved changes dialog
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            unsavedChanges: {
+                title: "Nicht gespeicherte Änderungen",
+                text: "Sie haben nicht gespeicherte Änderungen. Klicken Sie auf Bestätigen, um sie zu speichern.",
+                discard: "Verwerfen",
+                confirm: "Bestätigen"
+            }
+        }
+    });
+    </script>
+
+### messages.unsavedChanges.title `String` *(default: "Unsaved changes")*
+
+Defines the title of the Unsaved changes dialog.
+
+
+<div class="meta-api-description">
+How do I change the title of the unsaved changes dialog in the ImageEditor? Customize or translate the heading of the confirmation prompt shown when a tool pane has pending edits, and localize the pending changes warning title.
+</div>
+
+#### Example - customize the dialog title
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            unsavedChanges: {
+                title: "Nicht gespeicherte Änderungen"
+            }
+        }
+    });
+    </script>
+
+### messages.unsavedChanges.text `String` *(default: "You have unsaved changes. Click confirm to save them.")*
+
+Defines the message of the Unsaved changes dialog.
+
+
+<div class="meta-api-description">
+How do I customize the unsaved changes message in Kendo UI ImageEditor? Translate or rewrite the text that warns users about pending edits before they switch tools or close a pane, and localize the body of the save or discard prompt.
+</div>
+
+#### Example - customize the dialog message
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            unsavedChanges: {
+                text: "Sie haben nicht gespeicherte Änderungen. Klicken Sie auf Bestätigen, um sie zu speichern."
+            }
+        }
+    });
+    </script>
+
+### messages.unsavedChanges.discard `String` *(default: "Discard")*
+
+Defines the text of the dialog button that discards the pending changes of the pane and continues with the requested action.
+
+
+<div class="meta-api-description">
+How do I translate the Discard button in the ImageEditor unsaved changes dialog? Customize the label of the button that drops pending pane edits and continues to the selected tool or closes the pane, and localize discard actions.
+</div>
+
+#### Example - customize the Discard button text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            unsavedChanges: {
+                discard: "Verwerfen"
+            }
+        }
+    });
+    </script>
+
+### messages.unsavedChanges.confirm `String` *(default: "Confirm")*
+
+Defines the text of the primary dialog button that applies the pending changes of the pane and continues with the requested action.
+
+
+<div class="meta-api-description">
+How do I localize the Confirm button in the Kendo UI ImageEditor unsaved changes dialog? Customize the label of the primary button that saves pending pane edits before switching tools or closing the pane, and translate apply and continue actions.
+</div>
+
+#### Example - customize the Confirm button text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            unsavedChanges: {
+                confirm: "Bestätigen"
+            }
+        }
+    });
+    </script>
+
+### messages.deleteAnnotation `Object`
+
+Defines localization messages for the Delete annotation dialog. The dialog opens when the user deletes a saved annotation with the Delete button of the floating toolbar or with the `Delete` key. Annotations that are not inserted yet and exist only in the open Text or Shapes and Lines pane are removed without the dialog.
+
+
+<div class="meta-api-description">
+How do I localize the delete annotation confirmation dialog in Kendo UI ImageEditor? Translate the title, message, cancel, and delete buttons of the prompt that appears before a saved shape, line, or text annotation is removed, and customize the wording of the delete confirmation.
+</div>
+
+#### Example - localize the Delete annotation dialog
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            deleteAnnotation: {
+                title: "Anmerkung löschen",
+                text: "Sie sind dabei, diese Anmerkung zu löschen.",
+                cancel: "Abbrechen",
+                confirm: "Löschen"
+            }
+        }
+    });
+    </script>
+
+### messages.deleteAnnotation.title `String` *(default: "Delete annotation")*
+
+Defines the title of the Delete annotation dialog.
+
+
+<div class="meta-api-description">
+How do I change the title of the delete annotation dialog in the ImageEditor? Customize or translate the heading of the confirmation prompt shown before a saved annotation is removed, and localize the delete warning title.
+</div>
+
+#### Example - customize the dialog title
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            deleteAnnotation: {
+                title: "Anmerkung löschen"
+            }
+        }
+    });
+    </script>
+
+### messages.deleteAnnotation.text `String` *(default: "You are about to delete this annotation.")*
+
+Defines the message of the Delete annotation dialog.
+
+
+<div class="meta-api-description">
+How do I customize the delete annotation message in Kendo UI ImageEditor? Translate or rewrite the text that warns users before a saved shape, line, or text annotation is removed, and localize the body of the delete confirmation.
+</div>
+
+#### Example - customize the dialog message
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            deleteAnnotation: {
+                text: "Sie sind dabei, diese Anmerkung zu löschen."
+            }
+        }
+    });
+    </script>
+
+### messages.deleteAnnotation.cancel `String` *(default: "Cancel")*
+
+Defines the text of the dialog button that closes the dialog and keeps the annotation.
+
+
+<div class="meta-api-description">
+How do I translate the Cancel button in the ImageEditor delete annotation dialog? Customize the label of the button that keeps the selected annotation and closes the delete confirmation, and localize cancel actions.
+</div>
+
+#### Example - customize the Cancel button text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            deleteAnnotation: {
+                cancel: "Abbrechen"
+            }
+        }
+    });
+    </script>
+
+### messages.deleteAnnotation.confirm `String` *(default: "Delete")*
+
+Defines the text of the primary dialog button that removes the annotation.
+
+
+<div class="meta-api-description">
+How do I localize the Delete button in the Kendo UI ImageEditor delete annotation dialog? Customize the label of the primary button that removes the saved annotation as a single undo step, and translate delete actions.
+</div>
+
+#### Example - customize the Delete button text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            deleteAnnotation: {
+                confirm: "Löschen"
+            }
+        }
+    });
+    </script>
+
+### messages.deleteImage `Object`
+
+Defines localization messages for the Delete image dialog. The dialog opens when the user clicks the Delete image button of the toolbar that the Resize pane displays below the image. Confirming the dialog removes the image, closes the pane, clears the undo history, and displays the empty-state placeholder.
+
+
+<div class="meta-api-description">
+How do I localize the delete image confirmation dialog in Kendo UI ImageEditor? Translate the title, message, cancel, and delete buttons of the prompt that appears before the edited image is removed from the editor, and customize the wording of the remove image confirmation.
+</div>
+
+#### Example - localize the Delete image dialog
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            deleteImage: {
+                title: "Bild entfernen",
+                text: "Sie sind dabei, dieses Bild zu entfernen.",
+                cancel: "Abbrechen",
+                confirm: "Entfernen"
+            }
+        }
+    });
+    </script>
+
+### messages.deleteImage.title `String` *(default: "Delete image")*
+
+Defines the title of the Delete image dialog.
+
+
+<div class="meta-api-description">
+How do I change the title of the delete image dialog in the ImageEditor? Customize or translate the heading of the confirmation prompt shown before the edited image is removed, and localize the remove image warning title.
+</div>
+
+#### Example - customize the dialog title
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            deleteImage: {
+                title: "Bild entfernen"
+            }
+        }
+    });
+    </script>
+
+### messages.deleteImage.text `String` *(default: "You are about to delete this image.")*
+
+Defines the message of the Delete image dialog.
+
+
+<div class="meta-api-description">
+How do I customize the delete image message in Kendo UI ImageEditor? Translate or rewrite the text that warns users before the edited image is removed from the editor, and localize the body of the remove image confirmation.
+</div>
+
+#### Example - customize the dialog message
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            deleteImage: {
+                text: "Sie sind dabei, dieses Bild zu entfernen."
+            }
+        }
+    });
+    </script>
+
+### messages.deleteImage.cancel `String` *(default: "Cancel")*
+
+Defines the text of the dialog button that closes the dialog and keeps the image.
+
+
+<div class="meta-api-description">
+How do I translate the Cancel button in the ImageEditor delete image dialog? Customize the label of the button that keeps the edited image and closes the remove image confirmation, and localize cancel actions.
+</div>
+
+#### Example - customize the Cancel button text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            deleteImage: {
+                cancel: "Abbrechen"
+            }
+        }
+    });
+    </script>
+
+### messages.deleteImage.confirm `String` *(default: "Delete")*
+
+Defines the text of the primary dialog button that removes the image.
+
+
+<div class="meta-api-description">
+How do I localize the Delete button in the Kendo UI ImageEditor delete image dialog? Customize the label of the primary button that removes the edited image and shows the upload placeholder, and translate remove image actions.
+</div>
+
+#### Example - customize the Delete button text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            deleteImage: {
+                confirm: "Entfernen"
+            }
+        }
+    });
+    </script>
+
+### messages.floatingToolbar `Object`
+
+Defines localization messages for the floating toolbars of the ImageEditor: the toolbar that appears for the selected annotation and the toolbar that the Resize pane displays below the image (Flip horizontal, Flip vertical, Download, and Delete image). The toolbar buttons display only icons and use the messages as their accessible labels and tooltips. While the selected annotation exists only in the open Text or Shapes and Lines pane and is not inserted yet, the Duplicate, Edit, and Delete buttons are disabled.
+
+
+<div class="meta-api-description">
+How do I localize the floating toolbar of selected annotations in Kendo UI ImageEditor? Translate the tooltips and accessible labels of the duplicate, edit, flip horizontal, flip vertical, and delete buttons shown for a selected shape, line, or text, and customize the names of the selection actions.
+</div>
+
+#### Example - localize the floating toolbar messages
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            floatingToolbar: {
+                label: "Auswahlaktionen",
+                duplicate: "Duplizieren",
+                edit: "Bearbeiten",
+                flipHorizontal: "Horizontal spiegeln",
+                flipVertical: "Vertikal spiegeln",
+                delete: "Löschen"
+            }
+        }
+    });
+    </script>
+
+### messages.floatingToolbar.label `String` *(default: "Selection actions")*
+
+Defines the accessible name (`aria-label`) of the floating toolbar that appears for the selected annotation.
+
+
+<div class="meta-api-description">
+How do I localize the accessible name of the ImageEditor floating toolbar? Translate the aria-label that screen readers announce for the toolbar with the duplicate, edit, flip, and delete actions of the selected shape, line, or text annotation.
+</div>
+
+#### Example - customize the floating toolbar label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            floatingToolbar: {
+                label: "Auswahlaktionen"
+            }
+        }
+    });
+    </script>
+
+### messages.floatingToolbar.duplicate `String` *(default: "Duplicate")*
+
+Defines the accessible label and tooltip of the Duplicate button in the floating toolbar that creates a copy of the selected annotation.
+
+
+<div class="meta-api-description">
+How do I translate the Duplicate button of the ImageEditor floating toolbar? Customize the tooltip and accessible name of the action that copies the selected shape, line, or text annotation, and localize clone or copy commands.
+</div>
+
+#### Example - customize the Duplicate button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            floatingToolbar: {
+                duplicate: "Duplizieren"
+            }
+        }
+    });
+    </script>
+
+### messages.floatingToolbar.edit `String` *(default: "Edit")*
+
+Defines the accessible label and tooltip of the Edit button in the floating toolbar. The button opens the Text pane or the Shapes and Lines pane for the selected annotation and is disabled while a tool pane is open.
+
+
+<div class="meta-api-description">
+How do I customize the Edit button tooltip in the Kendo UI ImageEditor floating toolbar? Translate the accessible label of the action that opens the text or shapes pane to change the selected annotation, and localize edit commands for annotations.
+</div>
+
+#### Example - customize the Edit button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            floatingToolbar: {
+                edit: "Bearbeiten"
+            }
+        }
+    });
+    </script>
+
+### messages.floatingToolbar.flipHorizontal `String` *(default: "Flip horizontal")*
+
+Defines the accessible label and tooltip of the Flip horizontal button in the floating toolbar that mirrors the selected annotation horizontally.
+
+
+<div class="meta-api-description">
+How do I localize the Flip horizontal button of the ImageEditor floating toolbar? Customize the tooltip and accessible name of the action that mirrors the selected annotation from left to right, and translate horizontal flip commands.
+</div>
+
+#### Example - customize the Flip horizontal button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            floatingToolbar: {
+                flipHorizontal: "Horizontal spiegeln"
+            }
+        }
+    });
+    </script>
+
+### messages.floatingToolbar.flipVertical `String` *(default: "Flip vertical")*
+
+Defines the accessible label and tooltip of the Flip vertical button in the floating toolbar that mirrors the selected annotation vertically.
+
+
+<div class="meta-api-description">
+How do I translate the Flip vertical button in the Kendo UI ImageEditor floating toolbar? Customize the tooltip and accessible label of the action that mirrors the selected annotation upside down, and localize vertical flip commands.
+</div>
+
+#### Example - customize the Flip vertical button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            floatingToolbar: {
+                flipVertical: "Vertikal spiegeln"
+            }
+        }
+    });
+    </script>
+
+### messages.floatingToolbar.delete `String` *(default: "Delete")*
+
+Defines the accessible label and tooltip of the Delete button in the floating toolbar that removes the selected annotation. For a saved annotation, the button opens the Delete annotation dialog (see [`messages.deleteAnnotation`](/api/ui/imageeditor/configuration/messages.deleteannotation)).
+
+
+<div class="meta-api-description">
+How do I change the Delete button label in the ImageEditor floating toolbar? Translate or customize the tooltip and accessible name of the action that removes the selected shape, line, or text annotation, and localize delete commands.
+</div>
+
+#### Example - customize the Delete button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            floatingToolbar: {
+                delete: "Löschen"
+            }
+        }
+    });
+    </script>
+
+### messages.floatingToolbar.download `String` *(default: "Download")*
+
+Defines the accessible label and tooltip of the Download button in the toolbar that the Resize pane displays below the image. The button opens the Export Image dialog.
+
+
+<div class="meta-api-description">
+How do I localize the Download button below the image in the Kendo UI ImageEditor Resize pane? Customize the tooltip and accessible name of the action that opens the export dialog to save the edited image, and translate download or save commands.
+</div>
+
+#### Example - customize the Download button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            floatingToolbar: {
+                download: "Herunterladen"
+            }
+        }
+    });
+    </script>
+
+### messages.floatingToolbar.deleteImage `String` *(default: "Delete image")*
+
+Defines the accessible label and tooltip of the Delete image button in the toolbar that the Resize pane displays below the image. The button opens the Delete image dialog (see [`messages.deleteImage`](/api/ui/imageeditor/configuration/messages.deleteimage)).
+
+
+<div class="meta-api-description">
+How do I translate the Delete image button of the ImageEditor Resize pane toolbar? Customize the tooltip and accessible name of the action that removes the edited image after a confirmation, and localize remove image commands.
+</div>
+
+#### Example - customize the Delete image button label
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            floatingToolbar: {
+                deleteImage: "Bild entfernen"
+            }
+        }
+    });
+    </script>
+
+### messages.export `Object`
+
+Defines localization messages for the modal Export Image dialog. The dialog displays a thumbnail of the edited image with the estimated file size (`fileSize`) next to the File Name input and the File Format radio buttons (JPEG, PNG, and WebP). The JPEG and WebP formats use the [`saveAs.quality`](/api/ui/imageeditor/configuration/saveas.quality) setting. The `quality` message is deprecated because the dialog no longer displays a quality field.
+
+
+<div class="meta-api-description">
+How do I translate the export dialog in Kendo UI ImageEditor? Localize export modal dialog text, translate file name, file format, file size readout, and download export button labels into different languages.
+</div>
+
+#### Example - localize export dialog messages
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            export: {
+                title: "Bild exportieren",
+                fileName: "Dateiname",
+                fileFormat: "Dateiformat",
+                fileSize: "Dateigröße:",
+                exportButton: "Herunterladen"
+            }
+        }
+    });
+    </script>
+
+### messages.placeholder `Object`
+
+Defines localization messages for the empty-state placeholder shown in the canvas area when no image is loaded.
+
+
+<div class="meta-api-description">
+How do I customize the empty state placeholder in Kendo UI ImageEditor before an image is loaded? Configure or localize the empty canvas placeholder shown before an image is loaded, customize the welcome or empty-state title, hint text, and upload button label displayed when the editor has no image, translate the "no image loaded" prompt, and control the wording of the initial call-to-action shown in the editing area prior to uploading a file.
+</div>
+
+#### Example - localize placeholder messages
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            placeholder: {
+                title: "Bereit loszulegen?",
+                text: "Laden Sie eine JPEG-, PNG- oder WebP-Datei hoch, um alle Funktionen des ImageEditor freizuschalten.",
+                buttonText: "Bild hochladen"
+            }
+        }
+    });
+    </script>
+
+### messages.placeholder.title  `String` *(default: "Ready to create?")*
+
+Defines the localization for the title text of the empty-state placeholder.
+
+
+<div class="meta-api-description">
+How do I change the placeholder title text in Kendo UI ImageEditor before an upload? Translate or customize the heading shown in the empty canvas placeholder before an image has been loaded, configure the welcome title text for the initial empty state, and set localized wording for the call-to-action heading displayed prior to uploading a file.
+</div>
+
+#### Example - customize placeholder title
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            placeholder: {
+                title: "Bereit loszulegen?"
+            }
+        }
+    });
+    </script>
+
+### messages.placeholder.text  `String` *(default: "Upload a JPEG, PNG, or WebP file to unlock the full capabilities of ImageEditor.")*
+
+Defines the localization for the hint text of the empty-state placeholder.
+
+
+<div class="meta-api-description">
+How do I change the placeholder hint text in Kendo UI ImageEditor before an upload? Translate or customize the descriptive hint or instructional text shown in the empty canvas placeholder before any image is loaded, configure the supported file formats message, and set localized wording for the guidance text displayed alongside the upload call-to-action.
+</div>
+
+#### Example - customize placeholder hint text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            placeholder: {
+                text: "Laden Sie eine JPEG-, PNG- oder WebP-Datei hoch, um alle Funktionen des ImageEditor freizuschalten."
+            }
+        }
+    });
+    </script>
+
+### messages.placeholder.buttonText  `String` *(default: "Upload Image")*
+
+Defines the localization for the upload button text of the empty-state placeholder.
+
+
+<div class="meta-api-description">
+How do I change the upload button label in Kendo UI ImageEditor's empty state? Translate or customize the label of the upload button shown in the empty canvas placeholder before an image is loaded, configure the call-to-action button text that opens the file picker, and set localized wording for the initial upload trigger.
+</div>
+
+#### Example - customize placeholder button text
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        messages: {
+            placeholder: {
+                buttonText: "Bild hochladen"
+            }
+        }
+    });
+    </script>
+
+## Methods
+
+### canRedo
+
+Determines whether there are undone actions in the redo history stack that can be re-applied.
+
+
+<div class="meta-api-description">
+How do I check if redo is available in Kendo UI ImageEditor? Determine whether redo actions are possible, check the redo stack status, verify if undone image modifications can be reapplied, control UI button enabled state for redo commands, and query redo availability during an image editing session.
+</div>
+
+#### Returns
+
+`Boolean` Returns `true` if redo is possible; otherwise `false`.
+
+#### Example - check if redo is available
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    var hasRedo = imageEditor.canRedo();
+    </script>
+
+### canUndo
+
+Determines whether there are committed actions in the undo history stack that can be reverted.
+
+
+<div class="meta-api-description">
+How do I check if undo is available in Kendo UI ImageEditor? Determine whether undo actions are possible, check if modifications can be reverted, inspect undo history availability, control undo button state in custom toolbars, and verify if previous image editing steps exist.
+</div>
+
+#### Returns
+
+`Boolean` Returns `true` if undo is possible; otherwise `false`.
+
+#### Example - check if undo is available
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    var hasUndo = imageEditor.canUndo();
+    </script>
+
+### clearHistory
+
+Clears both undo and redo stacks in the editing engine and widget.
+
+
+<div class="meta-api-description">
+How do I clear the undo redo history in Kendo UI ImageEditor? Clear all recorded undo and redo steps, purge the command history stack, reset history depth to zero, prevent users from reverting past modifications after milestone saves, and clean up memory associated with previous document states.
+</div>
+
+#### Returns
+
+`kendo.ui.ImageEditor` The widget instance for method chaining.
+
+#### Example - clear command history
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.clearHistory();
+    </script>
+
+### clearSelection
+
+Deselects any currently active annotation on the canvas and hides the floating toolbar.
+
+
+<div class="meta-api-description">
+How do I deselect an annotation in Kendo UI ImageEditor? Clear the active selection on canvas shapes or text, dismiss floating toolbars, remove selection outlines and resize handles from annotations, and programmatically unfocus selected canvas objects.
+</div>
+
+#### Returns
+
+`kendo.ui.ImageEditor` The widget instance for method chaining.
+
+#### Example - clear active annotation selection
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.clearSelection();
+    </script>
+
+### close
+
+Closes the active editing session, removes the canvas element, resets document state and command history, and displays an empty placeholder.
+
+
+<div class="meta-api-description">
+How do I close or unload the active image in Kendo UI ImageEditor? Close the current editing session, unload the image from canvas, clear the document state and history stacks, destroy canvas elements, and reset the ImageEditor to its initial empty state.
+</div>
+
+#### Example - close the editing session
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.close();
+    </script>
+
+### closePane
+
+Closes the currently active tool action pane and deselects its corresponding button in the sidebar. Pending changes in the pane are discarded without displaying the Unsaved changes dialog.
+
+
+<div class="meta-api-description">
+How do I programmatically close the action pane in Kendo UI ImageEditor? Close open tool panels such as crop, resize, or adjustments, dismiss the active tool drawer, hide side action panels, deselect active sidebar buttons, and return the editor to the standard canvas view.
+</div>
+
+#### Returns
+
+`kendo.ui.ImageEditor` The widget instance for method chaining.
+
+#### Example - close the active action pane
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.openPane("crop");
+    imageEditor.closePane();
+    </script>
+
+### deleteAnnotation
+
+Deletes a canvas annotation by its unique identifier, or deletes the currently selected annotation when no ID is provided. The method does not open the Delete annotation dialog that the Delete button of the floating toolbar and the `Delete` key display for saved annotations.
+
+
+<div class="meta-api-description">
+How do I delete or remove an annotation in Kendo UI ImageEditor? Remove a shape, text box, or line annotation from the canvas, delete annotations by ID or current selection, programmatically discard drawn elements, and update document layers after annotation removal.
 </div>
 
 #### Parameters
 
-##### imageUrl `String`
+##### id `String` *(optional)*
 
-The path to the image or a base64 string.
+The unique identifier of the annotation to delete. If omitted, the currently selected annotation is removed.
 
 #### Returns
-`Promise` A promise that will be resolved with the Image instance or fails with an error.
 
-#### Example
+`kendo.ui.ImageEditor` The widget instance for method chaining.
+
+#### Example - delete an annotation
 
     <div id="imageEditor"></div>
     <script>
-        $("#imageEditor").kendoImageEditor();
-        var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.deleteAnnotation("anno-1");
+    </script>
 
-        imageEditor.drawImage("https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg").done(function (image) {
-            imageEditor.drawCanvas(image);
-        }).fail(function (ev) {
-            alert("Something went wrong!");
-        });
+### destroy
+
+Prepares the ImageEditor for safe removal from the DOM by detaching all event listeners and destroying internally hosted widgets (ToolBar, FloatingToolBar, dialogs, and components).
+
+
+<div class="meta-api-description">
+How do I safely destroy and clean up Kendo UI ImageEditor? Clean up widget resources, remove event handlers from the DOM, destroy nested toolbar, floating toolbar, and dialog components, prevent memory leaks, and finalize the ImageEditor lifecycle prior to removing its element.
+</div>
+
+#### Example - destroy the ImageEditor widget
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.destroy();
+    $("#imageEditor").empty();
+    </script>
+
+### document
+
+Returns the current image document. The document is a serializable object with the `crop`, `transform`, `resize`, `adjustments`, `filters`, `redactions`, `annotations`, `frames`, and `shadow` fields. While a tool pane shows a preview, the returned document includes the previewed changes. To get only the committed changes, use the [save](/api/ui/imageeditor/methods/save) method.
+
+
+<div class="meta-api-description">
+How do I get the current document state from Kendo UI ImageEditor? Retrieve the active image document object, inspect non-destructive editing layers, read applied crop, transform, resize, filters, adjustments, redactions, frames, shadow, and annotations, including live previews, and clone the image state model for custom processing.
+</div>
+
+#### Returns
+
+`Object` The current document. If no image is loaded, returns the default document or the document that was set through `setDocument` or `load`.
+
+#### Example - get the current document state
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    var doc = imageEditor.document();
     </script>
 
 ### drawCanvas
@@ -1811,103 +5810,279 @@ What is the purpose of calling the `drawCanvas` method in Kendo UI ImageEditor? 
 #### Parameters
 
 ##### image `Object`
-The Image instance
 
-#### Example
+The Image instance.
+
+#### Example - draw image to canvas
 
     <div id="imageEditor"></div>
     <script>
-        $("#imageEditor").kendoImageEditor();
-        var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    $("#imageEditor").kendoImageEditor();
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
 
-        imageEditor.drawImage("https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg").done(function (image) {
-            imageEditor.drawCanvas(image);
-        }).fail(function (ev) {
-            alert("Something went wrong!");
-        });
+    imageEditor.drawImage("https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg").done(function(image) {
+        imageEditor.drawCanvas(image);
+    });
+    </script>
+
+### drawImage
+
+Loads an image from a URL or data URI and returns a jQuery Promise that resolves with the loaded `HTMLImageElement`.
+
+
+<div class="meta-api-description">
+How do I programmatically load an image into Kendo UI ImageEditor? Load and preload an image instance from a URL or base64 string, return a promise resolving with the loaded image element, prepare image sources before rendering on canvas, and handle asynchronous image fetching.
+</div>
+
+#### Parameters
+
+##### imageUrl `String`
+
+The URL path to the image or a base64 encoded data URI.
+
+#### Returns
+
+`Promise` A jQuery promise resolved with the loaded `HTMLImageElement` instance.
+
+#### Example - load an image with drawImage
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor();
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+
+    imageEditor.drawImage("https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg").done(function(image) {
+        imageEditor.drawCanvas(image);
+    });
+    </script>
+
+### duplicateAnnotation
+
+Duplicates the specified canvas annotation or the currently selected annotation, placing the clone with an offset position.
+
+
+<div class="meta-api-description">
+How do I duplicate or clone an annotation in Kendo UI ImageEditor? Clone drawn shapes, lines, or text annotations, duplicate selected canvas objects with offset coordinates, copy existing annotations programmatically, and add duplicate items to the document layers.
+</div>
+
+#### Parameters
+
+##### id `String` *(optional)*
+
+The ID of the annotation to duplicate. If omitted, the currently selected annotation is duplicated.
+
+#### Returns
+
+`kendo.ui.ImageEditor` The widget instance for method chaining.
+
+#### Example - duplicate an annotation
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.duplicateAnnotation("anno-1");
+    </script>
+
+### executeCommand
+
+Executes an ImageEditor command by name. The method triggers the [execute](/api/ui/imageeditor/events/execute) event before running the command. If the event is prevented, the command does not run.
+
+
+<div class="meta-api-description">
+How do I programmatically apply image editing operations using Kendo UI's ImageEditor? Run, invoke, perform, or apply image editing operations programmatically by executing named widget commands or engine commands such as rotate, flip, or filter with optional parameters, await the returned promise until the change is applied, control image adjustments, or manipulate visuals dynamically during runtime, enabling developers to call editor functions, execute transformation or filter commands, and integrate automated or scripted modifications within interactive or batch workflows.
+</div>
+
+#### Parameters
+
+##### args `Object`
+
+An object containing command parameters:
+- `args.command` `String` — The command name. Accepts either a widget command class name (for example, `"ZoomImageEditorCommand"`, `"OpenPaneImageEditorCommand"`, `"UndoImageEditorCommand"`, `"ExportImageEditorCommand"`, `"SaveImageEditorCommand"`) or an editing engine command name (for example, `"rotate"`, `"flip"`, `"filter"`, `"resetCrop"`, or `"resetTransform"`).
+- `args.options` `Object|String|Number` *(optional)* — Options passed to the command. For engine commands, the value is passed as the command argument, for example `90` for `"rotate"` or `"sepia"` for `"filter"`.
+
+#### Returns
+
+`Promise` A Promise that resolves when the command completes. The Promise resolves without a value when the `execute` event is prevented or when an engine command runs without a loaded image. The Promise is rejected and the [error](/api/ui/imageeditor/events/error) event fires when the command name is not recognized or when an engine command such as `"rotate"` or `"filter"` fails. When a built-in `*ImageEditorCommand` class fails, the failure is reported through the `error` event and the Promise resolves. The `ExportImageEditorCommand` opens the Export Image dialog, while the `SaveImageEditorCommand` downloads the edited image directly by using the [saveAs](/api/ui/imageeditor/configuration/saveas) settings.
+
+#### Example - execute a zoom command
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
+        imageRendered: function(e) {
+            e.sender.executeCommand({
+                command: "ZoomImageEditorCommand",
+                options: "fitToScreen"
+            });
+        }
+    });
+    </script>
+
+#### Example - execute engine commands
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
+        imageRendered: function(e) {
+            var imageEditor = e.sender;
+
+            imageEditor.executeCommand({ command: "rotate", options: 90 }).then(function() {
+                return imageEditor.executeCommand({ command: "filter", options: "sepia" });
+            });
+        }
+    });
+    </script>
+
+### exportImage
+
+Asynchronously renders the full composite image canvas and exports it as a `Blob` according to specified format and quality settings.
+
+
+<div class="meta-api-description">
+How do I export the edited image as a Blob in Kendo UI ImageEditor? Export full resolution canvas output to an image Blob, configure export format to PNG, JPEG, or WebP, specify compression quality factor, programmatically obtain binary image data, and prepare edited images for server upload.
+</div>
+
+#### Parameters
+
+##### settings `Object` *(optional)*
+
+Configuration object for the export:
+- `settings.fileName` `String` *(optional)* — The suggested file name.
+- `settings.format` `String` *(optional)* — The image format (`"png"`, `"jpeg"`, or `"webp"`).
+- `settings.quality` `Number` *(optional)* — Quality factor between `0` and `1` for lossy formats.
+
+#### Returns
+
+`Promise` A Promise that resolves with the generated image `Blob`.
+
+#### Example - export image as WebP Blob
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+
+    imageEditor.exportImage({ format: "webp", quality: 0.85 }).then(function(blob) {
+        window.console.log("Blob size in bytes:", blob.size);
+    });
+    </script>
+
+### flipAnnotation
+
+Flips the specified annotation, or the currently selected annotation, horizontally or vertically.
+
+
+<div class="meta-api-description">
+How do I flip an annotation horizontally or vertically in Kendo UI ImageEditor? Mirror annotations along horizontal or vertical axes, flip shapes, text, and vector marks, toggle annotation flip orientation programmatically, and update mirrored annotation layers on the canvas.
+</div>
+
+#### Parameters
+
+##### id `String` *(optional)*
+
+The ID of the annotation to flip. If omitted, the currently selected annotation is flipped.
+
+##### direction `String` *(default: "horizontal")*
+
+The flip direction: `"horizontal"` or `"vertical"`.
+
+#### Returns
+
+`kendo.ui.ImageEditor` The widget instance for method chaining.
+
+#### Example - flip an annotation horizontally
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.flipAnnotation("anno-1", "horizontal");
     </script>
 
 ### getCanvasElement
 
-Returns the canvas element
+Returns the active `<canvas>` DOM element used by the ImageEditor.
 
 
 <div class="meta-api-description">
 How to access the canvas element in Kendo UI ImageEditor for custom pixel manipulation? Access the native HTMLCanvasElement from the image editor component to manipulate the canvas directly, retrieve the canvas DOM element for low-level canvas operations, obtain the drawing context with getContext(), export image data using toDataURL() or toBlob(), perform custom pixel manipulation or reads, attach native event listeners for advanced interactions, configure or extend drawing capabilities beyond the editor’s built-in tools, and enable integration with other canvas-based APIs or custom rendering workflows by retrieving and controlling the raw canvas element used by the image editor.
 </div>
 
-#### Returns `HTMLElement`
+#### Returns
 
-#### Example
+`HTMLCanvasElement` The active canvas DOM element.
 
-	<button id="getCanvas" class='k-button'>Get Canvas</button>
+#### Example - get the canvas element
+
     <div id="imageEditor"></div>
     <script>
-      $("#imageEditor").kendoImageEditor({
+    $("#imageEditor").kendoImageEditor({
         imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
-      });
-      var imageEditor = $("#imageEditor").data("kendoImageEditor");
-      $("#getCanvas").click(function(){
-        var canvas = imageEditor.getCanvasElement()
-        console.log(canvas);
-      })
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    var canvas = imageEditor.getCanvasElement();
     </script>
 
 ### getCurrent2dContext
 
-Returns the canvas' 2d context object
+Returns the 2D rendering context object (`CanvasRenderingContext2D`) of the active canvas.
 
 
 <div class="meta-api-description">
 How do I access the 2D drawing context in a Kendo UI ImageEditor? Retrieve the 2D drawing context from the image editor’s canvas to access and manipulate pixel data, perform custom rendering, modify images programmatically, obtain canvas pixel maps, apply transformations, draw shapes or images, read or write individual pixels, use canvas APIs like drawImage, getImageData, putImageData, and execute direct pixel operations on the editing surface for enhanced graphic control and interactive editing workflows.
 </div>
 
-#### Example
+#### Returns
 
-    <button id="getCanvas" class='k-button'>Get Canvas Object</button>
+`CanvasRenderingContext2D` The 2D rendering context of the canvas.
+
+#### Example - get the 2D canvas context
+
     <div id="imageEditor"></div>
     <script>
-      $("#imageEditor").kendoImageEditor({
+    $("#imageEditor").kendoImageEditor({
         imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
-      });
-      var imageEditor = $("#imageEditor").data("kendoImageEditor");
-      $("#getCanvas").click(function(){
-        var canvas = imageEditor.getCurrent2dContext()
-        console.log(canvas);
-      })
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    var ctx = imageEditor.getCurrent2dContext();
     </script>
-#### Returns `Object`
 
 ### getCurrentImage
 
-Returns the Image instance
+Returns the underlying `HTMLImageElement` loaded in the ImageEditor.
 
 
 <div class="meta-api-description">
 How to get the currently loaded image in Kendo UI ImageEditor? Retrieve or access the currently loaded image within an image editing interface, obtain the active or present image data including its source, dimensions, metadata, or image object for use in transformations, modifications, exporting, or custom rendering workflows. Enable fetching of the current image state after initialization or image loading events, allowing inspection or passing of image information to other editing functions or processing routines. Useful for querying the active image content, interacting with image properties, or integrating with image manipulation features dynamically.
 </div>
 
-#### Returns `HTMLElement`
+#### Returns
 
-The `img` element in the ImageEditor.
-#### Example
+`HTMLImageElement` The active image DOM element.
 
-    <button id="getImage" class='k-button'>Get Image</button>
+#### Example - get the current image element
+
     <div id="imageEditor"></div>
     <script>
-      $("#imageEditor").kendoImageEditor({
+    $("#imageEditor").kendoImageEditor({
         imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
-      });
-      var imageEditor = $("#imageEditor").data("kendoImageEditor");
-      $("#getImage").click(function(){
-        var image = imageEditor.getCurrentImage()
-        console.log(image);
-      })
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    var img = imageEditor.getCurrentImage();
     </script>
 
 ### getZoomLevel
 
-Returns the current zoom level
+Returns the current zoom scale factor (where `1` represents 100% actual size).
 
 
 <div class="meta-api-description">
@@ -1916,63 +6091,354 @@ How to get the current zoom factor in Kendo UI ImageEditor? Retrieve the current
 
 #### Returns
 
-`Number`
+`Number` The current zoom scale factor.
 
-#### Example
+#### Example - get current zoom level
 
     <div id="imageEditor"></div>
     <script>
-    var imageEditor = $("#imageEditor").kendoImageEditor({
+    $("#imageEditor").kendoImageEditor({
         imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
-    }).data("kendoImageEditor");
-    
-    // Get current zoom level
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
     var currentZoom = imageEditor.getZoomLevel();
-    console.log("Current zoom level:", currentZoom);
     </script>
 
-### executeCommand
+### load
 
-Executes a command.
+Restores a serialized document, such as the result of the [save](/api/ui/imageeditor/methods/save) method, clears the undo and redo history, and redraws the canvas. Triggers the [change](/api/ui/imageeditor/events/change) event with `reason` set to `"load"`. If no image is loaded, the document is applied when the next image opens.
 
 
 <div class="meta-api-description">
-How do I programmatically apply image editing operations using Kendo UI's ImageEditor? Run, invoke, perform, or apply image editing operations programmatically by executing named commands with optional parameters to trigger specific editing actions, control image adjustments, or manipulate visuals dynamically during runtime, enabling developers to call editor functions, execute transformation or filter commands, process image changes through command identifiers, and integrate automated or scripted modifications within interactive or batch workflows.
+How do I restore or load an existing document state in Kendo UI ImageEditor? Load saved document JSON into the image editor, restore previous adjustments, annotations, and layer configurations, deserialize editing projects, reset command history, and re-render canvas graphics from saved state data.
 </div>
 
 #### Parameters
 
-##### command `String`
+##### state `Object|String`
 
-The command to execute.
+The serialized document state object or JSON string.
 
-##### args `Object` *(optional)*
-
-The command arguments.
-
-#### Example
+#### Example - restore a serialized document state
 
     <div id="imageEditor"></div>
     <script>
-        $("#imageEditor").kendoImageEditor({
-            height: 500,
-            imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
-            imageRendered: function (ev) {
-                var imageEditor = ev.sender;
-                imageEditor.executeCommand({ command: "ZoomImageEditorCommand", options: imageEditor.getZoomLevel() - 0.01 });
-            }
-        });
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    var savedState = imageEditor.save();
+
+    imageEditor.load(savedState);
+    </script>
+
+### nudgeAnnotation
+
+Moves the currently selected annotation by the specified horizontal (`dx`) and vertical (`dy`) pixel deltas.
+
+
+<div class="meta-api-description">
+How do I nudge or move an annotation by pixel offsets in Kendo UI ImageEditor? Nudge active canvas annotations with fine pixel adjustments, move shapes or text boxes incrementally by x and y coordinates, support keyboard arrow nudging workflows, and update annotation placement with precise offsets.
+</div>
+
+#### Parameters
+
+##### dx `Number`
+
+The horizontal pixel delta.
+
+##### dy `Number`
+
+The vertical pixel delta.
+
+#### Returns
+
+`kendo.ui.ImageEditor` The widget instance for method chaining.
+
+#### Example - nudge an annotation
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.selectAnnotation("anno-1");
+    imageEditor.nudgeAnnotation(5, -5);
+    </script>
+
+### open
+
+Loads and decodes an image source into the ImageEditor, performing validation against the configured [fileLimits](/api/ui/imageeditor/configuration/filelimits) before initializing the editing canvas. If the validation or the decoding fails, the method triggers the [error](/api/ui/imageeditor/events/error) event and the returned Promise is rejected.
+
+
+<div class="meta-api-description">
+How do I open an image file or blob in Kendo UI ImageEditor? Load images from files, Blobs, HTMLImageElements, URLs, or data URIs, validate image dimensions and file sizes against security constraints, decode drawable image buffers, and initialize new image editing sessions programmatically.
+</div>
+
+#### Parameters
+
+##### image `HTMLImageElement|Blob|String`
+
+The image source to open (an HTMLImageElement, Blob, File, or URL/data URI string).
+
+##### sourceInfo `Object` *(optional)*
+
+Optional metadata about the image file:
+- `sourceInfo.name` `String` *(optional)* — The file name.
+- `sourceInfo.size` `Number` *(optional)* — The file size in bytes.
+- `sourceInfo.width` `Number` *(optional)* — Source image width in pixels.
+- `sourceInfo.height` `Number` *(optional)* — Source image height in pixels.
+
+#### Returns
+
+`Promise` A Promise that resolves when the image is loaded and validated, and is rejected when the validation or the decoding fails.
+
+#### Example - open an image from URL
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor();
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+
+    imageEditor.open("https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg");
+    </script>
+
+### openPane
+
+Opens a tool action pane by name (such as `"crop"`, `"resize"`, `"rotate"`, `"text"`, `"shapes"`, `"redaction"`, `"adjustments"`, `"filters"`, `"frames"`, or `"shadow"`). The `"annotations"` name opens the Shapes and Lines pane. If another pane has pending changes, the method discards them without displaying the Unsaved changes dialog.
+
+
+<div class="meta-api-description">
+How do I programmatically open tool panes in Kendo UI ImageEditor? Open specific tool panels like crop, resize, rotate, adjustments, filters, redaction, or frames, activate sidebar tools programmatically, reveal tool setting panels beside the canvas, and trigger editing workflows via API.
+</div>
+
+#### Parameters
+
+##### paneName `String`
+
+The name of the tool pane to open.
+
+#### Returns
+
+`kendo.ui.ImageEditor` The widget instance for method chaining.
+
+#### Example - open the crop tool pane
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.openPane("crop");
+    </script>
+
+### redo
+
+Reapplies the most recent undone editing modification.
+
+
+<div class="meta-api-description">
+How do I redo an action in Kendo UI ImageEditor? Redo the last undone image modification, reapply reverted filter or transform operations, step forward in the command history stack, trigger redo commands programmatically, and update canvas state with reapplied changes.
+</div>
+
+#### Returns
+
+`kendo.ui.ImageEditor` The widget instance for method chaining.
+
+#### Example - redo the last undone action
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.undo();
+    imageEditor.redo();
+    </script>
+
+### removeAnnotation
+
+Removes a canvas annotation by its unique identifier, or removes the currently selected annotation when no ID is provided. This method is an alias of the [deleteAnnotation](/api/ui/imageeditor/methods/deleteannotation) method.
+
+
+<div class="meta-api-description">
+How do I remove an annotation from the canvas in Kendo UI ImageEditor? Remove or erase a shape, line, arrow, or text box annotation by ID or the current selection, discard drawn overlays programmatically, clear a selected markup element, and update the annotation layers of the edited image.
+</div>
+
+#### Parameters
+
+##### id `String` *(optional)*
+
+The unique identifier of the annotation to remove. If omitted, the currently selected annotation is removed.
+
+#### Returns
+
+`kendo.ui.ImageEditor` The widget instance for method chaining.
+
+#### Example - remove the selected annotation
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.removeAnnotation();
+    </script>
+
+### save
+
+Returns the committed editing document as a serializable object containing the crop, transform, resize, adjustments, filters, redactions, annotations, frames, and shadow layers. Changes that are only previewed in an open tool pane are not included. Pass the result to the [load](/api/ui/imageeditor/methods/load) method to restore it.
+
+
+<div class="meta-api-description">
+How do I save and serialize the ImageEditor document state in Kendo UI? Serialize the editing project state to JSON, save non-destructive layers, transforms, and annotations for later restoration, extract document definitions from the engine, and export project data to storage.
+</div>
+
+#### Returns
+
+`Object` The committed document.
+
+#### Example - serialize document state
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    var state = imageEditor.save();
+    </script>
+
+### selectAnnotation
+
+Selects a canvas annotation by its unique identifier, displaying its bounding box handles and anchoring the floating toolbar. Passing `null` clears the selection.
+
+
+<div class="meta-api-description">
+How do I programmatically select an annotation in Kendo UI ImageEditor? Select canvas shapes, text, or lines by ID, display annotation resize and rotation handles, position floating toolbars adjacent to active annotations, and highlight specific drawn elements.
+</div>
+
+#### Parameters
+
+##### id `String|null`
+
+The ID of the annotation to select, or `null` to clear the current selection.
+
+#### Returns
+
+`kendo.ui.ImageEditor` The widget instance for method chaining.
+
+#### Example - select an annotation by ID
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.selectAnnotation("anno-1");
+    </script>
+
+### setDocument
+
+Replaces the active document with the provided document object and re-renders the canvas. Fields that are omitted from the object are reset to their defaults. Triggers the [change](/api/ui/imageeditor/events/change) event with `reason` set to `"setDocument"`. If no image is loaded, the document is applied when the next image opens.
+
+
+<div class="meta-api-description">
+How do I set the document state in Kendo UI ImageEditor? Replace the active document model with a new state object, apply pre-configured adjustments, filters, and annotations, programmatically update image layers, and redraw the canvas with updated document properties.
+</div>
+
+#### Parameters
+
+##### doc `Object`
+
+The document object to apply.
+
+#### Example - apply a document state
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    var doc = imageEditor.document();
+
+    doc.transform = { rotation: 90 };
+    imageEditor.setDocument(doc);
+    </script>
+
+### undo
+
+Reverts the most recent committed image editing modification.
+
+
+<div class="meta-api-description">
+How do I undo an action in Kendo UI ImageEditor? Revert the last committed image modification, step backward in the command history stack, undo cropping, adjustments, or annotation changes programmatically, and restore previous document states.
+</div>
+
+#### Returns
+
+`kendo.ui.ImageEditor` The widget instance for method chaining.
+
+#### Example - undo the last action
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.undo();
+    </script>
+
+### zoom
+
+Adjusts the zoom level of the image canvas. Accepts a numeric zoom scale factor (`0.1` to `8.0`) or a preset string (`"actualSize"`, `"fitToScreen"`, `"fillScreen"`, `"zoomIn"`, `"zoomOut"`). Zooming changes only the display scale and does not affect the exported image dimensions. Users can also zoom by pressing `Ctrl` (`Cmd` on macOS) while scrolling the mouse wheel over the canvas. A plain mouse wheel scrolls the canvas container. The zoom input in the toolbar displays **Fit** or **Fill** while the respective level is active and the current zoom as a percentage, for example `125%`, after any other zoom change.
+
+The `"fitToScreen"` level keeps the whole image fitted to the canvas area and the `"fillScreen"` level keeps the canvas area filled with the image: the ImageEditor fits or fills the image again when a tool pane opens or closes, when the ImageEditor is resized, and when an operation such as crop, resize, or rotation changes the image size. The other levels keep the zoom level, and the canvas container scrolls when the image does not fit.
+
+
+<div class="meta-api-description">
+How do I zoom in, zoom out, fit or fill the image in Kendo UI ImageEditor? Adjust canvas zoom level, scale image display between 10% and 800%, apply zoom presets like fit to screen, fill screen, or actual size, programmatically magnify or shrink the editing view, and control image canvas scaling.
+</div>
+
+#### Parameters
+
+##### level `Number|String`
+
+The target zoom factor (a numeric value between `0.1` and `8.0`) or a preset string: `"actualSize"`, `"fitToScreen"`, `"fillScreen"`, `"zoomIn"`, `"zoomOut"`.
+
+#### Returns
+
+`kendo.ui.ImageEditor` The widget instance for method chaining.
+
+#### Example - set zoom level
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.zoom("fitToScreen");
     </script>
 
 ## Events
 
-### imageLoaded
+### change
 
-Fired when image is loaded. Can prevent the image rendering by calling the `preventDefault()` method.
+Fired when the image document changes due to command execution, tool pane previews, undo, redo, or document replacement through the `setDocument` and `load` methods.
+
+The event handler function context (available via the `this` keyword) will be set to the widget instance.
 
 
 <div class="meta-api-description">
-How to detect when an image finishes loading in Kendo UI Image Editor? Detect when an image finishes loading to trigger custom actions like inspecting, validating, modifying, or transforming image data before display. Monitor image load completion events to intercept automatic rendering, control behavior by preventing default rendering, cancel or delay image display, and implement custom post-load logic such as filtering, analyzing, or replacing images upon load. Enable event-driven handling for image readiness, load validation, preprocessing, or conditional rendering decisions in image editing workflows.
+How do I detect document state changes in Kendo UI ImageEditor? Listen for change events when image modifications are applied or previewed, track document mutations from undo, redo, or commands, inspect updated document layers and filters, and synchronize external application state when the image changes.
 </div>
 
 #### Event Data
@@ -1981,30 +6447,61 @@ How to detect when an image finishes loading in Kendo UI Image Editor? Detect wh
 
 The widget instance which fired the event.
 
-##### e.image `Object`
+##### e.document `Object`
 
-The Image instance.
+The updated document. During a preview, the document includes the previewed changes.
 
-#### Example
+##### e.reason `String`
+
+The reason for the document change. The possible values are:
+
+- `"execute"` — A command was committed.
+- `"preview"` — A tool pane preview was updated.
+- `"undo"` — The last change was reverted.
+- `"redo"` — The last reverted change was reapplied.
+- `"setDocument"` — The `setDocument` method was called.
+- `"load"` — The `load` method was called.
+
+##### e.command `String` *(optional)*
+
+The name of the engine command that produced the change, for example `"rotate"` or `"crop"`. When the Text, Shapes and Lines, or Blur and Pixelate pane applies its changes as a single step, the value is `"text"`, `"shapes"`, or `"redaction"`. Not set for the `"setDocument"` and `"load"` reasons.
+
+#### Example - subscribe to the "change" event during initialization
 
     <div id="imageEditor"></div>
     <script>
     $("#imageEditor").kendoImageEditor({
         imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
-        imageLoaded: function(e) {
-            console.log("Image loaded:", e.image);
-            console.log("Image dimensions:", e.image.width, "x", e.image.height);
+        change: function(e) {
+	/* The result can be observed in the DevTools(F12) console of the browser. */
+            console.log("Document changed, reason:", e.reason);
         }
     });
     </script>
 
-### imageRendered
+#### Example - subscribe to the "change" event after initialization
 
-Fired when canvas is rendered with the image. This event is triggered by commands and when `drawCanvas` method is called.
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.bind("change", function(e) {
+	/* The result can be observed in the DevTools(F12) console of the browser. */
+        console.log("Document changed, reason:", e.reason);
+    });
+    </script>
+
+### close
+
+Fired when a tool action pane (such as crop, resize, rotate, or adjustments) or export dialog closes. Clicking the sidebar tool of the open pane closes the pane and fires only the `close` event.
+
+The event handler function context (available via the `this` keyword) will be set to the widget instance.
 
 
 <div class="meta-api-description">
-How to detect when an image editing canvas is finished rendering in Kendo UI for jQuery? Trigger notifications when the image editing canvas completes drawing or finishes rendering visual content, enabling detection of when updates, redraws, or image processing operations are done; developers often seek to listen for rendering completion events after applying filters, transformations, or invoking canvas redraw methods to control UI updates, enable save or export buttons, synchronize post-processing tasks like thumbnail generation, or perform additional image adjustments once rendering is finalized.
+How do I know when a tool pane closes in Kendo UI ImageEditor? Detect when tool action panels or export dialogs are closed or dismissed, handle pane close events, track when crop, resize, or adjustment drawers hide, and update UI state upon tool panel closure.
 </div>
 
 #### Event Data
@@ -2013,35 +6510,98 @@ How to detect when an image editing canvas is finished rendering in Kendo UI for
 
 The widget instance which fired the event.
 
-##### e.image `Object`
+##### e.pane `String`
 
-The Image instance.
+The name of the closed pane (for example `"crop"`, `"resize"`, `"rotate"`). When the Export Image dialog closes, the value is `"export"`.
 
-##### e.canvas `HTMLElement`
-
-The Canvas element.
-
-##### e.ctx `Object`
-
-The 2D context of the canvas element.
-
-#### Example
+#### Example - subscribe to the "close" event during initialization
 
     <div id="imageEditor"></div>
     <script>
     $("#imageEditor").kendoImageEditor({
         imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
-        imageRendered: function(e) {
-            console.log("Image rendered on canvas");
-            console.log("Canvas element:", e.canvas);
-            console.log("Canvas context:", e.ctx);
+        close: function(e) {
+	/* The result can be observed in the DevTools(F12) console of the browser. */
+            console.log("Closed pane:", e.pane);
         }
     });
     </script>
+
+#### Example - subscribe to the "close" event after initialization
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.bind("close", function(e) {
+	/* The result can be observed in the DevTools(F12) console of the browser. */
+        console.log("Closed pane:", e.pane);
+    });
+    </script>
+
+### error
+
+Fired when image loading, decoding, file validation, export, or an editing engine command fails.
+
+The event handler function context (available via the `this` keyword) will be set to the widget instance.
+
+
+<div class="meta-api-description">
+How do I handle errors when loading images in Kendo UI ImageEditor? Detect and respond to failures during image loading by capturing error events, enabling handling of load issues such as broken links, unsupported formats, oversized files, failed exports, or network interruptions. Implement error callbacks or listeners to manage fallback actions like showing error messages, triggering retries, fallback images, logging error details for debugging, or notifying users when image resources fail to load within image editing components or interfaces. This covers scenarios involving image load exceptions, failure notifications, error handling workflows, recovery strategies, and diagnostic tracking for image processing failures.
+</div>
+
+#### Event Data
+
+##### e.sender `kendo.ui.ImageEditor`
+
+The widget instance which fired the event.
+
+##### e.error `Object`
+
+The error object, for example the validation error when a file exceeds the configured `fileLimits`.
+
+##### e.message `String`
+
+The error message description.
+
+#### Example - subscribe to the "error" event during initialization
+
+```html
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "invalid-image-url.jpg",
+        error: function(e) {
+	/* The result can be observed in the DevTools(F12) console of the browser. */
+            console.log("ImageEditor error:", e.message);
+        }
+    });
+    </script>
+```
+
+#### Example - subscribe to the "error" event after initialization
+
+```html
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "invalid-image-url.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.bind("error", function(e) {
+	/* The result can be observed in the DevTools(F12) console of the browser. */
+        console.log("ImageEditor error:", e.message);
+    });
+    </script>
+```
 
 ### execute
 
-Fired when a command is executed.
+Fired when a command is about to run, either through the toolbar, the sidebar, a keyboard shortcut, or the [executeCommand](/api/ui/imageeditor/methods/executecommand) method. Calling `e.preventDefault()` halts command execution.
+
+The event handler function context (available via the `this` keyword) will be set to the widget instance.
 
 
 <div class="meta-api-description">
@@ -2056,32 +6616,52 @@ The widget instance which fired the event.
 
 ##### e.command `String`
 
-The name of the command.
+The name of the command, for example `"OpenPaneImageEditorCommand"` or an engine command name such as `"rotate"`.
 
-##### e.options `Object`
+##### e.options `Object` *(optional)*
 
 The options of the command.
 
-#### Example
+##### e.preventDefault `Function`
+
+If invoked prevents execution of the command.
+
+#### Example - subscribe to the "execute" event during initialization
 
     <div id="imageEditor"></div>
     <script>
     $("#imageEditor").kendoImageEditor({
         imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
         execute: function(e) {
+	/* The result can be observed in the DevTools(F12) console of the browser. */
             console.log("Command executed:", e.command);
-            console.log("Command options:", e.options);
         }
     });
     </script>
 
-### error
+#### Example - subscribe to the "execute" event after initialization
 
-Fired when an error happened with the image loading.
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.bind("execute", function(e) {
+	/* The result can be observed in the DevTools(F12) console of the browser. */
+        console.log("Command executed:", e.command);
+    });
+    </script>
+
+### imageLoaded
+
+Fired when an image has been successfully decoded and loaded into memory before drawing to the canvas. Calling `e.preventDefault()` prevents drawing the image.
+
+The event handler function context (available via the `this` keyword) will be set to the widget instance.
 
 
 <div class="meta-api-description">
-How do I handle errors when loading images in Kendo UI ImageEditor? Detect and respond to failures during image loading by capturing error events, enabling handling of load issues such as broken links, unsupported formats, or network interruptions. Implement error callbacks or listeners to manage fallback actions like showing error messages, triggering retries, fallback images, logging error details for debugging, or notifying users when image resources fail to load within image editing components or interfaces. This covers scenarios involving image load exceptions, failure notifications, error handling workflows, recovery strategies, and diagnostic tracking for image processing failures.
+How to detect when an image finishes loading in Kendo UI Image Editor? Detect when an image finishes loading to trigger custom actions like inspecting, validating, modifying, or transforming image data before display. Monitor image load completion events to intercept automatic rendering, control behavior by preventing default rendering, cancel or delay image display, and implement custom post-load logic such as filtering, analyzing, or replacing images upon load. Enable event-driven handling for image readiness, load validation, preprocessing, or conditional rendering decisions in image editing workflows.
 </div>
 
 #### Event Data
@@ -2090,18 +6670,96 @@ How do I handle errors when loading images in Kendo UI ImageEditor? Detect and r
 
 The widget instance which fired the event.
 
-```pseudo
+##### e.image `HTMLImageElement`
+
+The loaded HTML image element instance.
+
+##### e.preventDefault `Function`
+
+If invoked prevents drawing the image to the canvas.
+
+#### Example - subscribe to the "imageLoaded" event during initialization
+
     <div id="imageEditor"></div>
     <script>
     $("#imageEditor").kendoImageEditor({
-        imageUrl: "invalid-image-url.jpg",
-        error: function(e) {
-            console.log("Error loading image:", e);
-            alert("Failed to load image. Please try again.");
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
+        imageLoaded: function(e) {
+	/* The result can be observed in the DevTools(F12) console of the browser. */
+            console.log("Image dimensions:", e.image.width, "x", e.image.height);
         }
     });
     </script>
-```
+
+#### Example - subscribe to the "imageLoaded" event after initialization
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.bind("imageLoaded", function(e) {
+	/* The result can be observed in the DevTools(F12) console of the browser. */
+        console.log("Image dimensions:", e.image.width, "x", e.image.height);
+    });
+    </script>
+
+### imageRendered
+
+Fired after the canvas is freshly rendered or updated with the image following an operation or redraw cycle.
+
+The event handler function context (available via the `this` keyword) will be set to the widget instance.
+
+
+<div class="meta-api-description">
+How to detect when an image editing canvas is finished rendering in Kendo UI for jQuery? Trigger notifications when the image editing canvas completes drawing or finishes rendering visual content, enabling detection of when updates, redraws, or image processing operations are done; developers often seek to listen for rendering completion events after applying filters, transformations, or invoking canvas redraw methods to control UI updates, enable save or export buttons, synchronize post-processing tasks like thumbnail generation, or perform additional image adjustments once rendering is finalized.
+</div>
+
+#### Event Data
+
+##### e.sender `kendo.ui.ImageEditor`
+
+The widget instance which fired the event.
+
+##### e.canvas `HTMLCanvasElement`
+
+The active Canvas DOM element.
+
+##### e.ctx `CanvasRenderingContext2D`
+
+The 2D rendering context of the canvas element.
+
+##### e.image `HTMLImageElement`
+
+The active Image instance.
+
+#### Example - subscribe to the "imageRendered" event during initialization
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
+        imageRendered: function(e) {
+	/* The result can be observed in the DevTools(F12) console of the browser. */
+            console.log("Canvas rendered, width:", e.canvas.width, "height:", e.canvas.height);
+        }
+    });
+    </script>
+
+#### Example - subscribe to the "imageRendered" event after initialization
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.bind("imageRendered", function(e) {
+	/* The result can be observed in the DevTools(F12) console of the browser. */
+        console.log("Canvas rendered, width:", e.canvas.width, "height:", e.canvas.height);
+    });
+    </script>
 
 ### kendoKeydown
 
@@ -2150,3 +6808,108 @@ If invoked cancels the default action that belongs to the keydown event.
         console.log(e.keyCode);
       });
     </script>
+
+### open
+
+Fired when a tool action pane (such as crop, resize, rotate, adjustments) or the Export Image dialog is about to open. For tool panes, calling `e.preventDefault()` prevents the pane from opening. The Export Image dialog cannot be prevented.
+
+The event handler function context (available via the `this` keyword) will be set to the widget instance.
+
+
+<div class="meta-api-description">
+How do I intercept or detect when tool panes open in Kendo UI ImageEditor? Listen for open events when tool action panes or dialogs appear, prevent specific tool panels from opening conditionally, inspect which tool drawer is activating, and execute setup logic before tool panes render.
+</div>
+
+#### Event Data
+
+##### e.sender `kendo.ui.ImageEditor`
+
+The widget instance which fired the event.
+
+##### e.pane `String`
+
+The name of the tool pane opening (for example `"crop"`, `"resize"`, `"rotate"`). When the Export Image dialog opens, the value is `"export"`.
+
+##### e.preventDefault `Function`
+
+If invoked prevents the action pane from opening. Has no effect on the Export Image dialog.
+
+#### Example - subscribe to the "open" event during initialization
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
+        open: function(e) {
+	/* The result can be observed in the DevTools(F12) console of the browser. */
+            console.log("Opening pane:", e.pane);
+        }
+    });
+    </script>
+
+#### Example - subscribe to the "open" event after initialization
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.bind("open", function(e) {
+	/* The result can be observed in the DevTools(F12) console of the browser. */
+        console.log("Opening pane:", e.pane);
+    });
+    </script>
+
+### select
+
+Fired when a canvas annotation (such as a shape, line, or text box) is selected or deselected.
+
+The event handler function context (available via the `this` keyword) will be set to the widget instance.
+
+
+<div class="meta-api-description">
+How do I detect when an annotation is selected in Kendo UI ImageEditor? Listen for select events when shapes, lines, or text annotations are clicked, track selected annotation ID, detect when canvas objects are deselected, and synchronize external properties panels with selected annotation data.
+</div>
+
+#### Event Data
+
+##### e.sender `kendo.ui.ImageEditor`
+
+The widget instance which fired the event.
+
+##### e.id `String|null`
+
+The identifier of the selected annotation, or `null` if the selection was cleared.
+
+##### e.annotation `Object`
+
+The selected annotation from the current document, or `null` if the selection was cleared.
+
+#### Example - subscribe to the "select" event during initialization
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg",
+        select: function(e) {
+	/* The result can be observed in the DevTools(F12) console of the browser. */
+            console.log("Selected annotation ID:", e.id);
+        }
+    });
+    </script>
+
+#### Example - subscribe to the "select" event after initialization
+
+    <div id="imageEditor"></div>
+    <script>
+    $("#imageEditor").kendoImageEditor({
+        imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/photos/2.jpg"
+    });
+    var imageEditor = $("#imageEditor").data("kendoImageEditor");
+    imageEditor.bind("select", function(e) {
+	/* The result can be observed in the DevTools(F12) console of the browser. */
+        console.log("Selected annotation ID:", e.id);
+    });
+    </script>
+

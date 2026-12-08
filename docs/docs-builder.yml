@@ -28,7 +28,7 @@ liquid-output-delimiter-right: "}}"
 liquid:
   product: "Kendo UI for jQuery"
   platform: "kendo-ui"
-  cdnVersion: "2026.4.1202"
+  cdnVersion: "2026.4.1209"
   themesCdnVersion: "14.11.1"
 
 markdown-replacements:
@@ -52,7 +52,7 @@ default-code-block-language: js
 
 kendo-api-path: ./api
 dojo-scripts:
-  kendoCdnVersion: 2026.4.1202
+  kendoCdnVersion: 2026.4.1209
   themesCdnVersion: 14.11.1
   pdfJsVersion: 6.5.438
   jQueryVersion: 3.7.1

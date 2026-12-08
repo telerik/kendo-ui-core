@@ -548,14 +548,21 @@ export const __meta__ = {
         },
 
         _trigger: function(eventName, e) {
-            var that = this,
-                draggable = draggables[that.options.group];
+            let that = this,
+                draggable = draggables[that.options.group],
+                eventData;
 
             if (draggable) {
-                return that.trigger(eventName, extend({}, e.event, {
-                           draggable: draggable,
-                           dropTarget: e.dropTarget
-                       }));
+                eventData = extend({}, e.event, {
+                    draggable: draggable,
+                    dropTarget: e.dropTarget
+                });
+
+                if (e.elementUnderCursor && draggable.hint && contains(draggable.hint[0], eventData.target)) {
+                    eventData.target = e.elementUnderCursor;
+                }
+
+                return that.trigger(eventName, eventData);
             }
         },
 
@@ -888,7 +895,7 @@ export const __meta__ = {
             this._withDropTarget(cursorElement, function(target, targetElement) {
                 if (!target) {
                     if (lastDropTarget) {
-                        lastDropTarget._trigger(DRAGLEAVE, extend(e, { dropTarget: $(lastDropTarget.targetElement) }));
+                        lastDropTarget._trigger(DRAGLEAVE, extend(e, { dropTarget: $(lastDropTarget.targetElement), elementUnderCursor: cursorElement }));
                         lastDropTarget = null;
                     }
                     return;
@@ -899,10 +906,10 @@ export const __meta__ = {
                         return;
                     }
 
-                    lastDropTarget._trigger(DRAGLEAVE, extend(e, { dropTarget: $(lastDropTarget.targetElement) }));
+                    lastDropTarget._trigger(DRAGLEAVE, extend(e, { dropTarget: $(lastDropTarget.targetElement), elementUnderCursor: cursorElement }));
                 }
 
-                target._trigger(DRAGENTER, extend(e, { dropTarget: $(targetElement) }));
+                target._trigger(DRAGENTER, extend(e, { dropTarget: $(targetElement), elementUnderCursor: cursorElement }));
                 lastDropTarget = extend(target, { targetElement: targetElement });
             });
 
@@ -984,9 +991,11 @@ export const __meta__ = {
         },
 
         _end: function(e) {
-            this._withDropTarget(this._elementUnderCursor(e), function(target, targetElement) {
+            const cursorElement = this._elementUnderCursor(e);
+
+            this._withDropTarget(cursorElement, function(target, targetElement) {
                 if (target) {
-                    target._drop(extend({}, e, { dropTarget: $(targetElement) }));
+                    target._drop(extend({}, e, { dropTarget: $(targetElement), elementUnderCursor: cursorElement }));
                     lastDropTarget = null;
                 }
             });

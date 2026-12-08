@@ -1,4 +1,4 @@
-// Type definitions for Kendo UI Professional v2026.4.1202
+// Type definitions for Kendo UI Professional v2026.4.1209
 // Project: http://www.telerik.com/kendo-ui
 // Definitions by: Telerik <https://github.com/telerik>
 // Definitions: https://github.com/DefinitelyTyped/DefinitelyTyped
@@ -8810,30 +8810,242 @@ declare namespace kendo.ui {
 
         element: JQuery;
         wrapper: JQuery;
+        header: JQuery;
+        toolbar: kendo.ui.ToolBar;
+        sidebar: JQuery;
+        canvasWrapper: JQuery;
+        canvasContainer: JQuery;
+        paneWrapper: JQuery;
 
         static extend(proto: Object): ImageEditor;
 
         constructor(element: Element, options?: ImageEditorOptions);
 
-        drawImage(imageUrl: string): JQueryPromise<any>;
-        drawCanvas(image: any): void;
-        getCanvasElement(): HTMLElement;
-        getCurrent2dContext(): any;
-        getCurrentImage(): HTMLElement;
+        open(image: HTMLImageElement | Blob | string, sourceInfo?: ImageEditorSourceInfo): Promise<void>;
+        close(): void;
+        drawImage(imageUrl: string): JQueryPromise<HTMLImageElement>;
+        drawCanvas(image: HTMLImageElement): void;
+        document(): ImageEditorDocument;
+        setDocument(doc: ImageEditorDocument): void;
+        save(): ImageEditorDocument;
+        load(state: ImageEditorDocument | string): void;
+        executeCommand(args: ImageEditorExecuteCommandArgs): Promise<any>;
+        undo(): this;
+        redo(): this;
+        canUndo(): boolean;
+        canRedo(): boolean;
+        clearHistory(): this;
+        exportImage(settings?: ImageEditorExportSettings): Promise<Blob>;
+        zoom(level: number | "fitToScreen" | "fillScreen" | "actualSize" | "zoomIn" | "zoomOut"): this;
         getZoomLevel(): number;
-        executeCommand(command: string, args?: any): void;
+        getCanvasElement(): HTMLCanvasElement | undefined;
+        getCurrent2dContext(): CanvasRenderingContext2D | undefined;
+        getCurrentImage(): HTMLImageElement | undefined;
+        selectAnnotation(id: string | null): this;
+        clearSelection(): this;
+        duplicateAnnotation(id?: string): this;
+        deleteAnnotation(id?: string): this;
+        removeAnnotation(id?: string): this;
+        flipAnnotation(id?: string, direction?: "horizontal" | "vertical"): this;
+        nudgeAnnotation(dx: number, dy: number): this;
+        openPane(paneName: string): this;
+        closePane(): this;
+        destroy(): void;
     }
 
-    interface ImageEditorMessagesCommon {
-        width?: string | undefined;
-        height?: string | undefined;
-        cancel?: string | undefined;
-        confirm?: string | undefined;
-        lockAspectRatio?: string | undefined;
+    interface ImageEditorSourceInfo {
+        name?: string | undefined;
+        size?: number | undefined;
+        width?: number | undefined;
+        height?: number | undefined;
+    }
+
+    interface ImageEditorExecuteCommandArgs {
+        command: string;
+        options?: any;
+    }
+
+    interface ImageEditorDocumentCrop {
+        left: number;
+        top: number;
+        width: number;
+        height: number;
+    }
+
+    interface ImageEditorDocumentTransform {
+        /** Quarter-turn rotation in degrees: 0, 90, 180 or 270 */
+        rotation: number;
+        /** Straighten angle in degrees, between -45 and 45 */
+        straighten: number;
+        flipHorizontal: boolean;
+        flipVertical: boolean;
+    }
+
+    interface ImageEditorDocumentSize {
+        width: number;
+        height: number;
+    }
+
+    interface ImageEditorDocumentAdjustments {
+        brightness: number;
+        contrast: number;
+        saturation: number;
+        exposure: number;
+        hue: number;
+        blur: number;
+        opacity: number;
+    }
+
+    interface ImageEditorDocumentRedaction {
+        id?: string | undefined;
+        mode: "blur" | "pixelate" | "solid";
+        shape: string;
+        intensity: number;
+        /** Source-pixel bounds of the redacted region */
+        bounds: { x: number; y: number; width: number; height: number };
+        rotation?: number | undefined;
+    }
+
+    interface ImageEditorDocumentAnnotation {
+        id?: string | undefined;
+        type: "shape" | "line" | "arrow" | "text";
+        shape?: string | undefined;
+        x?: number | undefined;
+        y?: number | undefined;
+        width?: number | undefined;
+        height?: number | undefined;
+        x1?: number | undefined;
+        y1?: number | undefined;
+        x2?: number | undefined;
+        y2?: number | undefined;
+        arrow?: boolean | undefined;
+        strokeColor?: string | undefined;
+        strokeWidth?: number | undefined;
+        fillColor?: string | undefined;
+        text?: string | undefined;
+        textColor?: string | undefined;
+        fontFamily?: string | undefined;
+        fontSize?: number | undefined;
+        bold?: boolean | undefined;
+        italic?: boolean | undefined;
+        underline?: boolean | undefined;
+        textAlign?: "left" | "center" | "right" | undefined;
+        strikethrough?: boolean | undefined;
+        textTransform?: "uppercase" | "lowercase" | undefined;
+        opacity?: number | undefined;
+        strokeType?: "solid" | "dashed" | "dotted" | undefined;
+        strokeOpacity?: number | undefined;
+        startCap?: "none" | "circle" | "diamond" | "arrow" | "rectangle" | undefined;
+        endCap?: "none" | "circle" | "diamond" | "arrow" | "rectangle" | undefined;
+        rotation?: number | undefined;
+        flipHorizontal?: boolean | undefined;
+        flipVertical?: boolean | undefined;
+    }
+
+    interface ImageEditorDocumentFrames {
+        frameStyle: "none" | "single" | "multiple";
+        frameThickness: number;
+        frameRoundness: number;
+        imageRoundness: number;
+        strokeType: "solid" | "dashed" | "dotted";
+        strokeColor: string;
+        framesAmount?: number | undefined;
+        offset?: number | undefined;
+    }
+
+    interface ImageEditorDocumentShadow {
+        positionX: number;
+        positionY: number;
+        blur: number;
+        spread: number;
+        color: string;
+        opacity: number;
+    }
+
+    interface ImageEditorDocument {
+        crop?: ImageEditorDocumentCrop | null | undefined;
+        transform?: ImageEditorDocumentTransform | undefined;
+        resize?: ImageEditorDocumentSize | null | undefined;
+        adjustments?: ImageEditorDocumentAdjustments | undefined;
+        /** Filter preset name, for example "none", "grayscale", "sepia" or "warm" */
+        filters?: string | undefined;
+        redactions?: ImageEditorDocumentRedaction[] | undefined;
+        annotations?: ImageEditorDocumentAnnotation[] | undefined;
+        frames?: ImageEditorDocumentFrames | null | undefined;
+        shadow?: ImageEditorDocumentShadow | null | undefined;
+    }
+
+    interface ImageEditorLimitsOptions {
+        maxEdge?: number | undefined;
+        maxSurfacePixels?: number | undefined;
+    }
+
+    interface ImageEditorFileLimitsOptions {
+        allowedExtensions?: string[] | undefined;
+        maxFileSize?: number | undefined;
+        maxSourceDimension?: number | undefined;
+        maxSourcePixels?: number | undefined;
+    }
+
+    interface ImageEditorToolbarOptions {
+        items?: (string | ToolBarItem)[] | undefined;
+    }
+
+    interface ImageEditorSidebarOptions {
+        scrollable?: boolean | undefined;
+        /** Determines where the scroll shadow is displayed when the sidebar is scrollable: "start", "end", or "both". */
+        scrollingPosition?: "start" | "end" | "both" | undefined;
+        items?: (string | ToolBarItem)[] | undefined;
+    }
+
+    interface ImageEditorSaveAs {
+        fileName?: string | undefined;
+        format?: "png" | "jpeg" | "webp" | undefined;
+        quality?: number | undefined;
+        forceProxy?: boolean | undefined;
+        proxyURL?: string | undefined;
+        proxyTarget?: string | undefined;
+    }
+
+    interface ImageEditorExportSettings {
+        fileName?: string | undefined;
+        format?: "png" | "jpeg" | "webp" | undefined;
+        quality?: number | undefined;
+    }
+
+    interface ImageEditorMessagesToolbar {
+        open?: string | undefined;
+        save?: string | undefined;
+        undo?: string | undefined;
+        redo?: string | undefined;
+        crop?: string | undefined;
+        resize?: string | undefined;
+        zoomIn?: string | undefined;
+        zoomOut?: string | undefined;
+        zoomDropdown?: string | undefined;
+        zoomFit?: string | undefined;
+        zoomFill?: string | undefined;
+        /** @deprecated Use `zoomFit` instead. A customized value is used as the Fit text when `zoomFit` is not customized. */
+        zoomFitToScreen?: string | undefined;
+        /** @deprecated The zoom list no longer contains an actual size item. Use the `100%` item instead. */
+        zoomActualSize?: string | undefined;
     }
 
     interface ImageEditorMessagesPanesCropAspectRatioItems {
         originalRatio?: string | undefined;
+        "1:1"?: string | undefined;
+        "3:2"?: string | undefined;
+        "4:3"?: string | undefined;
+        "5:4"?: string | undefined;
+        "7:5"?: string | undefined;
+        "16:9"?: string | undefined;
+        custom?: string | undefined;
+        /** @deprecated The preset is no longer displayed and the value is ignored. */
+        "4:5"?: string | undefined;
+        /** @deprecated The preset is no longer displayed and the value is ignored. */
+        "5:7"?: string | undefined;
+        /** @deprecated The preset is no longer displayed and the value is ignored. */
+        "2:3"?: string | undefined;
     }
 
     interface ImageEditorMessagesPanesCrop {
@@ -8847,73 +9059,282 @@ declare namespace kendo.ui {
 
     interface ImageEditorMessagesPanesResize {
         title?: string | undefined;
+        scaleUnit?: string | undefined;
         pixels?: string | undefined;
         percents?: string | undefined;
+        widthShort?: string | undefined;
+        heightShort?: string | undefined;
+    }
+
+    interface ImageEditorMessagesPanesRotate {
+        title?: string | undefined;
+        rotation?: string | undefined;
+        rotateRight?: string | undefined;
+        rotateLeft?: string | undefined;
+        flipHorizontal?: string | undefined;
+        flipVertical?: string | undefined;
+        rotateOptions?: string | undefined;
+        flipOptions?: string | undefined;
+    }
+
+    interface ImageEditorMessagesPanesAdjustments {
+        title?: string | undefined;
+        brightness?: string | undefined;
+        contrast?: string | undefined;
+        saturation?: string | undefined;
+        hue?: string | undefined;
+        exposure?: string | undefined;
+        blur?: string | undefined;
+        opacity?: string | undefined;
+    }
+
+    interface ImageEditorMessagesPanesFilters {
+        title?: string | undefined;
+        none?: string | undefined;
+        blackAndWhite?: string | undefined;
+        greyscale?: string | undefined;
+        sepia?: string | undefined;
+        warm?: string | undefined;
+        cold?: string | undefined;
+        chrome?: string | undefined;
+        invert?: string | undefined;
+        monochrome?: string | undefined;
+        colorTemperature?: string | undefined;
+        colorReversal?: string | undefined;
+    }
+
+    interface ImageEditorMessagesPanesRedaction {
+        titleBlur?: string | undefined;
+        titlePixelate?: string | undefined;
+        blur?: string | undefined;
+        pixelate?: string | undefined;
+        shape?: string | undefined;
+        rectangular?: string | undefined;
+        elliptical?: string | undefined;
+        intensity?: string | undefined;
+        blurIntensity?: string | undefined;
+        pixelateIntensity?: string | undefined;
+        rotation?: string | undefined;
+        mode?: string | undefined;
+    }
+
+    interface ImageEditorMessagesPanesAnnotations {
+        titleShapes?: string | undefined;
+        titleText?: string | undefined;
+        shape?: string | undefined;
+        line?: string | undefined;
+        strokeColor?: string | undefined;
+        strokeWidth?: string | undefined;
+        fillColor?: string | undefined;
+        textColor?: string | undefined;
+        fontFamily?: string | undefined;
+        fontSize?: string | undefined;
+        alignment?: string | undefined;
+        format?: string | undefined;
+    }
+
+    interface ImageEditorMessagesPanesText {
+        title?: string | undefined;
+        fontFamily?: string | undefined;
+        fontSize?: string | undefined;
+        alignment?: string | undefined;
+        format?: string | undefined;
+        fillColor?: string | undefined;
+        textOpacity?: string | undefined;
+        alignHorizontal?: string | undefined;
+        alignVertical?: string | undefined;
+        rotation?: string | undefined;
+        rotateOptions?: string | undefined;
+        flipOptions?: string | undefined;
+        alignLeft?: string | undefined;
+        alignCenter?: string | undefined;
+        alignRight?: string | undefined;
+        alignTop?: string | undefined;
+        alignMiddle?: string | undefined;
+        alignBottom?: string | undefined;
+        bold?: string | undefined;
+        italic?: string | undefined;
+        underline?: string | undefined;
+        strikethrough?: string | undefined;
+        uppercase?: string | undefined;
+        lowercase?: string | undefined;
+        rotateRight?: string | undefined;
+        rotateLeft?: string | undefined;
+        flipHorizontal?: string | undefined;
+        flipVertical?: string | undefined;
+        placeholder?: string | undefined;
+    }
+
+    interface ImageEditorMessagesPanesShapes {
+        title?: string | undefined;
+        mode?: string | undefined;
+        shape?: string | undefined;
+        line?: string | undefined;
+        type?: string | undefined;
+        square?: string | undefined;
+        rectangle?: string | undefined;
+        circle?: string | undefined;
+        oval?: string | undefined;
+        triangle?: string | undefined;
+        star?: string | undefined;
+        heart?: string | undefined;
+        diamond?: string | undefined;
+        hexagon?: string | undefined;
+        pentagon?: string | undefined;
+        arrow?: string | undefined;
+        strokeColor?: string | undefined;
+        strokeWidth?: string | undefined;
+        fillColor?: string | undefined;
+        textColor?: string | undefined;
+        strokeType?: string | undefined;
+        solid?: string | undefined;
+        dashed?: string | undefined;
+        dotted?: string | undefined;
+        startPoint?: string | undefined;
+        endPoint?: string | undefined;
+        none?: string | undefined;
+        opacity?: string | undefined;
+        fontFamily?: string | undefined;
+        fontSize?: string | undefined;
+        alignment?: string | undefined;
+        format?: string | undefined;
+        alignHorizontal?: string | undefined;
+        alignVertical?: string | undefined;
+        rotation?: string | undefined;
+        rotateOptions?: string | undefined;
+        flipOptions?: string | undefined;
+        alignLeft?: string | undefined;
+        alignCenter?: string | undefined;
+        alignRight?: string | undefined;
+        alignTop?: string | undefined;
+        alignMiddle?: string | undefined;
+        alignBottom?: string | undefined;
+        bold?: string | undefined;
+        italic?: string | undefined;
+        underline?: string | undefined;
+        strikethrough?: string | undefined;
+        uppercase?: string | undefined;
+        lowercase?: string | undefined;
+        rotateRight?: string | undefined;
+        rotateLeft?: string | undefined;
+        flipHorizontal?: string | undefined;
+        flipVertical?: string | undefined;
+    }
+
+    interface ImageEditorMessagesPanesFrames {
+        title?: string | undefined;
+        frameStyle?: string | undefined;
+        none?: string | undefined;
+        single?: string | undefined;
+        multiple?: string | undefined;
+        imageRoundness?: string | undefined;
+        frameThickness?: string | undefined;
+        frameRoundness?: string | undefined;
+        strokeType?: string | undefined;
+        strokeColor?: string | undefined;
+        offset?: string | undefined;
+        framesAmount?: string | undefined;
+        solid?: string | undefined;
+        dashed?: string | undefined;
+    }
+
+    interface ImageEditorMessagesPanesShadow {
+        title?: string | undefined;
+        position?: string | undefined;
+        positionX?: string | undefined;
+        positionY?: string | undefined;
+        blur?: string | undefined;
+        spread?: string | undefined;
+        color?: string | undefined;
+        opacity?: string | undefined;
     }
 
     interface ImageEditorMessagesPanes {
         crop?: ImageEditorMessagesPanesCrop | undefined;
         resize?: ImageEditorMessagesPanesResize | undefined;
+        rotate?: ImageEditorMessagesPanesRotate | undefined;
+        adjustments?: ImageEditorMessagesPanesAdjustments | undefined;
+        filters?: ImageEditorMessagesPanesFilters | undefined;
+        redaction?: ImageEditorMessagesPanesRedaction | undefined;
+        annotations?: ImageEditorMessagesPanesAnnotations | undefined;
+        text?: ImageEditorMessagesPanesText | undefined;
+        shapes?: ImageEditorMessagesPanesShapes | undefined;
+        frames?: ImageEditorMessagesPanesFrames | undefined;
+        shadow?: ImageEditorMessagesPanesShadow | undefined;
     }
 
-    interface ImageEditorMessagesToolbar {
-        open?: string | undefined;
-        save?: string | undefined;
-        undo?: string | undefined;
-        redo?: string | undefined;
-        crop?: string | undefined;
-        resize?: string | undefined;
-        zoomIn?: string | undefined;
-        zoomOut?: string | undefined;
-        zoomDropdown?: string | undefined;
-        zoomActualSize?: string | undefined;
-        zoomFitToScreen?: string | undefined;
+    interface ImageEditorMessagesCommon {
+        width?: string | undefined;
+        height?: string | undefined;
+        cancel?: string | undefined;
+        close?: string | undefined;
+        confirm?: string | undefined;
+        apply?: string | undefined;
+        reset?: string | undefined;
+        insert?: string | undefined;
+        remove?: string | undefined;
+        delete?: string | undefined;
+        lockAspectRatio?: string | undefined;
+    }
+
+    interface ImageEditorMessagesUnsavedChanges {
+        title?: string | undefined;
+        text?: string | undefined;
+        discard?: string | undefined;
+        confirm?: string | undefined;
+    }
+
+    interface ImageEditorMessagesDeleteAnnotation {
+        title?: string | undefined;
+        text?: string | undefined;
+        cancel?: string | undefined;
+        confirm?: string | undefined;
+    }
+
+    interface ImageEditorMessagesDeleteImage {
+        title?: string | undefined;
+        text?: string | undefined;
+        cancel?: string | undefined;
+        confirm?: string | undefined;
+    }
+
+    interface ImageEditorMessagesFloatingToolbar {
+        label?: string | undefined;
+        duplicate?: string | undefined;
+        edit?: string | undefined;
+        flipHorizontal?: string | undefined;
+        flipVertical?: string | undefined;
+        delete?: string | undefined;
+        download?: string | undefined;
+        deleteImage?: string | undefined;
+    }
+
+    interface ImageEditorMessagesExport {
+        title?: string | undefined;
+        fileName?: string | undefined;
+        fileFormat?: string | undefined;
+        /** @deprecated The export dialog no longer renders a quality field. Use `saveAs.quality` to set the export quality. */
+        quality?: string | undefined;
+        fileSize?: string | undefined;
+        exportButton?: string | undefined;
+    }
+
+    interface ImageEditorMessagesPlaceholder {
+        title?: string | undefined;
+        text?: string | undefined;
+        buttonText?: string | undefined;
     }
 
     interface ImageEditorMessages {
         toolbar?: ImageEditorMessagesToolbar | undefined;
         panes?: ImageEditorMessagesPanes | undefined;
         common?: ImageEditorMessagesCommon | undefined;
-    }
-
-    interface ImageEditorSaveAs {
-        fileName?: string | undefined;
-        forceProxy?: boolean | undefined;
-        proxyURL?: boolean | undefined;
-        proxyTarget?: string | undefined;
-    }
-
-    interface ImageEditorToolbarItem {
-        type?: string | undefined;
-        overflow?: string | undefined;
-        click?: Function | undefined;
-        command?: string | undefined;
-        options?: string | undefined;
-        name?: string | undefined;
-        togglable?: boolean | undefined;
-        text?: string | undefined;
-        template?: string | Function | undefined;
-        showText?: string | undefined;
-        primary?: boolean | undefined;
-        attributes?: any;
-        enable?: boolean | undefined;
-        hidden?: boolean | undefined;
-        spriteCssClass?: string | undefined;
-        imageUrl?: string | undefined;
-        showIcon?: string | undefined;
-        icon?: string | IconDescriptor | undefined;
-        id?: string | undefined;
-    }
-
-    interface ImageEditorToolbar {
-        items?: ImageEditorToolbarItem[] | undefined;
-        click?: Function | undefined;
-        close?: Function | undefined;
-        open?: Function | undefined;
-        toggle?: Function | undefined;
-        overflow?: ToolBarOverflowOptions | undefined;
-        overflowClose?: Function | undefined;
-        overflowOpen?: Function | undefined;
+        unsavedChanges?: ImageEditorMessagesUnsavedChanges | undefined;
+        deleteAnnotation?: ImageEditorMessagesDeleteAnnotation | undefined;
+        deleteImage?: ImageEditorMessagesDeleteImage | undefined;
+        floatingToolbar?: ImageEditorMessagesFloatingToolbar | undefined;
+        export?: ImageEditorMessagesExport | undefined;
+        placeholder?: ImageEditorMessagesPlaceholder | undefined;
     }
 
     interface ImageEditorOptions {
@@ -8922,15 +9343,26 @@ declare namespace kendo.ui {
         height?: number | string | undefined;
         imageUrl?: string | undefined;
         imageLabel?: string | undefined;
+        adaptive?: boolean | undefined;
+        historyLimit?: number | undefined;
+        proxyMaxEdge?: number | undefined;
+        limits?: ImageEditorLimitsOptions | undefined;
+        fileLimits?: ImageEditorFileLimitsOptions | undefined;
+        toolbar?: boolean | ImageEditorToolbarOptions | undefined;
+        sidebar?: ImageEditorSidebarOptions | undefined;
         saveAs?: ImageEditorSaveAs | undefined;
-        toolbar?: boolean | ImageEditorToolbar | undefined;
         messages?: ImageEditorMessages | undefined;
+        change?(e: ImageEditorChangeEvent): void;
+        error?(e: ImageEditorErrorEvent): void;
+        execute?(e: ImageEditorExecuteEvent): void;
         imageLoaded?(e: ImageEditorImageLoadedEvent): void;
         imageRendered?(e: ImageEditorImageRenderedEvent): void;
-        execute?(e: ImageEditorExecuteEvent): void;
-        error?(e: ImageEditorErrorEvent): void;
+        open?(e: ImageEditorOpenEvent): void;
+        close?(e: ImageEditorCloseEvent): void;
+        select?(e: ImageEditorSelectEvent): void;
         kendoKeydown?(e: ImageEditorKendoKeydownEvent): void;
     }
+
     interface ImageEditorEvent {
         sender: ImageEditor;
         preventDefault: Function;
@@ -8941,22 +9373,46 @@ declare namespace kendo.ui {
         preventKendoKeydown: boolean;
     }
 
-    interface ImageEditorImageLoadedEvent extends ImageEditorEvent {
-        image?: any;
+    interface ImageEditorChangeEvent extends ImageEditorEvent {
+        document: ImageEditorDocument;
+        /** What produced the change: "execute", "preview", "undo", "redo", "setDocument" or "load" */
+        reason: string;
+        /** Name of the engine command that produced the change, when applicable */
+        command?: string | undefined;
     }
 
-    interface ImageEditorImageRenderedEvent extends ImageEditorEvent {
-        image?: any;
-        canvas?: HTMLElement | undefined;
-        ctx?: any;
+    interface ImageEditorErrorEvent extends ImageEditorEvent {
+        error: any;
+        message: string;
     }
 
     interface ImageEditorExecuteEvent extends ImageEditorEvent {
-        command?: string | undefined;
+        command: string;
         options?: any;
     }
 
-    interface ImageEditorErrorEvent extends ImageEditorEvent {}
+    interface ImageEditorImageLoadedEvent extends ImageEditorEvent {
+        image: HTMLImageElement;
+    }
+
+    interface ImageEditorImageRenderedEvent extends ImageEditorEvent {
+        canvas: HTMLCanvasElement;
+        ctx: CanvasRenderingContext2D;
+        image: HTMLImageElement;
+    }
+
+    interface ImageEditorOpenEvent extends ImageEditorEvent {
+        pane: string;
+    }
+
+    interface ImageEditorCloseEvent extends ImageEditorEvent {
+        pane: string;
+    }
+
+    interface ImageEditorSelectEvent extends ImageEditorEvent {
+        id: string | null;
+        annotation: ImageEditorDocumentAnnotation | null;
+    }
 
     class ListBox extends kendo.ui.Widget {
         static fn: ListBox;

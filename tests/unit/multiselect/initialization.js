@@ -113,6 +113,21 @@ import { asyncTest } from '../../helpers/unit/async-utils.js';
         assert.equal(tag.find(".k-chip-content").html(), `<span class="k-chip-label"><span class="k-scheduler-mark">${text}</span></span>`    );
     });
 
+    it("MultiSelect renders tag text when label is configured", function() {
+        let multiselect = new MultiSelect(select, {
+            dataTextField: "Text",
+            dataValueField: "Value",
+            valuePrimitive: true,
+            dataSource: [{ Text: "Engineer", Value: "Engineer" }, { Text: "Technician", Value: "Technician" }],
+            value: ["Engineer", "Technician"],
+            label: { content: "Role(s)" }
+        });
+        let tags = multiselect.tagList.children(".k-chip");
+
+        assert.equal(tags.eq(0).find(".k-chip-label").text(), "Engineer");
+        assert.equal(tags.eq(1).find(".k-chip-label").text(), "Technician");
+    });
+
     it("MultiSelect encodes data in the default tag template in multiple tag mode", function() {
         let text = 'Alex <img class="injected" src="x" onerror="alert(1)">';
         let multiselect = new MultiSelect(select, {

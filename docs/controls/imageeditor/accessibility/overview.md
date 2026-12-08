@@ -26,8 +26,10 @@ This section lists the selectors, attributes, and behavior patterns supported by
 The ImageEditor is a composite component containing:
 
  - ToolBar (`role=toolbar`);
+ - Tools sidebar (`role=toolbar`, `aria-label="Tools"`);
  - Image canvas (`role=img`);
- - Edit action pane (`role=form`);
+ - Edit action pane (`role=region`, labelled by the pane title);
+ - Annotation floating toolbar (`role=toolbar`, `aria-label="Selection actions"`, customizable through the `messages.floatingToolbar.label` option);
 
 The ToolBar follows the spec for the ToolBar component:
 
@@ -40,7 +42,7 @@ The image canvas must have an appropriate role and accessible name assigned:
 | `.k-imageeditor-canvas>canvas` | `role=img` | Indicates the canvas' role as an image. |
 |  | `aria-label` or `aria-labelledby` | Provides an accessible name for the canvas by describing the image content. |
 
-The Edit pane (present on performing crop and resize of image) follows the spec for the Form component:
+The content of the Edit pane (present when a tool such as Crop, Resize, Rotate, or Adjustments is open) follows the spec for the Form component:
 
 [Form accessibility specification]({% slug jquery_form_accessibility %})
 

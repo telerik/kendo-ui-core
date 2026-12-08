@@ -1907,6 +1907,7 @@ export const __meta__ = {
                 return html.renderChip('<span unselectable="on"><span class="k-chip-label">' +
                     tagTemplate(data) + '</span></span>', $.extend({}, options, {
                         enabled: true,
+                        label: null,
                         attr: {
                             unselectable: "on",
                             "aria-selected": true,
