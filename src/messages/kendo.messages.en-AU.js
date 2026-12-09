@@ -985,13 +985,13 @@
         "recurrenceMessages": {
           "deleteWindowTitle": "Delete Recurring Item",
           "resetSeriesWindowTitle": "Reset Series",
-          "deleteWindowOccurrence": "Delete current occurrence",
+          "deleteWindowOccurrence": "Delete this event",
           "deleteWindowSeries": "Delete the series",
           "deleteRecurringConfirmation": "Are you sure you want to delete this event occurrence?",
           "deleteSeriesConfirmation": "Are you sure you want to delete the whole series?",
           "resetSeriesConfirmation": "Are you sure you want to reset the whole series?",
           "editWindowTitle": "Edit Recurring Item",
-          "editWindowOccurrence": "Edit current occurrence",
+          "editWindowOccurrence": "Edit this event",
           "editWindowSeries": "Edit the series",
           "deleteRecurring": "Do you want to delete only this event occurrence or the whole series?",
           "editRecurring": "Do you want to edit only this event occurrence or the whole series?"

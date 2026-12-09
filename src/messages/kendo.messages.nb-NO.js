@@ -411,11 +411,11 @@ if (kendo.ui.Scheduler) {
             "deleteRecurringConfirmation": "Er du sikker på at du vil slette denne forekomsten av hendelsen?",
             "deleteSeriesConfirmation": "Er du sikker på at du vil slette hele serien?",
             "resetSeriesConfirmation": "Er du sikker på at du vil tilbakestille hele serien?",
-            "deleteWindowOccurrence": "Slett denne forekomsten",
+            "deleteWindowOccurrence": "Slett denne hendelsen",
             "deleteWindowSeries": "Slett alle forekomster",
             "deleteWindowTitle": "Slett gjentagende forekomst",
             "editRecurring": "Vil du redigere bare denne forekomsten eller alle forekomster av denne oppgaven?",
-            "editWindowOccurrence": "Rediger denne forekomsten",
+            "editWindowOccurrence": "Rediger denne hendelsen",
             "editWindowSeries": "Rediger alle forekomster",
             "editWindowTitle": "Rediger gjentagende oppgave"
         },

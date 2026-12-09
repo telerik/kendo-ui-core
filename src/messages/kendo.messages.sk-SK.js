@@ -541,10 +541,10 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   },
   "recurrenceMessages": {
     "deleteWindowTitle": "Odstránenie opakovanej udalosti",
-    "deleteWindowOccurrence": "Odstrániť aktuálnu udalosť",
+    "deleteWindowOccurrence": "Odstrániť túto udalosť",
     "deleteWindowSeries": "Odstrániť všetko",
     "editWindowTitle": "Úprava opakovanej udalosti",
-    "editWindowOccurrence": "Upraviť aktuálnu udalosť",
+    "editWindowOccurrence": "Upraviť túto udalosť",
     "editWindowSeries": "Upraviť všetko",
     "deleteRecurring": "Chcete odstrániť len túto udalosť alebo aj všetky jej opakovania?",
     "deleteRecurringConfirmation": "Naozaj chcete odstrániť tento výskyt udalosti?",

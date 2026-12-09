@@ -643,13 +643,13 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   "recurrenceMessages": {
     "deleteWindowTitle": "Xóa các mục định kỳ",
     "resetSeriesWindowTitle": "Thiết lập lại chuỗi",
-    "deleteWindowOccurrence": "Xóa sự xuất hiện hiện tại",
+    "deleteWindowOccurrence": "Xóa sự kiện này",
     "deleteWindowSeries": "Xóa chuỗi",
     "deleteRecurringConfirmation": "Bạn có thực sự muốn xóa sự kiện này?",
     "deleteSeriesConfirmation": "Bạn có thực sự muốn xóa bỏ toàn bộ chuỗi này?",
     "resetSeriesConfirmation": "Bạn có chắc chắn muốn đặt lại toàn bộ chuỗi không?",
     "editWindowTitle": "Sửa các mục định kỳ",
-    "editWindowOccurrence": "Sửa sự xuất hiện hiện tại",
+    "editWindowOccurrence": "Sửa sự kiện này",
     "editWindowSeries": "Sửa chuỗi",
     "deleteRecurring": "Bạn muốn xóa chỉ sự kiện này hay toàn bộ chuỗi?",
     "editRecurring": "Bạn muốn sửa chỉ sự kiện này hay toàn bộ chuỗi?"

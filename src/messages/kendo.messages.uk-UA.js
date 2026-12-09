@@ -409,11 +409,11 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
     "deleteRecurringConfirmation": "Ви впевнені, що хочете видалити це повторення події?",
     "deleteSeriesConfirmation": "Ви впевнені, що хочете видалити всю серію?",
     "resetSeriesConfirmation": "Ви впевнені, що хочете скинути всю серію?",
-    "deleteWindowOccurrence": "Delete current occurrence",
+    "deleteWindowOccurrence": "Delete this event",
     "deleteWindowSeries": "Delete the series",
     "deleteWindowTitle": "Delete Recurring Item",
     "editRecurring": "Do you want to edit only this event occurrence or the whole series?",
-    "editWindowOccurrence": "Edit current occurrence",
+    "editWindowOccurrence": "Edit this event",
     "editWindowSeries": "Edit the series",
     "editWindowTitle": "Edit Recurring Item"
   },

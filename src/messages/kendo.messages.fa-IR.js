@@ -515,10 +515,10 @@
             },
             "recurrenceMessages": {
                 "deleteWindowTitle": "Delete Recurring Item",
-                "deleteWindowOccurrence": "Delete current occurrence",
+                "deleteWindowOccurrence": "Delete this event",
                 "deleteWindowSeries": "Delete the series",
                 "editWindowTitle": "Edit Recurring Item",
-                "editWindowOccurrence": "Edit current occurrence",
+                "editWindowOccurrence": "Edit this event",
                 "editWindowSeries": "Edit the series",
                 "deleteRecurring": "Do you want to delete only this event occurrence or the whole series?",
                 "deleteRecurringConfirmation": "آیا مطمئن هستید که می‌خواهید این رخداد رویداد را حذف کنید؟",

@@ -627,10 +627,10 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   },
   "recurrenceMessages": {
     "deleteWindowTitle": "Fshije artikullin e përsëritur",
-    "deleteWindowOccurrence": "Fshije dukurin e tanishme",
+    "deleteWindowOccurrence": "Fshije këtë ngjarje",
     "deleteWindowSeries": "Fshini serinë",
     "editWindowTitle": "Redakto artikullin e përsëritur",
-    "editWindowOccurrence": "Redakto dukurin e tanishme",
+    "editWindowOccurrence": "Redakto këtë ngjarje",
     "editWindowSeries": "Redakto serinë",
     "deleteRecurring": "Doni të fshini vetëm këtë dukuri apo të gjithë serinë?",
     "deleteRecurringConfirmation": "Jeni i sigurt që dëshironi të fshini këtë përsëritje të ngjarjes?",

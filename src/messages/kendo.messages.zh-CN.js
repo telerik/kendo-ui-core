@@ -832,13 +832,13 @@
                 "recurrenceMessages": {
                     "deleteWindowTitle": "删除周期类型事件",
                     "resetSeriesWindowTitle": "重置周期事件",
-                    "deleteWindowOccurrence": "删除当前事件",
+                    "deleteWindowOccurrence": "删除此事件",
                     "deleteWindowSeries": "删除整个周期事件",
                     "deleteRecurringConfirmation": "你确定要删除当前事件？",
                     "deleteSeriesConfirmation": "你确定要删除整个周期事件？",
                     "resetSeriesConfirmation": "确定要重置整个周期事件吗？",
                     "editWindowTitle": "编辑周期类型事件",
-                    "editWindowOccurrence": "编辑当前事件",
+                    "editWindowOccurrence": "编辑此事件",
                     "editWindowSeries": "编辑整个周期事件",
                     "deleteRecurring": "你想仅删除当前事件还是整个周期事件？",
                     "editRecurring": "你想仅编辑当前事件还是整个周期事件？"

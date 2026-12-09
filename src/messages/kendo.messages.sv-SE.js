@@ -451,11 +451,11 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
     "deleteRecurringConfirmation": "Är du säker på att du vill ta bort den här förekomsten av händelsen?",
     "deleteSeriesConfirmation": "Är du säker på att du vill ta bort hela serien?",
     "resetSeriesConfirmation": "Är du säker på att du vill återställa hela serien?",
-    "deleteWindowOccurrence": "Ta bort nuvarande upprepning",
+    "deleteWindowOccurrence": "Ta bort den här händelsen",
     "deleteWindowSeries": "Ta bort serien",
     "deleteWindowTitle": "Ta bort återkommande objekt",
     "editRecurring": "Vill du redigera enbart detta tillfälle eller hela serien?",
-    "editWindowOccurrence": "Redigera återkommande tillfälle",
+    "editWindowOccurrence": "Redigera den här händelsen",
     "editWindowSeries": "Redigera serie",
     "editWindowTitle": "Redigera återkommande objekt"
   },

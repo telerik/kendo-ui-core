@@ -873,7 +873,7 @@
           "deleteWindowSeries": "Alle Wiederholungen des Termins löschen",
           "deleteWindowTitle": "Diesen Termin und alle Wiederholungen löschen",
           "editRecurring": "Möchten Sie nur diesen Termin oder alle Wiederholungen bearbeiten?",
-          "editWindowOccurrence": "Aktuelles Ereignis bearbeiten",
+          "editWindowOccurrence": "Diesen Termin bearbeiten",
           "editWindowSeries": "Serie bearbeiten",
           "editWindowTitle": "Wiederholungseintrag bearbeiten",
           "resetSeriesWindowTitle": "Serie zurücksetzen",

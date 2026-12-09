@@ -723,10 +723,10 @@
         },
         "recurrenceMessages": {
           "deleteWindowTitle": "Eliminar elemento recurrente",
-          "deleteWindowOccurrence": "Eliminar ocurrencia actual",
+          "deleteWindowOccurrence": "Eliminar este evento",
           "deleteWindowSeries": "Eliminar la serie",
           "editWindowTitle": "Editar elemento recurrente",
-          "editWindowOccurrence": "Editar ocurrencia actual",
+          "editWindowOccurrence": "Editar este evento",
           "editWindowSeries": "Editar la serie",
           "deleteRecurring": "¿Quiere eliminar esta ocurrencia del evento o la serie completa?",
           "editRecurring": "¿Quiere editar esta ocurrencia del evento o la serie completa?",

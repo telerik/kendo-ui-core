@@ -727,13 +727,13 @@
         "recurrenceMessages": {
           "deleteWindowTitle": "刪除週期類型事件",
           "resetSeriesWindowTitle": "重置週期事件",
-          "deleteWindowOccurrence": "刪除當前事件",
+          "deleteWindowOccurrence": "刪除此事件",
           "deleteWindowSeries": "刪除整個週期事件",
           "deleteRecurringConfirmation": "你確定要刪除當前事件？",
           "deleteSeriesConfirmation": "你確定要刪除整個週期事件？",
           "resetSeriesConfirmation": "確定要重設整個週期事件嗎？",
           "editWindowTitle": "編輯週期類型事件",
-          "editWindowOccurrence": "編輯當前事件",
+          "editWindowOccurrence": "編輯此事件",
           "editWindowSeries": "編輯整個週期事件",
           "deleteRecurring": "你想僅刪除當前事件還是整個週期事件？",
           "editRecurring": "你想僅編輯當前事件還是整個週期事件？"

@@ -27,7 +27,7 @@ To facilitate the common project types, Kendo UI ships the following combined sc
 *  The `kendo.ui.core.min.js` contains all widgets supported by the [Kendo UI Core distribution](https://github.com/telerik/kendo-ui-core). The relevant script is available in the [Kendo UI Core package](https://www.nuget.org/packages/KendoUICore/) as well.
 *  The `kendo.all.min.js` contains a minified version of all features provided by Kendo UI.
 
-    > The `kendo.all.min.js` is available in the [Kendo UI Professional](https://www.telerik.com/kendo-ui), [Telerik UI for ASP.NET MVC](https://www.telerik.com/aspnet-mvc), and [Telerik UI for ASP.NET Core](https://www.telerik.com/aspnet-core-ui). However, the `kendo.all.min.js` does not include the `kendo.aspnetmvc.min.js`. To install it, add `kendo.aspnetmvc.min.js` to `kendo.all.min.js`, or use the [custom download builder tool](https://www.telerik.com/download/custom-download).
+    > The `kendo.all.min.js` is available in the [Kendo UI Professional](https://www.telerik.com/kendo-ui), [Telerik UI for ASP.NET MVC](https://www.telerik.com/aspnet-mvc), and [Telerik UI for ASP.NET Core](https://www.telerik.com/aspnet-core-ui). The `kendo.all.min.js` does not include `kendo.aspnetmvc.min.js`; load that script separately when using the server-side wrappers.
 
 * The `kendo.web.min.js` includes the core framework and all desktop browser widgets (previously distributed as Kendo UI Web). It is available in [Kendo UI Professional](https://www.telerik.com/kendo-ui), [Telerik UI for ASP.NET MVC](https://www.telerik.com/aspnet-mvc), and [Telerik UI for ASP.NET Core](https://www.telerik.com/aspnet-core-ui). 
 * The `kendo.dataviz.min.js` includes the core framework and all data visualization widgets (previously distributed as Kendo UI DataViz). It is available in [Kendo UI Professional](https://www.telerik.com/kendo-ui), [Telerik UI for ASP.NET MVC](https://www.telerik.com/aspnet-mvc), and [Telerik UI for ASP.NET Core](https://www.telerik.com/aspnet-core-ui).
@@ -41,13 +41,15 @@ Do not register any of the combined script files together with an individual wid
 
 ## Custom Scripts
 
+> **The Custom Download tool is now deprecated**. Its last supported version is 2025.4.1321. Versions released in 2026 and later are not supported. The [Kendo UI Custom Builder CLI]({% slug kendoui_custom_builder_cli %}) lets you generate tailored Kendo UI for jQuery bundles containing only the components your application requires. In addition, the CLI integrates directly into your local development environment and build pipelines, making custom builds reproducible and easy to automate.
+
 You can create custom scripts that provide only the widgets and features your project requires.
 
 ### Employing the Download Builder
 
-Users with a commercial license might use the [custom Download Builder tool](https://www.telerik.com/download/custom-download) to create a single JavaScript file that contains only the required widgets and features.
+Users with a commercial license can use the [Custom Download Builder](https://www.telerik.com/download/custom-download) to create a single JavaScript file with the components and features they need.
 
-For a local, terminal-based workflow, refer to [Building Custom Kendo UI Scripts Locally]({% slug kendoui_custom_builder_cli %}).
+The local builder lets you reuse an existing Download Builder configuration. It does not create a list of CDN script links.
 
 > * Do not use multiple custom combined scripts, as they contain duplicate code. Instead, create one combined script file, which includes everything you need.
 > * It is not possible to load Download Builder packages by using RequireJS because the tool will not create the required AMD modules.

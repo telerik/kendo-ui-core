@@ -27,7 +27,7 @@ To facilitate the common project types, Kendo UI ships the following combined sc
 *  The `kendo.ui.core.min.js` contains all components supported by the [Kendo UI Core distribution](https://github.com/telerik/kendo-ui-core). The relevant script file is available in the [Kendo UI Core package](https://www.nuget.org/packages/KendoUICore/) as well.
 *  The `kendo.all.min.js` contains a minified version of all components and features provided by Kendo UI.
 
-    > The `kendo.all.min.js` does not include the `kendo.aspnetmvc.min.js`, which is required for the server-side wrappers of the Kendo UI widgets. To install it, add `kendo.aspnetmvc.min.js` to `kendo.all.min.js`, or use the [custom download builder tool](https://www.telerik.com/download/custom-download).
+    > The `kendo.all.min.js` does not include `kendo.aspnetmvc.min.js`, which is required for the server-side wrappers. Load `kendo.aspnetmvc.min.js` separately after `kendo.all.min.js` or your custom script.
 
 * The `kendo.web.min.js` includes the core framework and all desktop browser components (previously distributed as Kendo UI Web). It is available in [Kendo UI Professional](https://www.telerik.com/kendo-ui), [Telerik UI for ASP.NET Core](https://www.telerik.com/aspnet-core-ui), and [Telerik UI for ASP.NET MVC](https://www.telerik.com/aspnet-mvc).
 * The `kendo.dataviz.min.js` includes the core framework and all data visualization components (previously distributed as Kendo UI DataViz). It is available in [Kendo UI Professional](https://www.telerik.com/kendo-ui), [Telerik UI for ASP.NET Core](https://www.telerik.com/aspnet-core-ui), and [Telerik UI for ASP.NET MVC](https://www.telerik.com/aspnet-mvc).
@@ -45,7 +45,9 @@ You can create custom scripts that provide only the components and features your
 
 ### Employing the Download Builder
 
-Users with a commercial license can use the [custom Download Builder tool](https://www.telerik.com/download/custom-download) to create a single JavaScript file that contains only the required UI components and features.
+Users with a commercial license can use the [Custom Download Builder](https://www.telerik.com/download/custom-download) to create a single JavaScript file with the components and features they need.
+
+The [local builder](https://www.telerik.com/kendo-jquery-ui/documentation/intro/installation/custom-builder-cli) lets you select components and features and reuse an existing Download Builder configuration. You can run it from a terminal or as part of your build pipeline. It does not create a list of CDN script links. Load `kendo.aspnetmvc.min.js` separately after the generated script.
 
 > **Important:** The Custom Download Builder requires a commercial license. If you use a trial license, use a prebuilt bundle available to your account or contact [Telerik Support](https://www.telerik.com/account/support-tickets/) to confirm which custom-build options are available. For more information about commercial and trial licenses, refer to the [Licensing FAQ]({% slug licensing-faq %}).
 

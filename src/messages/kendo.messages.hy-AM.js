@@ -404,11 +404,11 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
     "deleteRecurringConfirmation": "Վստա՞հ եք, որ ցանկանում եք ջնջել իրադարձության այս կրկնությունը:",
     "deleteSeriesConfirmation": "Վստա՞հ եք, որ ցանկանում եք ջնջել ամբողջ շարքը:",
     "resetSeriesConfirmation": "Վստա՞հ եք, որ ցանկանում եք վերակայել ամբողջ շարքը:",
-    "deleteWindowOccurrence": "Delete current occurrence",
+    "deleteWindowOccurrence": "Delete this event",
     "deleteWindowSeries": "Delete the series",
     "deleteWindowTitle": "Delete Recurring Item",
     "editRecurring": "Do you want to edit only this event occurrence or the whole series?",
-    "editWindowOccurrence": "Edit current occurrence",
+    "editWindowOccurrence": "Edit this event",
     "editWindowSeries": "Edit the series",
     "editWindowTitle": "Edit Recurring Item"
   },

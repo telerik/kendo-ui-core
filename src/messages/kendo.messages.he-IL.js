@@ -632,11 +632,11 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
       "deleteRecurringConfirmation": "האם אתה בטוח שברצונך למחוק מופע אירוע זה?",
       "deleteSeriesConfirmation": "האם אתה בטוח שברצונך למחוק את הסדרה כולה?",
       "resetSeriesConfirmation": "האם אתה בטוח שברצונך לאפס את הסדרה כולה?",
-    "deleteWindowOccurrence": "מחיקת אירוע בודד",
+    "deleteWindowOccurrence": "מחק אירוע זה",
     "deleteWindowSeries": "מחק סדרת ארועים",
     "deleteWindowTitle": "מחק אירוע מחזורי",
     "editRecurring": "האם הנך בטוח כי ברצונך לשנות אירוע זה או את כל הסדרה ?",
-    "editWindowOccurrence": "שינוי אירוע בודד",
+    "editWindowOccurrence": "שינוי אירוע זה",
     "editWindowSeries": "שינוי סדרת אירועים",
     "editWindowTitle": "שינוי אירוע מחזורי"
   },

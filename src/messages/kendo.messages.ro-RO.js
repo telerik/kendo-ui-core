@@ -417,11 +417,11 @@ if (kendo.ui.Scheduler) {
         "deleteRecurringConfirmation": "Sigur doriți să ștergeți această apariție a evenimentului?",
         "deleteSeriesConfirmation": "Sigur doriți să ștergeți întreaga serie?",
         "resetSeriesConfirmation": "Sigur doriți să resetați întreaga serie?",
-        "deleteWindowOccurrence": "Ștergeți această ocurența",
+        "deleteWindowOccurrence": "Ștergeți acest eveniment",
         "deleteWindowSeries": "Ștergeți toată seria",
         "deleteWindowTitle": "Ștergeți elementul recurent",
         "editRecurring": "Doriți să editați doar această ocurența sau toată seria?",
-        "editWindowOccurrence": "Editați această ocurența",
+        "editWindowOccurrence": "Editați acest eveniment",
         "editWindowSeries": "Editați toată seria",
         "editWindowTitle": "Editați elementul recurent"
       },

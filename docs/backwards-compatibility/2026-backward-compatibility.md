@@ -11,11 +11,44 @@ position: 1
 
 This article lists the breaking or important changes in the 2026 releases of Kendo UI. For the complete list of changes in the UI components, see the [product release history](https://www.telerik.com/support/whats-new/kendo-ui/release-history).
 
-## Kendo UI 2026 Q4
+## Kendo UI 2026 December
+
+### Grid Column Header Title
+
+The Grid no longer adds a `title` attribute with the grouping keyboard shortcut to column header cells. Custom header titles are not affected.
+
+You can still group or ungroup a column by pressing `Ctrl`+`Space` when grouping and keyboard navigation are enabled. To add your own header tooltip, use [`columns.headerAttributes`](/api/ui/grid/configuration/columns#columnsheaderattributes).
+
+### PDFViewer PDF.js Update
+
+The PDFViewer has been updated to use `@progress/kendo-pdfviewer-common` 2.0.0 and PDF.js 6.5.438. If your application loads PDF.js separately, update the library and its worker to matching versions. For an example, see [PDF.js Processing]({% slug pdfjs_processing_pdfviewer_widget %}).
+
+### Scheduler Multi-Day Timed Events
+
+Starting with the **2026 December** release, timed events that cross midnight are rendered in the all-day row instead of the time grid in the Day, Week, and WorkWeek views, when the all-day row is visible. An event ending exactly at midnight does not occupy the next day.
+
+These events use the all-day event template and the all-day move and resize behavior. The built-in template shows short start and end times, with a continuation arrow in place of a time when the event continues beyond that side of the visible range. The event element now has the `k-event-all-day` class, and its built-in time labels use `k-event-all-day-time`. 
+
+A custom [`allDayEventTemplate`](/api/ui/scheduler/configuration/alldayeventtemplate) replaces the built-in times, while continuation arrows remain. For example, use the following template to display timed event times in a 24-hour format:
+
+```javascript
+$("#scheduler").kendoScheduler({
+    allDayEventTemplate: function(event) {
+        var title = kendo.htmlEncode(event.title);
+        if (event.isAllDay) {
+            return title;
+        }
+        return kendo.toString(event.start, "HH:mm") + " " + title + " " +
+            kendo.toString(event.end, "HH:mm");
+    }
+});
+```
+
+This example shows both event times, even if one is outside the visible range. To show events that cross midnight in the time grid instead, set [`allDaySlot`](/api/ui/scheduler/configuration/alldayslot) to `false`. This also hides the all-day row.
 
 ### Scheduler Quick Create and Event Overview Popovers
 
-Starting with the **2026 Q4** release in December 2026, the Scheduler uses quick-create and event-overview popovers by default in desktop rendering mode. These changes do not affect adaptive phone or tablet rendering.
+Starting with the **2026 December** release, the Scheduler uses quick-create and event-overview popovers by default in desktop rendering mode. These changes do not affect adaptive phone or tablet rendering.
 
 Clicking or double-clicking an empty slot now opens the quick-create popover instead of opening the full editor on double-click. When `selectable` is enabled, pressing `Enter` on a focused slot also opens the popover. The popover is available when event creation is enabled for the current view. The Scheduler fires the `add` event before opening it.
 
@@ -36,7 +69,7 @@ $("#scheduler").kendoScheduler({
 
 ### Scheduler Recurrence Button and Summary
 
-Starting with the **2026 Q4** release in December 2026, the Scheduler Create/Edit Event dialog displays a dedicated recurrence button and summary. Custom CSS or DOM queries that depend on the previous recurrence control markup may need to be updated.
+Starting with the **2026 December** release, the Scheduler Create/Edit Event dialog displays a dedicated recurrence button and summary. Custom CSS or DOM queries that depend on the previous recurrence control markup may need to be updated.
 
 The recurrence editor labels `Repeats every`, `On`, and `Ends` no longer include a trailing colon. The built-in translations use the updated text in both client-side and server-side rendered Scheduler instances. If you override these messages in a custom translation, remove the trailing colon from the corresponding values.
 
@@ -51,6 +84,8 @@ $("#scheduler").kendoScheduler({
 ```
 
 The recurrence button now has a label for each state. It uses `messages.recurrenceEditor.makeRecurring` (`"Make recurring"`) when the event does not repeat. When the event already repeats, it uses the new `messages.recurrenceEditor.editRecurring` key (`"Edit recurrence"`). Set either message to customize the corresponding label.
+
+## Kendo UI 2026 Q4
 
 ### Kendo CDN Services Are Deprecated
 

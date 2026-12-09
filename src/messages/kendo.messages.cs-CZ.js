@@ -879,13 +879,13 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   "recurrenceMessages": {
     "deleteWindowTitle": "Smazat opakovanou událost",
     "resetSeriesWindowTitle": "Obnovit řady",
-    "deleteWindowOccurrence": "Smazat vybranou událost",
+    "deleteWindowOccurrence": "Smazat tuto událost",
     "deleteWindowSeries": "Smazat vše",
     "deleteRecurringConfirmation": "Opravdu chcete smazat tento výskyt události?",
     "deleteSeriesConfirmation": "Opravdu chcete smazat celou řadu?",
     "resetSeriesConfirmation": "Opravdu chcete obnovit celou řadu?",
     "editWindowTitle": "Upravit opakující se událost",
-    "editWindowOccurrence": "Upravit jen vybranou událost",
+    "editWindowOccurrence": "Upravit tuto událost",
     "editWindowSeries": "Upravit vše",
     "deleteRecurring": "Chcete smazat jen vybranou událost, nebo i všechna opakování?",
     "editRecurring": "Chcete upravit jen vybranou událost, nebo i všechna opakování?"

@@ -751,11 +751,11 @@ if (kendo.ui.PivotGrid) {
         "selectView": "Sélectionner la vue",
         "recurrenceMessages": {
           "deleteRecurring": "Voulez-vous supprimer seulement cet évènement ou toute la série ?",
-          "deleteWindowOccurrence": "Suppression de l'élément courant",
+          "deleteWindowOccurrence": "Supprimer cet événement",
           "deleteWindowSeries": "Suppression de toute la série",
           "deleteWindowTitle": "Suppression d'un élément récurrent",
           "editRecurring": "Voulez-vous modifier seulement cet évènement ou toute la série ?",
-          "editWindowOccurrence": "Modifier l'occurrence courante",
+          "editWindowOccurrence": "Modifier cet événement",
           "editWindowSeries": "Modifier la série",
           "editWindowTitle": "Modification de l'élément courant",
           "resetSeriesWindowTitle": "Réinitialiser la série",

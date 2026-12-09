@@ -618,11 +618,11 @@
         },
         "recurrenceMessages": {
           "deleteWindowTitle": "Διαγραφή επαναλαμβανόμενων αντικειμένων",
-          "deleteWindowOccurrence": "Διαγραφή τρέχουσας εμφάνισης",
+          "deleteWindowOccurrence": "Διαγραφή αυτού του συμβάντος",
           "resetSeriesWindowTitle": "Επαναφορά σειράς",
           "deleteWindowSeries": "Διαγραφή της σειράς",
           "editWindowTitle": "Επεξεργασία επαναλαμβανόμενου αντικειμένου",
-          "editWindowOccurrence": "Επεξεργασία τρέχουσας εμφάνισης",
+          "editWindowOccurrence": "Επεξεργασία αυτού του συμβάντος",
           "editWindowSeries": "Επεξεργασία της σειράς",
           "deleteRecurring": "Θέλετε να διαγράψετε μόνο αυτό το γεγονός ή ολόκληρη τη σειρά;",
           "deleteRecurringConfirmation": "Είστε βέβαιοι ότι θέλετε να διαγράψετε αυτήν την εμφάνιση του συμβάντος;",

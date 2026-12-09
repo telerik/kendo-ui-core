@@ -476,10 +476,10 @@
         },
         "event": "Evento",
         "recurrenceMessages": {
-          "deleteWindowOccurrence": "Rimuovi questa accorrenza",
+          "deleteWindowOccurrence": "Rimuovi questo evento",
           "deleteWindowSeries": "Rimuovi la serie",
           "deleteWindowTitle": "Rimuovi elemento ricorrente",
-          "editWindowOccurrence": "Modifica l'evento corrente",
+          "editWindowOccurrence": "Modifica questo evento",
           "editWindowSeries": "Modifica la serie",
           "editWindowTitle": "Modifica elemento ricorrente",
           "deleteRecurring": "Vuoi rimuovere solo questo evento o la serie completa?",

@@ -21,24 +21,65 @@ The following table showcases the compatibility between {{ site.product }} and t
 {% if site.core %}
 | Major Releases												                                             | Compatible PDF.JS Versions |
 | :---															                                             | :---			             |
+| {{ site.product }} 2026 December | 6.5.438 |
 | [{{ site.product }} 2025.1.211 (2025 Q1)](https://www.telerik.com/support/whats-new/aspnet-core-ui/release-history/telerik-ui-for-asp-net-core-2025-1-211-(2025-q1))  | 4.6.82   |
 | [{{ site.product }} 2024.4.1112 (2024 Q4)](https://www.telerik.com/support/whats-new/aspnet-core-ui/release-history/telerik-ui-for-asp-net-core-2024-4-1112-(2024-q4))| 4.3.136  |
 | [{{ site.product }} 2024.3.1015](https://www.telerik.com/support/whats-new/aspnet-core-ui/release-history/telerik-ui-for-asp-net-core-2024-3-1015)  | 3.x, 2.x |
 {% else %}
 | Major Releases												                                             | Compatible PDF.JS Versions |
 | :---															                                             | :---			             |
+| {{ site.product }} 2026 December | 6.5.438 |
 | [{{ site.product }} 2025.1.211 (2025 Q1)](https://www.telerik.com/support/whats-new/aspnet-mvc/release-history/telerik-ui-for-asp-net-mvc-2025-1-211-(2025-q1))  | 4.6.82   |
 | [{{ site.product }} 2024.4.1112 (2024 Q4)](https://www.telerik.com/support/whats-new/aspnet-mvc/release-history/telerik-ui-for-asp-net-mvc-2024-4-1112-(2024-q4))| 4.3.136  |
 | [{{ site.product }} 2024.3.1015](https://www.telerik.com/support/whats-new/aspnet-mvc/release-history/telerik-ui-for-asp-net-mvc-2024-3-1015)  | 3.x, 2.x |
 {% endif %}
 
-## Configuring with {{ site.product }} 2024 Q4 and Later
+Starting with the 2026 December release, the PDFViewer uses PDF.js 6.5.438. If you load PDF.js separately, update both the library and the worker to the same version.
 
-Starting with version 2024.4.1112 (2024 Q4), the PDFViewer requires PDF.js version 4.x.x or later.
+## Configuring with {{ site.product }} 2026 December and Later
 
-Since PDF.js 4 (versions 4.x.x) uses <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules" target="_blank">ECMAScript modules</a>, the [required Kendo UI scripts]({% slug copyclientresources_aspnetmvc6_aspnetmvc%}) must be included as modules. Also, enable the `RenderAsModule` option, which will add `type="module"` to the initialization scripts of all Telerik UI components in the application.
+The following example uses {{ site.product }} 2026.4.1209 and PDF.js 6.5.438. Enable `RenderAsModule` as shown in the 2024 Q4 section below.
 
-The following example demonstrates how to configure the PDFViewer to use PDF.js processing with PDF.js 4.
+```Razor _Layout
+    <link href="https://cdn.jsdelivr.net/npm/@@progress/kendo-theme-default@14.11.1/dist/default-ocean-blue.css" rel="stylesheet" type="text/css" />
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" type="module"></script>
+    <script src="https://unpkg.com/pdfjs-dist@6.5.438/build/pdf.mjs" type="module"></script>
+    <script src="https://unpkg.com/pdfjs-dist@6.5.438/build/pdf.worker.mjs" type="module"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@@progress/kendo-ui@2026.4.1209/umd/kendo.all.min.js" type="module"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@@progress/kendo-ui@2026.4.1209/umd/kendo.aspnetmvc.min.js" type="module"></script>
+```
+```HtmlHelper
+    @(Html.Kendo().PDFViewer()
+        .Name("pdfviewer")
+        .PdfjsProcessing(pdf => pdf.File(Url.Content("~/shared/web/pdfViewer/sample.pdf")))
+        .Height(800)
+    )
+
+    <script type="module">
+        $(document).ready(() => {
+            var pdfviewer = $('#pdfviewer').data('kendoPdfViewer');
+            console.log(pdfviewer);
+        })
+    </script>
+```
+{% if site.core %}
+```TagHelper
+    <kendo-pdfviewer name="pdfviewer" height="800">
+        <pdfjs-processing file="@Url.Content("~/shared/web/pdfViewer/sample.pdf")" />
+    </kendo-pdfviewer>
+
+    <script type="module">
+        $(document).ready(() => {
+            var pdfviewer = $('#pdfviewer').data('kendoPdfViewer');
+            console.log(pdfviewer);
+        })
+    </script>
+```
+{% endif %}
+
+## Configuring with {{ site.product }} 2024 Q4 Through November 2026
+
+Starting with version 2024.4.1112 (2024 Q4), the PDFViewer requires PDF.js 4 or later. PDF.js 4 and later use <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules" target="_blank">ECMAScript modules</a>, so include the [required Kendo UI scripts]({% slug copyclientresources_aspnetmvc6_aspnetmvc%}) as modules. Also, enable `RenderAsModule` to add `type="module"` to the initialization scripts of all Telerik UI components in the application:
 
 {% if site.core %}
 ```C# Program.cs
@@ -52,6 +93,9 @@ The following example demonstrates how to configure the PDFViewer to use PDF.js 
     });
 ```
 {% endif %}
+
+The following example uses {{ site.product }} 2024.4.1112 and PDF.js 4.8.69.
+
 ```Razor _Layout
     <link href="https://cdn.jsdelivr.net/npm/@@progress/kendo-theme-default@10.0.1/dist/default-ocean-blue.css" rel="stylesheet" type="text/css" />
     <script src="https://code.jquery.com/jquery-3.7.1.min.js" type="module"></script>
@@ -63,7 +107,7 @@ The following example demonstrates how to configure the PDFViewer to use PDF.js 
 ```HtmlHelper
     @(Html.Kendo().PDFViewer()
         .Name("pdfviewer")
-        .PdfjsProcessing(pdf => pdf.File("~/shared/web/pdfViewer/sample.pdf"))
+        .PdfjsProcessing(pdf => pdf.File(Url.Content("~/shared/web/pdfViewer/sample.pdf")))
         .Height(800)
     )
 
@@ -71,13 +115,13 @@ The following example demonstrates how to configure the PDFViewer to use PDF.js 
         $(document).ready(() => {
             var pdfviewer = $('#pdfviewer').data('kendoPdfViewer');
             console.log(pdfviewer);
-        })  
+        })
     </script>
 ```
 {% if site.core %}
 ```TagHelper
     <kendo-pdfviewer name="pdfviewer" height="800">
-        <pdfjs-processing file="@Url.Content(~/shared/web/pdfViewer/sample.pdf"")" />
+        <pdfjs-processing file="@Url.Content("~/shared/web/pdfViewer/sample.pdf")" />
     </kendo-pdfviewer>
 
     <script type="module">
@@ -91,7 +135,7 @@ The following example demonstrates how to configure the PDFViewer to use PDF.js 
 
 ## Configuring with {{ site.product }} Before Version 2024 Q4
 
-The {{ site.product }} versions before 2024.4.1112 are not compatible with PDF.js version 4.x. You must use either PDF.js version 2.x or 3.x. 
+The {{ site.product }} versions before 2024.4.1112 are not compatible with PDF.js version 4.x. You must use either PDF.js version 2.x or 3.x.
 
 The following example demonstrates how to configure the PDFViewer to use PDF.js processing with PDF.js version 2.2.2.
 

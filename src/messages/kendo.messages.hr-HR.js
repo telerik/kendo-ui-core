@@ -142,7 +142,7 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
     "deleteSeriesConfirmation": "Are you sure you want to delete the whole series?",
     "resetSeriesConfirmation": "Jeste li sigurni da želite ponovno postaviti cijeli niz?",
     "editWindowTitle": "Uredi ponavljajuću stavku",
-    "editWindowOccurrence": "Uredi trenutno pojavljivanje",
+    "editWindowOccurrence": "Uredi ovaj događaj",
     "editWindowSeries": "Uredi niz događaja",
     "deleteRecurring": "Do you want to delete only this event occurrence or the whole series?",
     "editRecurring": "Do you want to edit only this event occurrence or the whole series?"

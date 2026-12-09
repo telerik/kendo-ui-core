@@ -1189,11 +1189,11 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
     "deleteSeriesConfirmation": "Сигурни ли сте, че искате да изтриете цялата серия?",
     "resetSeriesConfirmation": "Сигурни ли сте, че искате да нулирате цялата серия?",
     "resetSeriesWindowTitle": "Нулиране на серията",
-    "deleteWindowOccurrence": "Изтрий единично събитие",
+    "deleteWindowOccurrence": "Изтрий това събитие",
     "deleteWindowSeries": "Изтрий серията",
     "deleteWindowTitle": "Изтриване на повтарящо се събитие",
     "editRecurring": "Сигурен ли сте че искате да промените това събитие или цялата серия?",
-    "editWindowOccurrence": "Промени единично събитие",
+    "editWindowOccurrence": "Промени това събитие",
     "editWindowSeries": "Промени серията",
     "editWindowTitle": "Промяна на повтарящо се действие"
   },

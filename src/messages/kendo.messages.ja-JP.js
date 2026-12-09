@@ -510,10 +510,10 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   },
   "recurrenceMessages": {
     "deleteWindowTitle": "定期的な項目を削除",
-    "deleteWindowOccurrence": "現在の回を削除",
+    "deleteWindowOccurrence": "このイベントを削除",
     "deleteWindowSeries": "系列を削除",
     "editWindowTitle": "定期的な項目を編集",
-    "editWindowOccurrence": "現在の回を編集",
+    "editWindowOccurrence": "このイベントを編集",
     "editWindowSeries": "系列を編集",
     "deleteRecurring": "このイベントの回のみを削除しますか、それとも系列全体を削除しますか?",
     "deleteRecurringConfirmation": "このイベントの繰り返しを削除してもよろしいですか？",

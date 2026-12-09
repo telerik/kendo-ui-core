@@ -15,7 +15,9 @@ Represents the Kendo UI Scheduler widget. Inherits from [Widget](/api/ui/widget)
 
 ### allDayEventTemplate `String|Function`
 
-The [template](/api/kendo/methods/template) used to render the "all day" scheduler events.
+The [template](/api/kendo/methods/template) used to render all-day Scheduler events. When the all-day row is visible in the Day, Week, or WorkWeek view, the template also renders timed events that cross midnight. An event ending exactly at midnight does not occupy the next day.
+
+For these timed events, the built-in template displays the start and end times in the current culture's short time format. If an event continues beyond the visible range, a continuation arrow appears on that side instead of the time. A custom template replaces the built-in times, but continuation arrows remain visible.
 
 The fields which can be used in the template are:
 
@@ -71,7 +73,7 @@ How do I customize the display of all-day events in a Kendo UI Scheduler? Custom
 
 ### allDaySlot `Boolean` *(default: true)*
 
-If set to `true` the scheduler will display a slot for "all day" events.
+If set to `true` the scheduler will display a slot for "all day" events. In the Day, Week, and WorkWeek views, timed events that cross midnight also appear in this slot. Set the option to `false` to display those timed events in the time grid instead.
 
 > The option is a shorthand to the view's `allDaySlot` option. To define the `daySlot` visibility using a **data-** attribute set the [views.allDaySlot](/api/ui/scheduler#configuration-views.allDaySlot) option directly.
 
@@ -5018,11 +5020,11 @@ How do I customize the recurrence-related messages in Kendo UI for jQuery Schedu
                 deleteRecurring: "Do you want to delete only this event occurrence or the whole series?",
               deleteRecurringConfirmation: "Are you sure you want to delete this event occurrence?",
               deleteSeriesConfirmation: "Are you sure you want to delete the whole series?",
-                deleteWindowOccurrence: "Delete current occurrence",
+                deleteWindowOccurrence: "Delete this event",
                 deleteWindowSeries: "Delete the series",
                 deleteWindowTitle: "Delete Recurring Item",
                 editRecurring: "Do you want to edit only this event occurrence or the whole series?",
-                editWindowOccurrence: "Edit current occurrence",
+                editWindowOccurrence: "Edit this event",
                 editWindowSeries: "Edit the series",
               editWindowTitle: "Edit Recurring Item",
               resetSeriesConfirmation: "Are you sure you want to reset the whole series?",
@@ -5109,7 +5111,7 @@ How do I customize the confirmation prompt before deleting an entire recurring e
 
 ### messages.recurrenceMessages.deleteWindowOccurrence `String`
 
-The text similar to "Delete current occurrence" displayed in the scheduler event editor.
+The text similar to "Delete this event" displayed in the scheduler event editor.
 
 
 <div class="meta-api-description">
@@ -5233,7 +5235,7 @@ How do I configure the prompt text for editing recurring events in Kendo UI Sche
 
 ### messages.recurrenceMessages.editWindowOccurrence `String`
 
-The text similar to "Edit current occurrence" displayed in the scheduler event editor.
+The text similar to "Edit this event" displayed in the scheduler event editor.
 
 
 <div class="meta-api-description">
@@ -8130,17 +8132,20 @@ How do I control the height of time slots in a Kendo UI Scheduler's month view? 
 
 ### views.allDayEventTemplate `String|Function`
 
-The [template](/api/kendo/methods/template) used to render the "all day" scheduler events.
+The [template](/api/kendo/methods/template) used to render all-day Scheduler events. When the all-day row is visible in the Day, Week, or WorkWeek view, the template also renders timed events that cross midnight. An event ending exactly at midnight does not occupy the next day.
+
+For these timed events, the built-in template displays the start and end times in the current culture's short time format. If an event continues beyond the visible range, a continuation arrow appears on that side instead of the time. A custom template replaces the built-in times, but continuation arrows remain visible.
 
 The fields which can be used in the template are:
 
 * description `String` - the event description
 * end `Date` - the event end date
+* isAllDay `Boolean` - if true the event is "all day"
 * resources `Array` - the event resources
 * start `Date` - the event start date
 * title `String` - the event title
 
-> The `allDayEventTemplate` option is supported when [views.type](/api/ui/scheduler#configuration-views.type) is set to "day" or "week".
+> The `allDayEventTemplate` option is supported when [views.type](/api/ui/scheduler#configuration-views.type) is set to "day", "week", or "workWeek".
 
 
 <div class="meta-api-description">
@@ -8192,9 +8197,9 @@ How to customize all-day event display in Kendo UI Scheduler? Control and custom
 
 ### views.allDaySlot `Boolean` *(default: true)*
 
-If set to `true` the scheduler will display a slot for "all day" events.
+If set to `true` the scheduler will display a slot for "all day" events. In the Day, Week, and WorkWeek views, timed events that cross midnight also appear in this slot. Set the option to `false` to display those timed events in the time grid instead.
 
-> The `allDaySlot` option is supported when [views.type](/api/ui/scheduler#configuration-views.type) is set to "day" or "week".
+> The `allDaySlot` option is supported when [views.type](/api/ui/scheduler#configuration-views.type) is set to "day", "week", or "workWeek".
 
 
 <div class="meta-api-description">

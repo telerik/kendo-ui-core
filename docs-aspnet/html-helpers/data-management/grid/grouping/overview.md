@@ -31,6 +31,8 @@ To control grouping in the Grid, use the [`Groupable()`](https://docs.telerik.co
 ```
 {% endif %}
 
+When grouping and keyboard navigation are enabled, focus a groupable column header and press `Ctrl`+`Space` to group or ungroup that column. To enable keyboard navigation, use `Navigatable()`.
+
 > Only columns that are [bound to a field](https://docs.telerik.com/kendo-ui/api/ui/grid/configuration/columns.field) can be groupable. To enable grouping on a column bound to an object, [bind the column to a field of that object](https://docs.telerik.com/aspnet-core/knowledge-base/grid-enable-operations-for-object-column).
 
 You can also render groups by setting group expressions in the DataSource of the Grid even without enabling `Groupable`.

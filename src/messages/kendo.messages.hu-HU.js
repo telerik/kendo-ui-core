@@ -621,13 +621,13 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   },
   "recurrenceMessages": {
     "deleteWindowTitle": "Ismétlődő elem törlése",
-    "deleteWindowOccurrence": "Alkalom törlése",
+    "deleteWindowOccurrence": "Ezen esemény törlése",
     "deleteWindowSeries": "Összes ismétlődés törlése",
     "deleteRecurringConfirmation": "Biztos, hogy törölni akarja ezt az alakalmat?",
     "deleteSeriesConfirmation": "Biztos, hogy törölni akarja az összes ismétlődést?",
     "resetSeriesConfirmation": "Biztosan visszaállítja a teljes sorozatot?",
     "editWindowTitle": "Ismétlődő elem szerkesztése",
-    "editWindowOccurrence": "Alkalom szerkesztése",
+    "editWindowOccurrence": "Ezen esemény szerkesztése",
     "editWindowSeries": "Összes ismétlődés szerkesztése",
     "deleteRecurring": "Csak ezt az alkalmat szeretné törölni, vagy az összes ismétlődést?",
     "editRecurring": "Csak ezt az alkalmat szeretné szerkeszteni, vagy az összes ismétlődést?"

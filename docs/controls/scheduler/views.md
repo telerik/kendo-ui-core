@@ -61,6 +61,19 @@ The following example demonstrates how to enable all Scheduler views.
     });
     </script>
 
+## Multi-Day Timed Events
+
+In the Day, Week, and WorkWeek views, a timed event that continues past midnight appears in the all-day row. If an event ends exactly at midnight, it does not appear on the following day. To show timed events in the time grid instead, set [`allDaySlot`](/api/ui/scheduler/configuration/alldayslot) to `false`. This also hides the all-day row.
+
+By default, the Scheduler shows the start and end times using the current culture's short time format. If the event starts before or ends after the visible dates, an arrow appears instead of the time on that side. To change the event content, use [`allDayEventTemplate`](/api/ui/scheduler/configuration/alldayeventtemplate). A custom template replaces the default times, but the arrows remain.
+
+You can move and resize these events in the all-day row. If you resize an event to fit within one day, it moves to the time grid. The Scheduler keeps the original start and end times if they still form a valid event. If the end time would be earlier than the start time, the Scheduler adjusts the time at the edge you moved:
+
+* If you move the end to the start date, the event ends at midnight at the end of that day.
+* If you move the start to the end date, the event starts at midnight at the beginning of that day.
+
+For migration details, see the [2026 breaking changes]({% slug breakingchanges2026_kendoui %}).
+
 ## Custom Views
 
 The Scheduler enables you to create custom views which meet the specific project requirements by extending the default `View` classes of the Scheduler. To implement a custom view, extend (inherit from) one of the existing views.

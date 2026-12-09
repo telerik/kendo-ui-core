@@ -448,11 +448,11 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
     "deleteRecurringConfirmation": "Bu etkinlik oluşumunu silmek istediğinizden emin misiniz?",
     "deleteSeriesConfirmation": "Tüm seriyi silmek istediğinizden emin misiniz?",
     "resetSeriesConfirmation": "Tüm seriyi sıfırlamak istediğinizden emin misiniz?",
-    "deleteWindowOccurrence": "Geçerli yinelemeyi Sil",
+    "deleteWindowOccurrence": "Bu etkinliği Sil",
     "deleteWindowSeries": "Seriyi Sil",
     "deleteWindowTitle": "Tekrarlanan Öğeyi Sil",
     "editRecurring": "Sadece bu olayı mı yoksa bütün seriyi mi düzenlemek istiyorsunuz?",
-    "editWindowOccurrence": "Geçerli Olayı Düzenle",
+    "editWindowOccurrence": "Bu etkinliği düzenle",
     "editWindowSeries": "Seriyi düzenle",
     "editWindowTitle": "Tekrarlanan Öğeyi Düzenle"
   },

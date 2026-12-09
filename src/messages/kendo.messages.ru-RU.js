@@ -450,7 +450,7 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
     "deleteWindowSeries": "Удалить весь ряд",
     "deleteWindowTitle": "Удалить повторяющееся событие",
     "editRecurring": "Вы хотите внести изменение только в это событие или изменить весь ряд?",
-    "editWindowOccurrence": "Изменить текущее событие",
+    "editWindowOccurrence": "Изменить это событие",
     "editWindowSeries": "Изменить весь ряд",
     "editWindowTitle": "Изменить одно событие"
   },

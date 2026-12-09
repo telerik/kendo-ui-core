@@ -24,6 +24,8 @@ To enable grouping, set the `groupable` option to `true`. As a result, the Grid 
 
 To sort the grouped content, click the grouping tab. To toggle the sort order of the grouped data from the previous example, click **Last Name**. Each individual group can also be toggled from their expanded to collapsed state by clicking the arrow next to the respective header grouping.
 
+When grouping and keyboard navigation are enabled, focus a groupable column header and press `Ctrl`+`Space` to group or ungroup that column.
+
 **Figure 1: A Grid with its grouping functionality enabled**
 
 ![Kendo UI for jQuery Grid with Grouping Enabled](../grid-grouping.png)

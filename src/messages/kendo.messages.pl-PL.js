@@ -668,11 +668,11 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
     "deleteRecurringConfirmation": "Czy na pewno chcesz usunąć to wystąpienie wydarzenia?",
     "deleteSeriesConfirmation": "Czy na pewno chcesz usunąć całą serię?",
     "resetSeriesConfirmation": "Czy na pewno chcesz zresetować całą serię?",
-    "deleteWindowOccurrence": "Usuń bieżące wydarzenie",
+    "deleteWindowOccurrence": "Usuń to wydarzenie",
     "deleteWindowSeries": "Usuń cykl",
     "deleteWindowTitle": "Usuń wydarzenie cykliczne",
     "editRecurring": "Czy chcesz edytować pojedyńcze wydarzenie, czy cały cykl?",
-    "editWindowOccurrence": "Edytuj bieżące wydarzenie",
+    "editWindowOccurrence": "Edytuj to wydarzenie",
     "editWindowSeries": "Edytuj cykl",
     "editWindowTitle": "Edytuj wydarzenie cykliczne"
   },

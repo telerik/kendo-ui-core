@@ -627,10 +627,10 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   },
   "recurrenceMessages": {
     "deleteWindowTitle": "Избриши повторувачка ставка",
-    "deleteWindowOccurrence": "Избриши тековен настан",
+    "deleteWindowOccurrence": "Избриши го овој настан",
     "deleteWindowSeries": "Избриши ги сериите",
     "editWindowTitle": "Измени повторувачка ставка",
-    "editWindowOccurrence": "Измени тековен настан",
+    "editWindowOccurrence": "Измени го овој настан",
     "editWindowSeries": "Измени ги сериите",
     "deleteRecurring": "Дали сакате да го избришете само овој настан или целата серија?",
     "deleteRecurringConfirmation": "Дали сте сигурни дека сакате да го избришете ова повторување на настанот?",

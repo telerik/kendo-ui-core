@@ -436,11 +436,11 @@
           "deleteRecurringConfirmation": "Weet u zeker dat u dit exemplaar van de gebeurtenis wilt verwijderen?",
           "deleteSeriesConfirmation": "Weet u zeker dat u de hele reeks wilt verwijderen?",
           "resetSeriesConfirmation": "Weet u zeker dat u de hele reeks opnieuw wilt instellen?",
-          "deleteWindowOccurrence": "Verwijder exemplaar",
+          "deleteWindowOccurrence": "Verwijder deze gebeurtenis",
           "deleteWindowSeries": "Verwijder reeks",
           "deleteWindowTitle": "Verwijder terugkeerpatroon",
           "editRecurring": "Wilt u alleen dit exemplaar uit de reeks bewerken of wilt u de hele reeks bewerken?",
-          "editWindowOccurrence": "Bewerken exemplaar",
+          "editWindowOccurrence": "Bewerken deze gebeurtenis",
           "editWindowSeries": "Bewerken reeks",
           "editWindowTitle": "Bewerken terugkeerpatroon"
         },

@@ -11,11 +11,53 @@ position: 3
 
 This article lists the breaking or important changes in the 2026 releases of {{ site.product }}.
 
-## {{ site.product }} 2026 Q4
+## {{ site.product }} 2026 December
+
+### Grid Column Header Title
+
+The Grid no longer adds a `title` attribute with the grouping keyboard shortcut to column header cells. Custom header titles are not affected.
+
+You can still group or ungroup a column by pressing `Ctrl`+`Space` when grouping and keyboard navigation are enabled. To add your own header tooltip, use the column `HeaderHtmlAttributes` setting.
+
+### PDFViewer PDF.js Update
+
+The PDFViewer has been updated to use `@progress/kendo-pdfviewer-common` 2.0.0 and PDF.js 6.5.438. If your application loads PDF.js separately, update the library and its worker to matching versions. For an example, see [PDF.js Processing]({% slug htmlhelpers_pdfviewer_pdfjs_processing_aspnetcore %}).
+
+{% if site.core %}
+### Grouped DataSourceResult JSON Responses
+
+When using `Newtonsoft.Json`, JSON responses for grouped typed data no longer include `AggregateFunctionsProjection`. If your code reads this property, use the group's `Aggregates` instead. For example, replace `AggregateFunctionsProjection.Max_Age` with `Aggregates.Age.Max`. The property names in your JSON may differ depending on your serializer settings.
+
+Grouped `DataTable` results still include `AggregateFunctionsProjection`. Responses using `System.Text.Json`, standard Grid grouping, and aggregate templates are unchanged.
+{% endif %}
+
+### Scheduler Multi-Day Timed Events
+
+Starting with the **2026 December** release, timed events that cross midnight are rendered in the all-day row instead of the time grid in the Day, Week, and WorkWeek views, when the all-day row is visible. An event ending exactly at midnight does not occupy the next day.
+
+These events use the all-day event template and the all-day move and resize behavior. The built-in template shows short start and end times, with a continuation arrow in place of a time when the event continues beyond that side of the visible range. The event element now has the `k-event-all-day` class, and its built-in time labels use `k-event-all-day-time`. Update custom CSS, DOM queries, and tests that depend on the previous markup or event placement.
+
+A custom `AllDayEventTemplate` replaces the built-in times, while continuation arrows remain. For an example that uses a custom time format, see [Scheduler Templates]({% slug scheduler_templates %}#alldayeventtemplate).
+
+To show events that cross midnight in the time grid instead, set `AllDaySlot` to `false`. This also hides the all-day row.
+
+```HtmlHelper
+@(Html.Kendo().Scheduler<TaskViewModel>()
+    .Name("scheduler")
+    .AllDaySlot(false)
+)
+```
+
+{% if site.core %}
+```TagHelper
+<kendo-scheduler name="scheduler" all-day-slot="false">
+</kendo-scheduler>
+```
+{% endif %}
 
 ### Scheduler Quick Create and Event Overview Popovers
 
-Starting with the **2026 Q4** release in December 2026, the Scheduler uses quick-create and event-overview popovers by default in desktop rendering mode. These changes do not affect adaptive phone or tablet rendering.
+Starting with the **2026 December** release, the Scheduler uses quick-create and event-overview popovers by default in desktop rendering mode. These changes do not affect adaptive phone or tablet rendering.
 
 Clicking or double-clicking an empty slot now opens the quick-create popover instead of opening the full editor on double-click. When `Selectable` is enabled, pressing `Enter` on a focused slot also opens the popover. The popover is available when event creation is enabled for the current view. The Scheduler fires the `Add` event before opening it.
 
@@ -44,7 +86,7 @@ To disable both popovers:
 
 ### Scheduler Recurrence Button and Summary
 
-Starting with the **2026 Q4** release in December 2026, the Scheduler Create/Edit Event dialog displays a dedicated recurrence button and summary. Custom CSS or DOM queries that depend on the previous recurrence control markup may need to be updated.
+Starting with the **2026 December** release, the Scheduler Create/Edit Event dialog displays a dedicated recurrence button and summary. Custom CSS or DOM queries that depend on the previous recurrence control markup may need to be updated.
 
 The recurrence editor labels `Repeats every`, `On`, and `Ends` no longer include a trailing colon. The built-in translations use the updated text in both client-side and server-side rendered Scheduler instances. If you override these messages in a custom translation, remove the trailing colon from the corresponding values.
 
@@ -76,7 +118,7 @@ The recurrence button now has a label for each state. It uses the recurrence edi
 {% if site.core %}
 ### MultiSelect TagHelper `tag-mode` Is Now Enum-Typed
 
-Starting with the **2026 Q4** release in December 2026, the MultiSelect TagHelper `tag-mode` attribute accepts a `MultiSelectTagMode` enum value instead of a plain string. Replace string values such as `single` and `multiple` with the corresponding enum members.
+Starting with the **2026 December** release, the MultiSelect TagHelper `tag-mode` attribute accepts a `MultiSelectTagMode` enum value instead of a plain string. Replace string values such as `single` and `multiple` with the corresponding enum members.
 
 **Before:**
 
@@ -92,6 +134,8 @@ Starting with the **2026 Q4** release in December 2026, the MultiSelect TagHelpe
 
 The HtmlHelper `TagMode()` configuration is unchanged. This TagHelper change applies to ASP.NET Core.
 {% endif %}
+
+## {{ site.product }} 2026 Q4
 
 ### Kendo CDN Services Are Deprecated
 

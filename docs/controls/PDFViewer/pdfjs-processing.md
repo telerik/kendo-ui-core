@@ -19,19 +19,42 @@ The following table showcases the compatibility between Kendo UI and the PDFJS l
 
 | Major Releases												                                             | Compatible PDFJS Versions |
 | :---															                                             | :---			             |
+| Kendo UI 2026 December | 6.5.438 |
 | [Kendo UI 2025.1.211 (2025 Q1)](https://www.telerik.com/support/whats-new/kendo-ui/release-history/kendo-ui-for-jquery-2025-1-211-(2025-q1))  | 4.6.82   |
 | [Kendo UI 2024.4.1112 (2024 Q4)](https://www.telerik.com/support/whats-new/kendo-ui/release-history/kendo-ui-for-jquery-2024-4-1112-(2024-q4))| 4.3.136  |
 | [Kendo UI 2024.3.1015](https://www.telerik.com/support/whats-new/kendo-ui/release-history/kendo-ui-for-jquery-2024-3-1015)  | 3.x, 2.x |
 
-## Configuring with Kendo UI v2024.4.1112 and Later
+Starting with the 2026 December release, the PDFViewer uses PDF.js 6.5.438. If you load PDF.js separately, update both the library and the worker to the same version.
 
-Starting with v2024.4.1112(2024 Q4), the PDFViewer requires PDFJS version 4.x.x or later.
+## Configuring with Kendo UI 2026 December and Later
 
-The following example demonstrates how to configure the PDFViewer to use PDF.js processing with versions starting with 4.x.x
+The following example demonstrates how to configure the PDFViewer to use PDF.js 6.5.438.
 
 ```html
-    <script src="https://unpkg.com/pdfjs-dist@5.6.205/build/pdf.mjs" type="module"></script> <!-- Include pdf.js before the kendo scripts -->
-    <script src="https://unpkg.com/pdfjs-dist@5.6.205/build/pdf.worker.mjs" type="module"></script> <!-- Include pdf.worker.js before the kendo scripts -->
+    <script src="https://unpkg.com/pdfjs-dist@6.5.438/build/pdf.mjs" type="module"></script>
+    <script src="https://unpkg.com/pdfjs-dist@6.5.438/build/pdf.worker.mjs" type="module"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" type="module"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@progress/kendo-ui@2026.4.1209/umd/kendo.all.min.js" type="module"></script>
+
+    <div id="pdfviewer"></div>
+    <script type="module">
+        $("#pdfviewer").kendoPDFViewer({
+            pdfjsProcessing: {
+                file: ""
+            }
+        });
+    </script>
+```
+
+## Configuring with Kendo UI 2024 Q4 Through November 2026
+
+Starting with Kendo UI 2024.4.1112 (2024 Q4), the PDFViewer requires PDF.js 4 or later. PDF.js 4 and later use [ECMAScript modules](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules), so include the scripts and initialize the PDFViewer as modules.
+
+The following example uses Kendo UI 2025.1.211 and PDF.js 5.6.205.
+
+```html
+    <script src="https://unpkg.com/pdfjs-dist@5.6.205/build/pdf.mjs" type="module"></script>
+    <script src="https://unpkg.com/pdfjs-dist@5.6.205/build/pdf.worker.mjs" type="module"></script>
     <script src="https://code.jquery.com/jquery-3.7.1.min.js" type="module"></script>
     <script src="https://cdn.jsdelivr.net/npm/@progress/kendo-ui@2025.1.211/umd/kendo.all.min.js" type="module"></script>
 

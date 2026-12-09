@@ -139,7 +139,11 @@ The following example shows how to configure the `EventTemplate` for the Schedul
 
 ## AllDayEventTemplate
 
-The `AllDayEventTemplate` is used to render the "all day" scheduler events. The following fields are available in the template:
+Use `AllDayEventTemplate` to customize events in the all-day row. In the Day, Week, and WorkWeek views, the row also shows timed events that continue past midnight. If an event ends exactly at midnight, it does not appear on the following day.
+
+By default, these timed events show their start and end times using the current culture's short time format. If an event starts before or ends after the visible dates, an arrow appears instead of the time on that side. A custom template replaces the default times, but the arrows remain.
+
+The following fields are available in the template:
 
 - `description` (the Description of the event)
 - `end` (the End Date of the event)
@@ -148,13 +152,13 @@ The `AllDayEventTemplate` is used to render the "all day" scheduler events. The 
 - `start` (the Start Date of the event)
 - `title` (the Title of the event)
 
-The following example shows how to configure the `AllDayEventTemplate` for the Scheduler Component:
+The following example shows timed event start and end times in a 24-hour format. It shows both times even if one is outside the visible dates.
 
 ```HtmlHelper
     .AllDayEventTemplate(
-        "<div class='all-day-event'>" +
-        "<strong>#= title #</strong> - All day<br />" +
-        "</div>"
+        "# if (!isAllDay) { # #: kendo.toString(start, 'HH:mm') # # } # " +
+        "<strong>#: title #</strong> " +
+        "# if (!isAllDay) { # #: kendo.toString(end, 'HH:mm') # # } #"
     )
 ```
 {% if site.core %}
@@ -164,7 +168,7 @@ The following example shows how to configure the `AllDayEventTemplate` for the S
         start-time="new DateTime(2022, 6, 13, 7, 00, 00)"
         height="600"
         timezone="Etc/UTC"
-        all-day-event-template="<div><strong> All Day Template for #= title #</strong><br /></div>">
+        all-day-event-template="# if (!isAllDay) { # #: kendo.toString(start, 'HH:mm') # # } # <strong>#: title #</strong> # if (!isAllDay) { # #: kendo.toString(end, 'HH:mm') # # } #">
     </kendo-scheduler>
 ```
 {% endif %}

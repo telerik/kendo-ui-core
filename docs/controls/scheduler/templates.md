@@ -52,7 +52,7 @@ The following example renders the event title and time range for each Scheduler 
 
 The Scheduler provides templates for other parts of its interface:
 
-* [`allDayEventTemplate`](/api/ui/scheduler/configuration/alldayeventtemplate) customizes all-day event content.
+* [`allDayEventTemplate`](/api/ui/scheduler/configuration/alldayeventtemplate) customizes events in the all-day row, including timed events that continue past midnight in the Day, Week, and WorkWeek views. A custom template replaces the default times, but the continuation arrows remain.
 * [`dateHeaderTemplate`](/api/ui/scheduler/configuration/dateheadertemplate) customizes date headers.
 * [`groupHeaderTemplate`](/api/ui/scheduler/configuration/groupheadertemplate) customizes resource group headers.
 * [`majorTimeHeaderTemplate`](/api/ui/scheduler/configuration/majortimeheadertemplate) and [`minorTimeHeaderTemplate`](/api/ui/scheduler/configuration/minortimeheadertemplate) customize time headers.

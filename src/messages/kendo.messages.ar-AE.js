@@ -832,13 +832,13 @@
                 "recurrenceMessages": {
                     "deleteWindowTitle": "حذف العنصر المتكرر",
                     "resetSeriesWindowTitle": "إعادة ضبط السلسلة",
-                    "deleteWindowOccurrence": "حذف الحدث الحالي",
+                    "deleteWindowOccurrence": "حذف هذا الحدث",
                     "deleteWindowSeries": "حذف السلسلة",
                     "deleteRecurringConfirmation": "هل أنت متأكد من حذف هذا الحدث؟",
                     "deleteSeriesConfirmation": "هل أنت متأكد حذف السلسلة بأكملها؟",
                     "resetSeriesConfirmation": "هل أنت متأكد أنك تريد إعادة تعيين السلسلة بأكملها؟",
                     "editWindowTitle": "تعديل العنصر المتكرر",
-                    "editWindowOccurrence": "تعديل الحدث الحالي",
+                    "editWindowOccurrence": "تعديل هذا الحدث",
                     "editWindowSeries": "تعديل السلسلة",
                     "deleteRecurring": "هل تريد حذف هذا الحدث فقط أم السلسلة بأكملها؟",
                     "editRecurring": "هل تريد تعديل هذا الحدث فقط أم السلسلة بأكملها؟"

@@ -911,13 +911,13 @@ $.extend(true, kendo.ui.Scheduler.prototype.options.messages,{
   "recurrenceMessages": {
       "deleteWindowTitle": "Kustuta korduv artikkel",
       "resetSeriesWindowTitle": "Lähtesta sarjad",
-      "deleteWindowOccurrence": "Kustuta jooksvad kordused",
+      "deleteWindowOccurrence": "Kustuta see sündmus",
       "deleteWindowSeries": "Kustuta sarjad",
       "deleteRecurringConfirmation": "Kas olete kindel, et soovite kustutada selle ürituse kordumise?",
       "deleteSeriesConfirmation": "Kas olete kindel, et soovite kustutada kogu sarja?",
       "resetSeriesConfirmation": "Kas soovite kindlasti kogu sarja lähtestada?",
       "editWindowTitle": "Redigeeri korduvat artiklit",
-      "editWindowOccurrence": "Redigeeri jooksvat kordumist",
+      "editWindowOccurrence": "Redigeeri seda sündmust",
       "editWindowSeries": "Redigeeri sarju",
       "deleteRecurring": "Kas soovite kustutada vaid selle ürituse kordumist või kogu sarja kordumist?",
       "editRecurring": "Kas soovite redigeerida vaid selle ürituse kordumist või kogu sarja kordumist?"
