@@ -126,6 +126,22 @@ How can I use a custom template with editors to create new and edit the existing
         </div>
     ```
     {% endif %}
+
+    ### Use the jQuery Editor in the custom template
+
+    `Html.Kendo().EditorFor()` is an ASP.NET server-side helper, not the jQuery initialization API. To use the Kendo UI for jQuery Editor, add a `<textarea>` to the Scheduler template with `data-role="editor"` and `data-bind="value:description"`. The Scheduler initializes the widget through `data-role`. Its MVVM `value` binding synchronizes the Editor content with the event field.
+
+    ```Razor CustomEditorTemplate.cshtml
+        <div class="k-edit-label">
+            <label for="description">Description</label>
+        </div>
+        <div data-container-for="description" class="k-edit-field">
+            <textarea id="description" name="description" data-role="editor" data-bind="value:description"></textarea>
+        </div>
+    ```
+
+    For more information, see [Getting Started with the Kendo UI for jQuery Editor](https://docs.telerik.com/kendo-ui/controls/editor/get-started), [MVVM value binding](https://docs.telerik.com/kendo-ui/framework/mvvm/bindings/value), and the [Scheduler `editable.template` API reference](https://docs.telerik.com/kendo-ui/api/ui/scheduler/configuration/editable#editabletemplate).
+
     ```Model
     using Kendo.Mvc.UI;
 

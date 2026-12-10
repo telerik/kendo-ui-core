@@ -72,6 +72,7 @@ Declare the `TaskViewModel` view model. It must implement the `ISchedulerEvent` 
         public int? RecurrenceID { get; set; }
         public string RecurrenceException { get; set; }
         public bool IsAllDay { get; set; }
+        public bool IsReadonly { get; set; }
         public int? OwnerID { get; set; }
 
         public Task ToEntity()
@@ -100,6 +101,7 @@ Declare the `TaskViewModel` view model. It must implement the `ISchedulerEvent` 
         string Title { get; set; }
         string Description { get; set; }
         bool IsAllDay { get; set; }
+        bool IsReadonly { get; set; }
         DateTime Start { get; set; }
         DateTime End { get; set; }
         string StartTimezone { get; set; }

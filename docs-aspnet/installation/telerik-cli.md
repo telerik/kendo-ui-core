@@ -27,6 +27,8 @@ The [Telerik CLI NuGet package](https://www.nuget.org/packages/Telerik.CLI) is h
 dotnet tool install -g Telerik.CLI
 ````
 
+To configure package sources for this installation, see Microsoft's [dotnet tool install options](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-tool-install#options). Use `--add-source` to add a feed; use `--source` to replace the configured sources for this command.
+
 Without the `-g` flag, .NET installs the tool in the current folder only.
 
 To verify successful installation, run:

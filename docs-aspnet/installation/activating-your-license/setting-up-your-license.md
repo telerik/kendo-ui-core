@@ -55,6 +55,8 @@ The above tools download and install a license key for you and make it available
 @[template](/_contentTemplates/licensing-templates.md#license-key-manual-steps)
 If you need to activate {{ site.product }} only in a specific app, then save `telerik-license.txt` to the root folder of your project or solution.
 
+>note The project or solution root is the source directory used for the build, not the deployed output directory. Adding the file to the server after publishing or restarting IIS does not activate binaries that were built without a valid license. Add the key before building, then rebuild and redeploy.
+
 @[template](/_contentTemplates/licensing-templates.md#license-key-update-whenever)
 
 By default, when you have an active license, the [required Kendo UI scripts]({% slug copyclientresources_aspnetmvc6_aspnetmvc%}) are activated internally. Version 2025.1.227 introduces the `ActivateKendoScripts` method that you can use to activate the Kendo UI scripts manually. Call this method if no Telerik HtmlHelper {% if site.core %}or TagHelper {% endif %} components are used in the View.
