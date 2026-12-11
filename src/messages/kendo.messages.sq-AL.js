@@ -412,6 +412,276 @@ $.extend(true, kendo.ui.Groupable.prototype.options.messages,{
 });
 }
 
+/* ImageEditor messages */
+
+if (kendo.ui.ImageEditor) {
+kendo.ui.ImageEditor.prototype.options.messages =
+$.extend(true, kendo.ui.ImageEditor.prototype.options.messages,{
+  "sidebarTools": "Mjetet",
+  "toolbar": {
+    "open": "Hap imazhin",
+    "save": "Ruaj imazhin",
+    "undo": "Kthe",
+    "redo": "Ribëj",
+    "crop": "Prit",
+    "resize": "Ndrysho madhësinë",
+    "zoomIn": "Zmadhim",
+    "zoomOut": "Zvogëlim",
+    "zoomDropdown": "Opsionet e zmadhimit",
+    "zoomFit": "Përshtat",
+    "zoomFill": "Mbush"
+  },
+  "panes": {
+    "crop": {
+      "title": "Prerja",
+      "aspectRatio": "Raporti i pamjes",
+      "aspectRatioItems": {
+        "originalRatio": "Origjinal",
+        "1:1": "1:1",
+        "3:2": "3:2",
+        "4:3": "4:3",
+        "5:4": "5:4",
+        "7:5": "7:5",
+        "16:9": "16:9",
+        "custom": "I personalizuar"
+      },
+      "orientation": "Orientimi",
+      "portrait": "Portret",
+      "landscape": "Peizazh"
+    },
+    "resize": {
+      "title": "Ndryshimi i madhësisë",
+      "scaleUnit": "Njësia e shkallëzimit",
+      "pixels": "Piksel",
+      "percents": "Përqindje",
+      "widthShort": "Gj",
+      "heightShort": "L"
+    },
+    "rotate": {
+      "title": "Rrotullimi",
+      "rotation": "Këndi i rrotullimit",
+      "rotateRight": "Rrotullo djathtas",
+      "rotateLeft": "Rrotullo majtas",
+      "flipHorizontal": "Përmbys horizontalisht",
+      "flipVertical": "Përmbys vertikalisht",
+      "rotateOptions": "Opsionet e rrotullimit",
+      "flipOptions": "Opsionet e përmbysjes"
+    },
+    "adjustments": {
+      "title": "Rregullimet",
+      "brightness": "Ndriçimi",
+      "contrast": "Kontrasti",
+      "saturation": "Ngopja",
+      "hue": "Nuanca",
+      "exposure": "Ekspozimi",
+      "blur": "Turbullimi",
+      "opacity": "Opaciteti"
+    },
+    "filters": {
+      "title": "Filtrat",
+      "none": "Asnjë",
+      "blackAndWhite": "Bardh e zi",
+      "greyscale": "Shkallë gri",
+      "sepia": "Sepia",
+      "warm": "I ngrohtë",
+      "cold": "I ftohtë",
+      "chrome": "Krom",
+      "invert": "Invertim",
+      "monochrome": "Njëngjyrësh",
+      "colorTemperature": "Temperatura e ngjyrës dhe atmosfera",
+      "colorReversal": "Invertimi i ngjyrave"
+    },
+    "redaction": {
+      "titleBlur": "Turbullimi",
+      "titlePixelate": "Pikselizimi",
+      "blur": "Turbullimi",
+      "pixelate": "Pikselizimi",
+      "shape": "Forma e mjetit të përzgjedhjes",
+      "rectangular": "Drejtkëndëshe",
+      "elliptical": "Eliptike",
+      "intensity": "Intensiteti",
+      "blurIntensity": "Intensiteti i turbullimit",
+      "pixelateIntensity": "Intensiteti i pikselizimit",
+      "rotation": "Këndi i rrotullimit",
+      "mode": "Mjeti i fshehjes"
+    },
+    "text": {
+      "title": "Teksti",
+      "fontFamily": "Fonti",
+      "fontSize": "Madhësia e fontit",
+      "alignment": "Radhitja",
+      "format": "Formatimi",
+      "fillColor": "Ngjyra e mbushjes",
+      "textOpacity": "Opaciteti i tekstit",
+      "alignHorizontal": "Radhitja horizontale",
+      "alignVertical": "Radhitja vertikale",
+      "rotation": "Këndi i rrotullimit",
+      "rotateOptions": "Opsionet e rrotullimit",
+      "flipOptions": "Opsionet e përmbysjes",
+      "alignLeft": "Radhit majtas",
+      "alignCenter": "Radhit në qendër",
+      "alignRight": "Radhit djathtas",
+      "alignTop": "Radhit lartë",
+      "alignMiddle": "Radhit në mes",
+      "alignBottom": "Radhit poshtë",
+      "bold": "I trashë",
+      "italic": "I pjerrët",
+      "underline": "I nënvizuar",
+      "strikethrough": "I mesvijëzuar",
+      "uppercase": "Shkronja të mëdha",
+      "lowercase": "Shkronja të vogla",
+      "rotateRight": "Rrotullo djathtas",
+      "rotateLeft": "Rrotullo majtas",
+      "flipHorizontal": "Përmbys horizontalisht",
+      "flipVertical": "Përmbys vertikalisht",
+      "placeholder": "Shtoni tekstin tuaj"
+    },
+    "shapes": {
+      "title": "Format dhe vijat",
+      "mode": "Formë ose vijë",
+      "shape": "Formë",
+      "line": "Vijë",
+      "type": "Lloji",
+      "square": "Katror",
+      "rectangle": "Drejtkëndësh",
+      "circle": "Rreth",
+      "oval": "Oval",
+      "triangle": "Trekëndësh",
+      "star": "Yll",
+      "heart": "Zemër",
+      "diamond": "Romb",
+      "hexagon": "Gjashtëkëndësh",
+      "pentagon": "Pesëkëndësh",
+      "arrow": "Shigjetë",
+      "strokeColor": "Ngjyra e konturit",
+      "strokeWidth": "Trashësia e konturit",
+      "fillColor": "Ngjyra e mbushjes",
+      "textColor": "Ngjyra e tekstit",
+      "strokeType": "Lloji i konturit",
+      "solid": "E plotë",
+      "dashed": "Me viza",
+      "dotted": "Me pika",
+      "startPoint": "Pika fillestare",
+      "endPoint": "Pika përfundimtare",
+      "none": "Asnjë",
+      "opacity": "Opaciteti",
+      "fontFamily": "Fonti",
+      "fontSize": "Madhësia e fontit",
+      "alignment": "Radhitja",
+      "format": "Formatimi",
+      "alignHorizontal": "Radhitja horizontale",
+      "alignVertical": "Radhitja vertikale",
+      "rotation": "Këndi i rrotullimit",
+      "rotateOptions": "Opsionet e rrotullimit",
+      "flipOptions": "Opsionet e përmbysjes",
+      "alignLeft": "Radhit majtas",
+      "alignCenter": "Radhit në qendër",
+      "alignRight": "Radhit djathtas",
+      "alignTop": "Radhit lartë",
+      "alignMiddle": "Radhit në mes",
+      "alignBottom": "Radhit poshtë",
+      "bold": "I trashë",
+      "italic": "I pjerrët",
+      "underline": "I nënvizuar",
+      "strikethrough": "I mesvijëzuar",
+      "uppercase": "Shkronja të mëdha",
+      "lowercase": "Shkronja të vogla",
+      "rotateRight": "Rrotullo djathtas",
+      "rotateLeft": "Rrotullo majtas",
+      "flipHorizontal": "Përmbys horizontalisht",
+      "flipVertical": "Përmbys vertikalisht"
+    },
+    "frames": {
+      "title": "Korniza",
+      "frameStyle": "Stili i kornizës",
+      "none": "Asnjë",
+      "single": "E vetme",
+      "multiple": "E shumëfishtë",
+      "imageRoundness": "Rrumbullakimi i imazhit",
+      "frameThickness": "Trashësia e kornizës",
+      "frameRoundness": "Rrumbullakimi i kornizës",
+      "strokeType": "Lloji i konturit",
+      "strokeColor": "Ngjyra e konturit",
+      "offset": "Largësia",
+      "framesAmount": "Numri i kornizave",
+      "solid": "E plotë",
+      "dashed": "Me viza"
+    },
+    "shadow": {
+      "title": "Hija",
+      "position": "Pozicioni",
+      "positionX": "Pozicioni X",
+      "positionY": "Pozicioni Y",
+      "blur": "Turbullimi",
+      "spread": "Përhapja",
+      "color": "Ngjyra",
+      "opacity": "Opaciteti"
+    }
+  },
+  "common": {
+    "width": "Gjerësia",
+    "height": "Lartësia",
+    "cancel": "Anulo",
+    "close": "Mbyll",
+    "confirm": "Konfirmo",
+    "apply": "Apliko",
+    "reset": "Rivendos",
+    "insert": "Vendos",
+    "remove": "Hiq",
+    "lockAspectRatio": "Kyç raportin e pamjes"
+  },
+  "unsupportedFormat": {
+    "title": "Format skedari i pamb?shtetur",
+    "text": "Formati i skedarit q? zgjodh?t nuk mb?shtetet. Provoni p?rs?ri me nj? skedar {0}.",
+    "browseFiles": "Shfleto skedar?t"
+  },
+  "failedUpload": {
+    "title": "Imazhi nuk mund t? ngarkohej",
+    "text": "Provoni p?rs?ri me nj? imazh tjet?r."
+  },
+  "unsavedChanges": {
+    "title": "Ndryshime të paruajtura",
+    "text": "Keni ndryshime të paruajtura. Klikoni Konfirmo për t'i ruajtur.",
+    "discard": "Hidh poshtë",
+    "confirm": "Konfirmo"
+  },
+  "deleteAnnotation": {
+    "title": "Fshirja e shënimit",
+    "text": "Jeni gati të fshini këtë shënim.",
+    "cancel": "Anulo",
+    "confirm": "Fshi"
+  },
+  "deleteImage": {
+    "title": "Fshirja e imazhit",
+    "text": "Jeni gati të fshini këtë imazh.",
+    "cancel": "Anulo",
+    "confirm": "Fshi"
+  },
+  "floatingToolbar": {
+    "label": "Veprimet e përzgjedhjes",
+    "duplicate": "Dyfisho",
+    "edit": "Redakto",
+    "flipHorizontal": "Përmbys horizontalisht",
+    "flipVertical": "Përmbys vertikalisht",
+    "delete": "Fshi",
+    "download": "Shkarko",
+    "deleteImage": "Fshi imazhin"
+  },
+  "export": {
+    "title": "Eksportimi i imazhit",
+    "fileName": "Emri i skedarit",
+    "fileFormat": "Formati i skedarit",
+    "fileSize": "Madhësia e skedarit:",
+    "exportButton": "Eksporto"
+  },
+  "placeholder": {
+    "title": "Gati për të krijuar?",
+    "text": "Ngarkoni një skedar JPEG, PNG ose WebP për të shfrytëzuar të gjitha aftësitë e ImageEditor.",
+    "buttonText": "Ngarko imazhin"
+  }
+});
+}
+
 /* NumericTextBox messages */
 
 if (kendo.ui.NumericTextBox) {

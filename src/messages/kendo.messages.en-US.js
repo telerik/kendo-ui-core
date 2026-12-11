@@ -840,6 +840,7 @@ $.extend(true, kendo.ui.Groupable.prototype.options.messages,{
 if (kendo.ui.ImageEditor) {
 kendo.ui.ImageEditor.prototype.options.messages =
 $.extend(true, kendo.ui.ImageEditor.prototype.options.messages,{
+  "sidebarTools": "Tools",
   "toolbar": {
     "open": "Open Image",
     "save": "Save Image",
@@ -926,20 +927,6 @@ $.extend(true, kendo.ui.ImageEditor.prototype.options.messages,{
       "pixelateIntensity": "Pixelate Intensity",
       "rotation": "Rotation",
       "mode": "Redaction Tool"
-    },
-    "annotations": {
-      "titleShapes": "Shapes and Lines",
-      "titleText": "Text",
-      "shape": "Shape",
-      "line": "Line",
-      "strokeColor": "Stroke Color",
-      "strokeWidth": "Stroke Width",
-      "fillColor": "Fill Color",
-      "textColor": "Text Color",
-      "fontFamily": "Font Family",
-      "fontSize": "Font Size",
-      "alignment": "Alignment",
-      "format": "Format"
     },
     "text": {
       "title": "Text",
@@ -1064,8 +1051,16 @@ $.extend(true, kendo.ui.ImageEditor.prototype.options.messages,{
     "reset": "Reset",
     "insert": "Insert",
     "remove": "Remove",
-    "delete": "Delete",
     "lockAspectRatio": "Lock Aspect Ratio"
+  },
+  "unsupportedFormat": {
+    "title": "Unsupported file format",
+    "text": "The file format you selected isn't supported. Try again with a {0} file.",
+    "browseFiles": "Browse files"
+  },
+  "failedUpload": {
+    "title": "Image could not be loaded",
+    "text": "Try again with a different image."
   },
   "unsavedChanges": {
     "title": "Unsaved changes",

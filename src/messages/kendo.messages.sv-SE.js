@@ -782,6 +782,277 @@ if (kendo.ui.TaskBoard) {
 
 }
 
+/* ImageEditor messages */
+
+if (kendo.ui.ImageEditor) {
+
+    kendo.ui.ImageEditor.prototype.options.messages =
+        $.extend(true, kendo.ui.ImageEditor.prototype.options.messages, {
+            "sidebarTools": "Verktyg",
+            "toolbar": {
+                "open": "Öppna bild",
+                "save": "Spara bild",
+                "undo": "Ångra",
+                "redo": "Gör om",
+                "crop": "Beskär",
+                "resize": "Ändra storlek",
+                "zoomIn": "Zooma in",
+                "zoomOut": "Zooma ut",
+                "zoomDropdown": "Zoomalternativ",
+                "zoomFit": "Anpassa",
+                "zoomFill": "Fyll"
+            },
+            "panes": {
+                "crop": {
+                    "title": "Beskär",
+                    "aspectRatio": "Bildförhållande",
+                    "aspectRatioItems": {
+                        "originalRatio": "Original",
+                        "1:1": "1:1",
+                        "3:2": "3:2",
+                        "4:3": "4:3",
+                        "5:4": "5:4",
+                        "7:5": "7:5",
+                        "16:9": "16:9",
+                        "custom": "Anpassad"
+                    },
+                    "orientation": "Orientering",
+                    "portrait": "Stående",
+                    "landscape": "Liggande"
+                },
+                "resize": {
+                    "title": "Ändra storlek",
+                    "scaleUnit": "Skalningsenhet",
+                    "pixels": "Pixlar",
+                    "percents": "Procent",
+                    "widthShort": "B",
+                    "heightShort": "H"
+                },
+                "rotate": {
+                    "title": "Rotera",
+                    "rotation": "Rotation",
+                    "rotateRight": "Rotera åt höger",
+                    "rotateLeft": "Rotera åt vänster",
+                    "flipHorizontal": "Vänd vågrätt",
+                    "flipVertical": "Vänd lodrätt",
+                    "rotateOptions": "Rotationsalternativ",
+                    "flipOptions": "Vändningsalternativ"
+                },
+                "adjustments": {
+                    "title": "Justeringar",
+                    "brightness": "Ljusstyrka",
+                    "contrast": "Kontrast",
+                    "saturation": "Mättnad",
+                    "hue": "Nyans",
+                    "exposure": "Exponering",
+                    "blur": "Oskärpa",
+                    "opacity": "Opacitet"
+                },
+                "filters": {
+                    "title": "Filter",
+                    "none": "Inget",
+                    "blackAndWhite": "Svartvitt",
+                    "greyscale": "Gråskala",
+                    "sepia": "Sepia",
+                    "warm": "Varm",
+                    "cold": "Kall",
+                    "chrome": "Krom",
+                    "invert": "Invertera",
+                    "monochrome": "Monokrom",
+                    "colorTemperature": "Färgtemperatur & stämning",
+                    "colorReversal": "Färginvertering"
+                },
+                "redaction": {
+                    "titleBlur": "Oskärpa",
+                    "titlePixelate": "Pixelering",
+                    "blur": "Oskärpa",
+                    "pixelate": "Pixelering",
+                    "shape": "Markeringsverktygets form",
+                    "rectangular": "Rektangulär",
+                    "elliptical": "Elliptisk",
+                    "intensity": "Intensitet",
+                    "blurIntensity": "Intensitet för oskärpa",
+                    "pixelateIntensity": "Intensitet för pixelering",
+                    "rotation": "Rotation",
+                    "mode": "Anonymiseringsverktyg"
+                },
+                "text": {
+                    "title": "Text",
+                    "fontFamily": "Teckensnitt",
+                    "fontSize": "Teckenstorlek",
+                    "alignment": "Justering",
+                    "format": "Formatering",
+                    "fillColor": "Fyllningsfärg",
+                    "textOpacity": "Textopacitet",
+                    "alignHorizontal": "Vågrät justering",
+                    "alignVertical": "Lodrät justering",
+                    "rotation": "Rotation",
+                    "rotateOptions": "Rotationsalternativ",
+                    "flipOptions": "Vändningsalternativ",
+                    "alignLeft": "Vänsterjustera",
+                    "alignCenter": "Centrera",
+                    "alignRight": "Högerjustera",
+                    "alignTop": "Justera överst",
+                    "alignMiddle": "Justera mitten",
+                    "alignBottom": "Justera nederst",
+                    "bold": "Fet",
+                    "italic": "Kursiv",
+                    "underline": "Understruken",
+                    "strikethrough": "Genomstruken",
+                    "uppercase": "Versaler",
+                    "lowercase": "Gemener",
+                    "rotateRight": "Rotera åt höger",
+                    "rotateLeft": "Rotera åt vänster",
+                    "flipHorizontal": "Vänd vågrätt",
+                    "flipVertical": "Vänd lodrätt",
+                    "placeholder": "Lägg till din text"
+                },
+                "shapes": {
+                    "title": "Former och linjer",
+                    "mode": "Form eller linje",
+                    "shape": "Form",
+                    "line": "Linje",
+                    "type": "Typ",
+                    "square": "Kvadrat",
+                    "rectangle": "Rektangel",
+                    "circle": "Cirkel",
+                    "oval": "Oval",
+                    "triangle": "Triangel",
+                    "star": "Stjärna",
+                    "heart": "Hjärta",
+                    "diamond": "Romb",
+                    "hexagon": "Sexhörning",
+                    "pentagon": "Femhörning",
+                    "arrow": "Pil",
+                    "strokeColor": "Linjefärg",
+                    "strokeWidth": "Linjebredd",
+                    "fillColor": "Fyllningsfärg",
+                    "textColor": "Textfärg",
+                    "strokeType": "Linjetyp",
+                    "solid": "Heldragen",
+                    "dashed": "Streckad",
+                    "dotted": "Prickad",
+                    "startPoint": "Startpunkt",
+                    "endPoint": "Slutpunkt",
+                    "none": "Ingen",
+                    "opacity": "Opacitet",
+                    "fontFamily": "Teckensnitt",
+                    "fontSize": "Teckenstorlek",
+                    "alignment": "Justering",
+                    "format": "Formatering",
+                    "alignHorizontal": "Vågrät justering",
+                    "alignVertical": "Lodrät justering",
+                    "rotation": "Rotation",
+                    "rotateOptions": "Rotationsalternativ",
+                    "flipOptions": "Vändningsalternativ",
+                    "alignLeft": "Vänsterjustera",
+                    "alignCenter": "Centrera",
+                    "alignRight": "Högerjustera",
+                    "alignTop": "Justera överst",
+                    "alignMiddle": "Justera mitten",
+                    "alignBottom": "Justera nederst",
+                    "bold": "Fet",
+                    "italic": "Kursiv",
+                    "underline": "Understruken",
+                    "strikethrough": "Genomstruken",
+                    "uppercase": "Versaler",
+                    "lowercase": "Gemener",
+                    "rotateRight": "Rotera åt höger",
+                    "rotateLeft": "Rotera åt vänster",
+                    "flipHorizontal": "Vänd vågrätt",
+                    "flipVertical": "Vänd lodrätt"
+                },
+                "frames": {
+                    "title": "Ram",
+                    "frameStyle": "Ramstil",
+                    "none": "Ingen",
+                    "single": "Enkel",
+                    "multiple": "Flera",
+                    "imageRoundness": "Bildens rundning",
+                    "frameThickness": "Ramtjocklek",
+                    "frameRoundness": "Ramens rundning",
+                    "strokeType": "Linjetyp",
+                    "strokeColor": "Linjefärg",
+                    "offset": "Förskjutning",
+                    "framesAmount": "Antal ramar",
+                    "solid": "Heldragen",
+                    "dashed": "Streckad"
+                },
+                "shadow": {
+                    "title": "Skugga",
+                    "position": "Position",
+                    "positionX": "Position X",
+                    "positionY": "Position Y",
+                    "blur": "Oskärpa",
+                    "spread": "Spridning",
+                    "color": "Färg",
+                    "opacity": "Opacitet"
+                }
+            },
+            "common": {
+                "width": "Bredd",
+                "height": "Höjd",
+                "cancel": "Avbryt",
+                "close": "Stäng",
+                "confirm": "Bekräfta",
+                "apply": "Verkställ",
+                "reset": "Återställ",
+                "insert": "Infoga",
+                "remove": "Ta bort",
+                "lockAspectRatio": "Lås bildförhållande"
+            },
+            "unsupportedFormat": {
+              "title": "Filformatet st?ds inte",
+              "text": "Filformatet du valde st?ds inte. F?rs?k igen med en {0}-fil.",
+              "browseFiles": "Bl?ddra bland filer"
+            },
+            "failedUpload": {
+              "title": "Bilden kunde inte l?sas in",
+              "text": "F?rs?k igen med en annan bild."
+            },
+            "unsavedChanges": {
+                "title": "Osparade ändringar",
+                "text": "Du har osparade ändringar. Klicka på Bekräfta för att spara dem.",
+                "discard": "Förkasta",
+                "confirm": "Bekräfta"
+            },
+            "deleteAnnotation": {
+                "title": "Ta bort anteckning",
+                "text": "Du håller på att ta bort den här anteckningen.",
+                "cancel": "Avbryt",
+                "confirm": "Ta bort"
+            },
+            "deleteImage": {
+                "title": "Ta bort bild",
+                "text": "Du håller på att ta bort den här bilden.",
+                "cancel": "Avbryt",
+                "confirm": "Ta bort"
+            },
+            "floatingToolbar": {
+                "label": "Markeringsåtgärder",
+                "duplicate": "Duplicera",
+                "edit": "Redigera",
+                "flipHorizontal": "Vänd vågrätt",
+                "flipVertical": "Vänd lodrätt",
+                "delete": "Ta bort",
+                "download": "Ladda ner",
+                "deleteImage": "Ta bort bild"
+            },
+            "export": {
+                "title": "Exportera bild",
+                "fileName": "Filnamn",
+                "fileFormat": "Filformat",
+                "fileSize": "Filstorlek:",
+                "exportButton": "Exportera"
+            },
+            "placeholder": {
+                "title": "Redo att skapa?",
+                "text": "Ladda upp en JPEG-, PNG- eller WebP-fil för att få tillgång till alla funktioner i bildredigeraren.",
+                "buttonText": "Ladda upp bild"
+            }
+        });
+}
+
 /* NumericTextBox messages */
 
 if (kendo.ui.NumericTextBox) {

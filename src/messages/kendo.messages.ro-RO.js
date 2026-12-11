@@ -768,6 +768,277 @@ if (kendo.ui.TaskBoard) {
 
 }
 
+/* ImageEditor messages */
+
+if (kendo.ui.ImageEditor) {
+
+    kendo.ui.ImageEditor.prototype.options.messages =
+        $.extend(true, kendo.ui.ImageEditor.prototype.options.messages, {
+            "sidebarTools": "Instrumente",
+            "toolbar": {
+                "open": "Deschidere imagine",
+                "save": "Salvare imagine",
+                "undo": "Anulare",
+                "redo": "Refacere",
+                "crop": "Decupare",
+                "resize": "Redimensionare",
+                "zoomIn": "Mărire",
+                "zoomOut": "Micșorare",
+                "zoomDropdown": "Opțiuni de zoom",
+                "zoomFit": "Potrivire",
+                "zoomFill": "Umplere"
+            },
+            "panes": {
+                "crop": {
+                    "title": "Decupare",
+                    "aspectRatio": "Raport de aspect",
+                    "aspectRatioItems": {
+                        "originalRatio": "Original",
+                        "1:1": "1:1",
+                        "3:2": "3:2",
+                        "4:3": "4:3",
+                        "5:4": "5:4",
+                        "7:5": "7:5",
+                        "16:9": "16:9",
+                        "custom": "Personalizat"
+                    },
+                    "orientation": "Orientare",
+                    "portrait": "Portret",
+                    "landscape": "Peisaj"
+                },
+                "resize": {
+                    "title": "Redimensionare",
+                    "scaleUnit": "Unitate de scalare",
+                    "pixels": "Pixeli",
+                    "percents": "Procente",
+                    "widthShort": "L",
+                    "heightShort": "Î"
+                },
+                "rotate": {
+                    "title": "Rotire",
+                    "rotation": "Rotație",
+                    "rotateRight": "Rotire la dreapta",
+                    "rotateLeft": "Rotire la stânga",
+                    "flipHorizontal": "Întoarcere pe orizontală",
+                    "flipVertical": "Întoarcere pe verticală",
+                    "rotateOptions": "Opțiuni de rotire",
+                    "flipOptions": "Opțiuni de întoarcere"
+                },
+                "adjustments": {
+                    "title": "Ajustări",
+                    "brightness": "Luminozitate",
+                    "contrast": "Contrast",
+                    "saturation": "Saturație",
+                    "hue": "Nuanță",
+                    "exposure": "Expunere",
+                    "blur": "Estompare",
+                    "opacity": "Opacitate"
+                },
+                "filters": {
+                    "title": "Filtre",
+                    "none": "Niciunul",
+                    "blackAndWhite": "Alb-negru",
+                    "greyscale": "Tonuri de gri",
+                    "sepia": "Sepia",
+                    "warm": "Cald",
+                    "cold": "Rece",
+                    "chrome": "Crom",
+                    "invert": "Inversare",
+                    "monochrome": "Monocrom",
+                    "colorTemperature": "Temperatură de culoare & atmosferă",
+                    "colorReversal": "Inversarea culorilor"
+                },
+                "redaction": {
+                    "titleBlur": "Estompare",
+                    "titlePixelate": "Pixelare",
+                    "blur": "Estompare",
+                    "pixelate": "Pixelare",
+                    "shape": "Forma instrumentului de selecție",
+                    "rectangular": "Dreptunghiulară",
+                    "elliptical": "Eliptică",
+                    "intensity": "Intensitate",
+                    "blurIntensity": "Intensitatea estompării",
+                    "pixelateIntensity": "Intensitatea pixelării",
+                    "rotation": "Rotație",
+                    "mode": "Instrument de mascare"
+                },
+                "text": {
+                    "title": "Text",
+                    "fontFamily": "Familie de fonturi",
+                    "fontSize": "Dimensiune font",
+                    "alignment": "Aliniere",
+                    "format": "Format",
+                    "fillColor": "Culoare de umplere",
+                    "textOpacity": "Opacitatea textului",
+                    "alignHorizontal": "Aliniere orizontală",
+                    "alignVertical": "Aliniere verticală",
+                    "rotation": "Rotație",
+                    "rotateOptions": "Opțiuni de rotire",
+                    "flipOptions": "Opțiuni de întoarcere",
+                    "alignLeft": "Aliniere la stânga",
+                    "alignCenter": "Aliniere la centru",
+                    "alignRight": "Aliniere la dreapta",
+                    "alignTop": "Aliniere sus",
+                    "alignMiddle": "Aliniere la mijloc",
+                    "alignBottom": "Aliniere jos",
+                    "bold": "Îngroșat",
+                    "italic": "Cursiv",
+                    "underline": "Subliniat",
+                    "strikethrough": "Tăiat",
+                    "uppercase": "Majuscule",
+                    "lowercase": "Minuscule",
+                    "rotateRight": "Rotire la dreapta",
+                    "rotateLeft": "Rotire la stânga",
+                    "flipHorizontal": "Întoarcere pe orizontală",
+                    "flipVertical": "Întoarcere pe verticală",
+                    "placeholder": "Adăugați textul"
+                },
+                "shapes": {
+                    "title": "Forme și linii",
+                    "mode": "Formă sau linie",
+                    "shape": "Formă",
+                    "line": "Linie",
+                    "type": "Tip",
+                    "square": "Pătrat",
+                    "rectangle": "Dreptunghi",
+                    "circle": "Cerc",
+                    "oval": "Oval",
+                    "triangle": "Triunghi",
+                    "star": "Stea",
+                    "heart": "Inimă",
+                    "diamond": "Romb",
+                    "hexagon": "Hexagon",
+                    "pentagon": "Pentagon",
+                    "arrow": "Săgeată",
+                    "strokeColor": "Culoare contur",
+                    "strokeWidth": "Grosime contur",
+                    "fillColor": "Culoare de umplere",
+                    "textColor": "Culoare text",
+                    "strokeType": "Tip contur",
+                    "solid": "Continuu",
+                    "dashed": "Întrerupt",
+                    "dotted": "Punctat",
+                    "startPoint": "Punct de început",
+                    "endPoint": "Punct final",
+                    "none": "Niciunul",
+                    "opacity": "Opacitate",
+                    "fontFamily": "Familie de fonturi",
+                    "fontSize": "Dimensiune font",
+                    "alignment": "Aliniere",
+                    "format": "Format",
+                    "alignHorizontal": "Aliniere orizontală",
+                    "alignVertical": "Aliniere verticală",
+                    "rotation": "Rotație",
+                    "rotateOptions": "Opțiuni de rotire",
+                    "flipOptions": "Opțiuni de întoarcere",
+                    "alignLeft": "Aliniere la stânga",
+                    "alignCenter": "Aliniere la centru",
+                    "alignRight": "Aliniere la dreapta",
+                    "alignTop": "Aliniere sus",
+                    "alignMiddle": "Aliniere la mijloc",
+                    "alignBottom": "Aliniere jos",
+                    "bold": "Îngroșat",
+                    "italic": "Cursiv",
+                    "underline": "Subliniat",
+                    "strikethrough": "Tăiat",
+                    "uppercase": "Majuscule",
+                    "lowercase": "Minuscule",
+                    "rotateRight": "Rotire la dreapta",
+                    "rotateLeft": "Rotire la stânga",
+                    "flipHorizontal": "Întoarcere pe orizontală",
+                    "flipVertical": "Întoarcere pe verticală"
+                },
+                "frames": {
+                    "title": "Ramă",
+                    "frameStyle": "Stil ramă",
+                    "none": "Niciunul",
+                    "single": "Simplă",
+                    "multiple": "Multiplă",
+                    "imageRoundness": "Rotunjirea imaginii",
+                    "frameThickness": "Grosimea ramei",
+                    "frameRoundness": "Rotunjirea ramei",
+                    "strokeType": "Tip contur",
+                    "strokeColor": "Culoare contur",
+                    "offset": "Decalaj",
+                    "framesAmount": "Număr de rame",
+                    "solid": "Continuu",
+                    "dashed": "Întrerupt"
+                },
+                "shadow": {
+                    "title": "Umbră",
+                    "position": "Poziție",
+                    "positionX": "Poziție X",
+                    "positionY": "Poziție Y",
+                    "blur": "Estompare",
+                    "spread": "Extindere",
+                    "color": "Culoare",
+                    "opacity": "Opacitate"
+                }
+            },
+            "common": {
+                "width": "Lățime",
+                "height": "Înălțime",
+                "cancel": "Anulează",
+                "close": "Închide",
+                "confirm": "Confirmă",
+                "apply": "Aplică",
+                "reset": "Resetează",
+                "insert": "Inserează",
+                "remove": "Elimină",
+                "lockAspectRatio": "Blocare raport de aspect"
+            },
+            "unsupportedFormat": {
+              "title": "Format de fi?ier neacceptat",
+              "text": "Formatul fi?ierului selectat nu este acceptat. ?ncerca?i din nou cu un fi?ier {0}.",
+              "browseFiles": "R?sfoi?i fi?ierele"
+            },
+            "failedUpload": {
+              "title": "Imaginea nu a putut fi ?nc?rcat?",
+              "text": "?ncerca?i din nou cu o alt? imagine."
+            },
+            "unsavedChanges": {
+                "title": "Modificări nesalvate",
+                "text": "Aveți modificări nesalvate. Faceți clic pe „Confirmă” pentru a le salva.",
+                "discard": "Renunță",
+                "confirm": "Confirmă"
+            },
+            "deleteAnnotation": {
+                "title": "Ștergere adnotare",
+                "text": "Sunteți pe cale să ștergeți această adnotare.",
+                "cancel": "Anulează",
+                "confirm": "Șterge"
+            },
+            "deleteImage": {
+                "title": "Ștergere imagine",
+                "text": "Sunteți pe cale să ștergeți această imagine.",
+                "cancel": "Anulează",
+                "confirm": "Șterge"
+            },
+            "floatingToolbar": {
+                "label": "Acțiuni pentru selecție",
+                "duplicate": "Duplicare",
+                "edit": "Editare",
+                "flipHorizontal": "Întoarcere pe orizontală",
+                "flipVertical": "Întoarcere pe verticală",
+                "delete": "Ștergere",
+                "download": "Descărcare",
+                "deleteImage": "Ștergere imagine"
+            },
+            "export": {
+                "title": "Exportare imagine",
+                "fileName": "Nume fișier",
+                "fileFormat": "Format fișier",
+                "fileSize": "Dimensiune fișier:",
+                "exportButton": "Exportă"
+            },
+            "placeholder": {
+                "title": "Sunteți gata să creați?",
+                "text": "Încărcați un fișier JPEG, PNG sau WebP pentru a debloca toate funcționalitățile ImageEditor.",
+                "buttonText": "Încarcă imaginea"
+            }
+        });
+}
+
 /* NumericTextBox messages */
 
 if (kendo.ui.NumericTextBox) {

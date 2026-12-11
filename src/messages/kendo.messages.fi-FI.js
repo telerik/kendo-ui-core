@@ -315,6 +315,276 @@ $.extend(true, kendo.ui.Groupable.prototype.options.messages,{
 });
 }
 
+/* ImageEditor messages */
+
+if (kendo.ui.ImageEditor) {
+kendo.ui.ImageEditor.prototype.options.messages =
+$.extend(true, kendo.ui.ImageEditor.prototype.options.messages,{
+  "sidebarTools": "Työkalut",
+  "toolbar": {
+    "open": "Avaa kuva",
+    "save": "Tallenna kuva",
+    "undo": "Kumoa",
+    "redo": "Tee uudelleen",
+    "crop": "Rajaa",
+    "resize": "Muuta kokoa",
+    "zoomIn": "Lähennä",
+    "zoomOut": "Loitonna",
+    "zoomDropdown": "Zoomausasetukset",
+    "zoomFit": "Sovita",
+    "zoomFill": "Täytä"
+  },
+  "panes": {
+    "crop": {
+      "title": "Rajaus",
+      "aspectRatio": "Kuvasuhde",
+      "aspectRatioItems": {
+        "originalRatio": "Alkuperäinen",
+        "1:1": "1:1",
+        "3:2": "3:2",
+        "4:3": "4:3",
+        "5:4": "5:4",
+        "7:5": "7:5",
+        "16:9": "16:9",
+        "custom": "Mukautettu"
+      },
+      "orientation": "Suunta",
+      "portrait": "Pysty",
+      "landscape": "Vaaka"
+    },
+    "resize": {
+      "title": "Koon muuttaminen",
+      "scaleUnit": "Skaalausyksikkö",
+      "pixels": "Pikselit",
+      "percents": "Prosentit",
+      "widthShort": "L",
+      "heightShort": "K"
+    },
+    "rotate": {
+      "title": "Kierto",
+      "rotation": "Kierto",
+      "rotateRight": "Kierrä oikealle",
+      "rotateLeft": "Kierrä vasemmalle",
+      "flipHorizontal": "Käännä vaakasuunnassa",
+      "flipVertical": "Käännä pystysuunnassa",
+      "rotateOptions": "Kiertoasetukset",
+      "flipOptions": "Kääntöasetukset"
+    },
+    "adjustments": {
+      "title": "Säädöt",
+      "brightness": "Kirkkaus",
+      "contrast": "Kontrasti",
+      "saturation": "Kylläisyys",
+      "hue": "Sävy",
+      "exposure": "Valotus",
+      "blur": "Sumennus",
+      "opacity": "Peittävyys"
+    },
+    "filters": {
+      "title": "Suodattimet",
+      "none": "Ei mitään",
+      "blackAndWhite": "Mustavalkoinen",
+      "greyscale": "Harmaasävy",
+      "sepia": "Seepia",
+      "warm": "Lämmin",
+      "cold": "Kylmä",
+      "chrome": "Kromi",
+      "invert": "Negatiivi",
+      "monochrome": "Yksivärinen",
+      "colorTemperature": "Värilämpötila ja tunnelma",
+      "colorReversal": "Värien kääntäminen"
+    },
+    "redaction": {
+      "titleBlur": "Sumennus",
+      "titlePixelate": "Pikselöinti",
+      "blur": "Sumennus",
+      "pixelate": "Pikselöinti",
+      "shape": "Valintatyökalun muoto",
+      "rectangular": "Suorakulmainen",
+      "elliptical": "Elliptinen",
+      "intensity": "Voimakkuus",
+      "blurIntensity": "Sumennuksen voimakkuus",
+      "pixelateIntensity": "Pikselöinnin voimakkuus",
+      "rotation": "Kierto",
+      "mode": "Peittotyökalu"
+    },
+    "text": {
+      "title": "Teksti",
+      "fontFamily": "Fontti",
+      "fontSize": "Fonttikoko",
+      "alignment": "Tasaus",
+      "format": "Muotoilu",
+      "fillColor": "Täyttöväri",
+      "textOpacity": "Tekstin peittävyys",
+      "alignHorizontal": "Vaakatasaus",
+      "alignVertical": "Pystytasaus",
+      "rotation": "Kierto",
+      "rotateOptions": "Kiertoasetukset",
+      "flipOptions": "Kääntöasetukset",
+      "alignLeft": "Tasaa vasemmalle",
+      "alignCenter": "Keskitä",
+      "alignRight": "Tasaa oikealle",
+      "alignTop": "Tasaa ylös",
+      "alignMiddle": "Tasaa keskelle",
+      "alignBottom": "Tasaa alas",
+      "bold": "Lihavoitu",
+      "italic": "Kursivoitu",
+      "underline": "Alleviivattu",
+      "strikethrough": "Yliviivaus",
+      "uppercase": "Isot kirjaimet",
+      "lowercase": "Pienet kirjaimet",
+      "rotateRight": "Kierrä oikealle",
+      "rotateLeft": "Kierrä vasemmalle",
+      "flipHorizontal": "Käännä vaakasuunnassa",
+      "flipVertical": "Käännä pystysuunnassa",
+      "placeholder": "Lisää teksti"
+    },
+    "shapes": {
+      "title": "Muodot ja viivat",
+      "mode": "Muoto tai viiva",
+      "shape": "Muoto",
+      "line": "Viiva",
+      "type": "Tyyppi",
+      "square": "Neliö",
+      "rectangle": "Suorakulmio",
+      "circle": "Ympyrä",
+      "oval": "Soikio",
+      "triangle": "Kolmio",
+      "star": "Tähti",
+      "heart": "Sydän",
+      "diamond": "Vinoneliö",
+      "hexagon": "Kuusikulmio",
+      "pentagon": "Viisikulmio",
+      "arrow": "Nuoli",
+      "strokeColor": "Viivan väri",
+      "strokeWidth": "Viivan leveys",
+      "fillColor": "Täyttöväri",
+      "textColor": "Tekstin väri",
+      "strokeType": "Viivatyyppi",
+      "solid": "Yhtenäinen",
+      "dashed": "Katkoviiva",
+      "dotted": "Pisteviiva",
+      "startPoint": "Alkupiste",
+      "endPoint": "Loppupiste",
+      "none": "Ei mitään",
+      "opacity": "Peittävyys",
+      "fontFamily": "Fontti",
+      "fontSize": "Fonttikoko",
+      "alignment": "Tasaus",
+      "format": "Muotoilu",
+      "alignHorizontal": "Vaakatasaus",
+      "alignVertical": "Pystytasaus",
+      "rotation": "Kierto",
+      "rotateOptions": "Kiertoasetukset",
+      "flipOptions": "Kääntöasetukset",
+      "alignLeft": "Tasaa vasemmalle",
+      "alignCenter": "Keskitä",
+      "alignRight": "Tasaa oikealle",
+      "alignTop": "Tasaa ylös",
+      "alignMiddle": "Tasaa keskelle",
+      "alignBottom": "Tasaa alas",
+      "bold": "Lihavoitu",
+      "italic": "Kursivoitu",
+      "underline": "Alleviivattu",
+      "strikethrough": "Yliviivaus",
+      "uppercase": "Isot kirjaimet",
+      "lowercase": "Pienet kirjaimet",
+      "rotateRight": "Kierrä oikealle",
+      "rotateLeft": "Kierrä vasemmalle",
+      "flipHorizontal": "Käännä vaakasuunnassa",
+      "flipVertical": "Käännä pystysuunnassa"
+    },
+    "frames": {
+      "title": "Kehys",
+      "frameStyle": "Kehyksen tyyli",
+      "none": "Ei mitään",
+      "single": "Yksinkertainen",
+      "multiple": "Moninkertainen",
+      "imageRoundness": "Kuvan pyöristys",
+      "frameThickness": "Kehyksen paksuus",
+      "frameRoundness": "Kehyksen pyöristys",
+      "strokeType": "Viivatyyppi",
+      "strokeColor": "Viivan väri",
+      "offset": "Väli",
+      "framesAmount": "Kehysten määrä",
+      "solid": "Yhtenäinen",
+      "dashed": "Katkoviiva"
+    },
+    "shadow": {
+      "title": "Varjo",
+      "position": "Sijainti",
+      "positionX": "Sijainti X",
+      "positionY": "Sijainti Y",
+      "blur": "Sumennus",
+      "spread": "Levitys",
+      "color": "Väri",
+      "opacity": "Peittävyys"
+    }
+  },
+  "common": {
+    "width": "Leveys",
+    "height": "Korkeus",
+    "cancel": "Peruuta",
+    "close": "Sulje",
+    "confirm": "Vahvista",
+    "apply": "Käytä",
+    "reset": "Palauta",
+    "insert": "Lisää",
+    "remove": "Poista",
+    "lockAspectRatio": "Lukitse kuvasuhde"
+  },
+  "unsupportedFormat": {
+    "title": "Tiedostomuotoa ei tueta",
+    "text": "Valitsemaasi tiedostomuotoa ei tueta. Yrit? uudelleen {0}-tiedostolla.",
+    "browseFiles": "Selaa tiedostoja"
+  },
+  "failedUpload": {
+    "title": "Kuvaa ei voitu ladata",
+    "text": "Yrit? uudelleen toisella kuvalla."
+  },
+  "unsavedChanges": {
+    "title": "Tallentamattomat muutokset",
+    "text": "Sinulla on tallentamattomia muutoksia. Tallenna ne valitsemalla Vahvista.",
+    "discard": "Hylkää",
+    "confirm": "Vahvista"
+  },
+  "deleteAnnotation": {
+    "title": "Poista merkintä",
+    "text": "Olet poistamassa tämän merkinnän.",
+    "cancel": "Peruuta",
+    "confirm": "Poista"
+  },
+  "deleteImage": {
+    "title": "Poista kuva",
+    "text": "Olet poistamassa tämän kuvan.",
+    "cancel": "Peruuta",
+    "confirm": "Poista"
+  },
+  "floatingToolbar": {
+    "label": "Valinnan toiminnot",
+    "duplicate": "Monista",
+    "edit": "Muokkaa",
+    "flipHorizontal": "Käännä vaakasuunnassa",
+    "flipVertical": "Käännä pystysuunnassa",
+    "delete": "Poista",
+    "download": "Lataa",
+    "deleteImage": "Poista kuva"
+  },
+  "export": {
+    "title": "Vie kuva",
+    "fileName": "Tiedostonimi",
+    "fileFormat": "Tiedostomuoto",
+    "fileSize": "Tiedoston koko:",
+    "exportButton": "Vie"
+  },
+  "placeholder": {
+    "title": "Valmiina luomaan?",
+    "text": "Lataa JPEG-, PNG- tai WebP-tiedosto, niin voit käyttää ImageEditorin kaikkia ominaisuuksia.",
+    "buttonText": "Lataa kuva"
+  }
+});
+}
+
 /* NumericTextBox messages */
 
 if (kendo.ui.NumericTextBox) {

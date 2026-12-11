@@ -684,6 +684,277 @@ if (kendo.ui.TaskBoard) {
 
 }
 
+/* ImageEditor messages */
+
+if (kendo.ui.ImageEditor) {
+
+    kendo.ui.ImageEditor.prototype.options.messages =
+        $.extend(true, kendo.ui.ImageEditor.prototype.options.messages, {
+            "sidebarTools": "Գործիքներ",
+            "toolbar": {
+                "open": "Բացել պատկերը",
+                "save": "Պահպանել պատկերը",
+                "undo": "Հետարկել",
+                "redo": "Կրկնել",
+                "crop": "Եզրատել",
+                "resize": "Չափափոխել",
+                "zoomIn": "Մեծացնել",
+                "zoomOut": "Փոքրացնել",
+                "zoomDropdown": "Մասշտաբի ընտրանքներ",
+                "zoomFit": "Տեղավորել",
+                "zoomFill": "Լցնել"
+            },
+            "panes": {
+                "crop": {
+                    "title": "Եզրատում",
+                    "aspectRatio": "Կողմերի հարաբերակցություն",
+                    "aspectRatioItems": {
+                        "originalRatio": "Բնօրինակ",
+                        "1:1": "1:1",
+                        "3:2": "3:2",
+                        "4:3": "4:3",
+                        "5:4": "5:4",
+                        "7:5": "7:5",
+                        "16:9": "16:9",
+                        "custom": "Հարմարեցված"
+                    },
+                    "orientation": "Կողմնորոշում",
+                    "portrait": "Ուղղահայաց",
+                    "landscape": "Հորիզոնական"
+                },
+                "resize": {
+                    "title": "Չափափոխում",
+                    "scaleUnit": "Մասշտաբի միավոր",
+                    "pixels": "Պիքսել",
+                    "percents": "Տոկոս",
+                    "widthShort": "Լ",
+                    "heightShort": "Բ"
+                },
+                "rotate": {
+                    "title": "Պտտում",
+                    "rotation": "Պտտում",
+                    "rotateRight": "Պտտել աջ",
+                    "rotateLeft": "Պտտել ձախ",
+                    "flipHorizontal": "Շրջել հորիզոնական",
+                    "flipVertical": "Շրջել ուղղահայաց",
+                    "rotateOptions": "Պտտման ընտրանքներ",
+                    "flipOptions": "Շրջման ընտրանքներ"
+                },
+                "adjustments": {
+                    "title": "Ճշգրտումներ",
+                    "brightness": "Պայծառություն",
+                    "contrast": "Կոնտրաստ",
+                    "saturation": "Հագեցվածություն",
+                    "hue": "Երանգ",
+                    "exposure": "Էքսպոզիցիա",
+                    "blur": "Լղոզում",
+                    "opacity": "Անթափանցիկություն"
+                },
+                "filters": {
+                    "title": "Ֆիլտրեր",
+                    "none": "Ոչ մեկը",
+                    "blackAndWhite": "Սև-սպիտակ",
+                    "greyscale": "Մոխրագույն երանգներ",
+                    "sepia": "Սեպիա",
+                    "warm": "Տաք",
+                    "cold": "Սառը",
+                    "chrome": "Քրոմ",
+                    "invert": "Նեգատիվ",
+                    "monochrome": "Միագույն",
+                    "colorTemperature": "Գունային ջերմաստիճան և տրամադրություն",
+                    "colorReversal": "Գույների ինվերսիա"
+                },
+                "redaction": {
+                    "titleBlur": "Լղոզում",
+                    "titlePixelate": "Պիքսելացում",
+                    "blur": "Լղոզում",
+                    "pixelate": "Պիքսելացում",
+                    "shape": "Ընտրման գործիքի ձև",
+                    "rectangular": "Ուղղանկյուն",
+                    "elliptical": "Էլիպսաձև",
+                    "intensity": "Ինտենսիվություն",
+                    "blurIntensity": "Լղոզման ինտենսիվություն",
+                    "pixelateIntensity": "Պիքսելացման ինտենսիվություն",
+                    "rotation": "Պտտում",
+                    "mode": "Թաքցման գործիք"
+                },
+                "text": {
+                    "title": "Տեքստ",
+                    "fontFamily": "Տառատեսակ",
+                    "fontSize": "Տառատեսակի չափ",
+                    "alignment": "Հավասարեցում",
+                    "format": "Ձևաչափ",
+                    "fillColor": "Լցման գույն",
+                    "textOpacity": "Տեքստի անթափանցիկություն",
+                    "alignHorizontal": "Հորիզոնական հավասարեցում",
+                    "alignVertical": "Ուղղահայաց հավասարեցում",
+                    "rotation": "Պտտում",
+                    "rotateOptions": "Պտտման ընտրանքներ",
+                    "flipOptions": "Շրջման ընտրանքներ",
+                    "alignLeft": "Հավասարեցնել ձախ",
+                    "alignCenter": "Կենտրոնացնել",
+                    "alignRight": "Հավասարեցնել աջ",
+                    "alignTop": "Հավասարեցնել վերև",
+                    "alignMiddle": "Հավասարեցնել միջնամաս",
+                    "alignBottom": "Հավասարեցնել ներքև",
+                    "bold": "Թավ",
+                    "italic": "Թեք",
+                    "underline": "Ընդգծած",
+                    "strikethrough": "Վրագծված",
+                    "uppercase": "Մեծատառ",
+                    "lowercase": "Փոքրատառ",
+                    "rotateRight": "Պտտել աջ",
+                    "rotateLeft": "Պտտել ձախ",
+                    "flipHorizontal": "Շրջել հորիզոնական",
+                    "flipVertical": "Շրջել ուղղահայաց",
+                    "placeholder": "Ավելացրեք ձեր տեքստը"
+                },
+                "shapes": {
+                    "title": "Ձևեր և գծեր",
+                    "mode": "Ձև կամ գիծ",
+                    "shape": "Ձև",
+                    "line": "Գիծ",
+                    "type": "Տեսակ",
+                    "square": "Քառակուսի",
+                    "rectangle": "Ուղղանկյուն",
+                    "circle": "Շրջան",
+                    "oval": "Օվալ",
+                    "triangle": "Եռանկյուն",
+                    "star": "Աստղ",
+                    "heart": "Սիրտ",
+                    "diamond": "Շեղանկյուն",
+                    "hexagon": "Վեցանկյուն",
+                    "pentagon": "Հնգանկյուն",
+                    "arrow": "Սլաք",
+                    "strokeColor": "Եզրագծի գույն",
+                    "strokeWidth": "Եզրագծի հաստություն",
+                    "fillColor": "Լցման գույն",
+                    "textColor": "Տեքստի գույն",
+                    "strokeType": "Եզրագծի տեսակ",
+                    "solid": "Հոծ",
+                    "dashed": "Գծիկավոր",
+                    "dotted": "Կետավոր",
+                    "startPoint": "Սկզբնակետ",
+                    "endPoint": "Վերջնակետ",
+                    "none": "Ոչ մեկը",
+                    "opacity": "Անթափանցիկություն",
+                    "fontFamily": "Տառատեսակ",
+                    "fontSize": "Տառատեսակի չափ",
+                    "alignment": "Հավասարեցում",
+                    "format": "Ձևաչափ",
+                    "alignHorizontal": "Հորիզոնական հավասարեցում",
+                    "alignVertical": "Ուղղահայաց հավասարեցում",
+                    "rotation": "Պտտում",
+                    "rotateOptions": "Պտտման ընտրանքներ",
+                    "flipOptions": "Շրջման ընտրանքներ",
+                    "alignLeft": "Հավասարեցնել ձախ",
+                    "alignCenter": "Կենտրոնացնել",
+                    "alignRight": "Հավասարեցնել աջ",
+                    "alignTop": "Հավասարեցնել վերև",
+                    "alignMiddle": "Հավասարեցնել միջնամաս",
+                    "alignBottom": "Հավասարեցնել ներքև",
+                    "bold": "Թավ",
+                    "italic": "Թեք",
+                    "underline": "Ընդգծած",
+                    "strikethrough": "Վրագծված",
+                    "uppercase": "Մեծատառ",
+                    "lowercase": "Փոքրատառ",
+                    "rotateRight": "Պտտել աջ",
+                    "rotateLeft": "Պտտել ձախ",
+                    "flipHorizontal": "Շրջել հորիզոնական",
+                    "flipVertical": "Շրջել ուղղահայաց"
+                },
+                "frames": {
+                    "title": "Շրջանակ",
+                    "frameStyle": "Շրջանակի ոճ",
+                    "none": "Ոչ մեկը",
+                    "single": "Եզակի",
+                    "multiple": "Բազմակի",
+                    "imageRoundness": "Պատկերի անկյունների կլորացում",
+                    "frameThickness": "Շրջանակի հաստություն",
+                    "frameRoundness": "Շրջանակի անկյունների կլորացում",
+                    "strokeType": "Եզրագծի տեսակ",
+                    "strokeColor": "Եզրագծի գույն",
+                    "offset": "Շեղում",
+                    "framesAmount": "Շրջանակների քանակ",
+                    "solid": "Հոծ",
+                    "dashed": "Գծիկավոր"
+                },
+                "shadow": {
+                    "title": "Ստվեր",
+                    "position": "Դիրք",
+                    "positionX": "Դիրք X",
+                    "positionY": "Դիրք Y",
+                    "blur": "Լղոզում",
+                    "spread": "Տարածում",
+                    "color": "Գույն",
+                    "opacity": "Անթափանցիկություն"
+                }
+            },
+            "common": {
+                "width": "Լայնություն",
+                "height": "Բարձրություն",
+                "cancel": "Չեղարկել",
+                "close": "Փակել",
+                "confirm": "Հաստատել",
+                "apply": "Կիրառել",
+                "reset": "Վերակայել",
+                "insert": "Տեղադրել",
+                "remove": "Հեռացնել",
+                "lockAspectRatio": "Կողպել կողմերի հարաբերակցությունը"
+            },
+            "unsupportedFormat": {
+              "title": "????????? ????? ??????",
+              "text": "??? ?????? ????? ??????? ?? ?????????: ????? ?????? {0} ??????:",
+              "browseFiles": "?????? ???????"
+            },
+            "failedUpload": {
+              "title": "??????? ????????? ??????",
+              "text": "????? ?????? ??? ??? ????????:"
+            },
+            "unsavedChanges": {
+                "title": "Չպահպանված փոփոխություններ",
+                "text": "Դուք ունեք չպահպանված փոփոխություններ։ Սեղմեք «Հաստատել»՝ դրանք պահպանելու համար։",
+                "discard": "Անտեսել",
+                "confirm": "Հաստատել"
+            },
+            "deleteAnnotation": {
+                "title": "Ծանոթագրության ջնջում",
+                "text": "Դուք պատրաստվում եք ջնջել այս ծանոթագրությունը։",
+                "cancel": "Չեղարկել",
+                "confirm": "Ջնջել"
+            },
+            "deleteImage": {
+                "title": "Պատկերի ջնջում",
+                "text": "Դուք պատրաստվում եք ջնջել այս պատկերը։",
+                "cancel": "Չեղարկել",
+                "confirm": "Ջնջել"
+            },
+            "floatingToolbar": {
+                "label": "Ընտրության գործողություններ",
+                "duplicate": "Կրկնօրինակել",
+                "edit": "Խմբագրել",
+                "flipHorizontal": "Շրջել հորիզոնական",
+                "flipVertical": "Շրջել ուղղահայաց",
+                "delete": "Ջնջել",
+                "download": "Ներբեռնել",
+                "deleteImage": "Ջնջել պատկերը"
+            },
+            "export": {
+                "title": "Պատկերի արտահանում",
+                "fileName": "Ֆայլի անուն",
+                "fileFormat": "Ֆայլի ձևաչափ",
+                "fileSize": "Ֆայլի չափ:",
+                "exportButton": "Արտահանել"
+            },
+            "placeholder": {
+                "title": "Պատրա՞ստ եք ստեղծագործել",
+                "text": "Վերբեռնեք JPEG, PNG կամ WebP ֆայլ՝ պատկերների խմբագրիչի բոլոր հնարավորություններից օգտվելու համար։",
+                "buttonText": "Վերբեռնել պատկեր"
+            }
+        });
+}
+
 /* NumericTextBox messages */
 
 if (kendo.ui.NumericTextBox) {

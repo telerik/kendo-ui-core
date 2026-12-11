@@ -762,6 +762,277 @@ if (kendo.ui.TaskBoard) {
 
 }
 
+/* ImageEditor messages */
+
+if (kendo.ui.ImageEditor) {
+
+    kendo.ui.ImageEditor.prototype.options.messages =
+        $.extend(true, kendo.ui.ImageEditor.prototype.options.messages, {
+            "sidebarTools": "Værktøjer",
+            "toolbar": {
+                "open": "Åbn billede",
+                "save": "Gem billede",
+                "undo": "Fortryd",
+                "redo": "Gentag",
+                "crop": "Beskær",
+                "resize": "Tilpas størrelse",
+                "zoomIn": "Zoom ind",
+                "zoomOut": "Zoom ud",
+                "zoomDropdown": "Zoomindstillinger",
+                "zoomFit": "Tilpas",
+                "zoomFill": "Udfyld"
+            },
+            "panes": {
+                "crop": {
+                    "title": "Beskær",
+                    "aspectRatio": "Billedforhold",
+                    "aspectRatioItems": {
+                        "originalRatio": "Original",
+                        "1:1": "1:1",
+                        "3:2": "3:2",
+                        "4:3": "4:3",
+                        "5:4": "5:4",
+                        "7:5": "7:5",
+                        "16:9": "16:9",
+                        "custom": "Brugerdefineret"
+                    },
+                    "orientation": "Retning",
+                    "portrait": "Stående",
+                    "landscape": "Liggende"
+                },
+                "resize": {
+                    "title": "Tilpas størrelse",
+                    "scaleUnit": "Skaleringsenhed",
+                    "pixels": "Pixel",
+                    "percents": "Procent",
+                    "widthShort": "B",
+                    "heightShort": "H"
+                },
+                "rotate": {
+                    "title": "Rotér",
+                    "rotation": "Rotation",
+                    "rotateRight": "Rotér til højre",
+                    "rotateLeft": "Rotér til venstre",
+                    "flipHorizontal": "Vend vandret",
+                    "flipVertical": "Vend lodret",
+                    "rotateOptions": "Rotationsindstillinger",
+                    "flipOptions": "Vendeindstillinger"
+                },
+                "adjustments": {
+                    "title": "Justeringer",
+                    "brightness": "Lysstyrke",
+                    "contrast": "Kontrast",
+                    "saturation": "Mætning",
+                    "hue": "Nuance",
+                    "exposure": "Eksponering",
+                    "blur": "Sløring",
+                    "opacity": "Uigennemsigtighed"
+                },
+                "filters": {
+                    "title": "Filtre",
+                    "none": "Ingen",
+                    "blackAndWhite": "Sort-hvid",
+                    "greyscale": "Gråtoner",
+                    "sepia": "Sepia",
+                    "warm": "Varm",
+                    "cold": "Kold",
+                    "chrome": "Krom",
+                    "invert": "Invertér",
+                    "monochrome": "Monokrom",
+                    "colorTemperature": "Farvetemperatur & stemning",
+                    "colorReversal": "Farveinvertering"
+                },
+                "redaction": {
+                    "titleBlur": "Sløring",
+                    "titlePixelate": "Pixelering",
+                    "blur": "Sløring",
+                    "pixelate": "Pixelering",
+                    "shape": "Markeringsværktøjets form",
+                    "rectangular": "Rektangulær",
+                    "elliptical": "Elliptisk",
+                    "intensity": "Intensitet",
+                    "blurIntensity": "Sløringsintensitet",
+                    "pixelateIntensity": "Pixeleringsintensitet",
+                    "rotation": "Rotation",
+                    "mode": "Anonymiseringsværktøj"
+                },
+                "text": {
+                    "title": "Tekst",
+                    "fontFamily": "Skrifttype",
+                    "fontSize": "Skriftstørrelse",
+                    "alignment": "Justering",
+                    "format": "Formatering",
+                    "fillColor": "Fyldfarve",
+                    "textOpacity": "Tekstens uigennemsigtighed",
+                    "alignHorizontal": "Vandret justering",
+                    "alignVertical": "Lodret justering",
+                    "rotation": "Rotation",
+                    "rotateOptions": "Rotationsindstillinger",
+                    "flipOptions": "Vendeindstillinger",
+                    "alignLeft": "Venstrejustér",
+                    "alignCenter": "Centrér",
+                    "alignRight": "Højrejustér",
+                    "alignTop": "Justér øverst",
+                    "alignMiddle": "Justér midt",
+                    "alignBottom": "Justér nederst",
+                    "bold": "Fed",
+                    "italic": "Kursiv",
+                    "underline": "Understreget",
+                    "strikethrough": "Gennemstreget",
+                    "uppercase": "Store bogstaver",
+                    "lowercase": "Små bogstaver",
+                    "rotateRight": "Rotér til højre",
+                    "rotateLeft": "Rotér til venstre",
+                    "flipHorizontal": "Vend vandret",
+                    "flipVertical": "Vend lodret",
+                    "placeholder": "Tilføj din tekst"
+                },
+                "shapes": {
+                    "title": "Figurer og linjer",
+                    "mode": "Figur eller linje",
+                    "shape": "Figur",
+                    "line": "Linje",
+                    "type": "Type",
+                    "square": "Kvadrat",
+                    "rectangle": "Rektangel",
+                    "circle": "Cirkel",
+                    "oval": "Oval",
+                    "triangle": "Trekant",
+                    "star": "Stjerne",
+                    "heart": "Hjerte",
+                    "diamond": "Rombe",
+                    "hexagon": "Sekskant",
+                    "pentagon": "Femkant",
+                    "arrow": "Pil",
+                    "strokeColor": "Stregfarve",
+                    "strokeWidth": "Stregbredde",
+                    "fillColor": "Fyldfarve",
+                    "textColor": "Tekstfarve",
+                    "strokeType": "Stregtype",
+                    "solid": "Optrukket",
+                    "dashed": "Stiplet",
+                    "dotted": "Prikket",
+                    "startPoint": "Startpunkt",
+                    "endPoint": "Slutpunkt",
+                    "none": "Ingen",
+                    "opacity": "Uigennemsigtighed",
+                    "fontFamily": "Skrifttype",
+                    "fontSize": "Skriftstørrelse",
+                    "alignment": "Justering",
+                    "format": "Formatering",
+                    "alignHorizontal": "Vandret justering",
+                    "alignVertical": "Lodret justering",
+                    "rotation": "Rotation",
+                    "rotateOptions": "Rotationsindstillinger",
+                    "flipOptions": "Vendeindstillinger",
+                    "alignLeft": "Venstrejustér",
+                    "alignCenter": "Centrér",
+                    "alignRight": "Højrejustér",
+                    "alignTop": "Justér øverst",
+                    "alignMiddle": "Justér midt",
+                    "alignBottom": "Justér nederst",
+                    "bold": "Fed",
+                    "italic": "Kursiv",
+                    "underline": "Understreget",
+                    "strikethrough": "Gennemstreget",
+                    "uppercase": "Store bogstaver",
+                    "lowercase": "Små bogstaver",
+                    "rotateRight": "Rotér til højre",
+                    "rotateLeft": "Rotér til venstre",
+                    "flipHorizontal": "Vend vandret",
+                    "flipVertical": "Vend lodret"
+                },
+                "frames": {
+                    "title": "Ramme",
+                    "frameStyle": "Rammestil",
+                    "none": "Ingen",
+                    "single": "Enkelt",
+                    "multiple": "Flere",
+                    "imageRoundness": "Billedets afrunding",
+                    "frameThickness": "Rammetykkelse",
+                    "frameRoundness": "Rammens afrunding",
+                    "strokeType": "Stregtype",
+                    "strokeColor": "Stregfarve",
+                    "offset": "Forskydning",
+                    "framesAmount": "Antal rammer",
+                    "solid": "Optrukket",
+                    "dashed": "Stiplet"
+                },
+                "shadow": {
+                    "title": "Skygge",
+                    "position": "Placering",
+                    "positionX": "Placering X",
+                    "positionY": "Placering Y",
+                    "blur": "Sløring",
+                    "spread": "Spredning",
+                    "color": "Farve",
+                    "opacity": "Uigennemsigtighed"
+                }
+            },
+            "common": {
+                "width": "Bredde",
+                "height": "Højde",
+                "cancel": "Annuller",
+                "close": "Luk",
+                "confirm": "Bekræft",
+                "apply": "Anvend",
+                "reset": "Nulstil",
+                "insert": "Indsæt",
+                "remove": "Fjern",
+                "lockAspectRatio": "Lås billedforhold"
+            },
+            "unsupportedFormat": {
+              "title": "Ikke-underst?ttet filformat",
+              "text": "Det valgte filformat underst?ttes ikke. Pr?v igen med en {0}-fil.",
+              "browseFiles": "Gennemse filer"
+            },
+            "failedUpload": {
+              "title": "Billedet kunne ikke indl?ses",
+              "text": "Pr?v igen med et andet billede."
+            },
+            "unsavedChanges": {
+                "title": "Ikke-gemte ændringer",
+                "text": "Du har ikke-gemte ændringer. Klik på Bekræft for at gemme dem.",
+                "discard": "Kassér",
+                "confirm": "Bekræft"
+            },
+            "deleteAnnotation": {
+                "title": "Slet anmærkning",
+                "text": "Du er ved at slette denne anmærkning.",
+                "cancel": "Annuller",
+                "confirm": "Slet"
+            },
+            "deleteImage": {
+                "title": "Slet billede",
+                "text": "Du er ved at slette dette billede.",
+                "cancel": "Annuller",
+                "confirm": "Slet"
+            },
+            "floatingToolbar": {
+                "label": "Markeringshandlinger",
+                "duplicate": "Duplikér",
+                "edit": "Rediger",
+                "flipHorizontal": "Vend vandret",
+                "flipVertical": "Vend lodret",
+                "delete": "Slet",
+                "download": "Download",
+                "deleteImage": "Slet billede"
+            },
+            "export": {
+                "title": "Eksportér billede",
+                "fileName": "Filnavn",
+                "fileFormat": "Filformat",
+                "fileSize": "Filstørrelse:",
+                "exportButton": "Eksportér"
+            },
+            "placeholder": {
+                "title": "Klar til at skabe?",
+                "text": "Upload en JPEG-, PNG- eller WebP-fil for at få adgang til alle funktioner i billededitoren.",
+                "buttonText": "Upload billede"
+            }
+        });
+}
+
 /* NumericTextBox messages */
 
 if (kendo.ui.NumericTextBox) {

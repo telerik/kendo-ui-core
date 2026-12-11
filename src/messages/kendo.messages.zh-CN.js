@@ -2007,6 +2007,277 @@
 
     }
 
+    /* ImageEditor messages */
+
+    if (kendo.ui.ImageEditor) {
+
+        kendo.ui.ImageEditor.prototype.options.messages =
+            $.extend(true, kendo.ui.ImageEditor.prototype.options.messages, {
+                "sidebarTools": "工具",
+                "toolbar": {
+                    "open": "打开图片",
+                    "save": "保存图片",
+                    "undo": "撤消",
+                    "redo": "重做",
+                    "crop": "裁剪",
+                    "resize": "调整大小",
+                    "zoomIn": "放大",
+                    "zoomOut": "缩小",
+                    "zoomDropdown": "缩放选项",
+                    "zoomFit": "适应窗口",
+                    "zoomFill": "填满窗口"
+                },
+                "panes": {
+                    "crop": {
+                        "title": "裁剪",
+                        "aspectRatio": "宽高比",
+                        "aspectRatioItems": {
+                            "originalRatio": "原始比例",
+                            "1:1": "1:1",
+                            "3:2": "3:2",
+                            "4:3": "4:3",
+                            "5:4": "5:4",
+                            "7:5": "7:5",
+                            "16:9": "16:9",
+                            "custom": "自定义"
+                        },
+                        "orientation": "方向",
+                        "portrait": "纵向",
+                        "landscape": "横向"
+                    },
+                    "resize": {
+                        "title": "调整大小",
+                        "scaleUnit": "缩放单位",
+                        "pixels": "像素",
+                        "percents": "百分比",
+                        "widthShort": "宽",
+                        "heightShort": "高"
+                    },
+                    "rotate": {
+                        "title": "旋转",
+                        "rotation": "旋转角度",
+                        "rotateRight": "向右旋转",
+                        "rotateLeft": "向左旋转",
+                        "flipHorizontal": "水平翻转",
+                        "flipVertical": "垂直翻转",
+                        "rotateOptions": "旋转选项",
+                        "flipOptions": "翻转选项"
+                    },
+                    "adjustments": {
+                        "title": "调整",
+                        "brightness": "亮度",
+                        "contrast": "对比度",
+                        "saturation": "饱和度",
+                        "hue": "色相",
+                        "exposure": "曝光",
+                        "blur": "模糊",
+                        "opacity": "不透明度"
+                    },
+                    "filters": {
+                        "title": "滤镜",
+                        "none": "无",
+                        "blackAndWhite": "黑白",
+                        "greyscale": "灰度",
+                        "sepia": "怀旧",
+                        "warm": "暖色调",
+                        "cold": "冷色调",
+                        "chrome": "铬黄",
+                        "invert": "反相",
+                        "monochrome": "单色",
+                        "colorTemperature": "色温与氛围",
+                        "colorReversal": "颜色反转"
+                    },
+                    "redaction": {
+                        "titleBlur": "模糊",
+                        "titlePixelate": "马赛克",
+                        "blur": "模糊",
+                        "pixelate": "马赛克",
+                        "shape": "选框工具形状",
+                        "rectangular": "矩形",
+                        "elliptical": "椭圆",
+                        "intensity": "强度",
+                        "blurIntensity": "模糊强度",
+                        "pixelateIntensity": "马赛克强度",
+                        "rotation": "旋转角度",
+                        "mode": "遮盖工具"
+                    },
+                    "text": {
+                        "title": "文本",
+                        "fontFamily": "字体",
+                        "fontSize": "字号",
+                        "alignment": "对齐",
+                        "format": "格式",
+                        "fillColor": "填充颜色",
+                        "textOpacity": "文本不透明度",
+                        "alignHorizontal": "水平对齐",
+                        "alignVertical": "垂直对齐",
+                        "rotation": "旋转角度",
+                        "rotateOptions": "旋转选项",
+                        "flipOptions": "翻转选项",
+                        "alignLeft": "左对齐",
+                        "alignCenter": "居中对齐",
+                        "alignRight": "右对齐",
+                        "alignTop": "顶端对齐",
+                        "alignMiddle": "垂直居中",
+                        "alignBottom": "底端对齐",
+                        "bold": "粗体",
+                        "italic": "斜体",
+                        "underline": "下划线",
+                        "strikethrough": "删除线",
+                        "uppercase": "大写",
+                        "lowercase": "小写",
+                        "rotateRight": "向右旋转",
+                        "rotateLeft": "向左旋转",
+                        "flipHorizontal": "水平翻转",
+                        "flipVertical": "垂直翻转",
+                        "placeholder": "添加文本"
+                    },
+                    "shapes": {
+                        "title": "形状和线条",
+                        "mode": "形状或线条",
+                        "shape": "形状",
+                        "line": "线条",
+                        "type": "类型",
+                        "square": "正方形",
+                        "rectangle": "矩形",
+                        "circle": "圆形",
+                        "oval": "椭圆",
+                        "triangle": "三角形",
+                        "star": "星形",
+                        "heart": "心形",
+                        "diamond": "菱形",
+                        "hexagon": "六边形",
+                        "pentagon": "五边形",
+                        "arrow": "箭头",
+                        "strokeColor": "描边颜色",
+                        "strokeWidth": "描边宽度",
+                        "fillColor": "填充颜色",
+                        "textColor": "文字颜色",
+                        "strokeType": "描边类型",
+                        "solid": "实线",
+                        "dashed": "虚线",
+                        "dotted": "点线",
+                        "startPoint": "起点",
+                        "endPoint": "终点",
+                        "none": "无",
+                        "opacity": "不透明度",
+                        "fontFamily": "字体",
+                        "fontSize": "字号",
+                        "alignment": "对齐",
+                        "format": "格式",
+                        "alignHorizontal": "水平对齐",
+                        "alignVertical": "垂直对齐",
+                        "rotation": "旋转角度",
+                        "rotateOptions": "旋转选项",
+                        "flipOptions": "翻转选项",
+                        "alignLeft": "左对齐",
+                        "alignCenter": "居中对齐",
+                        "alignRight": "右对齐",
+                        "alignTop": "顶端对齐",
+                        "alignMiddle": "垂直居中",
+                        "alignBottom": "底端对齐",
+                        "bold": "粗体",
+                        "italic": "斜体",
+                        "underline": "下划线",
+                        "strikethrough": "删除线",
+                        "uppercase": "大写",
+                        "lowercase": "小写",
+                        "rotateRight": "向右旋转",
+                        "rotateLeft": "向左旋转",
+                        "flipHorizontal": "水平翻转",
+                        "flipVertical": "垂直翻转"
+                    },
+                    "frames": {
+                        "title": "边框",
+                        "frameStyle": "边框样式",
+                        "none": "无",
+                        "single": "单层",
+                        "multiple": "多层",
+                        "imageRoundness": "图片圆角",
+                        "frameThickness": "边框粗细",
+                        "frameRoundness": "边框圆角",
+                        "strokeType": "描边类型",
+                        "strokeColor": "描边颜色",
+                        "offset": "偏移",
+                        "framesAmount": "边框数量",
+                        "solid": "实线",
+                        "dashed": "虚线"
+                    },
+                    "shadow": {
+                        "title": "阴影",
+                        "position": "位置",
+                        "positionX": "X 位置",
+                        "positionY": "Y 位置",
+                        "blur": "模糊",
+                        "spread": "扩展",
+                        "color": "颜色",
+                        "opacity": "不透明度"
+                    }
+                },
+                "common": {
+                    "width": "宽度",
+                    "height": "高度",
+                    "cancel": "取消",
+                    "close": "关闭",
+                    "confirm": "确认",
+                    "apply": "应用",
+                    "reset": "重置",
+                    "insert": "插入",
+                    "remove": "移除",
+                    "lockAspectRatio": "锁定宽高比"
+                },
+                "unsupportedFormat": {
+                  "title": "????????",
+                  "text": "?????????????? {0} ?????",
+                  "browseFiles": "????"
+                },
+                "failedUpload": {
+                  "title": "??????",
+                  "text": "??????????"
+                },
+                "unsavedChanges": {
+                    "title": "未保存的更改",
+                    "text": "您有未保存的更改。单击“确认”以保存更改。",
+                    "discard": "放弃",
+                    "confirm": "确认"
+                },
+                "deleteAnnotation": {
+                    "title": "删除注释",
+                    "text": "您即将删除此注释。",
+                    "cancel": "取消",
+                    "confirm": "删除"
+                },
+                "deleteImage": {
+                    "title": "删除图片",
+                    "text": "您即将删除此图片。",
+                    "cancel": "取消",
+                    "confirm": "删除"
+                },
+                "floatingToolbar": {
+                    "label": "所选项操作",
+                    "duplicate": "创建副本",
+                    "edit": "编辑",
+                    "flipHorizontal": "水平翻转",
+                    "flipVertical": "垂直翻转",
+                    "delete": "删除",
+                    "download": "下载",
+                    "deleteImage": "删除图片"
+                },
+                "export": {
+                    "title": "导出图片",
+                    "fileName": "文件名",
+                    "fileFormat": "文件格式",
+                    "fileSize": "文件大小：",
+                    "exportButton": "导出"
+                },
+                "placeholder": {
+                    "title": "准备好开始创作了吗？",
+                    "text": "上传 JPEG、PNG 或 WebP 文件，即可使用 ImageEditor 的全部功能。",
+                    "buttonText": "上传图片"
+                }
+            });
+    }
+
     /* NumericTextBox messages */
 
     /* NumericTextBox messages */

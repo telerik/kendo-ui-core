@@ -601,6 +601,276 @@ $.extend(true, kendo.ui.Groupable.prototype.options.messages,{
 });
 }
 
+/* ImageEditor messages */
+
+if (kendo.ui.ImageEditor) {
+kendo.ui.ImageEditor.prototype.options.messages =
+$.extend(true, kendo.ui.ImageEditor.prototype.options.messages,{
+  "sidebarTools": "Nástroje",
+  "toolbar": {
+    "open": "Otevřít obrázek",
+    "save": "Uložit obrázek",
+    "undo": "Zpět",
+    "redo": "Znovu",
+    "crop": "Oříznout",
+    "resize": "Změnit velikost",
+    "zoomIn": "Přiblížit",
+    "zoomOut": "Oddálit",
+    "zoomDropdown": "Možnosti přiblížení",
+    "zoomFit": "Přizpůsobit",
+    "zoomFill": "Vyplnit"
+  },
+  "panes": {
+    "crop": {
+      "title": "Oříznutí",
+      "aspectRatio": "Poměr stran",
+      "aspectRatioItems": {
+        "originalRatio": "Původní",
+        "1:1": "1:1",
+        "3:2": "3:2",
+        "4:3": "4:3",
+        "5:4": "5:4",
+        "7:5": "7:5",
+        "16:9": "16:9",
+        "custom": "Vlastní"
+      },
+      "orientation": "Orientace",
+      "portrait": "Na výšku",
+      "landscape": "Na šířku"
+    },
+    "resize": {
+      "title": "Změna velikosti",
+      "scaleUnit": "Jednotka měřítka",
+      "pixels": "Pixely",
+      "percents": "Procenta",
+      "widthShort": "Š",
+      "heightShort": "V"
+    },
+    "rotate": {
+      "title": "Otočení",
+      "rotation": "Otočení",
+      "rotateRight": "Otočit doprava",
+      "rotateLeft": "Otočit doleva",
+      "flipHorizontal": "Překlopit vodorovně",
+      "flipVertical": "Překlopit svisle",
+      "rotateOptions": "Možnosti otočení",
+      "flipOptions": "Možnosti překlopení"
+    },
+    "adjustments": {
+      "title": "Úpravy",
+      "brightness": "Jas",
+      "contrast": "Kontrast",
+      "saturation": "Sytost",
+      "hue": "Odstín",
+      "exposure": "Expozice",
+      "blur": "Rozostření",
+      "opacity": "Krytí"
+    },
+    "filters": {
+      "title": "Filtry",
+      "none": "Žádný",
+      "blackAndWhite": "Černobílý",
+      "greyscale": "Odstíny šedi",
+      "sepia": "Sépie",
+      "warm": "Teplý",
+      "cold": "Studený",
+      "chrome": "Chrom",
+      "invert": "Negativ",
+      "monochrome": "Monochromatické",
+      "colorTemperature": "Teplota barev a nálada",
+      "colorReversal": "Inverze barev"
+    },
+    "redaction": {
+      "titleBlur": "Rozostření",
+      "titlePixelate": "Pixelizace",
+      "blur": "Rozostření",
+      "pixelate": "Pixelizace",
+      "shape": "Tvar výběru",
+      "rectangular": "Obdélníkový",
+      "elliptical": "Eliptický",
+      "intensity": "Intenzita",
+      "blurIntensity": "Intenzita rozostření",
+      "pixelateIntensity": "Intenzita pixelizace",
+      "rotation": "Otočení",
+      "mode": "Nástroj pro zakrytí"
+    },
+    "text": {
+      "title": "Text",
+      "fontFamily": "Písmo",
+      "fontSize": "Velikost písma",
+      "alignment": "Zarovnání",
+      "format": "Formát",
+      "fillColor": "Barva výplně",
+      "textOpacity": "Krytí textu",
+      "alignHorizontal": "Vodorovné zarovnání",
+      "alignVertical": "Svislé zarovnání",
+      "rotation": "Otočení",
+      "rotateOptions": "Možnosti otočení",
+      "flipOptions": "Možnosti překlopení",
+      "alignLeft": "Zarovnat doleva",
+      "alignCenter": "Zarovnat na střed",
+      "alignRight": "Zarovnat doprava",
+      "alignTop": "Zarovnat nahoru",
+      "alignMiddle": "Zarovnat doprostřed",
+      "alignBottom": "Zarovnat dolů",
+      "bold": "Tučně",
+      "italic": "Kurzíva",
+      "underline": "Podtržené",
+      "strikethrough": "Přeškrtnuté",
+      "uppercase": "Velká písmena",
+      "lowercase": "Malá písmena",
+      "rotateRight": "Otočit doprava",
+      "rotateLeft": "Otočit doleva",
+      "flipHorizontal": "Překlopit vodorovně",
+      "flipVertical": "Překlopit svisle",
+      "placeholder": "Přidejte text"
+    },
+    "shapes": {
+      "title": "Tvary a čáry",
+      "mode": "Tvar nebo čára",
+      "shape": "Tvar",
+      "line": "Čára",
+      "type": "Typ",
+      "square": "Čtverec",
+      "rectangle": "Obdélník",
+      "circle": "Kruh",
+      "oval": "Ovál",
+      "triangle": "Trojúhelník",
+      "star": "Hvězda",
+      "heart": "Srdce",
+      "diamond": "Kosočtverec",
+      "hexagon": "Šestiúhelník",
+      "pentagon": "Pětiúhelník",
+      "arrow": "Šipka",
+      "strokeColor": "Barva obrysu",
+      "strokeWidth": "Šířka obrysu",
+      "fillColor": "Barva výplně",
+      "textColor": "Barva textu",
+      "strokeType": "Typ obrysu",
+      "solid": "Plná",
+      "dashed": "Přerušovaná",
+      "dotted": "Tečkovaná",
+      "startPoint": "Počáteční bod",
+      "endPoint": "Koncový bod",
+      "none": "Žádné",
+      "opacity": "Krytí",
+      "fontFamily": "Písmo",
+      "fontSize": "Velikost písma",
+      "alignment": "Zarovnání",
+      "format": "Formát",
+      "alignHorizontal": "Vodorovné zarovnání",
+      "alignVertical": "Svislé zarovnání",
+      "rotation": "Otočení",
+      "rotateOptions": "Možnosti otočení",
+      "flipOptions": "Možnosti překlopení",
+      "alignLeft": "Zarovnat doleva",
+      "alignCenter": "Zarovnat na střed",
+      "alignRight": "Zarovnat doprava",
+      "alignTop": "Zarovnat nahoru",
+      "alignMiddle": "Zarovnat doprostřed",
+      "alignBottom": "Zarovnat dolů",
+      "bold": "Tučně",
+      "italic": "Kurzíva",
+      "underline": "Podtržené",
+      "strikethrough": "Přeškrtnuté",
+      "uppercase": "Velká písmena",
+      "lowercase": "Malá písmena",
+      "rotateRight": "Otočit doprava",
+      "rotateLeft": "Otočit doleva",
+      "flipHorizontal": "Překlopit vodorovně",
+      "flipVertical": "Překlopit svisle"
+    },
+    "frames": {
+      "title": "Rámeček",
+      "frameStyle": "Styl rámečku",
+      "none": "Žádný",
+      "single": "Jednoduchý",
+      "multiple": "Vícenásobný",
+      "imageRoundness": "Zaoblení obrázku",
+      "frameThickness": "Tloušťka rámečku",
+      "frameRoundness": "Zaoblení rámečku",
+      "strokeType": "Typ obrysu",
+      "strokeColor": "Barva obrysu",
+      "offset": "Odsazení",
+      "framesAmount": "Počet rámečků",
+      "solid": "Plná",
+      "dashed": "Přerušovaná"
+    },
+    "shadow": {
+      "title": "Stín",
+      "position": "Pozice",
+      "positionX": "Pozice X",
+      "positionY": "Pozice Y",
+      "blur": "Rozostření",
+      "spread": "Roztažení",
+      "color": "Barva",
+      "opacity": "Krytí"
+    }
+  },
+  "common": {
+    "width": "Šířka",
+    "height": "Výška",
+    "cancel": "Zrušit",
+    "close": "Zavřít",
+    "confirm": "Potvrdit",
+    "apply": "Použít",
+    "reset": "Obnovit",
+    "insert": "Vložit",
+    "remove": "Odstranit",
+    "lockAspectRatio": "Zamknout poměr stran"
+  },
+  "unsupportedFormat": {
+    "title": "Nepodporovan? form?t souboru",
+    "text": "Vybran? form?t souboru nen? podporov?n. Zkuste to znovu se souborem {0}.",
+    "browseFiles": "Proch?zet soubory"
+  },
+  "failedUpload": {
+    "title": "Obr?zek se nepoda?ilo na??st",
+    "text": "Zkuste to znovu s jin?m obr?zkem."
+  },
+  "unsavedChanges": {
+    "title": "Neuložené změny",
+    "text": "Máte neuložené změny. Kliknutím na Potvrdit je uložíte.",
+    "discard": "Zahodit",
+    "confirm": "Potvrdit"
+  },
+  "deleteAnnotation": {
+    "title": "Smazat anotaci",
+    "text": "Chystáte se smazat tuto anotaci.",
+    "cancel": "Zrušit",
+    "confirm": "Smazat"
+  },
+  "deleteImage": {
+    "title": "Smazat obrázek",
+    "text": "Chystáte se smazat tento obrázek.",
+    "cancel": "Zrušit",
+    "confirm": "Smazat"
+  },
+  "floatingToolbar": {
+    "label": "Akce výběru",
+    "duplicate": "Duplikovat",
+    "edit": "Upravit",
+    "flipHorizontal": "Překlopit vodorovně",
+    "flipVertical": "Překlopit svisle",
+    "delete": "Smazat",
+    "download": "Stáhnout",
+    "deleteImage": "Smazat obrázek"
+  },
+  "export": {
+    "title": "Exportovat obrázek",
+    "fileName": "Název souboru",
+    "fileFormat": "Formát souboru",
+    "fileSize": "Velikost souboru:",
+    "exportButton": "Exportovat"
+  },
+  "placeholder": {
+    "title": "Připraveni tvořit?",
+    "text": "Nahrajte soubor JPEG, PNG nebo WebP a využijte všechny možnosti editoru ImageEditor.",
+    "buttonText": "Nahrát obrázek"
+  }
+});
+}
+
 /* NumericTextBox messages */
 
 if (kendo.ui.NumericTextBox) {

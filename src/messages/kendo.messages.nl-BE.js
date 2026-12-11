@@ -866,6 +866,276 @@
       });
   }
 
+  /* ImageEditor messages */
+
+  if (kendo.ui.ImageEditor) {
+    kendo.ui.ImageEditor.prototype.options.messages =
+      $.extend(true, kendo.ui.ImageEditor.prototype.options.messages, {
+        "sidebarTools": "Hulpmiddelen",
+        "toolbar": {
+          "open": "Afbeelding openen",
+          "save": "Afbeelding opslaan",
+          "undo": "Ongedaan maken",
+          "redo": "Opnieuw",
+          "crop": "Bijsnijden",
+          "resize": "Formaat wijzigen",
+          "zoomIn": "Inzoomen",
+          "zoomOut": "Uitzoomen",
+          "zoomDropdown": "Zoomopties",
+          "zoomFit": "Aanpassen",
+          "zoomFill": "Vullen"
+        },
+        "panes": {
+          "crop": {
+            "title": "Bijsnijden",
+            "aspectRatio": "Beeldverhouding",
+            "aspectRatioItems": {
+              "originalRatio": "Origineel",
+              "1:1": "1:1",
+              "3:2": "3:2",
+              "4:3": "4:3",
+              "5:4": "5:4",
+              "7:5": "7:5",
+              "16:9": "16:9",
+              "custom": "Aangepast"
+            },
+            "orientation": "Oriëntatie",
+            "portrait": "Staand",
+            "landscape": "Liggend"
+          },
+          "resize": {
+            "title": "Formaat wijzigen",
+            "scaleUnit": "Schaaleenheid",
+            "pixels": "Pixels",
+            "percents": "Procent",
+            "widthShort": "B",
+            "heightShort": "H"
+          },
+          "rotate": {
+            "title": "Draaien",
+            "rotation": "Rotatie",
+            "rotateRight": "Rechtsom draaien",
+            "rotateLeft": "Linksom draaien",
+            "flipHorizontal": "Horizontaal spiegelen",
+            "flipVertical": "Verticaal spiegelen",
+            "rotateOptions": "Draaiopties",
+            "flipOptions": "Spiegelopties"
+          },
+          "adjustments": {
+            "title": "Aanpassingen",
+            "brightness": "Helderheid",
+            "contrast": "Contrast",
+            "saturation": "Verzadiging",
+            "hue": "Tint",
+            "exposure": "Belichting",
+            "blur": "Vervaging",
+            "opacity": "Dekking"
+          },
+          "filters": {
+            "title": "Filters",
+            "none": "Geen",
+            "blackAndWhite": "Zwart-wit",
+            "greyscale": "Grijswaarden",
+            "sepia": "Sepia",
+            "warm": "Warm",
+            "cold": "Koel",
+            "chrome": "Chroom",
+            "invert": "Inverteren",
+            "monochrome": "Monochroom",
+            "colorTemperature": "Kleurtemperatuur & sfeer",
+            "colorReversal": "Kleuromkering"
+          },
+          "redaction": {
+            "titleBlur": "Vervagen",
+            "titlePixelate": "Pixeleren",
+            "blur": "Vervagen",
+            "pixelate": "Pixeleren",
+            "shape": "Vorm van selectiekader",
+            "rectangular": "Rechthoekig",
+            "elliptical": "Elliptisch",
+            "intensity": "Intensiteit",
+            "blurIntensity": "Vervagingsintensiteit",
+            "pixelateIntensity": "Pixelatie-intensiteit",
+            "rotation": "Rotatie",
+            "mode": "Anonimiseringsgereedschap"
+          },
+          "text": {
+            "title": "Tekst",
+            "fontFamily": "Lettertype",
+            "fontSize": "Lettergrootte",
+            "alignment": "Uitlijning",
+            "format": "Opmaak",
+            "fillColor": "Opvulkleur",
+            "textOpacity": "Tekstdekking",
+            "alignHorizontal": "Horizontale uitlijning",
+            "alignVertical": "Verticale uitlijning",
+            "rotation": "Rotatie",
+            "rotateOptions": "Draaiopties",
+            "flipOptions": "Spiegelopties",
+            "alignLeft": "Links uitlijnen",
+            "alignCenter": "Centreren",
+            "alignRight": "Rechts uitlijnen",
+            "alignTop": "Boven uitlijnen",
+            "alignMiddle": "Midden uitlijnen",
+            "alignBottom": "Onder uitlijnen",
+            "bold": "Vet",
+            "italic": "Cursief",
+            "underline": "Onderstrepen",
+            "strikethrough": "Doorhalen",
+            "uppercase": "Hoofdletters",
+            "lowercase": "Kleine letters",
+            "rotateRight": "Rechtsom draaien",
+            "rotateLeft": "Linksom draaien",
+            "flipHorizontal": "Horizontaal spiegelen",
+            "flipVertical": "Verticaal spiegelen",
+            "placeholder": "Voeg uw tekst toe"
+          },
+          "shapes": {
+            "title": "Vormen en lijnen",
+            "mode": "Vorm of lijn",
+            "shape": "Vorm",
+            "line": "Lijn",
+            "type": "Type",
+            "square": "Vierkant",
+            "rectangle": "Rechthoek",
+            "circle": "Cirkel",
+            "oval": "Ovaal",
+            "triangle": "Driehoek",
+            "star": "Ster",
+            "heart": "Hart",
+            "diamond": "Ruit",
+            "hexagon": "Zeshoek",
+            "pentagon": "Vijfhoek",
+            "arrow": "Pijl",
+            "strokeColor": "Lijnkleur",
+            "strokeWidth": "Lijndikte",
+            "fillColor": "Opvulkleur",
+            "textColor": "Tekstkleur",
+            "strokeType": "Lijntype",
+            "solid": "Doorgetrokken",
+            "dashed": "Gestreept",
+            "dotted": "Gestippeld",
+            "startPoint": "Beginpunt",
+            "endPoint": "Eindpunt",
+            "none": "Geen",
+            "opacity": "Dekking",
+            "fontFamily": "Lettertype",
+            "fontSize": "Lettergrootte",
+            "alignment": "Uitlijning",
+            "format": "Opmaak",
+            "alignHorizontal": "Horizontale uitlijning",
+            "alignVertical": "Verticale uitlijning",
+            "rotation": "Rotatie",
+            "rotateOptions": "Draaiopties",
+            "flipOptions": "Spiegelopties",
+            "alignLeft": "Links uitlijnen",
+            "alignCenter": "Centreren",
+            "alignRight": "Rechts uitlijnen",
+            "alignTop": "Boven uitlijnen",
+            "alignMiddle": "Midden uitlijnen",
+            "alignBottom": "Onder uitlijnen",
+            "bold": "Vet",
+            "italic": "Cursief",
+            "underline": "Onderstrepen",
+            "strikethrough": "Doorhalen",
+            "uppercase": "Hoofdletters",
+            "lowercase": "Kleine letters",
+            "rotateRight": "Rechtsom draaien",
+            "rotateLeft": "Linksom draaien",
+            "flipHorizontal": "Horizontaal spiegelen",
+            "flipVertical": "Verticaal spiegelen"
+          },
+          "frames": {
+            "title": "Kader",
+            "frameStyle": "Kaderstijl",
+            "none": "Geen",
+            "single": "Enkel",
+            "multiple": "Meerdere",
+            "imageRoundness": "Afronding van afbeelding",
+            "frameThickness": "Kaderdikte",
+            "frameRoundness": "Afronding van kader",
+            "strokeType": "Lijntype",
+            "strokeColor": "Lijnkleur",
+            "offset": "Verschuiving",
+            "framesAmount": "Aantal kaders",
+            "solid": "Doorgetrokken",
+            "dashed": "Gestreept"
+          },
+          "shadow": {
+            "title": "Schaduw",
+            "position": "Positie",
+            "positionX": "Positie X",
+            "positionY": "Positie Y",
+            "blur": "Vervaging",
+            "spread": "Spreiding",
+            "color": "Kleur",
+            "opacity": "Dekking"
+          }
+        },
+        "common": {
+          "width": "Breedte",
+          "height": "Hoogte",
+          "cancel": "Annuleren",
+          "close": "Sluiten",
+          "confirm": "Bevestigen",
+          "apply": "Toepassen",
+          "reset": "Herstellen",
+          "insert": "Invoegen",
+          "remove": "Verwijderen",
+          "lockAspectRatio": "Beeldverhouding vergrendelen"
+        },
+        "unsupportedFormat": {
+          "title": "Niet-ondersteunde bestandsindeling",
+          "text": "De geselecteerde bestandsindeling wordt niet ondersteund. Probeer het opnieuw met een {0}-bestand.",
+          "browseFiles": "Bestanden doorzoeken"
+        },
+        "failedUpload": {
+          "title": "Afbeelding kon niet worden geladen",
+          "text": "Probeer het opnieuw met een andere afbeelding."
+        },
+        "unsavedChanges": {
+          "title": "Niet-opgeslagen wijzigingen",
+          "text": "U hebt niet-opgeslagen wijzigingen. Klik op Bevestigen om deze op te slaan.",
+          "discard": "Verwerpen",
+          "confirm": "Bevestigen"
+        },
+        "deleteAnnotation": {
+          "title": "Annotatie verwijderen",
+          "text": "U staat op het punt deze annotatie te verwijderen.",
+          "cancel": "Annuleren",
+          "confirm": "Verwijderen"
+        },
+        "deleteImage": {
+          "title": "Afbeelding verwijderen",
+          "text": "U staat op het punt deze afbeelding te verwijderen.",
+          "cancel": "Annuleren",
+          "confirm": "Verwijderen"
+        },
+        "floatingToolbar": {
+          "label": "Selectieacties",
+          "duplicate": "Dupliceren",
+          "edit": "Bewerken",
+          "flipHorizontal": "Horizontaal spiegelen",
+          "flipVertical": "Verticaal spiegelen",
+          "delete": "Verwijderen",
+          "download": "Downloaden",
+          "deleteImage": "Afbeelding verwijderen"
+        },
+        "export": {
+          "title": "Afbeelding exporteren",
+          "fileName": "Bestandsnaam",
+          "fileFormat": "Bestandsindeling",
+          "fileSize": "Bestandsgrootte:",
+          "exportButton": "Exporteren"
+        },
+        "placeholder": {
+          "title": "Klaar om te creëren?",
+          "text": "Upload een JPEG-, PNG- of WebP-bestand om alle mogelijkheden van de afbeeldingseditor te benutten.",
+          "buttonText": "Afbeelding uploaden"
+        }
+      });
+  }
+
   /* NumericTextBox messages */
 
   if (kendo.ui.NumericTextBox) {

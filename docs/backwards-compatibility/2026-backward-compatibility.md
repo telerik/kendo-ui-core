@@ -46,6 +46,14 @@ $("#scheduler").kendoScheduler({
 
 This example shows both event times, even if one is outside the visible range. To show events that cross midnight in the time grid instead, set [`allDaySlot`](/api/ui/scheduler/configuration/alldayslot) to `false`. This also hides the all-day row.
 
+### ImageEditor Rendering and Tool Changes
+
+Starting with the **2026 December** release, the ImageEditor uses the shared image-editing engine and an updated layout. Review custom CSS, DOM selectors, and tests that target the editor's toolbar, sidebar, canvas, or tool panes. The root element now has `role="application"` instead of `role="region"`.
+
+The default header toolbar no longer includes Crop and Resize; those tools remain available in the sidebar. If you customize `toolbar.items` and want the old toolbar placement, add `"crop"` and `"resize"` explicitly. The zoom control is now an AutoComplete with Fit, Fill, and percentage choices instead of a DropDownList with Actual size and Fit to screen choices. Update code that accesses the old DropDownList, and use `messages.toolbar.zoomFit` and `messages.toolbar.zoomFill` to localize the new choices. `messages.toolbar.zoomFitToScreen` remains a fallback for Fit, but `messages.toolbar.zoomActualSize` is no longer displayed.
+
+The Save tool now opens an export dialog with file name and format selection. Set `saveAs.quality` to control JPEG and WebP export quality. Custom crop-ratio labels for `4:5`, `5:7`, and `2:3` are no longer used; update them to the ratios offered by the new Crop pane.
+
 ### Scheduler Quick Create and Event Overview Popovers
 
 Starting with the **2026 December** release, the Scheduler uses quick-create and event-overview popovers by default in desktop rendering mode. These changes do not affect adaptive phone or tablet rendering.

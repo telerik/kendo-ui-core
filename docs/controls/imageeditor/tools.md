@@ -48,7 +48,7 @@ The following example demonstrates how to instantiate an ImageEditor with predef
 
 ## Sidebar Tools
 
-By default, the sidebar displays the Resize, Crop, Rotate, Text, Shapes, Blur, Adjustments, Filters, Frame, and Shadow tools. The sidebar tools are disabled until an image is loaded. Clicking a tool opens its pane next to the canvas. Clicking the tool of the open pane again closes the pane in the same way as the close button of the pane. To change the available tools, use the [`sidebar.items`](/api/ui/imageeditor/configuration/sidebar.items) option. To open a pane programmatically, use the [`openPane`](/api/ui/imageeditor/methods/openpane) method.
+By default, the sidebar displays the Resize, Crop, Rotate, Text, Shapes, Blur, Adjustments, Filters, Frame, and Shadow tools. The sidebar tools are disabled until an image is loaded. Clicking a tool opens its pane next to the canvas. Clicking the tool of the open pane again closes the pane in the same way as the close button of the pane. To change the available tools, use the [`sidebar.items`](/api/ui/imageeditor/configuration/sidebar#sidebaritems) option. To open a pane programmatically, use the [`openPane`](/api/ui/imageeditor/methods/openpane) method.
 
 ```dojo
     <div id="imageEditor"></div>
@@ -73,7 +73,7 @@ Each tool pane has a header with a close button and a footer with two action but
 
 In the Text, Shapes and Lines, and Blur and Pixelate panes, both footer buttons are enabled only while the pane has pending changes. In the other panes, **Reset** is enabled when the pane has changes or the current image does not use the default settings of the tool, and **Apply** is enabled when the pane has changes or the previewed image differs from the image at the time the pane opened, for example, after **Reset** on an edited image. Such a preview also counts as [unsaved changes](#unsaved-changes).
 
-To localize the button texts, use the `insert`, `remove`, `apply`, and `reset` keys of the [`messages.common`](/api/ui/imageeditor/configuration/messages.common) option.
+To localize the button texts, use the `insert`, `remove`, `apply`, and `reset` keys of the [`messages.common`](/api/ui/imageeditor/configuration/messages#messagescommon) option.
 
 ## Unsaved Changes
 
@@ -85,7 +85,7 @@ If the open pane has pending changes and the user clicks a sidebar tool, includi
 
 A pane without pending changes switches or closes without the dialog. The [`openPane`](/api/ui/imageeditor/methods/openpane) and [`closePane`](/api/ui/imageeditor/methods/closepane) methods and the `Esc` key in the pane discard the pending changes without the dialog. When an annotation is selected, the first `Esc` press only clears the selection.
 
-To localize the dialog, use the [`messages.unsavedChanges`](/api/ui/imageeditor/configuration/messages.unsavedchanges) option.
+To localize the dialog, use the [`messages.unsavedChanges`](/api/ui/imageeditor/configuration/messages#messagesunsavedchanges) option.
 
 ## Text Tool
 
@@ -132,17 +132,17 @@ When you select an annotation, the ImageEditor displays a floating toolbar with 
 
 While the selected annotation exists only in the open Text or Shapes and Lines pane and is not inserted yet, the **Duplicate**, **Edit**, and **Delete** buttons are disabled, and the `Delete` key removes the annotation without the dialog. After **Insert**, all buttons are enabled.
 
-To localize the labels and tooltips of the buttons, use the [`messages.floatingToolbar`](/api/ui/imageeditor/configuration/messages.floatingtoolbar) option. To localize the Delete annotation dialog, use the [`messages.deleteAnnotation`](/api/ui/imageeditor/configuration/messages.deleteannotation) option.
+To localize the labels and tooltips of the buttons, use the [`messages.floatingToolbar`](/api/ui/imageeditor/configuration/messages#messagesfloatingtoolbar) option. To localize the Delete annotation dialog, use the [`messages.deleteAnnotation`](/api/ui/imageeditor/configuration/messages#messagesdeleteannotation) option.
 
 ## Crop Tool
 
-The Crop pane provides the **Orientation** (Landscape or Portrait), **Aspect Ratio**, **Width**, **Height**, and **Lock Aspect Ratio** fields. The aspect ratio presets are Original, 1:1, 3:2, 4:3, 5:4, 7:5, 16:9, and Custom. In Portrait orientation, the presets display the swapped ratio, for example, 9:16 instead of 16:9. To localize the preset texts, use the [`messages.panes.crop.aspectRatioItems`](/api/ui/imageeditor/configuration/messages.panes.crop.aspectratioitems) option.
+The Crop pane provides the **Orientation** (Landscape or Portrait), **Aspect Ratio**, **Width**, **Height**, and **Lock Aspect Ratio** fields. The aspect ratio presets are Original, 1:1, 3:2, 4:3, 5:4, 7:5, 16:9, and Custom. In Portrait orientation, the presets display the swapped ratio, for example, 9:16 instead of 16:9. To localize the preset texts, use the [`messages.panes.crop.aspectRatioItems`](/api/ui/imageeditor/configuration/messages#messagespanescropaspectratioitems) option.
 
 ## Resize Tool
 
 The Resize pane sets the width and the height of the image in **Pixel** or **Percentage** units of the current size. Both dimensions are at least 10 pixels. With the Percentage unit, the minimum is the percentage that equals 10 pixels. When **Lock Aspect Ratio** is enabled, changing one dimension updates the other one, and if the updated dimension would fall below the minimum, the ImageEditor sets it to the minimum and recalculates the changed dimension from the aspect ratio.
 
-While the Resize pane is open, the image displays a frame with resize handles and a tooltip at its top-left corner that shows the output size in pixels, for example, `W: 960` and `H: 640`. Dragging a corner handle scales the image uniformly. Dragging an edge handle stretches the image in one direction while **Lock Aspect Ratio** is disabled and scales it uniformly while the option is enabled. The **Width** and **Height** fields, the tooltip, and the image update while you drag, and changing the fields resizes the frame. To localize the tooltip labels, use the [`messages.panes.resize.widthShort`](/api/ui/imageeditor/configuration/messages.panes.resize.widthshort) and [`messages.panes.resize.heightShort`](/api/ui/imageeditor/configuration/messages.panes.resize.heightshort) options.
+While the Resize pane is open, the image displays a frame with resize handles and a tooltip at its top-left corner that shows the output size in pixels, for example, `W: 960` and `H: 640`. Dragging a corner handle scales the image uniformly. Dragging an edge handle stretches the image in one direction while **Lock Aspect Ratio** is disabled and scales it uniformly while the option is enabled. The **Width** and **Height** fields, the tooltip, and the image update while you drag, and changing the fields resizes the frame. To localize the tooltip labels, use the [`messages.panes.resize.widthShort`](/api/ui/imageeditor/configuration/messages#messagespanesresizewidthshort) and [`messages.panes.resize.heightShort`](/api/ui/imageeditor/configuration/messages#messagespanesresizeheightshort) options.
 
 Below the image, the Resize pane displays a toolbar with the following icon buttons:
 
@@ -150,7 +150,7 @@ Below the image, the Resize pane displays a toolbar with the following icon butt
 * **Download**&mdash;Opens the [Export Image](#exporting-the-image) dialog.
 * **Delete image**&mdash;Opens the **Delete image** dialog. **Delete** removes the image, closes the pane, clears the undo history, and displays the upload placeholder. **Cancel** or the close button of the dialog keeps the image.
 
-To localize the buttons, use the `download` and `deleteImage` keys of the [`messages.floatingToolbar`](/api/ui/imageeditor/configuration/messages.floatingtoolbar) option. To localize the dialog, use the [`messages.deleteImage`](/api/ui/imageeditor/configuration/messages.deleteimage) option.
+To localize the buttons, use the `download` and `deleteImage` keys of the [`messages.floatingToolbar`](/api/ui/imageeditor/configuration/messages#messagesfloatingtoolbar) option. To localize the dialog, use the [`messages.deleteImage`](/api/ui/imageeditor/configuration/messages#messagesdeleteimage) option.
 
 ## Rotate Tool
 
@@ -207,7 +207,7 @@ The **Save** tool in the toolbar opens the **Export Image** dialog. The dialog d
 * **File Name**&mdash;The name of the downloaded file.
 * **File Format**&mdash;JPEG, PNG, or WebP.
 
-The estimated file size updates when you change the format. The JPEG and WebP formats use the quality that is set in the [`saveAs.quality`](/api/ui/imageeditor/configuration/saveas.quality) option. To localize the dialog, use the [`messages.export`](/api/ui/imageeditor/configuration/messages.export) option. To set the default values of the fields, use the [`saveAs`](/api/ui/imageeditor/configuration/saveas) option.
+The estimated file size updates when you change the format. The JPEG and WebP formats use the quality that is set in the [`saveAs.quality`](/api/ui/imageeditor/configuration/saveas#saveasquality) option. To localize the dialog, use the [`messages.export`](/api/ui/imageeditor/configuration/messages#messagesexport) option. To set the default values of the fields, use the [`saveAs`](/api/ui/imageeditor/configuration/saveas) option.
 
 ## Zooming
 
@@ -299,7 +299,7 @@ The kendo.ui.imageeditor namespace exposes the ImageEditorCommand class that cou
 
 ## Loading Images in the ImageEditor
 
-If the [imageUrl](/api/ui/imageeditor/configuration/imageurl) configuration option or the [open](/api/ui/imageeditor/methods/open) method loads an image that is hosted on another domain without cross-origin access, the canvas cannot be read and the Save, Crop, and Resize toolbar tools are disabled. If loading of an image from another domain is required, provide the image as base64string. When the image is loaded from the same domain make sure a relative path to the image is used or the image is provided as base64string.
+The ImageEditor requests the images that the [imageUrl](/api/ui/imageeditor/configuration/imageurl) configuration option or the [open](/api/ui/imageeditor/methods/open) method loads from a URL with CORS (`crossOrigin="anonymous"`), so images that are hosted on another domain which allows cross-origin access can be edited and exported. If the other domain does not allow cross-origin access, the image is loaded without CORS, the canvas cannot be read, and the Save, Crop, and Resize toolbar tools are disabled. The commands that read the image pixels, such as the filters and the adjustments, fail and trigger the [`error`](/api/ui/imageeditor/events/error) event. If loading of an image from such a domain is required, provide the image as base64string. When the image is loaded from the same domain make sure a relative path to the image is used or the image is provided as base64string.
 
 ## See Also
 

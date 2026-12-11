@@ -633,6 +633,276 @@ $.extend(true, kendo.ui.Groupable.prototype.options.messages,{
 });
 }
 
+/* ImageEditor messages */
+
+if (kendo.ui.ImageEditor) {
+kendo.ui.ImageEditor.prototype.options.messages =
+$.extend(true, kendo.ui.ImageEditor.prototype.options.messages,{
+    "sidebarTools": "Tööriistad",
+    "toolbar": {
+        "open": "Ava pilt",
+        "save": "Salvesta pilt",
+        "undo": "Võta tagasi",
+        "redo": "Tee uuesti",
+        "crop": "Kärbi",
+        "resize": "Muuda suurust",
+        "zoomIn": "Suumi sisse",
+        "zoomOut": "Suumi välja",
+        "zoomDropdown": "Suumimissuvandid",
+        "zoomFit": "Sobita",
+        "zoomFill": "Täida"
+    },
+    "panes": {
+        "crop": {
+            "title": "Kärpimine",
+            "aspectRatio": "Kuvasuhe",
+            "aspectRatioItems": {
+                "originalRatio": "Algne",
+                "1:1": "1:1",
+                "3:2": "3:2",
+                "4:3": "4:3",
+                "5:4": "5:4",
+                "7:5": "7:5",
+                "16:9": "16:9",
+                "custom": "Kohandatud"
+            },
+            "orientation": "Suund",
+            "portrait": "Püstpaigutus",
+            "landscape": "Rõhtpaigutus"
+        },
+        "resize": {
+            "title": "Suuruse muutmine",
+            "scaleUnit": "Skaleerimisühik",
+            "pixels": "Pikslid",
+            "percents": "Protsendid",
+            "widthShort": "L",
+            "heightShort": "K"
+        },
+        "rotate": {
+            "title": "Pööramine",
+            "rotation": "Pööre",
+            "rotateRight": "Pööra paremale",
+            "rotateLeft": "Pööra vasakule",
+            "flipHorizontal": "Peegelda horisontaalselt",
+            "flipVertical": "Peegelda vertikaalselt",
+            "rotateOptions": "Pööramissuvandid",
+            "flipOptions": "Peegeldamissuvandid"
+        },
+        "adjustments": {
+            "title": "Kohandused",
+            "brightness": "Heledus",
+            "contrast": "Kontrastsus",
+            "saturation": "Küllastus",
+            "hue": "Toon",
+            "exposure": "Säritus",
+            "blur": "Hägustus",
+            "opacity": "Läbipaistmatus"
+        },
+        "filters": {
+            "title": "Filtrid",
+            "none": "Puudub",
+            "blackAndWhite": "Mustvalge",
+            "greyscale": "Halltoonid",
+            "sepia": "Seepia",
+            "warm": "Soe",
+            "cold": "Külm",
+            "chrome": "Kroom",
+            "invert": "Negatiiv",
+            "monochrome": "Ühevärviline",
+            "colorTemperature": "Värvitemperatuur ja meeleolu",
+            "colorReversal": "Värvide pööramine"
+        },
+        "redaction": {
+            "titleBlur": "Hägustus",
+            "titlePixelate": "Pikseldamine",
+            "blur": "Hägustus",
+            "pixelate": "Pikseldamine",
+            "shape": "Valikutööriista kuju",
+            "rectangular": "Ristkülikukujuline",
+            "elliptical": "Elliptiline",
+            "intensity": "Intensiivsus",
+            "blurIntensity": "Hägustuse intensiivsus",
+            "pixelateIntensity": "Pikseldamise intensiivsus",
+            "rotation": "Pööre",
+            "mode": "Varjamistööriist"
+        },
+        "text": {
+            "title": "Tekst",
+            "fontFamily": "Font",
+            "fontSize": "Fondi suurus",
+            "alignment": "Joondus",
+            "format": "Vorming",
+            "fillColor": "Täitevärv",
+            "textOpacity": "Teksti läbipaistmatus",
+            "alignHorizontal": "Horisontaalne joondus",
+            "alignVertical": "Vertikaalne joondus",
+            "rotation": "Pööre",
+            "rotateOptions": "Pööramissuvandid",
+            "flipOptions": "Peegeldamissuvandid",
+            "alignLeft": "Joonda vasakule",
+            "alignCenter": "Joonda keskele",
+            "alignRight": "Joonda paremale",
+            "alignTop": "Joonda üles",
+            "alignMiddle": "Joonda vertikaalselt keskele",
+            "alignBottom": "Joonda alla",
+            "bold": "Paksus kirjas",
+            "italic": "Kaldkiri",
+            "underline": "Allakriipsutus",
+            "strikethrough": "Läbikriipsutus",
+            "uppercase": "Suurtähed",
+            "lowercase": "Väiketähed",
+            "rotateRight": "Pööra paremale",
+            "rotateLeft": "Pööra vasakule",
+            "flipHorizontal": "Peegelda horisontaalselt",
+            "flipVertical": "Peegelda vertikaalselt",
+            "placeholder": "Lisage oma tekst"
+        },
+        "shapes": {
+            "title": "Kujundid ja jooned",
+            "mode": "Kujund või joon",
+            "shape": "Kujund",
+            "line": "Joon",
+            "type": "Tüüp",
+            "square": "Ruut",
+            "rectangle": "Ristkülik",
+            "circle": "Ring",
+            "oval": "Ovaal",
+            "triangle": "Kolmnurk",
+            "star": "Täht",
+            "heart": "Süda",
+            "diamond": "Romb",
+            "hexagon": "Kuusnurk",
+            "pentagon": "Viisnurk",
+            "arrow": "Nool",
+            "strokeColor": "Joone värv",
+            "strokeWidth": "Joone laius",
+            "fillColor": "Täitevärv",
+            "textColor": "Teksti värv",
+            "strokeType": "Joone tüüp",
+            "solid": "Pidev",
+            "dashed": "Kriipsjoon",
+            "dotted": "Punktiirjoon",
+            "startPoint": "Alguspunkt",
+            "endPoint": "Lõpp-punkt",
+            "none": "Puudub",
+            "opacity": "Läbipaistmatus",
+            "fontFamily": "Font",
+            "fontSize": "Fondi suurus",
+            "alignment": "Joondus",
+            "format": "Vorming",
+            "alignHorizontal": "Horisontaalne joondus",
+            "alignVertical": "Vertikaalne joondus",
+            "rotation": "Pööre",
+            "rotateOptions": "Pööramissuvandid",
+            "flipOptions": "Peegeldamissuvandid",
+            "alignLeft": "Joonda vasakule",
+            "alignCenter": "Joonda keskele",
+            "alignRight": "Joonda paremale",
+            "alignTop": "Joonda üles",
+            "alignMiddle": "Joonda vertikaalselt keskele",
+            "alignBottom": "Joonda alla",
+            "bold": "Paksus kirjas",
+            "italic": "Kaldkiri",
+            "underline": "Allakriipsutus",
+            "strikethrough": "Läbikriipsutus",
+            "uppercase": "Suurtähed",
+            "lowercase": "Väiketähed",
+            "rotateRight": "Pööra paremale",
+            "rotateLeft": "Pööra vasakule",
+            "flipHorizontal": "Peegelda horisontaalselt",
+            "flipVertical": "Peegelda vertikaalselt"
+        },
+        "frames": {
+            "title": "Raam",
+            "frameStyle": "Raami stiil",
+            "none": "Puudub",
+            "single": "Ühekordne",
+            "multiple": "Mitmekordne",
+            "imageRoundness": "Pildi ümardus",
+            "frameThickness": "Raami paksus",
+            "frameRoundness": "Raami ümardus",
+            "strokeType": "Joone tüüp",
+            "strokeColor": "Joone värv",
+            "offset": "Vahe",
+            "framesAmount": "Raamide arv",
+            "solid": "Pidev",
+            "dashed": "Kriipsjoon"
+        },
+        "shadow": {
+            "title": "Vari",
+            "position": "Asukoht",
+            "positionX": "Asukoht X",
+            "positionY": "Asukoht Y",
+            "blur": "Hägustus",
+            "spread": "Levik",
+            "color": "Värv",
+            "opacity": "Läbipaistmatus"
+        }
+    },
+    "common": {
+        "width": "Laius",
+        "height": "Kõrgus",
+        "cancel": "Tühista",
+        "close": "Sule",
+        "confirm": "Kinnita",
+        "apply": "Rakenda",
+        "reset": "Lähtesta",
+        "insert": "Sisesta",
+        "remove": "Eemalda",
+        "lockAspectRatio": "Lukusta kuvasuhe"
+    },
+    "unsupportedFormat": {
+      "title": "Toetamata failivorming",
+      "text": "Valitud failivormingut ei toetata. Proovige uuesti {0}-failiga.",
+      "browseFiles": "Sirvi faile"
+    },
+    "failedUpload": {
+      "title": "Pilti ei ?nnestunud laadida",
+      "text": "Proovige uuesti m?ne teise pildiga."
+    },
+    "unsavedChanges": {
+        "title": "Salvestamata muudatused",
+        "text": "Teil on salvestamata muudatusi. Nende salvestamiseks klõpsake Kinnita.",
+        "discard": "Loobu",
+        "confirm": "Kinnita"
+    },
+    "deleteAnnotation": {
+        "title": "Kustuta märkus",
+        "text": "Olete kustutamas seda märkust.",
+        "cancel": "Tühista",
+        "confirm": "Kustuta"
+    },
+    "deleteImage": {
+        "title": "Kustuta pilt",
+        "text": "Olete kustutamas seda pilti.",
+        "cancel": "Tühista",
+        "confirm": "Kustuta"
+    },
+    "floatingToolbar": {
+        "label": "Valiku toimingud",
+        "duplicate": "Dubleeri",
+        "edit": "Redigeeri",
+        "flipHorizontal": "Peegelda horisontaalselt",
+        "flipVertical": "Peegelda vertikaalselt",
+        "delete": "Kustuta",
+        "download": "Lae alla",
+        "deleteImage": "Kustuta pilt"
+    },
+    "export": {
+        "title": "Ekspordi pilt",
+        "fileName": "Faili nimi",
+        "fileFormat": "Failivorming",
+        "fileSize": "Faili suurus:",
+        "exportButton": "Ekspordi"
+    },
+    "placeholder": {
+        "title": "Valmis looma?",
+        "text": "Laadige üles JPEG-, PNG- või WebP-fail, et kasutada kõiki ImageEditori võimalusi.",
+        "buttonText": "Lae pilt üles"
+    }
+});
+}
+
 /* NumericTextBox messages */
 
 if (kendo.ui.NumericTextBox) {

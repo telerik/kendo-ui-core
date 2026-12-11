@@ -559,6 +559,276 @@
       });
   }
 
+  /* ImageEditor messages */
+
+  if (kendo.ui.ImageEditor) {
+    kendo.ui.ImageEditor.prototype.options.messages =
+      $.extend(true, kendo.ui.ImageEditor.prototype.options.messages, {
+        "sidebarTools": "أدوات",
+        "toolbar": {
+          "open": "فتح صورة",
+          "save": "حفظ الصورة",
+          "undo": "تراجع",
+          "redo": "إعادة",
+          "crop": "اقتصاص",
+          "resize": "تغيير الحجم",
+          "zoomIn": "تكبير",
+          "zoomOut": "تصغير",
+          "zoomDropdown": "خيارات التكبير",
+          "zoomFit": "ملاءمة",
+          "zoomFill": "تعبئة"
+        },
+        "panes": {
+          "crop": {
+            "title": "اقتصاص",
+            "aspectRatio": "نسبة العرض إلى الارتفاع",
+            "aspectRatioItems": {
+              "originalRatio": "الأصلية",
+              "1:1": "1:1",
+              "3:2": "3:2",
+              "4:3": "4:3",
+              "5:4": "5:4",
+              "7:5": "7:5",
+              "16:9": "16:9",
+              "custom": "مخصصة"
+            },
+            "orientation": "الاتجاه",
+            "portrait": "عمودي",
+            "landscape": "أفقي"
+          },
+          "resize": {
+            "title": "تغيير الحجم",
+            "scaleUnit": "وحدة القياس",
+            "pixels": "بكسل",
+            "percents": "نسبة مئوية",
+            "widthShort": "ع",
+            "heightShort": "ا"
+          },
+          "rotate": {
+            "title": "تدوير",
+            "rotation": "التدوير",
+            "rotateRight": "تدوير لليمين",
+            "rotateLeft": "تدوير لليسار",
+            "flipHorizontal": "قلب أفقي",
+            "flipVertical": "قلب عمودي",
+            "rotateOptions": "خيارات التدوير",
+            "flipOptions": "خيارات القلب"
+          },
+          "adjustments": {
+            "title": "تعديلات",
+            "brightness": "السطوع",
+            "contrast": "التباين",
+            "saturation": "التشبع",
+            "hue": "تدرج اللون",
+            "exposure": "التعريض",
+            "blur": "التمويه",
+            "opacity": "العتامة"
+          },
+          "filters": {
+            "title": "عوامل التصفية",
+            "none": "بلا",
+            "blackAndWhite": "أبيض وأسود",
+            "greyscale": "تدرج رمادي",
+            "sepia": "بني داكن",
+            "warm": "دافئ",
+            "cold": "بارد",
+            "chrome": "كروم",
+            "invert": "عكس",
+            "monochrome": "أحادي اللون",
+            "colorTemperature": "درجة حرارة اللون والأجواء",
+            "colorReversal": "عكس الألوان"
+          },
+          "redaction": {
+            "titleBlur": "تمويه",
+            "titlePixelate": "بكسلة",
+            "blur": "تمويه",
+            "pixelate": "بكسلة",
+            "shape": "شكل أداة التحديد",
+            "rectangular": "مستطيل",
+            "elliptical": "بيضاوي",
+            "intensity": "الشدة",
+            "blurIntensity": "شدة التمويه",
+            "pixelateIntensity": "شدة البكسلة",
+            "rotation": "التدوير",
+            "mode": "أداة الإخفاء"
+          },
+          "text": {
+            "title": "نص",
+            "fontFamily": "الخط",
+            "fontSize": "حجم الخط",
+            "alignment": "المحاذاة",
+            "format": "التنسيق",
+            "fillColor": "لون التعبئة",
+            "textOpacity": "عتامة النص",
+            "alignHorizontal": "المحاذاة الأفقية",
+            "alignVertical": "المحاذاة العمودية",
+            "rotation": "التدوير",
+            "rotateOptions": "خيارات التدوير",
+            "flipOptions": "خيارات القلب",
+            "alignLeft": "محاذاة إلى اليسار",
+            "alignCenter": "توسيط",
+            "alignRight": "محاذاة إلى اليمين",
+            "alignTop": "محاذاة إلى الأعلى",
+            "alignMiddle": "محاذاة إلى المنتصف",
+            "alignBottom": "محاذاة إلى الأسفل",
+            "bold": "سميك",
+            "italic": "مائل",
+            "underline": "تحته خط",
+            "strikethrough": "يتوسطه خط",
+            "uppercase": "أحرف كبيرة",
+            "lowercase": "أحرف صغيرة",
+            "rotateRight": "تدوير لليمين",
+            "rotateLeft": "تدوير لليسار",
+            "flipHorizontal": "قلب أفقي",
+            "flipVertical": "قلب عمودي",
+            "placeholder": "أضف النص هنا"
+          },
+          "shapes": {
+            "title": "الأشكال والخطوط",
+            "mode": "شكل أو خط",
+            "shape": "شكل",
+            "line": "خط",
+            "type": "النوع",
+            "square": "مربع",
+            "rectangle": "مستطيل",
+            "circle": "دائرة",
+            "oval": "شكل بيضاوي",
+            "triangle": "مثلث",
+            "star": "نجمة",
+            "heart": "قلب",
+            "diamond": "معين",
+            "hexagon": "شكل سداسي",
+            "pentagon": "شكل خماسي",
+            "arrow": "سهم",
+            "strokeColor": "لون الحد",
+            "strokeWidth": "عرض الحد",
+            "fillColor": "لون التعبئة",
+            "textColor": "لون النص",
+            "strokeType": "نوع الحد",
+            "solid": "متصل",
+            "dashed": "متقطع",
+            "dotted": "منقط",
+            "startPoint": "نقطة البداية",
+            "endPoint": "نقطة النهاية",
+            "none": "بلا",
+            "opacity": "العتامة",
+            "fontFamily": "الخط",
+            "fontSize": "حجم الخط",
+            "alignment": "المحاذاة",
+            "format": "التنسيق",
+            "alignHorizontal": "المحاذاة الأفقية",
+            "alignVertical": "المحاذاة العمودية",
+            "rotation": "التدوير",
+            "rotateOptions": "خيارات التدوير",
+            "flipOptions": "خيارات القلب",
+            "alignLeft": "محاذاة إلى اليسار",
+            "alignCenter": "توسيط",
+            "alignRight": "محاذاة إلى اليمين",
+            "alignTop": "محاذاة إلى الأعلى",
+            "alignMiddle": "محاذاة إلى المنتصف",
+            "alignBottom": "محاذاة إلى الأسفل",
+            "bold": "سميك",
+            "italic": "مائل",
+            "underline": "تحته خط",
+            "strikethrough": "يتوسطه خط",
+            "uppercase": "أحرف كبيرة",
+            "lowercase": "أحرف صغيرة",
+            "rotateRight": "تدوير لليمين",
+            "rotateLeft": "تدوير لليسار",
+            "flipHorizontal": "قلب أفقي",
+            "flipVertical": "قلب عمودي"
+          },
+          "frames": {
+            "title": "إطار",
+            "frameStyle": "نمط الإطار",
+            "none": "بلا",
+            "single": "مفرد",
+            "multiple": "متعدد",
+            "imageRoundness": "استدارة زوايا الصورة",
+            "frameThickness": "سمك الإطار",
+            "frameRoundness": "استدارة زوايا الإطار",
+            "strokeType": "نوع الحد",
+            "strokeColor": "لون الحد",
+            "offset": "الإزاحة",
+            "framesAmount": "عدد الإطارات",
+            "solid": "متصل",
+            "dashed": "متقطع"
+          },
+          "shadow": {
+            "title": "ظل",
+            "position": "الموضع",
+            "positionX": "الموضع X",
+            "positionY": "الموضع Y",
+            "blur": "التمويه",
+            "spread": "الانتشار",
+            "color": "اللون",
+            "opacity": "العتامة"
+          }
+        },
+        "common": {
+          "width": "العرض",
+          "height": "الارتفاع",
+          "cancel": "إلغاء",
+          "close": "إغلاق",
+          "confirm": "تأكيد",
+          "apply": "تطبيق",
+          "reset": "إعادة تعيين",
+          "insert": "إدراج",
+          "remove": "إزالة",
+          "lockAspectRatio": "تأمين نسبة العرض إلى الارتفاع"
+        },
+        "unsupportedFormat": {
+          "title": "????? ??? ??? ?????",
+          "text": "????? ????? ???? ????? ??? ?????. ???? ??? ???? ???????? ??? {0}.",
+          "browseFiles": "??????? ???????"
+        },
+        "failedUpload": {
+          "title": "???? ????? ??????",
+          "text": "???? ??? ???? ???????? ???? ??????."
+        },
+        "unsavedChanges": {
+          "title": "تغييرات غير محفوظة",
+          "text": "لديك تغييرات غير محفوظة. انقر فوق «تأكيد» لحفظها.",
+          "discard": "تجاهل",
+          "confirm": "تأكيد"
+        },
+        "deleteAnnotation": {
+          "title": "حذف التعليق التوضيحي",
+          "text": "أنت على وشك حذف هذا التعليق التوضيحي.",
+          "cancel": "إلغاء",
+          "confirm": "حذف"
+        },
+        "deleteImage": {
+          "title": "حذف الصورة",
+          "text": "أنت على وشك حذف هذه الصورة.",
+          "cancel": "إلغاء",
+          "confirm": "حذف"
+        },
+        "floatingToolbar": {
+          "label": "إجراءات التحديد",
+          "duplicate": "تكرار",
+          "edit": "تعديل",
+          "flipHorizontal": "قلب أفقي",
+          "flipVertical": "قلب عمودي",
+          "delete": "حذف",
+          "download": "تحميل",
+          "deleteImage": "حذف الصورة"
+        },
+        "export": {
+          "title": "تصدير الصورة",
+          "fileName": "اسم الملف",
+          "fileFormat": "تنسيق الملف",
+          "fileSize": "حجم الملف:",
+          "exportButton": "تصدير"
+        },
+        "placeholder": {
+          "title": "هل أنت مستعد للإبداع؟",
+          "text": "قم برفع ملف JPEG أو PNG أو WebP للاستفادة من جميع إمكانيات محرر الصور.",
+          "buttonText": "رفع صورة"
+        }
+      });
+  }
+
   /* NumericTextBox messages */
 
   if (kendo.ui.NumericTextBox) {

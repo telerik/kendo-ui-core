@@ -1147,6 +1147,277 @@ if (kendo.ui.TaskBoard) {
 
 }
 
+/* ImageEditor messages */
+
+if (kendo.ui.ImageEditor) {
+
+    kendo.ui.ImageEditor.prototype.options.messages =
+        $.extend(true, kendo.ui.ImageEditor.prototype.options.messages, {
+            "sidebarTools": "Araçlar",
+            "toolbar": {
+                "open": "Resim Aç",
+                "save": "Resmi Kaydet",
+                "undo": "Geri Al",
+                "redo": "Yinele",
+                "crop": "Kırp",
+                "resize": "Yeniden Boyutlandır",
+                "zoomIn": "Yakınlaştır",
+                "zoomOut": "Uzaklaştır",
+                "zoomDropdown": "Yakınlaştırma seçenekleri",
+                "zoomFit": "Sığdır",
+                "zoomFill": "Doldur"
+            },
+            "panes": {
+                "crop": {
+                    "title": "Kırpma",
+                    "aspectRatio": "En Boy Oranı",
+                    "aspectRatioItems": {
+                        "originalRatio": "Orijinal",
+                        "1:1": "1:1",
+                        "3:2": "3:2",
+                        "4:3": "4:3",
+                        "5:4": "5:4",
+                        "7:5": "7:5",
+                        "16:9": "16:9",
+                        "custom": "Özel"
+                    },
+                    "orientation": "Yönlendirme",
+                    "portrait": "Dikey",
+                    "landscape": "Yatay"
+                },
+                "resize": {
+                    "title": "Yeniden Boyutlandırma",
+                    "scaleUnit": "Ölçek Birimi",
+                    "pixels": "Piksel",
+                    "percents": "Yüzde",
+                    "widthShort": "G",
+                    "heightShort": "Y"
+                },
+                "rotate": {
+                    "title": "Döndürme",
+                    "rotation": "Döndürme",
+                    "rotateRight": "Sağa Döndür",
+                    "rotateLeft": "Sola Döndür",
+                    "flipHorizontal": "Yatay Çevir",
+                    "flipVertical": "Dikey Çevir",
+                    "rotateOptions": "Döndürme Seçenekleri",
+                    "flipOptions": "Çevirme Seçenekleri"
+                },
+                "adjustments": {
+                    "title": "Ayarlamalar",
+                    "brightness": "Parlaklık",
+                    "contrast": "Kontrast",
+                    "saturation": "Doygunluk",
+                    "hue": "Ton",
+                    "exposure": "Pozlama",
+                    "blur": "Bulanıklık",
+                    "opacity": "Opaklık"
+                },
+                "filters": {
+                    "title": "Filtreler",
+                    "none": "Yok",
+                    "blackAndWhite": "Siyah Beyaz",
+                    "greyscale": "Gri Tonlamalı",
+                    "sepia": "Sepya",
+                    "warm": "Sıcak",
+                    "cold": "Soğuk",
+                    "chrome": "Krom",
+                    "invert": "Ters Çevir",
+                    "monochrome": "Tek Renkli",
+                    "colorTemperature": "Renk Sıcaklığı ve Atmosfer",
+                    "colorReversal": "Renkleri Ters Çevirme"
+                },
+                "redaction": {
+                    "titleBlur": "Bulanıklaştırma",
+                    "titlePixelate": "Pikselleştirme",
+                    "blur": "Bulanıklaştırma",
+                    "pixelate": "Pikselleştirme",
+                    "shape": "Seçim Aracı Şekli",
+                    "rectangular": "Dikdörtgen",
+                    "elliptical": "Elips",
+                    "intensity": "Yoğunluk",
+                    "blurIntensity": "Bulanıklık Yoğunluğu",
+                    "pixelateIntensity": "Pikselleştirme Yoğunluğu",
+                    "rotation": "Döndürme",
+                    "mode": "Gizleme Aracı"
+                },
+                "text": {
+                    "title": "Metin",
+                    "fontFamily": "Yazı Tipi",
+                    "fontSize": "Yazı Boyutu",
+                    "alignment": "Hizalama",
+                    "format": "Biçim",
+                    "fillColor": "Dolgu Rengi",
+                    "textOpacity": "Metin Opaklığı",
+                    "alignHorizontal": "Yatay Hizalama",
+                    "alignVertical": "Dikey Hizalama",
+                    "rotation": "Döndürme",
+                    "rotateOptions": "Döndürme Seçenekleri",
+                    "flipOptions": "Çevirme Seçenekleri",
+                    "alignLeft": "Sola Hizala",
+                    "alignCenter": "Ortala",
+                    "alignRight": "Sağa Hizala",
+                    "alignTop": "Üste Hizala",
+                    "alignMiddle": "Ortaya Hizala",
+                    "alignBottom": "Alta Hizala",
+                    "bold": "Kalın",
+                    "italic": "İtalik",
+                    "underline": "Altı Çizili",
+                    "strikethrough": "Üstü Çizili",
+                    "uppercase": "Büyük Harf",
+                    "lowercase": "Küçük Harf",
+                    "rotateRight": "Sağa Döndür",
+                    "rotateLeft": "Sola Döndür",
+                    "flipHorizontal": "Yatay Çevir",
+                    "flipVertical": "Dikey Çevir",
+                    "placeholder": "Metninizi ekleyin"
+                },
+                "shapes": {
+                    "title": "Şekiller ve Çizgiler",
+                    "mode": "Şekil veya Çizgi",
+                    "shape": "Şekil",
+                    "line": "Çizgi",
+                    "type": "Tür",
+                    "square": "Kare",
+                    "rectangle": "Dikdörtgen",
+                    "circle": "Daire",
+                    "oval": "Oval",
+                    "triangle": "Üçgen",
+                    "star": "Yıldız",
+                    "heart": "Kalp",
+                    "diamond": "Elmas",
+                    "hexagon": "Altıgen",
+                    "pentagon": "Beşgen",
+                    "arrow": "Ok",
+                    "strokeColor": "Kontur Rengi",
+                    "strokeWidth": "Kontur Kalınlığı",
+                    "fillColor": "Dolgu Rengi",
+                    "textColor": "Metin Rengi",
+                    "strokeType": "Kontur Türü",
+                    "solid": "Düz",
+                    "dashed": "Kesikli",
+                    "dotted": "Noktalı",
+                    "startPoint": "Başlangıç Noktası",
+                    "endPoint": "Bitiş Noktası",
+                    "none": "Yok",
+                    "opacity": "Opaklık",
+                    "fontFamily": "Yazı Tipi",
+                    "fontSize": "Yazı Boyutu",
+                    "alignment": "Hizalama",
+                    "format": "Biçim",
+                    "alignHorizontal": "Yatay Hizalama",
+                    "alignVertical": "Dikey Hizalama",
+                    "rotation": "Döndürme",
+                    "rotateOptions": "Döndürme Seçenekleri",
+                    "flipOptions": "Çevirme Seçenekleri",
+                    "alignLeft": "Sola Hizala",
+                    "alignCenter": "Ortala",
+                    "alignRight": "Sağa Hizala",
+                    "alignTop": "Üste Hizala",
+                    "alignMiddle": "Ortaya Hizala",
+                    "alignBottom": "Alta Hizala",
+                    "bold": "Kalın",
+                    "italic": "İtalik",
+                    "underline": "Altı Çizili",
+                    "strikethrough": "Üstü Çizili",
+                    "uppercase": "Büyük Harf",
+                    "lowercase": "Küçük Harf",
+                    "rotateRight": "Sağa Döndür",
+                    "rotateLeft": "Sola Döndür",
+                    "flipHorizontal": "Yatay Çevir",
+                    "flipVertical": "Dikey Çevir"
+                },
+                "frames": {
+                    "title": "Çerçeve",
+                    "frameStyle": "Çerçeve Stili",
+                    "none": "Yok",
+                    "single": "Tek",
+                    "multiple": "Çoklu",
+                    "imageRoundness": "Resim Köşe Yuvarlaklığı",
+                    "frameThickness": "Çerçeve Kalınlığı",
+                    "frameRoundness": "Çerçeve Köşe Yuvarlaklığı",
+                    "strokeType": "Kontur Türü",
+                    "strokeColor": "Kontur Rengi",
+                    "offset": "Uzaklık",
+                    "framesAmount": "Çerçeve Sayısı",
+                    "solid": "Düz",
+                    "dashed": "Kesikli"
+                },
+                "shadow": {
+                    "title": "Gölge",
+                    "position": "Konum",
+                    "positionX": "X Konumu",
+                    "positionY": "Y Konumu",
+                    "blur": "Bulanıklık",
+                    "spread": "Yayılma",
+                    "color": "Renk",
+                    "opacity": "Opaklık"
+                }
+            },
+            "common": {
+                "width": "Genişlik",
+                "height": "Yükseklik",
+                "cancel": "İptal",
+                "close": "Kapat",
+                "confirm": "Onayla",
+                "apply": "Uygula",
+                "reset": "Sıfırla",
+                "insert": "Ekle",
+                "remove": "Kaldır",
+                "lockAspectRatio": "En Boy Oranını Kilitle"
+            },
+            "unsupportedFormat": {
+              "title": "Desteklenmeyen dosya bi?imi",
+              "text": "Se?ti?iniz dosya bi?imi desteklenmiyor. {0} dosyas?yla tekrar deneyin.",
+              "browseFiles": "Dosyalara g?z at"
+            },
+            "failedUpload": {
+              "title": "G?rsel y?klenemedi",
+              "text": "Farkl? bir g?rselle tekrar deneyin."
+            },
+            "unsavedChanges": {
+                "title": "Kaydedilmemiş değişiklikler",
+                "text": "Kaydedilmemiş değişiklikleriniz var. Kaydetmek için Onayla'ya tıklayın.",
+                "discard": "Yok Say",
+                "confirm": "Onayla"
+            },
+            "deleteAnnotation": {
+                "title": "Ek açıklamayı sil",
+                "text": "Bu ek açıklamayı silmek üzeresiniz.",
+                "cancel": "İptal",
+                "confirm": "Sil"
+            },
+            "deleteImage": {
+                "title": "Resmi sil",
+                "text": "Bu resmi silmek üzeresiniz.",
+                "cancel": "İptal",
+                "confirm": "Sil"
+            },
+            "floatingToolbar": {
+                "label": "Seçim eylemleri",
+                "duplicate": "Çoğalt",
+                "edit": "Düzenle",
+                "flipHorizontal": "Yatay çevir",
+                "flipVertical": "Dikey çevir",
+                "delete": "Sil",
+                "download": "İndir",
+                "deleteImage": "Resmi sil"
+            },
+            "export": {
+                "title": "Resmi Dışa Aktar",
+                "fileName": "Dosya Adı",
+                "fileFormat": "Dosya Biçimi",
+                "fileSize": "Dosya Boyutu:",
+                "exportButton": "Dışa Aktar"
+            },
+            "placeholder": {
+                "title": "Oluşturmaya hazır mısınız?",
+                "text": "Resim düzenleyicinin tüm özelliklerinden yararlanmak için bir JPEG, PNG veya WebP dosyası yükleyin.",
+                "buttonText": "Resim Yükle"
+            }
+        });
+}
+
 /* NumericTextBox messages */
 
 if (kendo.ui.NumericTextBox) {

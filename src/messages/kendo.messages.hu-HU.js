@@ -406,6 +406,276 @@ $.extend(true, kendo.ui.Groupable.prototype.options.messages,{
 });
 }
 
+/* ImageEditor messages */
+
+if (kendo.ui.ImageEditor) {
+kendo.ui.ImageEditor.prototype.options.messages =
+$.extend(true, kendo.ui.ImageEditor.prototype.options.messages,{
+  "sidebarTools": "Eszközök",
+  "toolbar": {
+    "open": "Kép megnyitása",
+    "save": "Kép mentése",
+    "undo": "Visszavonás",
+    "redo": "Mégis",
+    "crop": "Körülvágás",
+    "resize": "Átméretezés",
+    "zoomIn": "Nagyítás",
+    "zoomOut": "Kicsinyítés",
+    "zoomDropdown": "Nagyítási beállítások",
+    "zoomFit": "Illesztés",
+    "zoomFill": "Kitöltés"
+  },
+  "panes": {
+    "crop": {
+      "title": "Körülvágás",
+      "aspectRatio": "Képarány",
+      "aspectRatioItems": {
+        "originalRatio": "Eredeti",
+        "1:1": "1:1",
+        "3:2": "3:2",
+        "4:3": "4:3",
+        "5:4": "5:4",
+        "7:5": "7:5",
+        "16:9": "16:9",
+        "custom": "Egyéni"
+      },
+      "orientation": "Tájolás",
+      "portrait": "Álló",
+      "landscape": "Fekvő"
+    },
+    "resize": {
+      "title": "Átméretezés",
+      "scaleUnit": "Mértékegység",
+      "pixels": "Képpont",
+      "percents": "Százalék",
+      "widthShort": "Sz",
+      "heightShort": "M"
+    },
+    "rotate": {
+      "title": "Forgatás",
+      "rotation": "Elforgatás",
+      "rotateRight": "Forgatás jobbra",
+      "rotateLeft": "Forgatás balra",
+      "flipHorizontal": "Vízszintes tükrözés",
+      "flipVertical": "Függőleges tükrözés",
+      "rotateOptions": "Forgatási beállítások",
+      "flipOptions": "Tükrözési beállítások"
+    },
+    "adjustments": {
+      "title": "Korrekciók",
+      "brightness": "Fényerő",
+      "contrast": "Kontraszt",
+      "saturation": "Telítettség",
+      "hue": "Színárnyalat",
+      "exposure": "Expozíció",
+      "blur": "Elmosás",
+      "opacity": "Átlátszatlanság"
+    },
+    "filters": {
+      "title": "Szűrők",
+      "none": "Nincs",
+      "blackAndWhite": "Fekete-fehér",
+      "greyscale": "Szürkeárnyalatos",
+      "sepia": "Szépia",
+      "warm": "Meleg",
+      "cold": "Hideg",
+      "chrome": "Króm",
+      "invert": "Negatív",
+      "monochrome": "Monokróm",
+      "colorTemperature": "Színhőmérséklet & hangulat",
+      "colorReversal": "Színek invertálása"
+    },
+    "redaction": {
+      "titleBlur": "Elmosás",
+      "titlePixelate": "Pixelesítés",
+      "blur": "Elmosás",
+      "pixelate": "Pixelesítés",
+      "shape": "Kijelölőeszköz alakja",
+      "rectangular": "Téglalap",
+      "elliptical": "Ellipszis",
+      "intensity": "Intenzitás",
+      "blurIntensity": "Elmosás intenzitása",
+      "pixelateIntensity": "Pixelesítés intenzitása",
+      "rotation": "Elforgatás",
+      "mode": "Kitakarási eszköz"
+    },
+    "text": {
+      "title": "Szöveg",
+      "fontFamily": "Betűtípus",
+      "fontSize": "Betűméret",
+      "alignment": "Igazítás",
+      "format": "Formátum",
+      "fillColor": "Kitöltőszín",
+      "textOpacity": "Szöveg átlátszatlansága",
+      "alignHorizontal": "Vízszintes igazítás",
+      "alignVertical": "Függőleges igazítás",
+      "rotation": "Elforgatás",
+      "rotateOptions": "Forgatási beállítások",
+      "flipOptions": "Tükrözési beállítások",
+      "alignLeft": "Balra igazítás",
+      "alignCenter": "Középre igazítás",
+      "alignRight": "Jobbra igazítás",
+      "alignTop": "Felülre igazítás",
+      "alignMiddle": "Függőlegesen középre igazítás",
+      "alignBottom": "Alulra igazítás",
+      "bold": "Félkövér",
+      "italic": "Dőlt",
+      "underline": "Aláhúzott",
+      "strikethrough": "Áthúzott",
+      "uppercase": "Nagybetűs",
+      "lowercase": "Kisbetűs",
+      "rotateRight": "Forgatás jobbra",
+      "rotateLeft": "Forgatás balra",
+      "flipHorizontal": "Vízszintes tükrözés",
+      "flipVertical": "Függőleges tükrözés",
+      "placeholder": "Írja be a szöveget"
+    },
+    "shapes": {
+      "title": "Alakzatok és vonalak",
+      "mode": "Alakzat vagy vonal",
+      "shape": "Alakzat",
+      "line": "Vonal",
+      "type": "Típus",
+      "square": "Négyzet",
+      "rectangle": "Téglalap",
+      "circle": "Kör",
+      "oval": "Ovális",
+      "triangle": "Háromszög",
+      "star": "Csillag",
+      "heart": "Szív",
+      "diamond": "Rombusz",
+      "hexagon": "Hatszög",
+      "pentagon": "Ötszög",
+      "arrow": "Nyíl",
+      "strokeColor": "Körvonal színe",
+      "strokeWidth": "Körvonal vastagsága",
+      "fillColor": "Kitöltőszín",
+      "textColor": "Szövegszín",
+      "strokeType": "Körvonal típusa",
+      "solid": "Folytonos",
+      "dashed": "Szaggatott",
+      "dotted": "Pontozott",
+      "startPoint": "Kezdőpont",
+      "endPoint": "Végpont",
+      "none": "Nincs",
+      "opacity": "Átlátszatlanság",
+      "fontFamily": "Betűtípus",
+      "fontSize": "Betűméret",
+      "alignment": "Igazítás",
+      "format": "Formátum",
+      "alignHorizontal": "Vízszintes igazítás",
+      "alignVertical": "Függőleges igazítás",
+      "rotation": "Elforgatás",
+      "rotateOptions": "Forgatási beállítások",
+      "flipOptions": "Tükrözési beállítások",
+      "alignLeft": "Balra igazítás",
+      "alignCenter": "Középre igazítás",
+      "alignRight": "Jobbra igazítás",
+      "alignTop": "Felülre igazítás",
+      "alignMiddle": "Függőlegesen középre igazítás",
+      "alignBottom": "Alulra igazítás",
+      "bold": "Félkövér",
+      "italic": "Dőlt",
+      "underline": "Aláhúzott",
+      "strikethrough": "Áthúzott",
+      "uppercase": "Nagybetűs",
+      "lowercase": "Kisbetűs",
+      "rotateRight": "Forgatás jobbra",
+      "rotateLeft": "Forgatás balra",
+      "flipHorizontal": "Vízszintes tükrözés",
+      "flipVertical": "Függőleges tükrözés"
+    },
+    "frames": {
+      "title": "Keret",
+      "frameStyle": "Keretstílus",
+      "none": "Nincs",
+      "single": "Egyszeres",
+      "multiple": "Többszörös",
+      "imageRoundness": "Kép lekerekítése",
+      "frameThickness": "Keret vastagsága",
+      "frameRoundness": "Keret lekerekítése",
+      "strokeType": "Körvonal típusa",
+      "strokeColor": "Körvonal színe",
+      "offset": "Eltolás",
+      "framesAmount": "Keretek száma",
+      "solid": "Folytonos",
+      "dashed": "Szaggatott"
+    },
+    "shadow": {
+      "title": "Árnyék",
+      "position": "Pozíció",
+      "positionX": "X pozíció",
+      "positionY": "Y pozíció",
+      "blur": "Elmosás",
+      "spread": "Kiterjedés",
+      "color": "Szín",
+      "opacity": "Átlátszatlanság"
+    }
+  },
+  "common": {
+    "width": "Szélesség",
+    "height": "Magasság",
+    "cancel": "Mégse",
+    "close": "Bezárás",
+    "confirm": "Megerősítés",
+    "apply": "Alkalmaz",
+    "reset": "Visszaállítás",
+    "insert": "Beszúrás",
+    "remove": "Eltávolítás",
+    "lockAspectRatio": "Képarány zárolása"
+  },
+  "unsupportedFormat": {
+    "title": "Nem t?mogatott f?jlform?tum",
+    "text": "A kiv?lasztott f?jlform?tum nem t?mogatott. Pr?b?lkozzon ?jra egy {0} f?jllal.",
+    "browseFiles": "F?jlok tall?z?sa"
+  },
+  "failedUpload": {
+    "title": "A k?p nem t?lthet? be",
+    "text": "Pr?b?lkozzon ?jra egy m?sik k?ppel."
+  },
+  "unsavedChanges": {
+    "title": "Nem mentett módosítások",
+    "text": "Nem mentett módosításai vannak. A mentésükhöz kattintson a Megerősítés gombra.",
+    "discard": "Elvetés",
+    "confirm": "Megerősítés"
+  },
+  "deleteAnnotation": {
+    "title": "Annotáció törlése",
+    "text": "Ön törölni készül ezt az annotációt.",
+    "cancel": "Mégse",
+    "confirm": "Törlés"
+  },
+  "deleteImage": {
+    "title": "Kép törlése",
+    "text": "Ön törölni készül ezt a képet.",
+    "cancel": "Mégse",
+    "confirm": "Törlés"
+  },
+  "floatingToolbar": {
+    "label": "Kijelölési műveletek",
+    "duplicate": "Duplikálás",
+    "edit": "Szerkesztés",
+    "flipHorizontal": "Vízszintes tükrözés",
+    "flipVertical": "Függőleges tükrözés",
+    "delete": "Törlés",
+    "download": "Letöltés",
+    "deleteImage": "Kép törlése"
+  },
+  "export": {
+    "title": "Kép exportálása",
+    "fileName": "Fájlnév",
+    "fileFormat": "Fájlformátum",
+    "fileSize": "Fájlméret:",
+    "exportButton": "Exportálás"
+  },
+  "placeholder": {
+    "title": "Készen áll az alkotásra?",
+    "text": "Töltsön fel egy JPEG, PNG vagy WebP fájlt az ImageEditor összes funkciójának eléréséhez.",
+    "buttonText": "Kép feltöltése"
+  }
+});
+}
+
 /* NumericTextBox messages */
 
 if (kendo.ui.NumericTextBox) {

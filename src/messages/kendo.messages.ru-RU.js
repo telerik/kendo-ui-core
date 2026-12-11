@@ -1211,6 +1211,277 @@ if (kendo.ui.TaskBoard) {
 
 }
 
+/* ImageEditor messages */
+
+if (kendo.ui.ImageEditor) {
+
+    kendo.ui.ImageEditor.prototype.options.messages =
+        $.extend(true, kendo.ui.ImageEditor.prototype.options.messages, {
+            "sidebarTools": "Инструменты",
+            "toolbar": {
+                "open": "Открыть изображение",
+                "save": "Сохранить изображение",
+                "undo": "Отменить",
+                "redo": "Повторить",
+                "crop": "Обрезать",
+                "resize": "Изменить размер",
+                "zoomIn": "Увеличить",
+                "zoomOut": "Уменьшить",
+                "zoomDropdown": "Параметры масштаба",
+                "zoomFit": "Вписать",
+                "zoomFill": "Заполнить"
+            },
+            "panes": {
+                "crop": {
+                    "title": "Обрезка",
+                    "aspectRatio": "Соотношение сторон",
+                    "aspectRatioItems": {
+                        "originalRatio": "Исходное",
+                        "1:1": "1:1",
+                        "3:2": "3:2",
+                        "4:3": "4:3",
+                        "5:4": "5:4",
+                        "7:5": "7:5",
+                        "16:9": "16:9",
+                        "custom": "Произвольное"
+                    },
+                    "orientation": "Ориентация",
+                    "portrait": "Книжная",
+                    "landscape": "Альбомная"
+                },
+                "resize": {
+                    "title": "Изменение размера",
+                    "scaleUnit": "Единица измерения",
+                    "pixels": "Пиксели",
+                    "percents": "Проценты",
+                    "widthShort": "Ш",
+                    "heightShort": "В"
+                },
+                "rotate": {
+                    "title": "Поворот",
+                    "rotation": "Поворот",
+                    "rotateRight": "Повернуть вправо",
+                    "rotateLeft": "Повернуть влево",
+                    "flipHorizontal": "Отразить по горизонтали",
+                    "flipVertical": "Отразить по вертикали",
+                    "rotateOptions": "Параметры поворота",
+                    "flipOptions": "Параметры отражения"
+                },
+                "adjustments": {
+                    "title": "Коррекция",
+                    "brightness": "Яркость",
+                    "contrast": "Контрастность",
+                    "saturation": "Насыщенность",
+                    "hue": "Цветовой тон",
+                    "exposure": "Экспозиция",
+                    "blur": "Размытие",
+                    "opacity": "Непрозрачность"
+                },
+                "filters": {
+                    "title": "Фильтры",
+                    "none": "Нет",
+                    "blackAndWhite": "Черно-белый",
+                    "greyscale": "Оттенки серого",
+                    "sepia": "Сепия",
+                    "warm": "Теплый",
+                    "cold": "Холодный",
+                    "chrome": "Хром",
+                    "invert": "Инверсия",
+                    "monochrome": "Монохром",
+                    "colorTemperature": "Цветовая температура & настроение",
+                    "colorReversal": "Инверсия цветов"
+                },
+                "redaction": {
+                    "titleBlur": "Размытие",
+                    "titlePixelate": "Пикселизация",
+                    "blur": "Размытие",
+                    "pixelate": "Пикселизация",
+                    "shape": "Форма области выделения",
+                    "rectangular": "Прямоугольная",
+                    "elliptical": "Эллиптическая",
+                    "intensity": "Интенсивность",
+                    "blurIntensity": "Интенсивность размытия",
+                    "pixelateIntensity": "Интенсивность пикселизации",
+                    "rotation": "Поворот",
+                    "mode": "Инструмент скрытия"
+                },
+                "text": {
+                    "title": "Текст",
+                    "fontFamily": "Шрифт",
+                    "fontSize": "Размер шрифта",
+                    "alignment": "Выравнивание",
+                    "format": "Формат",
+                    "fillColor": "Цвет заливки",
+                    "textOpacity": "Непрозрачность текста",
+                    "alignHorizontal": "Выравнивание по горизонтали",
+                    "alignVertical": "Выравнивание по вертикали",
+                    "rotation": "Поворот",
+                    "rotateOptions": "Параметры поворота",
+                    "flipOptions": "Параметры отражения",
+                    "alignLeft": "Выровнять по левому краю",
+                    "alignCenter": "Выровнять по центру",
+                    "alignRight": "Выровнять по правому краю",
+                    "alignTop": "Выровнять по верхнему краю",
+                    "alignMiddle": "Выровнять по середине",
+                    "alignBottom": "Выровнять по нижнему краю",
+                    "bold": "Полужирный",
+                    "italic": "Курсив",
+                    "underline": "Подчеркнутый",
+                    "strikethrough": "Зачеркнутый",
+                    "uppercase": "Все прописные",
+                    "lowercase": "Все строчные",
+                    "rotateRight": "Повернуть вправо",
+                    "rotateLeft": "Повернуть влево",
+                    "flipHorizontal": "Отразить по горизонтали",
+                    "flipVertical": "Отразить по вертикали",
+                    "placeholder": "Введите текст"
+                },
+                "shapes": {
+                    "title": "Фигуры и линии",
+                    "mode": "Фигура или линия",
+                    "shape": "Фигура",
+                    "line": "Линия",
+                    "type": "Тип",
+                    "square": "Квадрат",
+                    "rectangle": "Прямоугольник",
+                    "circle": "Круг",
+                    "oval": "Овал",
+                    "triangle": "Треугольник",
+                    "star": "Звезда",
+                    "heart": "Сердце",
+                    "diamond": "Ромб",
+                    "hexagon": "Шестиугольник",
+                    "pentagon": "Пятиугольник",
+                    "arrow": "Стрелка",
+                    "strokeColor": "Цвет контура",
+                    "strokeWidth": "Толщина контура",
+                    "fillColor": "Цвет заливки",
+                    "textColor": "Цвет текста",
+                    "strokeType": "Тип контура",
+                    "solid": "Сплошной",
+                    "dashed": "Штриховой",
+                    "dotted": "Точечный",
+                    "startPoint": "Начальная точка",
+                    "endPoint": "Конечная точка",
+                    "none": "Нет",
+                    "opacity": "Непрозрачность",
+                    "fontFamily": "Шрифт",
+                    "fontSize": "Размер шрифта",
+                    "alignment": "Выравнивание",
+                    "format": "Формат",
+                    "alignHorizontal": "Выравнивание по горизонтали",
+                    "alignVertical": "Выравнивание по вертикали",
+                    "rotation": "Поворот",
+                    "rotateOptions": "Параметры поворота",
+                    "flipOptions": "Параметры отражения",
+                    "alignLeft": "Выровнять по левому краю",
+                    "alignCenter": "Выровнять по центру",
+                    "alignRight": "Выровнять по правому краю",
+                    "alignTop": "Выровнять по верхнему краю",
+                    "alignMiddle": "Выровнять по середине",
+                    "alignBottom": "Выровнять по нижнему краю",
+                    "bold": "Полужирный",
+                    "italic": "Курсив",
+                    "underline": "Подчеркнутый",
+                    "strikethrough": "Зачеркнутый",
+                    "uppercase": "Все прописные",
+                    "lowercase": "Все строчные",
+                    "rotateRight": "Повернуть вправо",
+                    "rotateLeft": "Повернуть влево",
+                    "flipHorizontal": "Отразить по горизонтали",
+                    "flipVertical": "Отразить по вертикали"
+                },
+                "frames": {
+                    "title": "Рамка",
+                    "frameStyle": "Стиль рамки",
+                    "none": "Нет",
+                    "single": "Одинарная",
+                    "multiple": "Множественная",
+                    "imageRoundness": "Скругление изображения",
+                    "frameThickness": "Толщина рамки",
+                    "frameRoundness": "Скругление рамки",
+                    "strokeType": "Тип контура",
+                    "strokeColor": "Цвет контура",
+                    "offset": "Смещение",
+                    "framesAmount": "Количество рамок",
+                    "solid": "Сплошной",
+                    "dashed": "Штриховой"
+                },
+                "shadow": {
+                    "title": "Тень",
+                    "position": "Положение",
+                    "positionX": "Положение по X",
+                    "positionY": "Положение по Y",
+                    "blur": "Размытие",
+                    "spread": "Размах",
+                    "color": "Цвет",
+                    "opacity": "Непрозрачность"
+                }
+            },
+            "common": {
+                "width": "Ширина",
+                "height": "Высота",
+                "cancel": "Отмена",
+                "close": "Закрыть",
+                "confirm": "Подтвердить",
+                "apply": "Применить",
+                "reset": "Сбросить",
+                "insert": "Вставить",
+                "remove": "Удалить",
+                "lockAspectRatio": "Зафиксировать соотношение сторон"
+            },
+            "unsupportedFormat": {
+              "title": "???????????????? ?????? ?????",
+              "text": "????????? ?????? ????? ?? ??????????????. ????????? ??????? ? ?????? {0}.",
+              "browseFiles": "??????? ?????"
+            },
+            "failedUpload": {
+              "title": "?? ??????? ????????? ???????????",
+              "text": "?????????? ????? ? ?????? ????????????."
+            },
+            "unsavedChanges": {
+                "title": "Несохраненные изменения",
+                "text": "У вас есть несохраненные изменения. Нажмите «Подтвердить», чтобы сохранить их.",
+                "discard": "Не сохранять",
+                "confirm": "Подтвердить"
+            },
+            "deleteAnnotation": {
+                "title": "Удаление аннотации",
+                "text": "Вы собираетесь удалить эту аннотацию.",
+                "cancel": "Отмена",
+                "confirm": "Удалить"
+            },
+            "deleteImage": {
+                "title": "Удаление изображения",
+                "text": "Вы собираетесь удалить это изображение.",
+                "cancel": "Отмена",
+                "confirm": "Удалить"
+            },
+            "floatingToolbar": {
+                "label": "Действия с выделением",
+                "duplicate": "Дублировать",
+                "edit": "Редактировать",
+                "flipHorizontal": "Отразить по горизонтали",
+                "flipVertical": "Отразить по вертикали",
+                "delete": "Удалить",
+                "download": "Скачать",
+                "deleteImage": "Удалить изображение"
+            },
+            "export": {
+                "title": "Экспорт изображения",
+                "fileName": "Имя файла",
+                "fileFormat": "Формат файла",
+                "fileSize": "Размер файла:",
+                "exportButton": "Экспортировать"
+            },
+            "placeholder": {
+                "title": "Готовы творить?",
+                "text": "Загрузите файл JPEG, PNG или WebP, чтобы получить доступ ко всем возможностям ImageEditor.",
+                "buttonText": "Загрузить изображение"
+            }
+        });
+}
+
 /* NumericTextBox messages */
 
 if (kendo.ui.NumericTextBox) {

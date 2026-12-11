@@ -311,6 +311,276 @@ $.extend(true, kendo.ui.Groupable.prototype.options.messages,{
 });
 }
 
+/* ImageEditor messages */
+
+if (kendo.ui.ImageEditor) {
+kendo.ui.ImageEditor.prototype.options.messages =
+$.extend(true, kendo.ui.ImageEditor.prototype.options.messages,{
+  "sidebarTools": "ツール",
+  "toolbar": {
+    "open": "画像を開く",
+    "save": "画像を保存",
+    "undo": "元に戻す",
+    "redo": "やり直し",
+    "crop": "トリミング",
+    "resize": "サイズ変更",
+    "zoomIn": "拡大",
+    "zoomOut": "縮小",
+    "zoomDropdown": "ズームオプション",
+    "zoomFit": "画面に合わせる",
+    "zoomFill": "画面いっぱいに表示"
+  },
+  "panes": {
+    "crop": {
+      "title": "トリミング",
+      "aspectRatio": "縦横比",
+      "aspectRatioItems": {
+        "originalRatio": "元の比率",
+        "1:1": "1:1",
+        "3:2": "3:2",
+        "4:3": "4:3",
+        "5:4": "5:4",
+        "7:5": "7:5",
+        "16:9": "16:9",
+        "custom": "カスタム"
+      },
+      "orientation": "向き",
+      "portrait": "縦向き",
+      "landscape": "横向き"
+    },
+    "resize": {
+      "title": "サイズ変更",
+      "scaleUnit": "単位",
+      "pixels": "ピクセル",
+      "percents": "パーセント",
+      "widthShort": "幅",
+      "heightShort": "高さ"
+    },
+    "rotate": {
+      "title": "回転",
+      "rotation": "回転角度",
+      "rotateRight": "右に回転",
+      "rotateLeft": "左に回転",
+      "flipHorizontal": "左右反転",
+      "flipVertical": "上下反転",
+      "rotateOptions": "回転オプション",
+      "flipOptions": "反転オプション"
+    },
+    "adjustments": {
+      "title": "調整",
+      "brightness": "明るさ",
+      "contrast": "コントラスト",
+      "saturation": "彩度",
+      "hue": "色相",
+      "exposure": "露出",
+      "blur": "ぼかし",
+      "opacity": "不透明度"
+    },
+    "filters": {
+      "title": "フィルター",
+      "none": "なし",
+      "blackAndWhite": "白黒",
+      "greyscale": "グレースケール",
+      "sepia": "セピア",
+      "warm": "暖色",
+      "cold": "寒色",
+      "chrome": "クローム",
+      "invert": "階調の反転",
+      "monochrome": "モノクロ",
+      "colorTemperature": "色温度とムード",
+      "colorReversal": "色の反転"
+    },
+    "redaction": {
+      "titleBlur": "ぼかし",
+      "titlePixelate": "モザイク",
+      "blur": "ぼかし",
+      "pixelate": "モザイク",
+      "shape": "選択ツールの形状",
+      "rectangular": "長方形",
+      "elliptical": "楕円形",
+      "intensity": "強度",
+      "blurIntensity": "ぼかしの強度",
+      "pixelateIntensity": "モザイクの強度",
+      "rotation": "回転角度",
+      "mode": "墨消しツール"
+    },
+    "text": {
+      "title": "テキスト",
+      "fontFamily": "フォント",
+      "fontSize": "フォントサイズ",
+      "alignment": "配置",
+      "format": "書式",
+      "fillColor": "塗りつぶしの色",
+      "textOpacity": "テキストの不透明度",
+      "alignHorizontal": "横方向の配置",
+      "alignVertical": "縦方向の配置",
+      "rotation": "回転角度",
+      "rotateOptions": "回転オプション",
+      "flipOptions": "反転オプション",
+      "alignLeft": "左揃え",
+      "alignCenter": "中央揃え",
+      "alignRight": "右揃え",
+      "alignTop": "上揃え",
+      "alignMiddle": "上下中央揃え",
+      "alignBottom": "下揃え",
+      "bold": "太字",
+      "italic": "斜体",
+      "underline": "下線",
+      "strikethrough": "取り消し線",
+      "uppercase": "大文字",
+      "lowercase": "小文字",
+      "rotateRight": "右に回転",
+      "rotateLeft": "左に回転",
+      "flipHorizontal": "左右反転",
+      "flipVertical": "上下反転",
+      "placeholder": "テキストを入力"
+    },
+    "shapes": {
+      "title": "図形と線",
+      "mode": "図形または線",
+      "shape": "図形",
+      "line": "線",
+      "type": "種類",
+      "square": "正方形",
+      "rectangle": "長方形",
+      "circle": "円",
+      "oval": "楕円",
+      "triangle": "三角形",
+      "star": "星",
+      "heart": "ハート",
+      "diamond": "ひし形",
+      "hexagon": "六角形",
+      "pentagon": "五角形",
+      "arrow": "矢印",
+      "strokeColor": "線の色",
+      "strokeWidth": "線の太さ",
+      "fillColor": "塗りつぶしの色",
+      "textColor": "テキストの色",
+      "strokeType": "線の種類",
+      "solid": "実線",
+      "dashed": "破線",
+      "dotted": "点線",
+      "startPoint": "始点",
+      "endPoint": "終点",
+      "none": "なし",
+      "opacity": "不透明度",
+      "fontFamily": "フォント",
+      "fontSize": "フォントサイズ",
+      "alignment": "配置",
+      "format": "書式",
+      "alignHorizontal": "横方向の配置",
+      "alignVertical": "縦方向の配置",
+      "rotation": "回転角度",
+      "rotateOptions": "回転オプション",
+      "flipOptions": "反転オプション",
+      "alignLeft": "左揃え",
+      "alignCenter": "中央揃え",
+      "alignRight": "右揃え",
+      "alignTop": "上揃え",
+      "alignMiddle": "上下中央揃え",
+      "alignBottom": "下揃え",
+      "bold": "太字",
+      "italic": "斜体",
+      "underline": "下線",
+      "strikethrough": "取り消し線",
+      "uppercase": "大文字",
+      "lowercase": "小文字",
+      "rotateRight": "右に回転",
+      "rotateLeft": "左に回転",
+      "flipHorizontal": "左右反転",
+      "flipVertical": "上下反転"
+    },
+    "frames": {
+      "title": "フレーム",
+      "frameStyle": "フレームスタイル",
+      "none": "なし",
+      "single": "一重",
+      "multiple": "多重",
+      "imageRoundness": "画像の角丸",
+      "frameThickness": "フレームの太さ",
+      "frameRoundness": "フレームの角丸",
+      "strokeType": "線の種類",
+      "strokeColor": "線の色",
+      "offset": "オフセット",
+      "framesAmount": "フレーム数",
+      "solid": "実線",
+      "dashed": "破線"
+    },
+    "shadow": {
+      "title": "影",
+      "position": "位置",
+      "positionX": "X 位置",
+      "positionY": "Y 位置",
+      "blur": "ぼかし",
+      "spread": "広がり",
+      "color": "色",
+      "opacity": "不透明度"
+    }
+  },
+  "common": {
+    "width": "幅",
+    "height": "高さ",
+    "cancel": "キャンセル",
+    "close": "閉じる",
+    "confirm": "確定",
+    "apply": "適用",
+    "reset": "リセット",
+    "insert": "挿入",
+    "remove": "削除",
+    "lockAspectRatio": "縦横比を固定"
+  },
+  "unsupportedFormat": {
+    "title": "????????????????",
+    "text": "???????????????????????{0} ???????????????",
+    "browseFiles": "???????"
+  },
+  "failedUpload": {
+    "title": "?????????????",
+    "text": "?????????????????"
+  },
+  "unsavedChanges": {
+    "title": "未保存の変更",
+    "text": "保存されていない変更があります。[確定] をクリックすると保存されます。",
+    "discard": "破棄",
+    "confirm": "確定"
+  },
+  "deleteAnnotation": {
+    "title": "注釈の削除",
+    "text": "この注釈を削除しようとしています。",
+    "cancel": "キャンセル",
+    "confirm": "削除"
+  },
+  "deleteImage": {
+    "title": "画像の削除",
+    "text": "この画像を削除しようとしています。",
+    "cancel": "キャンセル",
+    "confirm": "削除"
+  },
+  "floatingToolbar": {
+    "label": "選択項目の操作",
+    "duplicate": "複製",
+    "edit": "編集",
+    "flipHorizontal": "左右反転",
+    "flipVertical": "上下反転",
+    "delete": "削除",
+    "download": "ダウンロード",
+    "deleteImage": "画像を削除"
+  },
+  "export": {
+    "title": "画像のエクスポート",
+    "fileName": "ファイル名",
+    "fileFormat": "ファイル形式",
+    "fileSize": "ファイルサイズ:",
+    "exportButton": "エクスポート"
+  },
+  "placeholder": {
+    "title": "作成を始めましょう",
+    "text": "JPEG、PNG、または WebP ファイルをアップロードすると、ImageEditor のすべての機能を利用できます。",
+    "buttonText": "画像をアップロード"
+  }
+});
+}
+
 /* NumericTextBox messages */
 
 if (kendo.ui.NumericTextBox) {

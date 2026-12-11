@@ -663,6 +663,276 @@
       });
   }
 
+  /* ImageEditor messages */
+
+  if (kendo.ui.ImageEditor) {
+    kendo.ui.ImageEditor.prototype.options.messages =
+      $.extend(true, kendo.ui.ImageEditor.prototype.options.messages, {
+        "sidebarTools": "Tools",
+        "toolbar": {
+          "open": "Open Image",
+          "save": "Save Image",
+          "undo": "Undo",
+          "redo": "Redo",
+          "crop": "Crop",
+          "resize": "Resize",
+          "zoomIn": "Zoom In",
+          "zoomOut": "Zoom Out",
+          "zoomDropdown": "Zoom options",
+          "zoomFit": "Fit",
+          "zoomFill": "Fill"
+        },
+        "panes": {
+          "crop": {
+            "title": "Crop",
+            "aspectRatio": "Aspect Ratio",
+            "aspectRatioItems": {
+              "originalRatio": "Original",
+              "1:1": "1:1",
+              "3:2": "3:2",
+              "4:3": "4:3",
+              "5:4": "5:4",
+              "7:5": "7:5",
+              "16:9": "16:9",
+              "custom": "Custom"
+            },
+            "orientation": "Orientation",
+            "portrait": "Portrait",
+            "landscape": "Landscape"
+          },
+          "resize": {
+            "title": "Resize",
+            "scaleUnit": "Scale Unit",
+            "pixels": "Pixel",
+            "percents": "Percentage",
+            "widthShort": "W",
+            "heightShort": "H"
+          },
+          "rotate": {
+            "title": "Rotate",
+            "rotation": "Rotation",
+            "rotateRight": "Rotate Right",
+            "rotateLeft": "Rotate Left",
+            "flipHorizontal": "Flip Horizontal",
+            "flipVertical": "Flip Vertical",
+            "rotateOptions": "Rotate Options",
+            "flipOptions": "Flip Options"
+          },
+          "adjustments": {
+            "title": "Adjustments",
+            "brightness": "Brightness",
+            "contrast": "Contrast",
+            "saturation": "Saturation",
+            "hue": "Hue",
+            "exposure": "Exposure",
+            "blur": "Blur",
+            "opacity": "Opacity"
+          },
+          "filters": {
+            "title": "Filters",
+            "none": "None",
+            "blackAndWhite": "Black and White",
+            "greyscale": "Greyscale",
+            "sepia": "Sepia",
+            "warm": "Warm",
+            "cold": "Cold",
+            "chrome": "Chrome",
+            "invert": "Invert",
+            "monochrome": "Monochrome",
+            "colorTemperature": "Color Temperature & Mood",
+            "colorReversal": "Color Reversal"
+          },
+          "redaction": {
+            "titleBlur": "Blur",
+            "titlePixelate": "Pixelate",
+            "blur": "Blur",
+            "pixelate": "Pixelate",
+            "shape": "Marquee Tool Shape",
+            "rectangular": "Rectangular",
+            "elliptical": "Elliptical",
+            "intensity": "Intensity",
+            "blurIntensity": "Blur Intensity",
+            "pixelateIntensity": "Pixelate Intensity",
+            "rotation": "Rotation",
+            "mode": "Redaction Tool"
+          },
+          "text": {
+            "title": "Text",
+            "fontFamily": "Font Family",
+            "fontSize": "Font Size",
+            "alignment": "Alignment",
+            "format": "Format",
+            "fillColor": "Fill Color",
+            "textOpacity": "Text Opacity",
+            "alignHorizontal": "Align Horizontal",
+            "alignVertical": "Align Vertical",
+            "rotation": "Rotation",
+            "rotateOptions": "Rotate Options",
+            "flipOptions": "Flip Options",
+            "alignLeft": "Align Left",
+            "alignCenter": "Align Center",
+            "alignRight": "Align Right",
+            "alignTop": "Align Top",
+            "alignMiddle": "Align Middle",
+            "alignBottom": "Align Bottom",
+            "bold": "Bold",
+            "italic": "Italic",
+            "underline": "Underline",
+            "strikethrough": "Strikethrough",
+            "uppercase": "Uppercase",
+            "lowercase": "Lowercase",
+            "rotateRight": "Rotate Right",
+            "rotateLeft": "Rotate Left",
+            "flipHorizontal": "Flip Horizontal",
+            "flipVertical": "Flip Vertical",
+            "placeholder": "Add your text"
+          },
+          "shapes": {
+            "title": "Shapes and Lines",
+            "mode": "Shape or Line",
+            "shape": "Shape",
+            "line": "Line",
+            "type": "Type",
+            "square": "Square",
+            "rectangle": "Rectangle",
+            "circle": "Circle",
+            "oval": "Oval",
+            "triangle": "Triangle",
+            "star": "Star",
+            "heart": "Heart",
+            "diamond": "Diamond",
+            "hexagon": "Hexagon",
+            "pentagon": "Pentagon",
+            "arrow": "Arrow",
+            "strokeColor": "Stroke Color",
+            "strokeWidth": "Stroke Width",
+            "fillColor": "Fill Color",
+            "textColor": "Text Color",
+            "strokeType": "Stroke Type",
+            "solid": "Solid",
+            "dashed": "Dashed",
+            "dotted": "Dotted",
+            "startPoint": "Start Point",
+            "endPoint": "End Point",
+            "none": "None",
+            "opacity": "Opacity",
+            "fontFamily": "Font Family",
+            "fontSize": "Font Size",
+            "alignment": "Alignment",
+            "format": "Format",
+            "alignHorizontal": "Align Horizontal",
+            "alignVertical": "Align Vertical",
+            "rotation": "Rotation",
+            "rotateOptions": "Rotate Options",
+            "flipOptions": "Flip Options",
+            "alignLeft": "Align Left",
+            "alignCenter": "Align Center",
+            "alignRight": "Align Right",
+            "alignTop": "Align Top",
+            "alignMiddle": "Align Middle",
+            "alignBottom": "Align Bottom",
+            "bold": "Bold",
+            "italic": "Italic",
+            "underline": "Underline",
+            "strikethrough": "Strikethrough",
+            "uppercase": "Uppercase",
+            "lowercase": "Lowercase",
+            "rotateRight": "Rotate Right",
+            "rotateLeft": "Rotate Left",
+            "flipHorizontal": "Flip Horizontal",
+            "flipVertical": "Flip Vertical"
+          },
+          "frames": {
+            "title": "Frame",
+            "frameStyle": "Frame Style",
+            "none": "None",
+            "single": "Single",
+            "multiple": "Multiple",
+            "imageRoundness": "Image Roundness",
+            "frameThickness": "Frame Thickness",
+            "frameRoundness": "Frame Roundness",
+            "strokeType": "Stroke Type",
+            "strokeColor": "Stroke Color",
+            "offset": "Offset",
+            "framesAmount": "Frames Amount",
+            "solid": "Solid",
+            "dashed": "Dashed"
+          },
+          "shadow": {
+            "title": "Shadow",
+            "position": "Position",
+            "positionX": "Position X",
+            "positionY": "Position Y",
+            "blur": "Blur",
+            "spread": "Spread",
+            "color": "Color",
+            "opacity": "Opacity"
+          }
+        },
+        "common": {
+          "width": "Width",
+          "height": "Height",
+          "cancel": "Cancel",
+          "close": "Close",
+          "confirm": "Confirm",
+          "apply": "Apply",
+          "reset": "Reset",
+          "insert": "Insert",
+          "remove": "Remove",
+          "lockAspectRatio": "Lock Aspect Ratio"
+        },
+        "unsupportedFormat": {
+          "title": "Unsupported file format",
+          "text": "The file format you selected isn't supported. Try again with a {0} file.",
+          "browseFiles": "Browse files"
+        },
+        "failedUpload": {
+          "title": "Image could not be loaded",
+          "text": "Try again with a different image."
+        },
+        "unsavedChanges": {
+          "title": "Unsaved changes",
+          "text": "You have unsaved changes. Click confirm to save them.",
+          "discard": "Discard",
+          "confirm": "Confirm"
+        },
+        "deleteAnnotation": {
+          "title": "Delete annotation",
+          "text": "You are about to delete this annotation.",
+          "cancel": "Cancel",
+          "confirm": "Delete"
+        },
+        "deleteImage": {
+          "title": "Delete image",
+          "text": "You are about to delete this image.",
+          "cancel": "Cancel",
+          "confirm": "Delete"
+        },
+        "floatingToolbar": {
+          "label": "Selection actions",
+          "duplicate": "Duplicate",
+          "edit": "Edit",
+          "flipHorizontal": "Flip horizontal",
+          "flipVertical": "Flip vertical",
+          "delete": "Delete",
+          "download": "Download",
+          "deleteImage": "Delete image"
+        },
+        "export": {
+          "title": "Export Image",
+          "fileName": "File Name",
+          "fileFormat": "File Format",
+          "fileSize": "File Size:",
+          "exportButton": "Export"
+        },
+        "placeholder": {
+          "title": "Ready to create?",
+          "text": "Upload a JPEG, PNG, or WebP file to unlock the full capabilities of ImageEditor.",
+          "buttonText": "Upload Image"
+        }
+      });
+  }
+
   /* NumericTextBox messages */
 
   if (kendo.ui.NumericTextBox) {

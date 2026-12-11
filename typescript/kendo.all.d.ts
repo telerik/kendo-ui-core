@@ -9118,21 +9118,6 @@ declare namespace kendo.ui {
         mode?: string | undefined;
     }
 
-    interface ImageEditorMessagesPanesAnnotations {
-        titleShapes?: string | undefined;
-        titleText?: string | undefined;
-        shape?: string | undefined;
-        line?: string | undefined;
-        strokeColor?: string | undefined;
-        strokeWidth?: string | undefined;
-        fillColor?: string | undefined;
-        textColor?: string | undefined;
-        fontFamily?: string | undefined;
-        fontSize?: string | undefined;
-        alignment?: string | undefined;
-        format?: string | undefined;
-    }
-
     interface ImageEditorMessagesPanesText {
         title?: string | undefined;
         fontFamily?: string | undefined;
@@ -9256,7 +9241,6 @@ declare namespace kendo.ui {
         adjustments?: ImageEditorMessagesPanesAdjustments | undefined;
         filters?: ImageEditorMessagesPanesFilters | undefined;
         redaction?: ImageEditorMessagesPanesRedaction | undefined;
-        annotations?: ImageEditorMessagesPanesAnnotations | undefined;
         text?: ImageEditorMessagesPanesText | undefined;
         shapes?: ImageEditorMessagesPanesShapes | undefined;
         frames?: ImageEditorMessagesPanesFrames | undefined;
@@ -9273,7 +9257,6 @@ declare namespace kendo.ui {
         reset?: string | undefined;
         insert?: string | undefined;
         remove?: string | undefined;
-        delete?: string | undefined;
         lockAspectRatio?: string | undefined;
     }
 
@@ -9313,8 +9296,6 @@ declare namespace kendo.ui {
         title?: string | undefined;
         fileName?: string | undefined;
         fileFormat?: string | undefined;
-        /** @deprecated The export dialog no longer renders a quality field. Use `saveAs.quality` to set the export quality. */
-        quality?: string | undefined;
         fileSize?: string | undefined;
         exportButton?: string | undefined;
     }

@@ -763,6 +763,277 @@ if (kendo.ui.TaskBoard) {
 
 }
 
+/* ImageEditor messages */
+
+if (kendo.ui.ImageEditor) {
+
+    kendo.ui.ImageEditor.prototype.options.messages =
+        $.extend(true, kendo.ui.ImageEditor.prototype.options.messages, {
+            "sidebarTools": "Інструменти",
+            "toolbar": {
+                "open": "Відкрити зображення",
+                "save": "Зберегти зображення",
+                "undo": "Скасувати",
+                "redo": "Повторити",
+                "crop": "Обрізати",
+                "resize": "Змінити розмір",
+                "zoomIn": "Збільшити",
+                "zoomOut": "Зменшити",
+                "zoomDropdown": "Параметри масштабу",
+                "zoomFit": "Вмістити",
+                "zoomFill": "Заповнити"
+            },
+            "panes": {
+                "crop": {
+                    "title": "Обрізання",
+                    "aspectRatio": "Співвідношення сторін",
+                    "aspectRatioItems": {
+                        "originalRatio": "Оригінальне",
+                        "1:1": "1:1",
+                        "3:2": "3:2",
+                        "4:3": "4:3",
+                        "5:4": "5:4",
+                        "7:5": "7:5",
+                        "16:9": "16:9",
+                        "custom": "Довільне"
+                    },
+                    "orientation": "Орієнтація",
+                    "portrait": "Книжкова",
+                    "landscape": "Альбомна"
+                },
+                "resize": {
+                    "title": "Зміна розміру",
+                    "scaleUnit": "Одиниця вимірювання",
+                    "pixels": "Пікселі",
+                    "percents": "Відсотки",
+                    "widthShort": "Ш",
+                    "heightShort": "В"
+                },
+                "rotate": {
+                    "title": "Поворот",
+                    "rotation": "Поворот",
+                    "rotateRight": "Повернути праворуч",
+                    "rotateLeft": "Повернути ліворуч",
+                    "flipHorizontal": "Віддзеркалити по горизонталі",
+                    "flipVertical": "Віддзеркалити по вертикалі",
+                    "rotateOptions": "Параметри повороту",
+                    "flipOptions": "Параметри віддзеркалення"
+                },
+                "adjustments": {
+                    "title": "Коригування",
+                    "brightness": "Яскравість",
+                    "contrast": "Контрастність",
+                    "saturation": "Насиченість",
+                    "hue": "Колірний тон",
+                    "exposure": "Експозиція",
+                    "blur": "Розмиття",
+                    "opacity": "Непрозорість"
+                },
+                "filters": {
+                    "title": "Фільтри",
+                    "none": "Немає",
+                    "blackAndWhite": "Чорно-білий",
+                    "greyscale": "Відтінки сірого",
+                    "sepia": "Сепія",
+                    "warm": "Теплий",
+                    "cold": "Холодний",
+                    "chrome": "Хром",
+                    "invert": "Інверсія",
+                    "monochrome": "Монохром",
+                    "colorTemperature": "Колірна температура & настрій",
+                    "colorReversal": "Інверсія кольорів"
+                },
+                "redaction": {
+                    "titleBlur": "Розмиття",
+                    "titlePixelate": "Пікселізація",
+                    "blur": "Розмиття",
+                    "pixelate": "Пікселізація",
+                    "shape": "Форма області виділення",
+                    "rectangular": "Прямокутна",
+                    "elliptical": "Еліптична",
+                    "intensity": "Інтенсивність",
+                    "blurIntensity": "Інтенсивність розмиття",
+                    "pixelateIntensity": "Інтенсивність пікселізації",
+                    "rotation": "Поворот",
+                    "mode": "Інструмент приховування"
+                },
+                "text": {
+                    "title": "Текст",
+                    "fontFamily": "Шрифт",
+                    "fontSize": "Розмір шрифту",
+                    "alignment": "Вирівнювання",
+                    "format": "Формат",
+                    "fillColor": "Колір заливки",
+                    "textOpacity": "Непрозорість тексту",
+                    "alignHorizontal": "Вирівнювання по горизонталі",
+                    "alignVertical": "Вирівнювання по вертикалі",
+                    "rotation": "Поворот",
+                    "rotateOptions": "Параметри повороту",
+                    "flipOptions": "Параметри віддзеркалення",
+                    "alignLeft": "Вирівняти за лівим краєм",
+                    "alignCenter": "Вирівняти по центру",
+                    "alignRight": "Вирівняти за правим краєм",
+                    "alignTop": "Вирівняти за верхнім краєм",
+                    "alignMiddle": "Вирівняти посередині",
+                    "alignBottom": "Вирівняти за нижнім краєм",
+                    "bold": "Жирний",
+                    "italic": "Курсив",
+                    "underline": "Підкреслений",
+                    "strikethrough": "Закреслений",
+                    "uppercase": "Усі великі",
+                    "lowercase": "Усі малі",
+                    "rotateRight": "Повернути праворуч",
+                    "rotateLeft": "Повернути ліворуч",
+                    "flipHorizontal": "Віддзеркалити по горизонталі",
+                    "flipVertical": "Віддзеркалити по вертикалі",
+                    "placeholder": "Введіть текст"
+                },
+                "shapes": {
+                    "title": "Фігури та лінії",
+                    "mode": "Фігура або лінія",
+                    "shape": "Фігура",
+                    "line": "Лінія",
+                    "type": "Тип",
+                    "square": "Квадрат",
+                    "rectangle": "Прямокутник",
+                    "circle": "Коло",
+                    "oval": "Овал",
+                    "triangle": "Трикутник",
+                    "star": "Зірка",
+                    "heart": "Серце",
+                    "diamond": "Ромб",
+                    "hexagon": "Шестикутник",
+                    "pentagon": "П’ятикутник",
+                    "arrow": "Стрілка",
+                    "strokeColor": "Колір контуру",
+                    "strokeWidth": "Товщина контуру",
+                    "fillColor": "Колір заливки",
+                    "textColor": "Колір тексту",
+                    "strokeType": "Тип контуру",
+                    "solid": "Суцільний",
+                    "dashed": "Штриховий",
+                    "dotted": "Точковий",
+                    "startPoint": "Початкова точка",
+                    "endPoint": "Кінцева точка",
+                    "none": "Немає",
+                    "opacity": "Непрозорість",
+                    "fontFamily": "Шрифт",
+                    "fontSize": "Розмір шрифту",
+                    "alignment": "Вирівнювання",
+                    "format": "Формат",
+                    "alignHorizontal": "Вирівнювання по горизонталі",
+                    "alignVertical": "Вирівнювання по вертикалі",
+                    "rotation": "Поворот",
+                    "rotateOptions": "Параметри повороту",
+                    "flipOptions": "Параметри віддзеркалення",
+                    "alignLeft": "Вирівняти за лівим краєм",
+                    "alignCenter": "Вирівняти по центру",
+                    "alignRight": "Вирівняти за правим краєм",
+                    "alignTop": "Вирівняти за верхнім краєм",
+                    "alignMiddle": "Вирівняти посередині",
+                    "alignBottom": "Вирівняти за нижнім краєм",
+                    "bold": "Жирний",
+                    "italic": "Курсив",
+                    "underline": "Підкреслений",
+                    "strikethrough": "Закреслений",
+                    "uppercase": "Усі великі",
+                    "lowercase": "Усі малі",
+                    "rotateRight": "Повернути праворуч",
+                    "rotateLeft": "Повернути ліворуч",
+                    "flipHorizontal": "Віддзеркалити по горизонталі",
+                    "flipVertical": "Віддзеркалити по вертикалі"
+                },
+                "frames": {
+                    "title": "Рамка",
+                    "frameStyle": "Стиль рамки",
+                    "none": "Немає",
+                    "single": "Одинарна",
+                    "multiple": "Множинна",
+                    "imageRoundness": "Заокруглення зображення",
+                    "frameThickness": "Товщина рамки",
+                    "frameRoundness": "Заокруглення рамки",
+                    "strokeType": "Тип контуру",
+                    "strokeColor": "Колір контуру",
+                    "offset": "Зміщення",
+                    "framesAmount": "Кількість рамок",
+                    "solid": "Суцільний",
+                    "dashed": "Штриховий"
+                },
+                "shadow": {
+                    "title": "Тінь",
+                    "position": "Положення",
+                    "positionX": "Положення по X",
+                    "positionY": "Положення по Y",
+                    "blur": "Розмиття",
+                    "spread": "Розмах",
+                    "color": "Колір",
+                    "opacity": "Непрозорість"
+                }
+            },
+            "common": {
+                "width": "Ширина",
+                "height": "Висота",
+                "cancel": "Скасувати",
+                "close": "Закрити",
+                "confirm": "Підтвердити",
+                "apply": "Застосувати",
+                "reset": "Скинути",
+                "insert": "Вставити",
+                "remove": "Видалити",
+                "lockAspectRatio": "Зафіксувати співвідношення сторін"
+            },
+            "unsupportedFormat": {
+              "title": "??????????????? ?????? ?????",
+              "text": "???????? ?????? ????? ?? ?????????????. ????????? ?? ??? ?? ?????? {0}.",
+              "browseFiles": "??????????? ?????"
+            },
+            "failedUpload": {
+              "title": "?? ??????? ??????????? ??????????",
+              "text": "????????? ?? ??? ? ????? ???????????."
+            },
+            "unsavedChanges": {
+                "title": "Незбережені зміни",
+                "text": "У вас є незбережені зміни. Натисніть «Підтвердити», щоб зберегти їх.",
+                "discard": "Не зберігати",
+                "confirm": "Підтвердити"
+            },
+            "deleteAnnotation": {
+                "title": "Видалення анотації",
+                "text": "Ви збираєтеся видалити цю анотацію.",
+                "cancel": "Скасувати",
+                "confirm": "Видалити"
+            },
+            "deleteImage": {
+                "title": "Видалення зображення",
+                "text": "Ви збираєтеся видалити це зображення.",
+                "cancel": "Скасувати",
+                "confirm": "Видалити"
+            },
+            "floatingToolbar": {
+                "label": "Дії з виділенням",
+                "duplicate": "Дублювати",
+                "edit": "Редагувати",
+                "flipHorizontal": "Віддзеркалити по горизонталі",
+                "flipVertical": "Віддзеркалити по вертикалі",
+                "delete": "Видалити",
+                "download": "Завантажити",
+                "deleteImage": "Видалити зображення"
+            },
+            "export": {
+                "title": "Експорт зображення",
+                "fileName": "Ім’я файлу",
+                "fileFormat": "Формат файлу",
+                "fileSize": "Розмір файлу:",
+                "exportButton": "Експортувати"
+            },
+            "placeholder": {
+                "title": "Готові творити?",
+                "text": "Завантажте файл JPEG, PNG або WebP, щоб отримати доступ до всіх можливостей ImageEditor.",
+                "buttonText": "Завантажити зображення"
+            }
+        });
+}
+
 /* NumericTextBox messages */
 
 if (kendo.ui.NumericTextBox) {

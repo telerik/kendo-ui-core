@@ -314,6 +314,276 @@
         });
     }
 
+    /* ImageEditor messages */
+
+    if (kendo.ui.ImageEditor) {
+        kendo.ui.ImageEditor.prototype.options.messages =
+        $.extend(true, kendo.ui.ImageEditor.prototype.options.messages, {
+            "sidebarTools": "ابزارها",
+            "toolbar": {
+                "open": "باز کردن تصویر",
+                "save": "ذخیره تصویر",
+                "undo": "بازگشت",
+                "redo": "انجام مجدد",
+                "crop": "برش",
+                "resize": "تغییر اندازه",
+                "zoomIn": "بزرگنمایی",
+                "zoomOut": "کوچک‌نمایی",
+                "zoomDropdown": "گزینه‌های بزرگنمایی",
+                "zoomFit": "متناسب",
+                "zoomFill": "پر کردن"
+            },
+            "panes": {
+                "crop": {
+                    "title": "برش",
+                    "aspectRatio": "نسبت ابعاد",
+                    "aspectRatioItems": {
+                        "originalRatio": "اصلی",
+                        "1:1": "1:1",
+                        "3:2": "3:2",
+                        "4:3": "4:3",
+                        "5:4": "5:4",
+                        "7:5": "7:5",
+                        "16:9": "16:9",
+                        "custom": "سفارشی"
+                    },
+                    "orientation": "جهت",
+                    "portrait": "عمودی",
+                    "landscape": "افقی"
+                },
+                "resize": {
+                    "title": "تغییر اندازه",
+                    "scaleUnit": "واحد مقیاس",
+                    "pixels": "پیکسل",
+                    "percents": "درصد",
+                    "widthShort": "ع",
+                    "heightShort": "ا"
+                },
+                "rotate": {
+                    "title": "چرخش",
+                    "rotation": "چرخش",
+                    "rotateRight": "چرخش به راست",
+                    "rotateLeft": "چرخش به چپ",
+                    "flipHorizontal": "قرینه افقی",
+                    "flipVertical": "قرینه عمودی",
+                    "rotateOptions": "گزینه‌های چرخش",
+                    "flipOptions": "گزینه‌های قرینه‌سازی"
+                },
+                "adjustments": {
+                    "title": "تنظیمات",
+                    "brightness": "روشنایی",
+                    "contrast": "کنتراست",
+                    "saturation": "اشباع",
+                    "hue": "فام",
+                    "exposure": "نوردهی",
+                    "blur": "تاری",
+                    "opacity": "کدری"
+                },
+                "filters": {
+                    "title": "فیلترها",
+                    "none": "هیچ‌کدام",
+                    "blackAndWhite": "سیاه و سفید",
+                    "greyscale": "مقیاس خاکستری",
+                    "sepia": "سپیا",
+                    "warm": "گرم",
+                    "cold": "سرد",
+                    "chrome": "کروم",
+                    "invert": "معکوس",
+                    "monochrome": "تک‌رنگ",
+                    "colorTemperature": "دمای رنگ و حال‌وهوا",
+                    "colorReversal": "معکوس‌سازی رنگ"
+                },
+                "redaction": {
+                    "titleBlur": "تار کردن",
+                    "titlePixelate": "پیکسلی کردن",
+                    "blur": "تار کردن",
+                    "pixelate": "پیکسلی کردن",
+                    "shape": "شکل ابزار انتخاب",
+                    "rectangular": "مستطیلی",
+                    "elliptical": "بیضوی",
+                    "intensity": "شدت",
+                    "blurIntensity": "شدت تاری",
+                    "pixelateIntensity": "شدت پیکسلی کردن",
+                    "rotation": "چرخش",
+                    "mode": "ابزار پنهان‌سازی"
+                },
+                "text": {
+                    "title": "متن",
+                    "fontFamily": "قلم",
+                    "fontSize": "اندازه قلم",
+                    "alignment": "ترازبندی",
+                    "format": "قالب‌بندی",
+                    "fillColor": "رنگ پرکننده",
+                    "textOpacity": "کدری متن",
+                    "alignHorizontal": "تراز افقی",
+                    "alignVertical": "تراز عمودی",
+                    "rotation": "چرخش",
+                    "rotateOptions": "گزینه‌های چرخش",
+                    "flipOptions": "گزینه‌های قرینه‌سازی",
+                    "alignLeft": "تراز چپ",
+                    "alignCenter": "وسط‌چین",
+                    "alignRight": "تراز راست",
+                    "alignTop": "تراز بالا",
+                    "alignMiddle": "تراز وسط",
+                    "alignBottom": "تراز پایین",
+                    "bold": "پررنگ",
+                    "italic": "کج",
+                    "underline": "زیرخط",
+                    "strikethrough": "خط‌خورده",
+                    "uppercase": "حروف بزرگ",
+                    "lowercase": "حروف کوچک",
+                    "rotateRight": "چرخش به راست",
+                    "rotateLeft": "چرخش به چپ",
+                    "flipHorizontal": "قرینه افقی",
+                    "flipVertical": "قرینه عمودی",
+                    "placeholder": "متن خود را اضافه کنید"
+                },
+                "shapes": {
+                    "title": "شکل‌ها و خطوط",
+                    "mode": "شکل یا خط",
+                    "shape": "شکل",
+                    "line": "خط",
+                    "type": "نوع",
+                    "square": "مربع",
+                    "rectangle": "مستطیل",
+                    "circle": "دایره",
+                    "oval": "بیضی",
+                    "triangle": "مثلث",
+                    "star": "ستاره",
+                    "heart": "قلب",
+                    "diamond": "لوزی",
+                    "hexagon": "شش‌ضلعی",
+                    "pentagon": "پنج‌ضلعی",
+                    "arrow": "پیکان",
+                    "strokeColor": "رنگ خط دور",
+                    "strokeWidth": "ضخامت خط دور",
+                    "fillColor": "رنگ پرکننده",
+                    "textColor": "رنگ متن",
+                    "strokeType": "نوع خط دور",
+                    "solid": "پیوسته",
+                    "dashed": "خط‌چین",
+                    "dotted": "نقطه‌چین",
+                    "startPoint": "نقطه شروع",
+                    "endPoint": "نقطه پایان",
+                    "none": "هیچ‌کدام",
+                    "opacity": "کدری",
+                    "fontFamily": "قلم",
+                    "fontSize": "اندازه قلم",
+                    "alignment": "ترازبندی",
+                    "format": "قالب‌بندی",
+                    "alignHorizontal": "تراز افقی",
+                    "alignVertical": "تراز عمودی",
+                    "rotation": "چرخش",
+                    "rotateOptions": "گزینه‌های چرخش",
+                    "flipOptions": "گزینه‌های قرینه‌سازی",
+                    "alignLeft": "تراز چپ",
+                    "alignCenter": "وسط‌چین",
+                    "alignRight": "تراز راست",
+                    "alignTop": "تراز بالا",
+                    "alignMiddle": "تراز وسط",
+                    "alignBottom": "تراز پایین",
+                    "bold": "پررنگ",
+                    "italic": "کج",
+                    "underline": "زیرخط",
+                    "strikethrough": "خط‌خورده",
+                    "uppercase": "حروف بزرگ",
+                    "lowercase": "حروف کوچک",
+                    "rotateRight": "چرخش به راست",
+                    "rotateLeft": "چرخش به چپ",
+                    "flipHorizontal": "قرینه افقی",
+                    "flipVertical": "قرینه عمودی"
+                },
+                "frames": {
+                    "title": "قاب",
+                    "frameStyle": "سبک قاب",
+                    "none": "هیچ‌کدام",
+                    "single": "تکی",
+                    "multiple": "چندتایی",
+                    "imageRoundness": "گردی گوشه‌های تصویر",
+                    "frameThickness": "ضخامت قاب",
+                    "frameRoundness": "گردی گوشه‌های قاب",
+                    "strokeType": "نوع خط دور",
+                    "strokeColor": "رنگ خط دور",
+                    "offset": "فاصله",
+                    "framesAmount": "تعداد قاب‌ها",
+                    "solid": "پیوسته",
+                    "dashed": "خط‌چین"
+                },
+                "shadow": {
+                    "title": "سایه",
+                    "position": "موقعیت",
+                    "positionX": "موقعیت X",
+                    "positionY": "موقعیت Y",
+                    "blur": "تاری",
+                    "spread": "گسترش",
+                    "color": "رنگ",
+                    "opacity": "کدری"
+                }
+            },
+            "common": {
+                "width": "عرض",
+                "height": "ارتفاع",
+                "cancel": "لغو",
+                "close": "بستن",
+                "confirm": "تأیید",
+                "apply": "اعمال",
+                "reset": "بازنشانی",
+                "insert": "درج",
+                "remove": "حذف",
+                "lockAspectRatio": "قفل نسبت ابعاد"
+            },
+            "unsupportedFormat": {
+              "title": "???? ???? ?????????????",
+              "text": "???? ????? ?? ?????? ????? ???????? ???????. ?????? ?? ?? ???? {0} ?????? ????.",
+              "browseFiles": "???? ???????"
+            },
+            "failedUpload": {
+              "title": "????? ??????? ???",
+              "text": "?????? ?? ????? ????? ?????? ????."
+            },
+            "unsavedChanges": {
+                "title": "تغییرات ذخیره‌نشده",
+                "text": "تغییرات ذخیره‌نشده دارید. برای ذخیره آن‌ها روی «تأیید» کلیک کنید.",
+                "discard": "صرف‌نظر",
+                "confirm": "تأیید"
+            },
+            "deleteAnnotation": {
+                "title": "حذف حاشیه‌نویسی",
+                "text": "در حال حذف این حاشیه‌نویسی هستید.",
+                "cancel": "لغو",
+                "confirm": "حذف"
+            },
+            "deleteImage": {
+                "title": "حذف تصویر",
+                "text": "در حال حذف این تصویر هستید.",
+                "cancel": "لغو",
+                "confirm": "حذف"
+            },
+            "floatingToolbar": {
+                "label": "عملیات انتخاب",
+                "duplicate": "تکثیر",
+                "edit": "ویرایش",
+                "flipHorizontal": "قرینه افقی",
+                "flipVertical": "قرینه عمودی",
+                "delete": "حذف",
+                "download": "دانلود",
+                "deleteImage": "حذف تصویر"
+            },
+            "export": {
+                "title": "صدور تصویر",
+                "fileName": "نام فایل",
+                "fileFormat": "قالب فایل",
+                "fileSize": "اندازه فایل:",
+                "exportButton": "صدور"
+            },
+            "placeholder": {
+                "title": "آماده‌اید خلق کنید؟",
+                "text": "یک فایل JPEG، PNG یا WebP بارگذاری کنید تا از همه قابلیت‌های ویرایشگر تصویر بهره‌مند شوید.",
+                "buttonText": "بارگذاری تصویر"
+            }
+        });
+    }
+
     /* NumericTextBox messages */
 
     if (kendo.ui.NumericTextBox) {

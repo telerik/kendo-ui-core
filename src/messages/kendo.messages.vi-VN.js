@@ -427,6 +427,276 @@ $.extend(true, kendo.ui.Groupable.prototype.options.messages,{
 });
 }
 
+/* ImageEditor messages */
+
+if (kendo.ui.ImageEditor) {
+kendo.ui.ImageEditor.prototype.options.messages =
+$.extend(true, kendo.ui.ImageEditor.prototype.options.messages,{
+  "sidebarTools": "Công cụ",
+  "toolbar": {
+    "open": "Mở ảnh",
+    "save": "Lưu ảnh",
+    "undo": "Hủy thao tác",
+    "redo": "Làm lại",
+    "crop": "Cắt ảnh",
+    "resize": "Đổi kích thước",
+    "zoomIn": "Phóng to",
+    "zoomOut": "Thu nhỏ",
+    "zoomDropdown": "Tùy chọn thu phóng",
+    "zoomFit": "Vừa khung",
+    "zoomFill": "Lấp đầy khung"
+  },
+  "panes": {
+    "crop": {
+      "title": "Cắt ảnh",
+      "aspectRatio": "Tỷ lệ khung hình",
+      "aspectRatioItems": {
+        "originalRatio": "Gốc",
+        "1:1": "1:1",
+        "3:2": "3:2",
+        "4:3": "4:3",
+        "5:4": "5:4",
+        "7:5": "7:5",
+        "16:9": "16:9",
+        "custom": "Tùy chỉnh"
+      },
+      "orientation": "Hướng",
+      "portrait": "Dọc",
+      "landscape": "Ngang"
+    },
+    "resize": {
+      "title": "Đổi kích thước",
+      "scaleUnit": "Đơn vị",
+      "pixels": "Điểm ảnh",
+      "percents": "Phần trăm",
+      "widthShort": "R",
+      "heightShort": "C"
+    },
+    "rotate": {
+      "title": "Xoay",
+      "rotation": "Góc xoay",
+      "rotateRight": "Xoay phải",
+      "rotateLeft": "Xoay trái",
+      "flipHorizontal": "Lật ngang",
+      "flipVertical": "Lật dọc",
+      "rotateOptions": "Tùy chọn xoay",
+      "flipOptions": "Tùy chọn lật"
+    },
+    "adjustments": {
+      "title": "Điều chỉnh",
+      "brightness": "Độ sáng",
+      "contrast": "Độ tương phản",
+      "saturation": "Độ bão hòa",
+      "hue": "Sắc độ",
+      "exposure": "Phơi sáng",
+      "blur": "Làm mờ",
+      "opacity": "Độ mờ đục"
+    },
+    "filters": {
+      "title": "Bộ lọc",
+      "none": "Không",
+      "blackAndWhite": "Đen trắng",
+      "greyscale": "Thang xám",
+      "sepia": "Nâu đỏ",
+      "warm": "Ấm",
+      "cold": "Lạnh",
+      "chrome": "Crôm",
+      "invert": "Đảo màu",
+      "monochrome": "Đơn sắc",
+      "colorTemperature": "Nhiệt độ màu & tâm trạng",
+      "colorReversal": "Đảo ngược màu"
+    },
+    "redaction": {
+      "titleBlur": "Làm mờ",
+      "titlePixelate": "Pixel hóa",
+      "blur": "Làm mờ",
+      "pixelate": "Pixel hóa",
+      "shape": "Hình dạng vùng chọn",
+      "rectangular": "Hình chữ nhật",
+      "elliptical": "Hình elip",
+      "intensity": "Cường độ",
+      "blurIntensity": "Cường độ làm mờ",
+      "pixelateIntensity": "Cường độ pixel hóa",
+      "rotation": "Góc xoay",
+      "mode": "Công cụ che thông tin"
+    },
+    "text": {
+      "title": "Văn bản",
+      "fontFamily": "Phông chữ",
+      "fontSize": "Kích thước chữ",
+      "alignment": "Canh lề",
+      "format": "Định dạng",
+      "fillColor": "Màu tô",
+      "textOpacity": "Độ mờ đục văn bản",
+      "alignHorizontal": "Canh theo chiều ngang",
+      "alignVertical": "Canh theo chiều dọc",
+      "rotation": "Góc xoay",
+      "rotateOptions": "Tùy chọn xoay",
+      "flipOptions": "Tùy chọn lật",
+      "alignLeft": "Canh trái",
+      "alignCenter": "Canh giữa",
+      "alignRight": "Canh phải",
+      "alignTop": "Canh đỉnh",
+      "alignMiddle": "Canh giữa theo chiều dọc",
+      "alignBottom": "Canh đáy",
+      "bold": "Đậm",
+      "italic": "Nghiêng",
+      "underline": "Gạch chân",
+      "strikethrough": "Gạch ngang",
+      "uppercase": "Chữ hoa",
+      "lowercase": "Chữ thường",
+      "rotateRight": "Xoay phải",
+      "rotateLeft": "Xoay trái",
+      "flipHorizontal": "Lật ngang",
+      "flipVertical": "Lật dọc",
+      "placeholder": "Nhập văn bản"
+    },
+    "shapes": {
+      "title": "Hình dạng và đường kẻ",
+      "mode": "Hình dạng hoặc đường kẻ",
+      "shape": "Hình dạng",
+      "line": "Đường kẻ",
+      "type": "Loại",
+      "square": "Hình vuông",
+      "rectangle": "Hình chữ nhật",
+      "circle": "Hình tròn",
+      "oval": "Hình bầu dục",
+      "triangle": "Hình tam giác",
+      "star": "Hình ngôi sao",
+      "heart": "Hình trái tim",
+      "diamond": "Hình thoi",
+      "hexagon": "Hình lục giác",
+      "pentagon": "Hình ngũ giác",
+      "arrow": "Mũi tên",
+      "strokeColor": "Màu nét",
+      "strokeWidth": "Độ dày nét",
+      "fillColor": "Màu tô",
+      "textColor": "Màu chữ",
+      "strokeType": "Kiểu nét",
+      "solid": "Nét liền",
+      "dashed": "Nét đứt",
+      "dotted": "Nét chấm",
+      "startPoint": "Điểm đầu",
+      "endPoint": "Điểm cuối",
+      "none": "Không",
+      "opacity": "Độ mờ đục",
+      "fontFamily": "Phông chữ",
+      "fontSize": "Kích thước chữ",
+      "alignment": "Canh lề",
+      "format": "Định dạng",
+      "alignHorizontal": "Canh theo chiều ngang",
+      "alignVertical": "Canh theo chiều dọc",
+      "rotation": "Góc xoay",
+      "rotateOptions": "Tùy chọn xoay",
+      "flipOptions": "Tùy chọn lật",
+      "alignLeft": "Canh trái",
+      "alignCenter": "Canh giữa",
+      "alignRight": "Canh phải",
+      "alignTop": "Canh đỉnh",
+      "alignMiddle": "Canh giữa theo chiều dọc",
+      "alignBottom": "Canh đáy",
+      "bold": "Đậm",
+      "italic": "Nghiêng",
+      "underline": "Gạch chân",
+      "strikethrough": "Gạch ngang",
+      "uppercase": "Chữ hoa",
+      "lowercase": "Chữ thường",
+      "rotateRight": "Xoay phải",
+      "rotateLeft": "Xoay trái",
+      "flipHorizontal": "Lật ngang",
+      "flipVertical": "Lật dọc"
+    },
+    "frames": {
+      "title": "Khung",
+      "frameStyle": "Kiểu khung",
+      "none": "Không",
+      "single": "Một lớp",
+      "multiple": "Nhiều lớp",
+      "imageRoundness": "Bo góc ảnh",
+      "frameThickness": "Độ dày khung",
+      "frameRoundness": "Bo góc khung",
+      "strokeType": "Kiểu nét",
+      "strokeColor": "Màu nét",
+      "offset": "Độ lệch",
+      "framesAmount": "Số lượng khung",
+      "solid": "Nét liền",
+      "dashed": "Nét đứt"
+    },
+    "shadow": {
+      "title": "Đổ bóng",
+      "position": "Vị trí",
+      "positionX": "Vị trí X",
+      "positionY": "Vị trí Y",
+      "blur": "Làm mờ",
+      "spread": "Độ lan",
+      "color": "Màu",
+      "opacity": "Độ mờ đục"
+    }
+  },
+  "common": {
+    "width": "Chiều rộng",
+    "height": "Chiều cao",
+    "cancel": "Hủy",
+    "close": "Đóng",
+    "confirm": "Xác nhận",
+    "apply": "Áp dụng",
+    "reset": "Đặt lại",
+    "insert": "Chèn",
+    "remove": "Loại bỏ",
+    "lockAspectRatio": "Khóa tỷ lệ khung hình"
+  },
+  "unsupportedFormat": {
+    "title": "??nh d?ng t?p kh?ng ???c h? tr?",
+    "text": "??nh d?ng t?p b?n ?? ch?n kh?ng ???c h? tr?. H?y th? l?i v?i t?p {0}.",
+    "browseFiles": "Duy?t t?p"
+  },
+  "failedUpload": {
+    "title": "Kh?ng th? t?i h?nh ?nh",
+    "text": "H?y th? l?i v?i m?t h?nh ?nh kh?c."
+  },
+  "unsavedChanges": {
+    "title": "Thay đổi chưa lưu",
+    "text": "Bạn có thay đổi chưa được lưu. Nhấn Xác nhận để lưu các thay đổi.",
+    "discard": "Hủy bỏ",
+    "confirm": "Xác nhận"
+  },
+  "deleteAnnotation": {
+    "title": "Xóa chú thích",
+    "text": "Bạn sắp xóa chú thích này.",
+    "cancel": "Hủy",
+    "confirm": "Xóa"
+  },
+  "deleteImage": {
+    "title": "Xóa ảnh",
+    "text": "Bạn sắp xóa ảnh này.",
+    "cancel": "Hủy",
+    "confirm": "Xóa"
+  },
+  "floatingToolbar": {
+    "label": "Thao tác với mục đã chọn",
+    "duplicate": "Nhân bản",
+    "edit": "Chỉnh sửa",
+    "flipHorizontal": "Lật ngang",
+    "flipVertical": "Lật dọc",
+    "delete": "Xóa",
+    "download": "Tải xuống",
+    "deleteImage": "Xóa ảnh"
+  },
+  "export": {
+    "title": "Xuất ảnh",
+    "fileName": "Tên tập tin",
+    "fileFormat": "Định dạng tập tin",
+    "fileSize": "Kích thước tập tin:",
+    "exportButton": "Xuất"
+  },
+  "placeholder": {
+    "title": "Sẵn sàng sáng tạo?",
+    "text": "Tải lên tập tin JPEG, PNG hoặc WebP để sử dụng đầy đủ các tính năng của ImageEditor.",
+    "buttonText": "Tải ảnh lên"
+  }
+});
+}
+
 /* NumericTextBox messages */
 
 if (kendo.ui.NumericTextBox) {

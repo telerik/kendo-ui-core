@@ -1922,6 +1922,276 @@ if (kendo.ui.FileBrowser) {
         });
 }
 
+/* ImageEditor messages */
+
+if (kendo.ui.ImageEditor) {
+    kendo.ui.ImageEditor.prototype.options.messages =
+        $.extend(true, kendo.ui.ImageEditor.prototype.options.messages, {
+            "sidebarTools": "Инструменти",
+            "toolbar": {
+                "open": "Отвори изображение",
+                "save": "Запази изображение",
+                "undo": "Стъпка назад",
+                "redo": "Стъпка напред",
+                "crop": "Изрязване",
+                "resize": "Преоразмеряване",
+                "zoomIn": "Приближи",
+                "zoomOut": "Отдалечи",
+                "zoomDropdown": "Опции за мащабиране",
+                "zoomFit": "Вместване",
+                "zoomFill": "Запълване"
+            },
+            "panes": {
+                "crop": {
+                    "title": "Изрязване",
+                    "aspectRatio": "Съотношение на страните",
+                    "aspectRatioItems": {
+                        "originalRatio": "Оригинално",
+                        "1:1": "1:1",
+                        "3:2": "3:2",
+                        "4:3": "4:3",
+                        "5:4": "5:4",
+                        "7:5": "7:5",
+                        "16:9": "16:9",
+                        "custom": "По избор"
+                    },
+                    "orientation": "Ориентация",
+                    "portrait": "Портрет",
+                    "landscape": "Пейзаж"
+                },
+                "resize": {
+                    "title": "Преоразмеряване",
+                    "scaleUnit": "Мерна единица",
+                    "pixels": "Пиксели",
+                    "percents": "Проценти",
+                    "widthShort": "Ш",
+                    "heightShort": "В"
+                },
+                "rotate": {
+                    "title": "Завъртане",
+                    "rotation": "Завъртане",
+                    "rotateRight": "Завърти надясно",
+                    "rotateLeft": "Завърти наляво",
+                    "flipHorizontal": "Обърни хоризонтално",
+                    "flipVertical": "Обърни вертикално",
+                    "rotateOptions": "Опции за завъртане",
+                    "flipOptions": "Опции за обръщане"
+                },
+                "adjustments": {
+                    "title": "Корекции",
+                    "brightness": "Яркост",
+                    "contrast": "Контраст",
+                    "saturation": "Наситеност",
+                    "hue": "Цветови тон",
+                    "exposure": "Експозиция",
+                    "blur": "Замъгляване",
+                    "opacity": "Непрозрачност"
+                },
+                "filters": {
+                    "title": "Филтри",
+                    "none": "Няма",
+                    "blackAndWhite": "Черно-бяло",
+                    "greyscale": "Нюанси на сивото",
+                    "sepia": "Сепия",
+                    "warm": "Топло",
+                    "cold": "Студено",
+                    "chrome": "Хром",
+                    "invert": "Инвертиране",
+                    "monochrome": "Монохромно",
+                    "colorTemperature": "Цветова температура & настроение",
+                    "colorReversal": "Инвертиране на цветовете"
+                },
+                "redaction": {
+                    "titleBlur": "Замъгляване",
+                    "titlePixelate": "Пикселизиране",
+                    "blur": "Замъгляване",
+                    "pixelate": "Пикселизиране",
+                    "shape": "Форма на инструмента за маркиране",
+                    "rectangular": "Правоъгълна",
+                    "elliptical": "Елиптична",
+                    "intensity": "Интензитет",
+                    "blurIntensity": "Интензитет на замъгляването",
+                    "pixelateIntensity": "Интензитет на пикселизирането",
+                    "rotation": "Завъртане",
+                    "mode": "Инструмент за заличаване"
+                },
+                "text": {
+                    "title": "Текст",
+                    "fontFamily": "Шрифт",
+                    "fontSize": "Размер на шрифта",
+                    "alignment": "Подравняване",
+                    "format": "Форматиране",
+                    "fillColor": "Цвят на запълване",
+                    "textOpacity": "Непрозрачност на текста",
+                    "alignHorizontal": "Хоризонтално подравняване",
+                    "alignVertical": "Вертикално подравняване",
+                    "rotation": "Завъртане",
+                    "rotateOptions": "Опции за завъртане",
+                    "flipOptions": "Опции за обръщане",
+                    "alignLeft": "Подравняване отляво",
+                    "alignCenter": "Подравняване в центъра",
+                    "alignRight": "Подравняване отдясно",
+                    "alignTop": "Подравняване отгоре",
+                    "alignMiddle": "Подравняване по средата",
+                    "alignBottom": "Подравняване отдолу",
+                    "bold": "Получер",
+                    "italic": "Курсив",
+                    "underline": "Подчертано",
+                    "strikethrough": "Зачертано",
+                    "uppercase": "Главни букви",
+                    "lowercase": "Малки букви",
+                    "rotateRight": "Завърти надясно",
+                    "rotateLeft": "Завърти наляво",
+                    "flipHorizontal": "Обърни хоризонтално",
+                    "flipVertical": "Обърни вертикално",
+                    "placeholder": "Добавете текст"
+                },
+                "shapes": {
+                    "title": "Фигури и линии",
+                    "mode": "Фигура или линия",
+                    "shape": "Фигура",
+                    "line": "Линия",
+                    "type": "Тип",
+                    "square": "Квадрат",
+                    "rectangle": "Правоъгълник",
+                    "circle": "Кръг",
+                    "oval": "Овал",
+                    "triangle": "Триъгълник",
+                    "star": "Звезда",
+                    "heart": "Сърце",
+                    "diamond": "Ромб",
+                    "hexagon": "Шестоъгълник",
+                    "pentagon": "Петоъгълник",
+                    "arrow": "Стрелка",
+                    "strokeColor": "Цвят на контура",
+                    "strokeWidth": "Дебелина на контура",
+                    "fillColor": "Цвят на запълване",
+                    "textColor": "Цвят на текста",
+                    "strokeType": "Тип на контура",
+                    "solid": "Плътен",
+                    "dashed": "Прекъснат",
+                    "dotted": "Пунктирен",
+                    "startPoint": "Начална точка",
+                    "endPoint": "Крайна точка",
+                    "none": "Няма",
+                    "opacity": "Непрозрачност",
+                    "fontFamily": "Шрифт",
+                    "fontSize": "Размер на шрифта",
+                    "alignment": "Подравняване",
+                    "format": "Форматиране",
+                    "alignHorizontal": "Хоризонтално подравняване",
+                    "alignVertical": "Вертикално подравняване",
+                    "rotation": "Завъртане",
+                    "rotateOptions": "Опции за завъртане",
+                    "flipOptions": "Опции за обръщане",
+                    "alignLeft": "Подравняване отляво",
+                    "alignCenter": "Подравняване в центъра",
+                    "alignRight": "Подравняване отдясно",
+                    "alignTop": "Подравняване отгоре",
+                    "alignMiddle": "Подравняване по средата",
+                    "alignBottom": "Подравняване отдолу",
+                    "bold": "Получер",
+                    "italic": "Курсив",
+                    "underline": "Подчертано",
+                    "strikethrough": "Зачертано",
+                    "uppercase": "Главни букви",
+                    "lowercase": "Малки букви",
+                    "rotateRight": "Завърти надясно",
+                    "rotateLeft": "Завърти наляво",
+                    "flipHorizontal": "Обърни хоризонтално",
+                    "flipVertical": "Обърни вертикално"
+                },
+                "frames": {
+                    "title": "Рамка",
+                    "frameStyle": "Стил на рамката",
+                    "none": "Няма",
+                    "single": "Единична",
+                    "multiple": "Множествена",
+                    "imageRoundness": "Заобляне на изображението",
+                    "frameThickness": "Дебелина на рамката",
+                    "frameRoundness": "Заобляне на рамката",
+                    "strokeType": "Тип на контура",
+                    "strokeColor": "Цвят на контура",
+                    "offset": "Отместване",
+                    "framesAmount": "Брой рамки",
+                    "solid": "Плътен",
+                    "dashed": "Прекъснат"
+                },
+                "shadow": {
+                    "title": "Сянка",
+                    "position": "Позиция",
+                    "positionX": "Позиция X",
+                    "positionY": "Позиция Y",
+                    "blur": "Замъгляване",
+                    "spread": "Разширение",
+                    "color": "Цвят",
+                    "opacity": "Непрозрачност"
+                }
+            },
+            "common": {
+                "width": "Ширина",
+                "height": "Височина",
+                "cancel": "Отказ",
+                "close": "Затвори",
+                "confirm": "Потвърди",
+                "apply": "Приложи",
+                "reset": "Нулирай",
+                "insert": "Вмъкни",
+                "remove": "Премахни",
+                "lockAspectRatio": "Заключване на съотношението на страните"
+            },
+            "unsupportedFormat": {
+              "title": "??????????? ?????? ??????",
+              "text": "????????? ?????? ?????? ?? ?? ????????. ???????? ?????? ? ???? {0}.",
+              "browseFiles": "??????? ?? ???????"
+            },
+            "failedUpload": {
+              "title": "????????????? ?? ???? ?? ?? ??????",
+              "text": "???????? ?????? ? ????? ???????????."
+            },
+            "unsavedChanges": {
+                "title": "Незапазени промени",
+                "text": "Имате незапазени промени. Натиснете „Потвърди“, за да ги запазите.",
+                "discard": "Отхвърли",
+                "confirm": "Потвърди"
+            },
+            "deleteAnnotation": {
+                "title": "Изтриване на анотация",
+                "text": "На път сте да изтриете тази анотация.",
+                "cancel": "Отказ",
+                "confirm": "Изтрий"
+            },
+            "deleteImage": {
+                "title": "Изтриване на изображение",
+                "text": "На път сте да изтриете това изображение.",
+                "cancel": "Отказ",
+                "confirm": "Изтрий"
+            },
+            "floatingToolbar": {
+                "label": "Действия с избраното",
+                "duplicate": "Дублирай",
+                "edit": "Редактирай",
+                "flipHorizontal": "Обърни хоризонтално",
+                "flipVertical": "Обърни вертикално",
+                "delete": "Изтрий",
+                "download": "Свали",
+                "deleteImage": "Изтрий изображението"
+            },
+            "export": {
+                "title": "Експортиране на изображение",
+                "fileName": "Име на файла",
+                "fileFormat": "Формат на файла",
+                "fileSize": "Размер на файла:",
+                "exportButton": "Експортирай"
+            },
+            "placeholder": {
+                "title": "Готови ли сте да творите?",
+                "text": "Качете файл във формат JPEG, PNG или WebP, за да отключите всички възможности на ImageEditor.",
+                "buttonText": "Качи изображение"
+            }
+        });
+}
+
 /* NumericTextBox messages */
 
 if (kendo.ui.NumericTextBox) {

@@ -895,6 +895,276 @@ if (kendo.ui.TaskBoard) {
         });
 }
 
+/* ImageEditor messages */
+
+if (kendo.ui.ImageEditor) {
+    kendo.ui.ImageEditor.prototype.options.messages =
+        $.extend(true, kendo.ui.ImageEditor.prototype.options.messages, {
+            "sidebarTools": "כלים",
+            "toolbar": {
+                "open": "פתח תמונה",
+                "save": "שמור תמונה",
+                "undo": "בטל",
+                "redo": "בצע שוב",
+                "crop": "חתוך",
+                "resize": "שנה גודל",
+                "zoomIn": "הגדל",
+                "zoomOut": "הקטן",
+                "zoomDropdown": "אפשרויות זום",
+                "zoomFit": "התאם",
+                "zoomFill": "מלא"
+            },
+            "panes": {
+                "crop": {
+                    "title": "חיתוך",
+                    "aspectRatio": "יחס גובה-רוחב",
+                    "aspectRatioItems": {
+                        "originalRatio": "מקורי",
+                        "1:1": "1:1",
+                        "3:2": "3:2",
+                        "4:3": "4:3",
+                        "5:4": "5:4",
+                        "7:5": "7:5",
+                        "16:9": "16:9",
+                        "custom": "מותאם אישית"
+                    },
+                    "orientation": "כיוון",
+                    "portrait": "לאורך",
+                    "landscape": "לרוחב"
+                },
+                "resize": {
+                    "title": "שינוי גודל",
+                    "scaleUnit": "יחידת קנה מידה",
+                    "pixels": "פיקסל",
+                    "percents": "אחוזים",
+                    "widthShort": "ר",
+                    "heightShort": "ג"
+                },
+                "rotate": {
+                    "title": "סיבוב",
+                    "rotation": "סיבוב",
+                    "rotateRight": "סובב ימינה",
+                    "rotateLeft": "סובב שמאלה",
+                    "flipHorizontal": "הפוך אופקית",
+                    "flipVertical": "הפוך אנכית",
+                    "rotateOptions": "אפשרויות סיבוב",
+                    "flipOptions": "אפשרויות היפוך"
+                },
+                "adjustments": {
+                    "title": "התאמות",
+                    "brightness": "בהירות",
+                    "contrast": "ניגודיות",
+                    "saturation": "רוויה",
+                    "hue": "גוון",
+                    "exposure": "חשיפה",
+                    "blur": "טשטוש",
+                    "opacity": "אטימות"
+                },
+                "filters": {
+                    "title": "מסננים",
+                    "none": "ללא",
+                    "blackAndWhite": "שחור-לבן",
+                    "greyscale": "גווני אפור",
+                    "sepia": "ספיה",
+                    "warm": "חם",
+                    "cold": "קר",
+                    "chrome": "כרום",
+                    "invert": "תשליל",
+                    "monochrome": "מונוכרום",
+                    "colorTemperature": "טמפרטורת צבע ואווירה",
+                    "colorReversal": "היפוך צבעים"
+                },
+                "redaction": {
+                    "titleBlur": "טשטוש",
+                    "titlePixelate": "פיקסול",
+                    "blur": "טשטוש",
+                    "pixelate": "פיקסול",
+                    "shape": "צורת כלי הבחירה",
+                    "rectangular": "מלבני",
+                    "elliptical": "אליפטי",
+                    "intensity": "עוצמה",
+                    "blurIntensity": "עוצמת טשטוש",
+                    "pixelateIntensity": "עוצמת פיקסול",
+                    "rotation": "סיבוב",
+                    "mode": "כלי הסתרה"
+                },
+                "text": {
+                    "title": "טקסט",
+                    "fontFamily": "גופן",
+                    "fontSize": "גודל גופן",
+                    "alignment": "יישור",
+                    "format": "עיצוב",
+                    "fillColor": "צבע מילוי",
+                    "textOpacity": "אטימות טקסט",
+                    "alignHorizontal": "יישור אופקי",
+                    "alignVertical": "יישור אנכי",
+                    "rotation": "סיבוב",
+                    "rotateOptions": "אפשרויות סיבוב",
+                    "flipOptions": "אפשרויות היפוך",
+                    "alignLeft": "יישר לשמאל",
+                    "alignCenter": "מרכז",
+                    "alignRight": "יישר לימין",
+                    "alignTop": "יישר למעלה",
+                    "alignMiddle": "יישר לאמצע",
+                    "alignBottom": "יישר למטה",
+                    "bold": "מודגש",
+                    "italic": "נטוי",
+                    "underline": "קו תחתון",
+                    "strikethrough": "קו חוצה",
+                    "uppercase": "אותיות רישיות",
+                    "lowercase": "אותיות קטנות",
+                    "rotateRight": "סובב ימינה",
+                    "rotateLeft": "סובב שמאלה",
+                    "flipHorizontal": "הפוך אופקית",
+                    "flipVertical": "הפוך אנכית",
+                    "placeholder": "הוסף את הטקסט שלך"
+                },
+                "shapes": {
+                    "title": "צורות וקווים",
+                    "mode": "צורה או קו",
+                    "shape": "צורה",
+                    "line": "קו",
+                    "type": "סוג",
+                    "square": "ריבוע",
+                    "rectangle": "מלבן",
+                    "circle": "עיגול",
+                    "oval": "אליפסה",
+                    "triangle": "משולש",
+                    "star": "כוכב",
+                    "heart": "לב",
+                    "diamond": "מעוין",
+                    "hexagon": "משושה",
+                    "pentagon": "מחומש",
+                    "arrow": "חץ",
+                    "strokeColor": "צבע קו מתאר",
+                    "strokeWidth": "עובי קו מתאר",
+                    "fillColor": "צבע מילוי",
+                    "textColor": "צבע טקסט",
+                    "strokeType": "סוג קו מתאר",
+                    "solid": "רציף",
+                    "dashed": "מקווקו",
+                    "dotted": "מנוקד",
+                    "startPoint": "נקודת התחלה",
+                    "endPoint": "נקודת סיום",
+                    "none": "ללא",
+                    "opacity": "אטימות",
+                    "fontFamily": "גופן",
+                    "fontSize": "גודל גופן",
+                    "alignment": "יישור",
+                    "format": "עיצוב",
+                    "alignHorizontal": "יישור אופקי",
+                    "alignVertical": "יישור אנכי",
+                    "rotation": "סיבוב",
+                    "rotateOptions": "אפשרויות סיבוב",
+                    "flipOptions": "אפשרויות היפוך",
+                    "alignLeft": "יישר לשמאל",
+                    "alignCenter": "מרכז",
+                    "alignRight": "יישר לימין",
+                    "alignTop": "יישר למעלה",
+                    "alignMiddle": "יישר לאמצע",
+                    "alignBottom": "יישר למטה",
+                    "bold": "מודגש",
+                    "italic": "נטוי",
+                    "underline": "קו תחתון",
+                    "strikethrough": "קו חוצה",
+                    "uppercase": "אותיות רישיות",
+                    "lowercase": "אותיות קטנות",
+                    "rotateRight": "סובב ימינה",
+                    "rotateLeft": "סובב שמאלה",
+                    "flipHorizontal": "הפוך אופקית",
+                    "flipVertical": "הפוך אנכית"
+                },
+                "frames": {
+                    "title": "מסגרת",
+                    "frameStyle": "סגנון מסגרת",
+                    "none": "ללא",
+                    "single": "בודדת",
+                    "multiple": "מרובה",
+                    "imageRoundness": "עיגול פינות התמונה",
+                    "frameThickness": "עובי המסגרת",
+                    "frameRoundness": "עיגול פינות המסגרת",
+                    "strokeType": "סוג קו מתאר",
+                    "strokeColor": "צבע קו מתאר",
+                    "offset": "היסט",
+                    "framesAmount": "מספר מסגרות",
+                    "solid": "רציף",
+                    "dashed": "מקווקו"
+                },
+                "shadow": {
+                    "title": "צל",
+                    "position": "מיקום",
+                    "positionX": "מיקום X",
+                    "positionY": "מיקום Y",
+                    "blur": "טשטוש",
+                    "spread": "פיזור",
+                    "color": "צבע",
+                    "opacity": "אטימות"
+                }
+            },
+            "common": {
+                "width": "רוחב",
+                "height": "גובה",
+                "cancel": "ביטול",
+                "close": "סגור",
+                "confirm": "אשר",
+                "apply": "החל",
+                "reset": "אפס",
+                "insert": "הוסף",
+                "remove": "הסר",
+                "lockAspectRatio": "נעל יחס גובה-רוחב"
+            },
+            "unsupportedFormat": {
+              "title": "????? ???? ?? ?????",
+              "text": "????? ????? ????? ???? ?????. ??? ??? ?? ???? {0}.",
+              "browseFiles": "???? ??????"
+            },
+            "failedUpload": {
+              "title": "?? ???? ????? ?? ??????",
+              "text": "??? ??? ?? ????? ????."
+            },
+            "unsavedChanges": {
+                "title": "שינויים שלא נשמרו",
+                "text": "יש לך שינויים שלא נשמרו. לחץ על \"אשר\" כדי לשמור אותם.",
+                "discard": "אל תשמור",
+                "confirm": "אשר"
+            },
+            "deleteAnnotation": {
+                "title": "מחיקת ביאור",
+                "text": "אתה עומד למחוק ביאור זה.",
+                "cancel": "ביטול",
+                "confirm": "מחק"
+            },
+            "deleteImage": {
+                "title": "מחיקת תמונה",
+                "text": "אתה עומד למחוק תמונה זו.",
+                "cancel": "ביטול",
+                "confirm": "מחק"
+            },
+            "floatingToolbar": {
+                "label": "פעולות בחירה",
+                "duplicate": "שכפל",
+                "edit": "ערוך",
+                "flipHorizontal": "הפוך אופקית",
+                "flipVertical": "הפוך אנכית",
+                "delete": "מחק",
+                "download": "הורד",
+                "deleteImage": "מחק תמונה"
+            },
+            "export": {
+                "title": "ייצוא תמונה",
+                "fileName": "שם קובץ",
+                "fileFormat": "פורמט קובץ",
+                "fileSize": "גודל קובץ:",
+                "exportButton": "ייצא"
+            },
+            "placeholder": {
+                "title": "מוכן ליצור?",
+                "text": "העלה קובץ JPEG, PNG או WebP כדי ליהנות מכל היכולות של עורך התמונות.",
+                "buttonText": "העלה תמונה"
+            }
+        });
+}
+
 /* NumericTextBox messages */
 
 if (kendo.ui.NumericTextBox) {

@@ -401,6 +401,276 @@
       });
   }
 
+  /* ImageEditor messages */
+
+  if (kendo.ui.ImageEditor) {
+    kendo.ui.ImageEditor.prototype.options.messages =
+      $.extend(true, kendo.ui.ImageEditor.prototype.options.messages, {
+        "sidebarTools": "Εργαλεία",
+        "toolbar": {
+          "open": "Άνοιγμα Εικόνας",
+          "save": "Αποθήκευση Εικόνας",
+          "undo": "Αναίρεση",
+          "redo": "Επανάληψη",
+          "crop": "Περικοπή",
+          "resize": "Αλλαγή Μεγέθους",
+          "zoomIn": "Μεγέθυνση",
+          "zoomOut": "Σμίκρυνση",
+          "zoomDropdown": "Επιλογές ζουμ",
+          "zoomFit": "Προσαρμογή",
+          "zoomFill": "Γέμισμα"
+        },
+        "panes": {
+          "crop": {
+            "title": "Περικοπή",
+            "aspectRatio": "Αναλογία Διαστάσεων",
+            "aspectRatioItems": {
+              "originalRatio": "Αρχική",
+              "1:1": "1:1",
+              "3:2": "3:2",
+              "4:3": "4:3",
+              "5:4": "5:4",
+              "7:5": "7:5",
+              "16:9": "16:9",
+              "custom": "Προσαρμοσμένη"
+            },
+            "orientation": "Προσανατολισμός",
+            "portrait": "Κατακόρυφος",
+            "landscape": "Οριζόντιος"
+          },
+          "resize": {
+            "title": "Αλλαγή Μεγέθους",
+            "scaleUnit": "Μονάδα Κλίμακας",
+            "pixels": "Εικονοστοιχεία",
+            "percents": "Ποσοστό",
+            "widthShort": "Π",
+            "heightShort": "Υ"
+          },
+          "rotate": {
+            "title": "Περιστροφή",
+            "rotation": "Γωνία Περιστροφής",
+            "rotateRight": "Περιστροφή Δεξιά",
+            "rotateLeft": "Περιστροφή Αριστερά",
+            "flipHorizontal": "Οριζόντια Αναστροφή",
+            "flipVertical": "Κατακόρυφη Αναστροφή",
+            "rotateOptions": "Επιλογές Περιστροφής",
+            "flipOptions": "Επιλογές Αναστροφής"
+          },
+          "adjustments": {
+            "title": "Προσαρμογές",
+            "brightness": "Φωτεινότητα",
+            "contrast": "Αντίθεση",
+            "saturation": "Κορεσμός",
+            "hue": "Απόχρωση",
+            "exposure": "Έκθεση",
+            "blur": "Θόλωση",
+            "opacity": "Αδιαφάνεια"
+          },
+          "filters": {
+            "title": "Φίλτρα",
+            "none": "Κανένα",
+            "blackAndWhite": "Ασπρόμαυρο",
+            "greyscale": "Κλίμακα του Γκρι",
+            "sepia": "Σέπια",
+            "warm": "Θερμό",
+            "cold": "Ψυχρό",
+            "chrome": "Χρώμιο",
+            "invert": "Αντιστροφή",
+            "monochrome": "Μονόχρωμο",
+            "colorTemperature": "Θερμοκρασία Χρώματος και Ατμόσφαιρα",
+            "colorReversal": "Αντιστροφή Χρωμάτων"
+          },
+          "redaction": {
+            "titleBlur": "Θόλωση",
+            "titlePixelate": "Ψηφιδωτό",
+            "blur": "Θόλωση",
+            "pixelate": "Ψηφιδωτό",
+            "shape": "Σχήμα Εργαλείου Επιλογής",
+            "rectangular": "Ορθογώνιο",
+            "elliptical": "Ελλειπτικό",
+            "intensity": "Ένταση",
+            "blurIntensity": "Ένταση Θόλωσης",
+            "pixelateIntensity": "Ένταση Ψηφιδωτού",
+            "rotation": "Γωνία Περιστροφής",
+            "mode": "Εργαλείο Απόκρυψης"
+          },
+          "text": {
+            "title": "Κείμενο",
+            "fontFamily": "Γραμματοσειρά",
+            "fontSize": "Μέγεθος Γραμματοσειράς",
+            "alignment": "Στοίχιση",
+            "format": "Μορφοποίηση",
+            "fillColor": "Χρώμα Γεμίσματος",
+            "textOpacity": "Αδιαφάνεια Κειμένου",
+            "alignHorizontal": "Οριζόντια Στοίχιση",
+            "alignVertical": "Κατακόρυφη Στοίχιση",
+            "rotation": "Γωνία Περιστροφής",
+            "rotateOptions": "Επιλογές Περιστροφής",
+            "flipOptions": "Επιλογές Αναστροφής",
+            "alignLeft": "Στοίχιση Αριστερά",
+            "alignCenter": "Στοίχιση στο Κέντρο",
+            "alignRight": "Στοίχιση Δεξιά",
+            "alignTop": "Στοίχιση Πάνω",
+            "alignMiddle": "Στοίχιση στη Μέση",
+            "alignBottom": "Στοίχιση Κάτω",
+            "bold": "Έντονα",
+            "italic": "Πλάγια",
+            "underline": "Υπογράμμιση",
+            "strikethrough": "Διακριτή Διαγραφή",
+            "uppercase": "Κεφαλαία",
+            "lowercase": "Πεζά",
+            "rotateRight": "Περιστροφή Δεξιά",
+            "rotateLeft": "Περιστροφή Αριστερά",
+            "flipHorizontal": "Οριζόντια Αναστροφή",
+            "flipVertical": "Κατακόρυφη Αναστροφή",
+            "placeholder": "Προσθέστε το κείμενό σας"
+          },
+          "shapes": {
+            "title": "Σχήματα και Γραμμές",
+            "mode": "Σχήμα ή Γραμμή",
+            "shape": "Σχήμα",
+            "line": "Γραμμή",
+            "type": "Τύπος",
+            "square": "Τετράγωνο",
+            "rectangle": "Ορθογώνιο",
+            "circle": "Κύκλος",
+            "oval": "Οβάλ",
+            "triangle": "Τρίγωνο",
+            "star": "Αστέρι",
+            "heart": "Καρδιά",
+            "diamond": "Ρόμβος",
+            "hexagon": "Εξάγωνο",
+            "pentagon": "Πεντάγωνο",
+            "arrow": "Βέλος",
+            "strokeColor": "Χρώμα Περιγράμματος",
+            "strokeWidth": "Πάχος Περιγράμματος",
+            "fillColor": "Χρώμα Γεμίσματος",
+            "textColor": "Χρώμα Κειμένου",
+            "strokeType": "Τύπος Περιγράμματος",
+            "solid": "Συνεχής",
+            "dashed": "Διακεκομμένη",
+            "dotted": "Με Κουκκίδες",
+            "startPoint": "Σημείο Έναρξης",
+            "endPoint": "Σημείο Λήξης",
+            "none": "Κανένα",
+            "opacity": "Αδιαφάνεια",
+            "fontFamily": "Γραμματοσειρά",
+            "fontSize": "Μέγεθος Γραμματοσειράς",
+            "alignment": "Στοίχιση",
+            "format": "Μορφοποίηση",
+            "alignHorizontal": "Οριζόντια Στοίχιση",
+            "alignVertical": "Κατακόρυφη Στοίχιση",
+            "rotation": "Γωνία Περιστροφής",
+            "rotateOptions": "Επιλογές Περιστροφής",
+            "flipOptions": "Επιλογές Αναστροφής",
+            "alignLeft": "Στοίχιση Αριστερά",
+            "alignCenter": "Στοίχιση στο Κέντρο",
+            "alignRight": "Στοίχιση Δεξιά",
+            "alignTop": "Στοίχιση Πάνω",
+            "alignMiddle": "Στοίχιση στη Μέση",
+            "alignBottom": "Στοίχιση Κάτω",
+            "bold": "Έντονα",
+            "italic": "Πλάγια",
+            "underline": "Υπογράμμιση",
+            "strikethrough": "Διακριτή Διαγραφή",
+            "uppercase": "Κεφαλαία",
+            "lowercase": "Πεζά",
+            "rotateRight": "Περιστροφή Δεξιά",
+            "rotateLeft": "Περιστροφή Αριστερά",
+            "flipHorizontal": "Οριζόντια Αναστροφή",
+            "flipVertical": "Κατακόρυφη Αναστροφή"
+          },
+          "frames": {
+            "title": "Πλαίσιο",
+            "frameStyle": "Στυλ Πλαισίου",
+            "none": "Κανένα",
+            "single": "Μονό",
+            "multiple": "Πολλαπλό",
+            "imageRoundness": "Στρογγύλευση Εικόνας",
+            "frameThickness": "Πάχος Πλαισίου",
+            "frameRoundness": "Στρογγύλευση Πλαισίου",
+            "strokeType": "Τύπος Περιγράμματος",
+            "strokeColor": "Χρώμα Περιγράμματος",
+            "offset": "Απόσταση",
+            "framesAmount": "Αριθμός Πλαισίων",
+            "solid": "Συνεχής",
+            "dashed": "Διακεκομμένη"
+          },
+          "shadow": {
+            "title": "Σκιά",
+            "position": "Θέση",
+            "positionX": "Θέση X",
+            "positionY": "Θέση Y",
+            "blur": "Θόλωση",
+            "spread": "Εξάπλωση",
+            "color": "Χρώμα",
+            "opacity": "Αδιαφάνεια"
+          }
+        },
+        "common": {
+          "width": "Πλάτος",
+          "height": "Ύψος",
+          "cancel": "Ακύρωση",
+          "close": "Κλείσιμο",
+          "confirm": "Επιβεβαίωση",
+          "apply": "Εφαρμογή",
+          "reset": "Επαναφορά",
+          "insert": "Εισαγωγή",
+          "remove": "Αφαίρεση",
+          "lockAspectRatio": "Κλείδωμα Αναλογίας Διαστάσεων"
+        },
+        "unsupportedFormat": {
+          "title": "?? ?????????????? ????? ???????",
+          "text": "? ????? ??????? ??? ????????? ??? ?????????????. ????????? ???? ?? ??? ?????? {0}.",
+          "browseFiles": "????????? ???????"
+        },
+        "failedUpload": {
+          "title": "??? ???? ?????? ? ??????? ??? ???????",
+          "text": "????????? ???? ?? ??????????? ??????."
+        },
+        "unsavedChanges": {
+          "title": "Μη αποθηκευμένες αλλαγές",
+          "text": "Υπάρχουν μη αποθηκευμένες αλλαγές. Πατήστε Επιβεβαίωση για να τις αποθηκεύσετε.",
+          "discard": "Απόρριψη",
+          "confirm": "Επιβεβαίωση"
+        },
+        "deleteAnnotation": {
+          "title": "Διαγραφή σημείωσης",
+          "text": "Πρόκειται να διαγράψετε αυτήν τη σημείωση.",
+          "cancel": "Ακύρωση",
+          "confirm": "Διαγραφή"
+        },
+        "deleteImage": {
+          "title": "Διαγραφή εικόνας",
+          "text": "Πρόκειται να διαγράψετε αυτήν την εικόνα.",
+          "cancel": "Ακύρωση",
+          "confirm": "Διαγραφή"
+        },
+        "floatingToolbar": {
+          "label": "Ενέργειες επιλογής",
+          "duplicate": "Διπλότυπο",
+          "edit": "Επεξεργασία",
+          "flipHorizontal": "Οριζόντια αναστροφή",
+          "flipVertical": "Κατακόρυφη αναστροφή",
+          "delete": "Διαγραφή",
+          "download": "Λήψη",
+          "deleteImage": "Διαγραφή εικόνας"
+        },
+        "export": {
+          "title": "Εξαγωγή Εικόνας",
+          "fileName": "Όνομα Αρχείου",
+          "fileFormat": "Μορφή Αρχείου",
+          "fileSize": "Μέγεθος Αρχείου:",
+          "exportButton": "Εξαγωγή"
+        },
+        "placeholder": {
+          "title": "Έτοιμοι για δημιουργία;",
+          "text": "Μεταφορτώστε ένα αρχείο JPEG, PNG ή WebP για να αξιοποιήσετε όλες τις δυνατότητες του ImageEditor.",
+          "buttonText": "Μεταφόρτωση Εικόνας"
+        }
+      });
+  }
+
   /* NumericTextBox messages */
 
   if (kendo.ui.NumericTextBox) {

@@ -412,6 +412,276 @@ $.extend(true, kendo.ui.Groupable.prototype.options.messages,{
 });
 }
 
+/* ImageEditor messages */
+
+if (kendo.ui.ImageEditor) {
+kendo.ui.ImageEditor.prototype.options.messages =
+$.extend(true, kendo.ui.ImageEditor.prototype.options.messages,{
+  "sidebarTools": "Alati",
+  "toolbar": {
+    "open": "Otvori sliku",
+    "save": "Sačuvaj sliku",
+    "undo": "Poništi",
+    "redo": "Ponovi",
+    "crop": "Iseci",
+    "resize": "Promeni veličinu",
+    "zoomIn": "Uvećaj",
+    "zoomOut": "Umanji",
+    "zoomDropdown": "Opcije zumiranja",
+    "zoomFit": "Prilagodi",
+    "zoomFill": "Popuni"
+  },
+  "panes": {
+    "crop": {
+      "title": "Isecanje",
+      "aspectRatio": "Razmera stranica",
+      "aspectRatioItems": {
+        "originalRatio": "Originalna",
+        "1:1": "1:1",
+        "3:2": "3:2",
+        "4:3": "4:3",
+        "5:4": "5:4",
+        "7:5": "7:5",
+        "16:9": "16:9",
+        "custom": "Prilagođena"
+      },
+      "orientation": "Orijentacija",
+      "portrait": "Uspravno",
+      "landscape": "Položeno"
+    },
+    "resize": {
+      "title": "Promena veličine",
+      "scaleUnit": "Jedinica mere",
+      "pixels": "Pikseli",
+      "percents": "Procenat",
+      "widthShort": "Š",
+      "heightShort": "V"
+    },
+    "rotate": {
+      "title": "Rotiranje",
+      "rotation": "Ugao rotacije",
+      "rotateRight": "Rotiraj udesno",
+      "rotateLeft": "Rotiraj ulevo",
+      "flipHorizontal": "Preslikaj horizontalno",
+      "flipVertical": "Preslikaj vertikalno",
+      "rotateOptions": "Opcije rotiranja",
+      "flipOptions": "Opcije preslikavanja"
+    },
+    "adjustments": {
+      "title": "Podešavanja",
+      "brightness": "Osvetljenost",
+      "contrast": "Kontrast",
+      "saturation": "Zasićenost",
+      "hue": "Nijansa",
+      "exposure": "Ekspozicija",
+      "blur": "Zamućenje",
+      "opacity": "Neprozirnost"
+    },
+    "filters": {
+      "title": "Filteri",
+      "none": "Ništa",
+      "blackAndWhite": "Crno-belo",
+      "greyscale": "Nijanse sive",
+      "sepia": "Sepija",
+      "warm": "Toplo",
+      "cold": "Hladno",
+      "chrome": "Hrom",
+      "invert": "Inverzija",
+      "monochrome": "Jednobojno",
+      "colorTemperature": "Temperatura boje i atmosfera",
+      "colorReversal": "Inverzija boja"
+    },
+    "redaction": {
+      "titleBlur": "Zamućenje",
+      "titlePixelate": "Pikselizacija",
+      "blur": "Zamućenje",
+      "pixelate": "Pikselizacija",
+      "shape": "Oblik alata za izbor",
+      "rectangular": "Pravougaoni",
+      "elliptical": "Eliptični",
+      "intensity": "Intenzitet",
+      "blurIntensity": "Intenzitet zamućenja",
+      "pixelateIntensity": "Intenzitet pikselizacije",
+      "rotation": "Ugao rotacije",
+      "mode": "Alat za prikrivanje"
+    },
+    "text": {
+      "title": "Tekst",
+      "fontFamily": "Font",
+      "fontSize": "Veličina fonta",
+      "alignment": "Poravnanje",
+      "format": "Formatiranje",
+      "fillColor": "Boja popune",
+      "textOpacity": "Neprozirnost teksta",
+      "alignHorizontal": "Horizontalno poravnanje",
+      "alignVertical": "Vertikalno poravnanje",
+      "rotation": "Ugao rotacije",
+      "rotateOptions": "Opcije rotiranja",
+      "flipOptions": "Opcije preslikavanja",
+      "alignLeft": "Poravnaj levo",
+      "alignCenter": "Centriraj",
+      "alignRight": "Poravnaj desno",
+      "alignTop": "Poravnaj gore",
+      "alignMiddle": "Poravnaj po sredini",
+      "alignBottom": "Poravnaj dole",
+      "bold": "Podebljano",
+      "italic": "Kurziv",
+      "underline": "Podvučeno",
+      "strikethrough": "Precrtano",
+      "uppercase": "Velika slova",
+      "lowercase": "Mala slova",
+      "rotateRight": "Rotiraj udesno",
+      "rotateLeft": "Rotiraj ulevo",
+      "flipHorizontal": "Preslikaj horizontalno",
+      "flipVertical": "Preslikaj vertikalno",
+      "placeholder": "Dodajte svoj tekst"
+    },
+    "shapes": {
+      "title": "Oblici i linije",
+      "mode": "Oblik ili linija",
+      "shape": "Oblik",
+      "line": "Linija",
+      "type": "Tip",
+      "square": "Kvadrat",
+      "rectangle": "Pravougaonik",
+      "circle": "Krug",
+      "oval": "Oval",
+      "triangle": "Trougao",
+      "star": "Zvezda",
+      "heart": "Srce",
+      "diamond": "Romb",
+      "hexagon": "Šestougao",
+      "pentagon": "Petougao",
+      "arrow": "Strelica",
+      "strokeColor": "Boja konture",
+      "strokeWidth": "Debljina konture",
+      "fillColor": "Boja popune",
+      "textColor": "Boja teksta",
+      "strokeType": "Tip konture",
+      "solid": "Puna",
+      "dashed": "Isprekidana",
+      "dotted": "Tačkasta",
+      "startPoint": "Početna tačka",
+      "endPoint": "Krajnja tačka",
+      "none": "Ništa",
+      "opacity": "Neprozirnost",
+      "fontFamily": "Font",
+      "fontSize": "Veličina fonta",
+      "alignment": "Poravnanje",
+      "format": "Formatiranje",
+      "alignHorizontal": "Horizontalno poravnanje",
+      "alignVertical": "Vertikalno poravnanje",
+      "rotation": "Ugao rotacije",
+      "rotateOptions": "Opcije rotiranja",
+      "flipOptions": "Opcije preslikavanja",
+      "alignLeft": "Poravnaj levo",
+      "alignCenter": "Centriraj",
+      "alignRight": "Poravnaj desno",
+      "alignTop": "Poravnaj gore",
+      "alignMiddle": "Poravnaj po sredini",
+      "alignBottom": "Poravnaj dole",
+      "bold": "Podebljano",
+      "italic": "Kurziv",
+      "underline": "Podvučeno",
+      "strikethrough": "Precrtano",
+      "uppercase": "Velika slova",
+      "lowercase": "Mala slova",
+      "rotateRight": "Rotiraj udesno",
+      "rotateLeft": "Rotiraj ulevo",
+      "flipHorizontal": "Preslikaj horizontalno",
+      "flipVertical": "Preslikaj vertikalno"
+    },
+    "frames": {
+      "title": "Okvir",
+      "frameStyle": "Stil okvira",
+      "none": "Ništa",
+      "single": "Jednostruki",
+      "multiple": "Višestruki",
+      "imageRoundness": "Zaobljenost slike",
+      "frameThickness": "Debljina okvira",
+      "frameRoundness": "Zaobljenost okvira",
+      "strokeType": "Tip konture",
+      "strokeColor": "Boja konture",
+      "offset": "Razmak",
+      "framesAmount": "Broj okvira",
+      "solid": "Puna",
+      "dashed": "Isprekidana"
+    },
+    "shadow": {
+      "title": "Senka",
+      "position": "Položaj",
+      "positionX": "Položaj X",
+      "positionY": "Položaj Y",
+      "blur": "Zamućenje",
+      "spread": "Širenje",
+      "color": "Boja",
+      "opacity": "Neprozirnost"
+    }
+  },
+  "common": {
+    "width": "Širina",
+    "height": "Visina",
+    "cancel": "Otkaži",
+    "close": "Zatvori",
+    "confirm": "Potvrdi",
+    "apply": "Primeni",
+    "reset": "Resetuj",
+    "insert": "Ubaci",
+    "remove": "Ukloni",
+    "lockAspectRatio": "Zaključaj razmeru stranica"
+  },
+  "unsupportedFormat": {
+    "title": "Nepodr?ani format datoteke",
+    "text": "Izabrani format datoteke nije podr?an. Poku?ajte ponovo sa datotekom {0}.",
+    "browseFiles": "Pregledaj datoteke"
+  },
+  "failedUpload": {
+    "title": "Sliku nije mogu?e u?itati",
+    "text": "Poku?ajte ponovo sa drugom slikom."
+  },
+  "unsavedChanges": {
+    "title": "Nesačuvane promene",
+    "text": "Imate nesačuvane promene. Kliknite na Potvrdi da biste ih sačuvali.",
+    "discard": "Odbaci",
+    "confirm": "Potvrdi"
+  },
+  "deleteAnnotation": {
+    "title": "Brisanje anotacije",
+    "text": "Upravo ćete izbrisati ovu anotaciju.",
+    "cancel": "Otkaži",
+    "confirm": "Izbriši"
+  },
+  "deleteImage": {
+    "title": "Brisanje slike",
+    "text": "Upravo ćete izbrisati ovu sliku.",
+    "cancel": "Otkaži",
+    "confirm": "Izbriši"
+  },
+  "floatingToolbar": {
+    "label": "Radnje za izbor",
+    "duplicate": "Dupliraj",
+    "edit": "Uredi",
+    "flipHorizontal": "Preslikaj horizontalno",
+    "flipVertical": "Preslikaj vertikalno",
+    "delete": "Izbriši",
+    "download": "Preuzmi",
+    "deleteImage": "Izbriši sliku"
+  },
+  "export": {
+    "title": "Izvoz slike",
+    "fileName": "Naziv datoteke",
+    "fileFormat": "Format datoteke",
+    "fileSize": "Veličina datoteke:",
+    "exportButton": "Izvezi"
+  },
+  "placeholder": {
+    "title": "Spremni za stvaranje?",
+    "text": "Otpremite JPEG, PNG ili WebP datoteku da biste otključali sve mogućnosti komponente ImageEditor.",
+    "buttonText": "Otpremi sliku"
+  }
+});
+}
+
 /* NumericTextBox messages */
 
 if (kendo.ui.NumericTextBox) {
