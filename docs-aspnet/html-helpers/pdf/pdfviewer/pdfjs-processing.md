@@ -38,15 +38,15 @@ Starting with the 2026 December release, the PDFViewer uses PDF.js 6.5.438. If y
 
 ## Configuring with {{ site.product }} 2026 December and Later
 
-The following example uses {{ site.product }} 2026.4.1209 and PDF.js 6.5.438. Enable `RenderAsModule` as shown in the 2024 Q4 section below.
+The following example uses {{ site.product }} 2026.4.1214 and PDF.js 6.5.438. Enable `RenderAsModule` as shown in the 2024 Q4 section below.
 
 ```Razor _Layout
     <link href="https://cdn.jsdelivr.net/npm/@@progress/kendo-theme-default@14.11.1/dist/default-ocean-blue.css" rel="stylesheet" type="text/css" />
     <script src="https://code.jquery.com/jquery-3.7.1.min.js" type="module"></script>
     <script src="https://unpkg.com/pdfjs-dist@6.5.438/build/pdf.mjs" type="module"></script>
     <script src="https://unpkg.com/pdfjs-dist@6.5.438/build/pdf.worker.mjs" type="module"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@@progress/kendo-ui@2026.4.1209/umd/kendo.all.min.js" type="module"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@@progress/kendo-ui@2026.4.1209/umd/kendo.aspnetmvc.min.js" type="module"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@@progress/kendo-ui@2026.4.1214/umd/kendo.all.min.js" type="module"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@@progress/kendo-ui@2026.4.1214/umd/kendo.aspnetmvc.min.js" type="module"></script>
 ```
 ```HtmlHelper
     @(Html.Kendo().PDFViewer()

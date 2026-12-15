@@ -1,6 +1,6 @@
 #generate-nuget-api-key
 
-As the Telerik NuGet server requires authentication, the first step is to obtain an API key that you will use instead of a password. Using an API key instead of a password is a more secure approach, especially when working with the .NET CLI or a `NuGet.Config` file.
+As the Telerik NuGet server requires authentication, the first step is to generate a NuGet API key (the Telerik equivalent of a personal access token, or PAT) to use instead of a password. Using an API key instead of a password is a more secure approach, especially when working with the .NET CLI or a `NuGet.Config` file.
 
 1. Go to the [API Keys](https://www.telerik.com/account/downloads/api-keys) page in your Telerik account.
 1. Click **Generate New Key +**.

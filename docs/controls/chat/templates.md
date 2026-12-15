@@ -697,3 +697,4 @@ The `timestampTemplate` function controls how date and time separators are displ
 * [Templates (Demo)](https://demos.telerik.com/kendo-ui/chat/templates)
 * [Basic Usage of the Chat (Demo)](https://demos.telerik.com/kendo-ui/chat/index)
 * [JavaScript API Reference of the Chat](/api/ui/chat)
+* [Limiting Message Length in the Chat]({% slug chat-limit-message-max-length %})

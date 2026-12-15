@@ -446,6 +446,96 @@ describe("splitter vertical pane resizing", function() {
     });
 });
 
+describe("splitter pane resizing with nested widgets", function() {
+    beforeEach(SplitterHelpers.basicModule.setup);
+    afterEach(SplitterHelpers.basicModule.teardown);
+
+    function createSplitterWithNestedSplitter(panes, innerPaneIndex) {
+        panes = panes || [{ size: "70%" }, { size: "30%" }];
+        innerPaneIndex = innerPaneIndex === undefined ? 1 : innerPaneIndex;
+
+        let element = $("<div style='height: 400px'></div>").appendTo(Mocha.fixture);
+
+        panes.forEach(function() {
+            element.append("<div></div>");
+        });
+
+        element.children().eq(innerPaneIndex).append("<div class='inner' style='height: 100%; width: 100%; border: 0'><div></div><div></div></div>");
+
+        let splitterObject = element.kendoSplitter({
+            orientation: "vertical",
+            panes: panes
+        }).data("kendoSplitter");
+
+        let innerSplitter = element.find(".inner").kendoSplitter().data("kendoSplitter");
+        let innerResize = innerSplitter.resize;
+        let innerResizeCount = 0;
+
+        innerSplitter.resize = function() {
+            innerResizeCount++;
+            return innerResize.apply(this, arguments);
+        };
+
+        return {
+            splitter: splitterObject,
+            pane: element.children(".k-pane").eq(innerPaneIndex),
+            splitbar: element.children(".k-splitbar").first(),
+            innerResizeCount: function() {
+                return innerResizeCount;
+            }
+        };
+    }
+
+    function dragSplitbar(splitter, splitbar, offset) {
+        let start = splitbar.offset();
+        let userEvents = splitter.resizing._resizable.userEvents;
+
+        userEvents.press(start.left, start.top, splitbar[0]);
+        userEvents.move(start.left, start.top + offset);
+        userEvents.end(start.left, start.top + offset);
+    }
+
+    it("dragging the splitbar resizes the widgets in the panes", function() {
+        let { splitter, pane, splitbar, innerResizeCount } = createSplitterWithNestedSplitter();
+        let initialPaneHeight = pane.height();
+
+        dragSplitbar(splitter, splitbar, -50);
+
+        roughlyEqual(pane.height(), initialPaneHeight + 50, 1);
+        assert.equal(innerResizeCount(), 1);
+    });
+
+    it("resizing the panes with the keyboard resizes the widgets in the panes", function() {
+        let { pane, splitbar, innerResizeCount } = createSplitterWithNestedSplitter();
+        let initialPaneHeight = pane.height();
+
+        splitbar.focus().press({ keyCode: kendo.keys.UP });
+
+        roughlyEqual(pane.height(), initialPaneHeight + 10, 1);
+        assert.equal(innerResizeCount(), 1);
+    });
+
+    it("dragging the splitbar does not resize the widgets in unchanged panes", function() {
+        let { splitter, pane, splitbar, innerResizeCount } = createSplitterWithNestedSplitter([{ size: "100px" }, { size: "100px" }, {}], 2);
+        let initialPaneHeight = pane.height();
+
+        dragSplitbar(splitter, splitbar, 50);
+
+        assert.equal(pane.height(), initialPaneHeight);
+        assert.equal(innerResizeCount(), 0);
+    });
+
+    it("resizing the panes with the keyboard does not resize the widgets in unchanged panes", function() {
+        let { pane, splitbar, innerResizeCount } = createSplitterWithNestedSplitter([{ size: "100px" }, { size: "100px" }, {}], 2);
+        let initialPaneHeight = pane.height();
+
+        splitbar.focus().press({ keyCode: kendo.keys.DOWN });
+
+        assert.equal(pane.height(), initialPaneHeight);
+        assert.equal(innerResizeCount(), 0);
+    });
+});
+
 describe("Nested splitters", function() {
     beforeEach(SplitterHelpers.basicModule.setup);
     afterEach(SplitterHelpers.basicModule.teardown);
