@@ -13,6 +13,16 @@ describe("kendo.ui.NumericTextBox initialization", function() {
         kendo.destroy(Mocha.fixture);
     });
 
+    it("renders arrow labels as text in attributes", function() {
+        let label = '"><img src=x onerror=void(0)>';
+        let textbox = new NumericTextBox(input, { upArrowText: label });
+        let arrow = textbox.wrapper.find(".k-spinner-increase");
+
+        assert.equal(arrow.attr("aria-label"), label);
+        assert.equal(arrow.attr("title"), label);
+        assert.equal(textbox.wrapper.find("img").length, 0);
+    });
+
     it("Should render wrapper", function() {
         let textbox = new NumericTextBox(input),
             wrapper = textbox.wrapper;

@@ -372,6 +372,8 @@ How to configure Kendo UI Spreadsheet to force download Excel exports through a 
 
 The URL of the server side proxy which will stream the file to the end user. A proxy will be used when the browser is not capable of saving files locally. Such browsers are IE version 9 and lower and Safari. The developer is responsible for implementing the server-side proxy. The proxy will return the decoded file with the `Content-Disposition` header set to `attachment; filename="<fileName.xlsx>"`.
 
+The proxy URL must use the HTTP or HTTPS protocol, otherwise an error is thrown when the proxy is used. The URL is not validated further, so set it only to a trusted endpoint.
+
 The proxy will receive a POST request with the following parameters in the request body:
 * `contentType` - The MIME type of the file.
 * `base64` - The base-64 encoded file content.
@@ -1073,6 +1075,8 @@ How to set paper size when exporting spreadsheet data to PDF in Kendo UI for jQu
 ### pdf.proxyURL `String` *(default: null)*
 
 The URL of the server side proxy which will stream the file to the end user. A proxy will be used when the browser is not capable of saving files locally, for example, Internet Explorer 9 and Safari. The developer is responsible for implementing the server-side proxy. The proxy will return the decoded file with the `Content-Disposition` header set to `attachment; filename="<fileName.pdf>"`.
+
+The proxy URL must use the HTTP or HTTPS protocol, otherwise an error is thrown when the proxy is used. The URL is not validated further, so set it only to a trusted endpoint.
 
 The proxy will receive a POST request with the following parameters in the request body:
 

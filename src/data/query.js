@@ -870,9 +870,12 @@ export function calculateAggregate(accumulator, aggregates = [], item, index, le
         aggr = aggregates[idx];
         functionName = aggr.aggregate;
         const field = aggr.field;
-        accumulator[field] = accumulator[field] || {};
-        state[field] = state[field] || {};
-        state[field][functionName] = state[field][functionName] || {};
+        if (utilsService.isUnsafeKey(field) || utilsService.isUnsafeKey(functionName)) {
+            continue;
+        }
+        accumulator[field] = Object.prototype.hasOwnProperty.call(accumulator, field) ? accumulator[field] : {};
+        state[field] = Object.prototype.hasOwnProperty.call(state, field) ? state[field] : {};
+        state[field][functionName] = Object.prototype.hasOwnProperty.call(state[field], functionName) ? state[field][functionName] : {};
         accumulator[field][functionName] = functions[functionName.toLowerCase()](accumulator[field][functionName], item, propertyAccessService.accessor(field), index, length, state[field][functionName]);
     }
 }

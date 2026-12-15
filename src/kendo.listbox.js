@@ -1620,7 +1620,7 @@ export const __meta__ = {
         _initTemplates: function() {
             this.templates = {
                 tool: kendoTemplate( ({ icon, iconClass, command, text }) =>
-                    kendo.html.renderButton(`<button data-command='${command}' title='${text}' aria-label='${text}'></button>`, { icon, iconClass }))
+                    kendo.html.renderButton(`<button data-command='${kendo.htmlEncode(command)}' title='${kendo.htmlEncode(text)}' aria-label='${kendo.htmlEncode(text)}'></button>`, { icon, iconClass }))
             };
         },
 

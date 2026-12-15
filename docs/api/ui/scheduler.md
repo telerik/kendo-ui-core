@@ -6609,6 +6609,8 @@ How can I control the size of PDF exports from a Kendo UI Scheduler? Configure t
 
 The URL of the server side proxy which will stream the file to the end user.
 
+The proxy URL must use the HTTP or HTTPS protocol, otherwise an error is thrown when the proxy is used. The URL is not validated further, so set it only to a trusted endpoint.
+
 A proxy will be used when the browser isn't capable of saving files locally.
 Such browsers are IE version 9 and lower and Safari.
 

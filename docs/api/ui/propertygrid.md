@@ -533,6 +533,8 @@ How do I configure the PropertyGrid to force Excel exports through a server prox
 
 The URL of the server-side proxy which will stream the file to the end user. A proxy will be used when the browser is not capable of saving files locally. Such browsers are IE version 9 and earlier and Safari. The developer is responsible for implementing the server-side proxy. The proxy will return the decoded file with the `Content-Disposition` header set to `attachment; filename="<fileName.xslx>"`.
 
+The proxy URL must use the HTTP or HTTPS protocol, otherwise an error is thrown when the proxy is used. The URL is not validated further, so set it only to a trusted endpoint.
+
 The proxy will receive a POST request with the following parameters in the request body:
 
 * `contentType`&mdash;The MIME type of the file.
@@ -1835,6 +1837,8 @@ How do I customize the paper size for PDF export in a Kendo UI PropertyGrid? Con
 ### pdf.proxyURL `String` *(default: null)*
 
 The URL of the server side proxy which will stream the file to the end user. A proxy will be used when the browser is not capable of saving files locally. Such browsers are IE version 9 and earlier, and Safari. The developer is responsible for implementing the server-side proxy. The proxy will return the decoded file with the `Content-Disposition` header set to `attachment; filename="<fileName.pdf>"`.
+
+The proxy URL must use the HTTP or HTTPS protocol, otherwise an error is thrown when the proxy is used. The URL is not validated further, so set it only to a trusted endpoint.
 
 The proxy will receive a POST request with the following parameters in the request body:
 

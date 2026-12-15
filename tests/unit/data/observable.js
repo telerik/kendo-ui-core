@@ -1,9 +1,71 @@
 import '@progress/kendo-ui/src/kendo.data.js';
 import '@progress/kendo-ui/src/kendo.binder.js';
+import { ownKeys } from '@progress/kendo-ui/src/data/observable-object.js';
 
 "use strict";
 
 describe("Observable wrapped keys", function() {
+
+    it("does not allow data to replace the observable prototype", function() {
+        let observable = kendo.observable(JSON.parse('{"name":"Item","__proto__":{"isAdmin":true}}'));
+
+        assert.isUndefined(observable.isAdmin);
+        assert.isFunction(observable.set);
+        assert.equal(observable.get("name"), "Item");
+    });
+
+    it("does not copy constructor or prototype keys from data", function() {
+        let observable = kendo.observable(JSON.parse('{"name":"Item","constructor":{"x":1},"prototype":{"y":1}}'));
+
+        assert.isFalse(Object.prototype.hasOwnProperty.call(observable, "constructor"));
+        assert.isFalse(Object.prototype.hasOwnProperty.call(observable, "prototype"));
+        assert.equal(observable.get("name"), "Item");
+    });
+
+    it("does not let a model inherit its id from a data prototype", function() {
+        let Model = kendo.data.Model.define({ id: "id", fields: { id: { type: "number" } } });
+        let model = new Model(JSON.parse('{"__proto__":{"id":1337,"name":"attacker"}}'));
+
+        assert.equal(model.id, model._defaultId);
+        assert.isUndefined(model.name);
+        assert.isFunction(model.toJSON);
+    });
+
+    it("ownKeys ignores unsafe keys", function() {
+        assert.deepEqual(ownKeys(JSON.parse('{"__proto__":{},"constructor":{},"prototype":{}}'), true), []);
+    });
+
+    it("does not let set replace the handlers prototype", function() {
+        let observable = kendo.observable({ name: "Item" });
+
+        observable.set("__proto__", { foo: 1 });
+
+        assert.isUndefined(observable._handlers.get);
+        assert.isUndefined(observable._handlers.change);
+    });
+
+    it("does not let set replace the prototype with an array field", function() {
+        let observable = kendo.observable({ name: "Item" });
+
+        observable.set(["__proto__"], { isAdmin: true });
+
+        assert.isUndefined(observable.isAdmin);
+        assert.isFunction(observable.set);
+    });
+
+    it("reads a DataSource model without inheriting a data prototype", function() {
+        let dataSource = new kendo.data.DataSource({
+            data: [JSON.parse('{"name":"Item","__proto__":{"id":42}}')],
+            schema: { model: { id: "id" } }
+        });
+
+        dataSource.read();
+
+        let model = dataSource.data()[0];
+        assert.isFunction(model.set);
+        assert.notEqual(model.id, 42);
+        assert.equal(model.get("name"), "Item");
+    });
 
     it("wraps all keys", function() {
         let observable = kendo.observable({ key: "1", _key: "2" });
@@ -96,8 +158,9 @@ describe("Observable wrapped keys", function() {
         let observable = kendo.observable(new Hero("Hero"));
         let wrappedKeys = Object.keys(observable);
 
-        assert.equal(wrappedKeys.length, 6); // includes the contructor prop as part of the prototype
+        assert.equal(wrappedKeys.length, 5);
         assert.isOk(observable.hasOwnProperty("toString"));
+        assert.isFalse(observable.hasOwnProperty("constructor"));
     });
 
     it("shouldSerialize honors per-field function serialization options", function() {

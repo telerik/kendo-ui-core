@@ -40,10 +40,13 @@ class DefaultsService {
      */
     setDefaults(key, value) {
         const path = key.split(".");
+        if (path.some((part) => utilsService.isUnsafeKey(part))) {
+            throw new Error("Invalid defaults path.");
+        }
         let curr = this.defaults;
         key = path.pop();
         path.forEach((part) => {
-            if (curr[part] === undefined) {
+            if (!Object.prototype.hasOwnProperty.call(curr, part) || curr[part] === undefined) {
                 curr[part] = {};
             }
             curr = curr[part];

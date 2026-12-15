@@ -46,6 +46,7 @@ The runnable [demo on implementing custom menu filtering](https://demos.telerik.
 * [Using MultiSelect for Column Filtering]({% slug howto_use_multiselect_forcolumn_filtering_grid %})
 * [Using Filtering with Dynamic Default Values]({% slug howto_gridfiltering_dynamicdefaultvalues_grid %})
 * [Implementing Excel-Like Filter Menus]({% slug howto_gridfiltering_excellike_grid %})
+* [Verifying Applied Grid Filters via the DataSource API]({% slug grid-verify-filter-via-datasource-api %})
 * [Find Out More in the Knowledge Base](/knowledge-base)
 
 ## See Also

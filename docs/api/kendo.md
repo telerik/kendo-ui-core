@@ -953,6 +953,8 @@ If set to true, the content will be forwarded to proxyURL even if the browser su
 ##### options.proxyURL `String` *(optional)*
 The URL of the server side proxy which will stream the file to the end user.
 
+The proxy URL must use HTTP or HTTPS. Relative and cross-origin HTTP(S) URLs are supported. When a proxy is used, an invalid or unsupported URL throws an error. Configure only trusted proxy endpoints because the file contents and any anti-forgery tokens are sent to the proxy.
+
 A proxy will be used when the browser isn't capable of saving files locally.
 Such browsers are IE version 9 and lower and Safari.
 

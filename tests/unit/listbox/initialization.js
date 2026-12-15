@@ -15,6 +15,19 @@ describe("ListBox initialization", function() {
         kendo.destroy(Mocha.fixture);
     });
 
+    it("renders toolbar messages as attribute text", function() {
+        let label = "' onmouseover='void(0)";
+        listbox = new ListBox(div, {
+            toolbar: { tools: ["moveUp"] },
+            messages: { tools: { moveUp: label } }
+        });
+        let button = listbox.wrapper.find("[data-command=moveUp]");
+
+        assert.equal(button.attr("title"), label);
+        assert.equal(button.attr("aria-label"), label);
+        assert.isUndefined(button.attr("onmouseover"));
+    });
+
     it("ListBox attaches a listbox object to a target", function() {
         listbox = new ListBox(div);
         assert.isOk(div.data("kendoListBox") instanceof ListBox);

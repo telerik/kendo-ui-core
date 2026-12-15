@@ -640,7 +640,7 @@ export const __meta__ = {
                     html = options.messages.empty;
                 }
 
-                that.element.find(".k-pager-info").html(html);
+                that.element.find(".k-pager-info").text(html);
             }
 
             if (that._numericTextBox) {

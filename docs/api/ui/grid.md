@@ -10086,6 +10086,8 @@ How to prevent CSV injection in Kendo UI Grid CSV export? Protect against formul
 
 The URL of the server side proxy which will stream the file to the end user.
 
+The proxy URL must use the HTTP or HTTPS protocol, otherwise an error is thrown when the proxy is used. The URL is not validated further, so set it only to a trusted endpoint.
+
 A proxy will be used when the browser isn't capable of saving files locally.
 Such browsers are IE version 9 and lower and Safari.
 
@@ -13011,6 +13013,8 @@ How to configure Excel exports in Kendo UI Grid to go through a proxy server? Co
 ### excel.proxyURL `String` *(default: null)*
 
 The URL of the server side proxy which will stream the file to the end user.
+
+The proxy URL must use the HTTP or HTTPS protocol, otherwise an error is thrown when the proxy is used. The URL is not validated further, so set it only to a trusted endpoint.
 
 A proxy will be used when the browser isn't capable of saving files locally.
 Such browsers are IE version 9 and lower and Safari.
@@ -19033,6 +19037,8 @@ How do I adjust the size of grid content when exporting to PDF with Kendo UI for
 ### pdf.proxyURL `String` *(default: null)*
 
 The URL of the server side proxy which will stream the file to the end user.
+
+The proxy URL must use the HTTP or HTTPS protocol, otherwise an error is thrown when the proxy is used. The URL is not validated further, so set it only to a trusted endpoint.
 
 A proxy will be used when the browser is not capable of saving files locally, for example, Internet Explorer 9 and Safari.
 

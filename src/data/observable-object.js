@@ -57,7 +57,7 @@ export function ownKeys(value, ignoreObjectKeys) {
     });
     while (currentValue) {
         Object.getOwnPropertyNames(currentValue).forEach(function (prop) {
-            if (props.indexOf(prop) === -1 && (!ignoreObjectKeys || filteredObjectKeys.indexOf(prop) < 0)) {
+            if (props.indexOf(prop) === -1 && (!ignoreObjectKeys || (filteredObjectKeys.indexOf(prop) < 0 && !utilsService.isUnsafeKey(prop)))) {
                 props.push(prop);
             }
         });
@@ -138,6 +138,9 @@ export class ObservableObject extends Observable {
     set(field, value) {
         const that = this;
         let isSetPrevented = false;
+        if (utilsService.isUnsafeKey(field)) {
+            return isSetPrevented;
+        }
         const composite = field.indexOf(".") >= 0;
         const current = propertyAccessService.getter(field, true)(that);
         if (current !== value) {

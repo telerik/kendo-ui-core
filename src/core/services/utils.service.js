@@ -101,7 +101,7 @@ class UtilsService {
         const HierarchicalDataSource = this.kendoData.HierarchicalDataSource;
         for (const property in source) {
             // Protect against prototype pollution
-            if (property === "__proto__" || property === "constructor" || property === "prototype") {
+            if (this.isUnsafeKey(property)) {
                 continue;
             }
             const propValue = source[property];
@@ -239,6 +239,13 @@ class UtilsService {
      */
     isPresent(value) {
         return value !== null && value !== undefined;
+    }
+    /**
+     * Check if a property key can replace or reach an object prototype
+     */
+    isUnsafeKey(key) {
+        const name = typeof key === "symbol" ? "" : String(key);
+        return name === "__proto__" || name === "constructor" || name === "prototype";
     }
     /**
      * Check if a value is blank (null or undefined)

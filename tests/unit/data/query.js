@@ -1,6 +1,27 @@
 import '@progress/kendo-ui/src/kendo.data.js';
+import { convertDescriptorsField, convertFilterDescriptorsField } from '@progress/kendo-ui/src/data/utils/descriptors.js';
 
 let Query = kendo.data.Query;
+
+describe("descriptor field conversion", function() {
+    let model = { fields: { name: { from: "Name" } } };
+
+    it("does not copy unsafe filter descriptor keys", function() {
+        let result = convertFilterDescriptorsField(JSON.parse('{"field":"name","value":"a","__proto__":{"operator":"neq"}}'), model);
+
+        assert.equal(Object.getPrototypeOf(result), Object.prototype);
+        assert.isUndefined(result.operator);
+        assert.equal(result.field, "Name");
+    });
+
+    it("does not copy unsafe sort descriptor keys", function() {
+        let result = convertDescriptorsField([JSON.parse('{"field":"name","__proto__":{"dir":"desc"}}')], model);
+
+        assert.equal(Object.getPrototypeOf(result[0]), Object.prototype);
+        assert.isUndefined(result[0].dir);
+        assert.equal(result[0].field, "Name");
+    });
+});
 
 function compareByTotal(a, b) {
     if (a.items.length === b.items.length) {
@@ -2405,6 +2426,45 @@ describe("Query", function() {
 
         assert.equal(result.foo.sum, 201);
         assert.equal(result.bar.count, 3);
+    });
+
+    it("aggregate does not reuse inherited field entries", function() {
+        let data = [{ toString: 1 }];
+
+        try {
+            let result = new Query(data).aggregate([{ field: "toString", aggregate: "count" }]);
+
+            assert.equal(result.toString.count, 1);
+            assert.isUndefined(Object.prototype.toString.count);
+        } finally {
+            delete Object.prototype.toString.count;
+        }
+    });
+
+    it("aggregate ignores unsafe fields", function() {
+        let data = [{ foo: 1 }];
+
+        try {
+            new Query(data).aggregate([{ field: "__proto__", aggregate: "count" }, { field: "constructor", aggregate: "sum" }]);
+
+            assert.isUndefined({}.count);
+            assert.isUndefined(Object.sum);
+        } finally {
+            delete Object.prototype.count;
+            delete Object.sum;
+        }
+    });
+
+    it("aggregate ignores unsafe fields passed as arrays", function() {
+        let data = [{ foo: 1 }];
+
+        try {
+            new Query(data).aggregate(JSON.parse('[{"field":["__proto__"],"aggregate":"count"}]'));
+
+            assert.isUndefined({}.count);
+        } finally {
+            delete Object.prototype.count;
+        }
     });
 
     it("aggregate returns empty object if no descriptor are provided", function() {

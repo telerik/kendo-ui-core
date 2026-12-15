@@ -1,5 +1,6 @@
 import { supportService } from "./support.service";
 import { inputService } from "./input.service";
+import { resolveUrlProtocol } from "../../utils/url";
 /**
  * File Utils Service - provides file-related utilities
  
@@ -78,6 +79,10 @@ class FileUtilsService {
      * Post data to a proxy URL
      */
     postToProxy(dataURI, fileName, proxyURL, proxyTarget) {
+        const protocol = typeof proxyURL === "string" ? resolveUrlProtocol(proxyURL) : null;
+        if (protocol !== "http:" && protocol !== "https:") {
+            throw new Error("The proxy URL must use HTTP or HTTPS.");
+        }
         const form = $("<form>").attr({
             action: proxyURL,
             method: "POST",

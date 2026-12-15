@@ -59,6 +59,15 @@ describe("initialization", function() {
         $.mockjax.clear();
     });
 
+    it("renders action names as attribute text", function() {
+        let action = "' onmouseover='window.injected=1";
+        let dialog = createWindow({ visible: false, actions: [action] });
+        let button = dialog.wrapper.find(".k-window-titlebar-action");
+
+        assert.equal(button.attr("aria-label"), action);
+        assert.isUndefined(button.attr("onmouseover"));
+    });
+
     it("creates default html structure", function() {
         let dialog = createWindow();
 

@@ -1,5 +1,5 @@
 class IconService {
-    overrides = {};
+    overrides = Object.create(null);
     _hasOverrides = false;
     registry = new WeakMap();
     _tokenCounter = 0;
@@ -15,7 +15,7 @@ class IconService {
             }
             else if (typeof value === "object" && value !== null) {
                 if (!this.overrides[key] || this.isSVGIcon(this.overrides[key]) || typeof this.overrides[key] === "string") {
-                    this.overrides[key] = {};
+                    this.overrides[key] = Object.create(null);
                 }
                 const iconNames = Object.keys(value);
                 for (let j = 0; j < iconNames.length; j++) {
@@ -84,7 +84,7 @@ class IconService {
         return null;
     }
     reset() {
-        this.overrides = {};
+        this.overrides = Object.create(null);
         this._hasOverrides = false;
         this._activeContexts.clear();
         this._contextOrder = [];

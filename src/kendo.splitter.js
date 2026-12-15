@@ -523,6 +523,16 @@ export const __meta__ = {
             return this.element.children(PANECLASS);
         },
 
+        _paneDimensions: function() {
+            const dimension = this.orientation === HORIZONTAL ? "width" : "height";
+            return this._panes().toArray().map(pane => pane.getBoundingClientRect()[dimension]);
+        },
+
+        _resizeChangedPanes: function(previousDimensions) {
+            const dimensions = this._paneDimensions();
+            kendo.resize(this._panes().filter(index => !previousDimensions || dimensions[index] !== previousDimensions[index]));
+        },
+
         _resetAriaValueNow: function(splitBars, panesSizes) {
             var i, splitbar, valueNow, joinDimension;
 
@@ -1065,7 +1075,9 @@ export const __meta__ = {
             }
 
             const splitterBarIndex = this.owner._getElementIndex(target, `.${KSPLITBAR}`);
+            const previousDimensions = this.owner._paneDimensions();
             const { leftPane, rightPane } = this.owner._dragSplitterBar(splitterBarIndex, delta);
+            this.owner._resizeChangedPanes(previousDimensions);
             this.owner.trigger(RESIZE, { leftPane: leftPane, rightPane: rightPane });
         },
 
@@ -1134,6 +1146,7 @@ export const __meta__ = {
 
             that.previousPane = previousPane;
             that.nextPane = nextPane;
+            that._startDimensions = that.owner._paneDimensions();
             that._maxPosition = Math.min(nextBoundary - nextMinSize, prevBoundary + prevMaxSize);
             that._minPosition = Math.max(prevBoundary + prevMinSize, nextBoundary - nextMaxSize);
         },
@@ -1189,8 +1202,11 @@ export const __meta__ = {
                 }
 
                 const { leftPane, rightPane } = owner._getAdjacentPanes(splitterBarIndex);
+                owner._resizeChangedPanes(that._startDimensions);
                 owner.trigger(RESIZE, { leftPane: leftPane, rightPane: rightPane });
             }
+
+            that._startDimensions = null;
 
             return false;
         }

@@ -428,6 +428,8 @@ How to force Kendo UI ImageEditor to send edited images directly to a server pro
 
 The URL of the server side proxy which will stream the file to the end user. A proxy will be used when the browser isn't capable of saving files locally. Such browsers are IE version 9 and lower and Safari.
 
+The proxy URL must use the HTTP or HTTPS protocol, otherwise an error is thrown when the proxy is used. The URL is not validated further, so set it only to a trusted endpoint.
+
 
 <div class="meta-api-description">
 How to configure Kendo UI ImageEditor to save edited images via a proxy URL for unsupported browsers? Configure a server-side URL endpoint to proxy and stream edited images when direct browser saving is unsupported, enabling seamless file downloads through a backend proxy for browsers lacking local file save capabilities like Internet Explorer 9 and earlier or Safari, allowing image editing tools to handle saving results via a specified proxy path, facilitating fallback mechanisms to deliver processed images to users when local file operations are restricted or disabled by the browser environment.

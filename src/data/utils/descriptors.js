@@ -1,5 +1,6 @@
 import { extend, isArray, isEmptyObject, isFunction, isPlainObject } from "../common.js";
 import { Query } from "../query.js";
+import { utilsService } from "../../core/services/utils.service.js";
 function isMappedFieldDescriptor(descriptor) {
     return !!descriptor && isPlainObject(descriptor);
 }
@@ -26,7 +27,7 @@ export function convertFilterDescriptorsField(descriptor, model) {
     let length;
     const target = {};
     for (field in descriptor) {
-        if (field !== "filters") {
+        if (field !== "filters" && !utilsService.isUnsafeKey(field)) {
             target[field] = descriptor[field];
         }
     }
@@ -52,7 +53,9 @@ export function convertDescriptorsField(descriptors, model) {
         target = {};
         descriptor = descriptors[idx];
         for (field in descriptor) {
-            target[field] = descriptor[field];
+            if (!utilsService.isUnsafeKey(field)) {
+                target[field] = descriptor[field];
+            }
         }
         target.field = fieldNameFromModel(model.fields, typeof target.field === "string" ? target.field : String(target.field ?? ""));
         if (target.aggregates && isArray(target.aggregates)) {

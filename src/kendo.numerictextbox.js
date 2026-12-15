@@ -1015,6 +1015,7 @@ export const __meta__ = {
     function buttonHtml(direction, text, options) {
         var className = direction === "increase" ? "chevron-up" : "chevron-down";
         var dir = direction === "increase" ? "increase" : "decrease";
+        text = kendo.htmlEncode(text);
 
         return html.renderButton('<button tabindex="-1" unselectable="on" class="k-spinner-' + dir + '" aria-label="' + text + '" title="' + text + '"></button>', extend({}, options, {
             icon: className,

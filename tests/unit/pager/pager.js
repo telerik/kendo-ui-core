@@ -32,6 +32,23 @@ describe('pager', function() {
         return element;
     }
 
+    it("renders the empty message as text", function() {
+        let message = "<img src=x onerror=void(0)>";
+        let div = setup({ data: [] }, { messages: { empty: message } });
+        dataSource.read();
+
+        assert.equal(div.find(".k-pager-info").text(), message);
+        assert.equal(div.find(".k-pager-info img").length, 0);
+    });
+
+    it("renders the formatted display message as text", function() {
+        let div = setup({}, { messages: { display: "<b>{0}-{1} of {2}</b>" } });
+        dataSource.read();
+
+        assert.equal(div.find(".k-pager-info").text(), "<b>1-1 of 5</b>");
+        assert.equal(div.find(".k-pager-info b").length, 0);
+    });
+
     it("kendoPager attach pager to an element", function() {
         let div = setup();
 

@@ -1,5 +1,4 @@
 import { utilsService } from "./utils.service";
-const unsafeFields = ["__proto__", "constructor", "prototype"];
 /**
  * Property Access Service Implementation
  * Provides utilities for dynamic property access using path expressions.
@@ -94,7 +93,7 @@ class PropertyAccessService {
         if (!this.setterCache[expression]) {
             this.setterCache[expression] = (obj, value) => {
                 const fields = this.exprToArray(expression);
-                if (fields.some(field => unsafeFields.indexOf(field) >= 0)) {
+                if (fields.some(field => utilsService.isUnsafeKey(field))) {
                     return;
                 }
                 const innerSetter = (args) => {

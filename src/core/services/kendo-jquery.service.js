@@ -41,7 +41,7 @@ class KendoJQueryService {
             if (source != null) {
                 // Extend the base object
                 for (name in source) {
-                    if (name === "__proto__" || name === "constructor" || name === "prototype") {
+                    if (utilsService.isUnsafeKey(name)) {
                         continue;
                     }
                     // filters, concat and : properties are depricated in the jQuery 3.3.0

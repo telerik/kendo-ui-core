@@ -1,6 +1,7 @@
 import { supportService } from "./support.service";
 import { utilsService } from "./utils.service";
 import { namespaceService } from "./namespace.service";
+import { htmlService } from "./html.service";
 // Constants
 const PERCENT_REGEXP = /%/;
 const BOX_SHADOW_REGEXP = /(\d+(?:\.?)\d*)px\s*(\d+(?:\.?)\d*)px\s*(\d+(?:\.?)\d*)px\s*(\d+)?/i;
@@ -577,7 +578,7 @@ class DomUtilsService {
                 // Note: The loading text message is set via kendo.ui.progress.messages.loading
                 // Sadly we must preserve this global for backward compatibility.
                 const loadingText = (window.kendo.ui?.progress?.messages?.loading) || "Loading...";
-                $(`<div class='${cssClass}'><span role='alert' aria-live='polite' class='k-loading-text'>${loadingText}</span><div class='k-loading-image'></div><div class='k-loading-color'></div></div>`)
+                $(`<div class='${cssClass}'><span role='alert' aria-live='polite' class='k-loading-text'>${htmlService.encode(loadingText)}</span><div class='k-loading-image'></div><div class='k-loading-color'></div></div>`)
                     .width(opts.width)
                     .height(opts.height)
                     .css("top", opts.top)

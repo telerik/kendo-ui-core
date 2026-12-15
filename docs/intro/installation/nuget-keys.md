@@ -9,9 +9,11 @@ position: 65
 
 # Restoring NuGet Packages in Your CI Workflow
 
-This article describes how to use token-based authentication for the Telerik NuGet feed. You will learn how to create and use NuGet API keys to restore Telerik NuGet packages in your Continuous Integration (CI) workflow.
+This article describes how to use token-based authentication for the Telerik NuGet feed. You will learn how to create and use NuGet API keys - the Telerik equivalent of a personal access token (PAT) for package feed authentication - to restore Telerik NuGet packages in your Continuous Integration (CI) workflow.
 
-When you need to restore the Telerik NuGet packages as part of your CI, using API Keys provides a secure way to authenticate. This method does not require you to provide your Telerik credentials anywhere in the CI workflow. An API key has a limited scope and can be used only with the Telerik NuGet server. If any of your API Keys is compromised, you can quickly delete it and create a new one.
+When you need to restore the Telerik NuGet packages as part of your CI, using API Keys provides a secure way to authenticate. This method allows you to keep your Telerik credentials out of the CI workflow. An API key has a limited scope and works exclusively with the Telerik NuGet server. If any of your API Keys is compromised, you can quickly delete it and create a new one.
+
+>note Telerik uses NuGet API keys for token-based authentication with the Telerik NuGet server. For npm installations, commercial `@progress/kendo-ui` packages are hosted on the public [npmjs.com](https://www.npmjs.com/) registry and activate through a [license key]({% slug licensing-overview %}) rather than a feed token.
 
 ## Generating NuGet Keys
 

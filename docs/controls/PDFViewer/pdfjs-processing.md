@@ -34,7 +34,7 @@ The following example demonstrates how to configure the PDFViewer to use PDF.js 
     <script src="https://unpkg.com/pdfjs-dist@6.5.438/build/pdf.mjs" type="module"></script>
     <script src="https://unpkg.com/pdfjs-dist@6.5.438/build/pdf.worker.mjs" type="module"></script>
     <script src="https://code.jquery.com/jquery-3.7.1.min.js" type="module"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@progress/kendo-ui@2026.4.1209/umd/kendo.all.min.js" type="module"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@progress/kendo-ui@2026.4.1214/umd/kendo.all.min.js" type="module"></script>
 
     <div id="pdfviewer"></div>
     <script type="module">

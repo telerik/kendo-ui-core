@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="693" height="240" viewBox="0 0 693 240" role="img" aria-labelledby="title description">
+  <title id="title">Agentic UI Generator assistants</title>
+  <desc id="description">The IDE Agent connects to the MCP Server, which connects to the Agentic UI Generator. The generator coordinates eight specialized assistants.</desc>
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#253140"/>
+      <stop offset="1" stop-color="#131d28"/>
+    </linearGradient>
+    <linearGradient id="primary-card" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#415163"/>
+      <stop offset="1" stop-color="#283849"/>
+    </linearGradient>
+    <linearGradient id="highlight" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#3b303c"/>
+      <stop offset="1" stop-color="#1d202c"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="6" markerHeight="8" refX="5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 5 4 1 7" fill="none" stroke="#657789" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="accent-arrow" markerWidth="6" markerHeight="8" refX="5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 5 4 1 7" fill="none" stroke="#bc4d5b" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <style>text { dominant-baseline: middle; }</style>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M232 26H248" stroke="#657789" stroke-width="1.5" marker-end="url(#arrow)"/>
+    <path d="M454 26H470" stroke="#bc4d5b" stroke-width="1.5" marker-end="url(#accent-arrow)"/>
+    <path d="M574 51V54Q574 62 566 62H22Q14 62 14 70V176" stroke="#657789" stroke-width="1.3"/>
+    <path d="M14 116Q14 122 20 122H566M14 176Q14 182 20 182H344" stroke="#657789" stroke-width="1.3"/>
+    <g stroke="#657789" stroke-width="1.3" marker-end="url(#arrow)">
+      <path d="M122 62Q130 62 130 70V72"/><path d="M344 62Q352 62 352 70V72"/><path d="M566 62Q574 62 574 70V72"/>
+      <path d="M122 122Q130 122 130 130V132"/><path d="M344 122Q352 122 352 130V132"/><path d="M566 122Q574 122 574 130V132"/>
+      <path d="M122 182Q130 182 130 190V192"/><path d="M344 182Q352 182 352 190V192"/>
+    </g>
+  </g>
+  <g fill="url(#primary-card)" stroke="#8a99a8" stroke-width="1">
+    <rect x="28" y="1" width="204" height="50" rx="8"/>
+    <rect x="250" y="1" width="204" height="50" rx="8"/>
+  </g>
+  <g fill="url(#card)" stroke="#4b5c6e" stroke-width="1">
+    <rect x="28" y="74" width="204" height="42" rx="8"/>
+    <rect x="250" y="74" width="204" height="42" rx="8"/>
+    <rect x="472" y="74" width="204" height="42" rx="8"/>
+    <rect x="28" y="134" width="204" height="42" rx="8"/>
+    <rect x="250" y="134" width="204" height="42" rx="8"/>
+    <rect x="472" y="134" width="204" height="42" rx="8"/>
+    <rect x="28" y="194" width="204" height="42" rx="8"/>
+    <rect x="250" y="194" width="204" height="42" rx="8"/>
+  </g>
+  <rect x="472" y="1" width="204" height="50" rx="8" fill="url(#highlight)" stroke="#ff898b" stroke-width="1.5"/>
+  <g fill="#ff898b" stroke="#ffe0db" stroke-width="1">
+    <circle cx="232" cy="26" r="3"/>
+    <circle cx="454" cy="26" r="3"/>
+    <circle cx="574" cy="51" r="3"/>
+  </g>
+  <g fill="#f7f8fa" font-family="Arial, sans-serif" font-weight="400" text-anchor="middle">
+    <g font-size="16">
+      <text x="130" y="26">IDE Agent</text>
+      <text x="352" y="26">MCP Server</text>
+      <text x="574" y="26">Agentic UI Generator</text>
+    </g>
+    <g font-size="14">
+      <text x="130" y="95">Getting Started Assistant</text>
+      <text x="352" y="95">Component Assistant</text>
+      <text x="574" y="95">Layout Assistant</text>
+      <text x="130" y="155">Icon Assistant</text>
+      <text x="352" y="155">Styling Assistant</text>
+      <text x="574" y="155">Validator Assistant</text>
+      <text x="130" y="215">Accessibility Assistant</text>
+      <text x="352" y="215">Upgrade Assistant</text>
+    </g>
+  </g>
+</svg>

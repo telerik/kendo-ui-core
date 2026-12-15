@@ -11124,6 +11124,8 @@ How to set paper size when exporting diagram to PDF using Kendo UI? Set or custo
 
 The URL of the server side proxy which will stream the file to the end user.
 
+The proxy URL must use the HTTP or HTTPS protocol, otherwise an error is thrown when the proxy is used. The URL is not validated further, so set it only to a trusted endpoint.
+
 When the browser is not capable of saving files locally, a proxy will be used. Such browsers are Internet Explorer version 9 (and older) and Safari. You are responsible for implementing the server-side proxy. The proxy receives a `POST` request with the following parameters in the request body:
 
 * `contentType` - The MIME type of the file

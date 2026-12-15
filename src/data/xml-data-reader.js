@@ -158,8 +158,11 @@ export class XmlDataReader extends Class {
                 result["#text"] = node.nodeValue;
             }
             else if (nodeType === 1) {
-                parsedNode = this.parseDOM(node);
                 nodeName = node.nodeName;
+                if (utilsService.isUnsafeKey(nodeName)) {
+                    continue;
+                }
+                parsedNode = this.parseDOM(node);
                 member = result[nodeName];
                 if (isArray(member)) {
                     member.push(parsedNode);
@@ -202,6 +205,9 @@ export class XmlDataReader extends Class {
         let tree;
         const result = {};
         documentElement = typeof xml === "string" ? $.parseXML(xml).documentElement : xml.documentElement;
+        if (utilsService.isUnsafeKey(documentElement.nodeName)) {
+            return result;
+        }
         tree = this.parseDOM(documentElement);
         result[documentElement.nodeName] = tree;
         return result;

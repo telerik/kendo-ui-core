@@ -14,6 +14,7 @@ The ImageEditor utilizes a canvas element and enables image editing. It allows y
 ## Functionality and Features
 
 * [Tools]({% slug tools_kendoui_imageeditor_widget %})&mdash;The ImageEditor provides a predefined collection of tools that are used to interact with the component.
+* [Commands]({% slug commands_kendoui_imageeditor_widget %})&mdash;Run editing commands from code.
 * [Keyboard Navigation]({% slug keynav_kendoui_imageeditor_widget %})&mdash;The ImageEditor has keyboard navigation that is always available and requires no configuration.
 
 ## Next Steps

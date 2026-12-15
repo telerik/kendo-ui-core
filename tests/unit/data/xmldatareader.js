@@ -14,6 +14,26 @@ describe("XmlDataReader", function() {
         assert.isOk(result.foo);
     });
 
+    it("parse ignores unsafe node names", function() {
+        let reader = new XmlDataReader({});
+
+        let result = reader.parse("<foo><__proto__><bar>1</bar></__proto__><constructor>2</constructor><baz>3</baz></foo>");
+
+        assert.equal(Object.getPrototypeOf(result.foo), Object.prototype);
+        assert.isUndefined(result.foo.bar);
+        assert.equal(result.foo.constructor, Object);
+        assert.equal(result.foo.baz["#text"], "3");
+    });
+
+    it("parse ignores an unsafe root node name", function() {
+        let reader = new XmlDataReader({});
+
+        let result = reader.parse("<__proto__><bar>1</bar></__proto__>");
+
+        assert.equal(Object.getPrototypeOf(result), Object.prototype);
+        assert.isUndefined(result.bar);
+    });
+
     it("parse with xml document", function() {
         let reader = new XmlDataReader({});
         let result = reader.parse($.parseXML("<foo />"));

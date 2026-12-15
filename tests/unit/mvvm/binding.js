@@ -32,6 +32,14 @@ describe("mvvm binding", function() {
         kendo.destroy(dom);
     });
 
+    it("ignores unsafe binding keys", function() {
+        dom = $('<span data-bind="__proto__: {text: foo}"/>');
+
+        kendo.bind(dom, kendo.observable({ foo: "injected" }));
+
+        assert.equal(dom.text(), "");
+    });
+
     it("text binding", function() {
         dom = $('<span data-bind="text:text"/>');
         let vm = kendo.observable({

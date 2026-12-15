@@ -12,6 +12,65 @@ const linkUrls = [
     "MaIlTo:user@example.test"
 ];
 
+describe("saveAs proxy URL", function() {
+    it("rejects a javascript proxy URL without submitting a form", function() {
+        let submitted = false;
+        $(document).on("submit.proxy-test", "form", function(e) {
+            submitted = true;
+            e.preventDefault();
+        });
+
+        try {
+            assert.throws(function() {
+                kendo.saveAs({
+                    dataURI: "data:text/plain;base64,SGVsbG8=",
+                    fileName: "test.txt",
+                    forceProxy: true,
+                    proxyURL: "javascript:alert(1)"
+                });
+            });
+            assert.isFalse(submitted);
+        } finally {
+            $(document).off(".proxy-test");
+        }
+    });
+
+    ["java\nscript:alert(1)", "data:text/html,hello", "ftp://example.test/file", "https://[::1"].forEach(function(url) {
+        it(`rejects unsafe or invalid proxy URL ${JSON.stringify(url)}`, function() {
+            assert.throws(function() {
+                kendo.saveAs({
+                    dataURI: "data:text/plain;base64,SGVsbG8=",
+                    fileName: "test.txt",
+                    forceProxy: true,
+                    proxyURL: url
+                });
+            });
+        });
+    });
+
+    ["/export?first=1&second=2", "https://example.test/export"].forEach(function(url) {
+        it(`submits to ${url}`, function() {
+            let action;
+            $(document).on("submit.proxy-test", "form", function(e) {
+                action = $(this).attr("action");
+                e.preventDefault();
+            });
+
+            try {
+                kendo.saveAs({
+                    dataURI: "data:text/plain;base64,SGVsbG8=",
+                    fileName: "test.txt",
+                    forceProxy: true,
+                    proxyURL: url
+                });
+                assert.equal(action, url);
+            } finally {
+                $(document).off(".proxy-test");
+            }
+        });
+    });
+});
+
 describe("sanitize iframe URL", function() {
     ["http://example.test/", "https://example.test/", "/content", "about:blank"].forEach(function(url) {
         it(`allows ${url}`, function() {

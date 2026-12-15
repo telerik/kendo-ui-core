@@ -6,6 +6,7 @@ import { numberParserService } from "../core/services/number-parser.service.js";
 import { widgetRegistryService } from "../core/services/widget-registry.service.js";
 import { widgetUtilsService } from "../core/services/widget-utils.service.js";
 import { notifyService } from "../core/services/notify.service.js";
+import { utilsService } from "../core/services/utils.service.js";
 import { ObservableArray } from "../data/observable-array.js";
 import { ObservableObject } from "../data/observable-object.js";
 import { HierarchicalDataSource } from "../data/hierarchical-data-source.js";
@@ -120,6 +121,9 @@ export function parseBindings(bind) {
         colonIndex = token.indexOf(":");
         key = token.substring(0, colonIndex);
         value = token.substring(colonIndex + 1);
+        if (utilsService.isUnsafeKey(key)) {
+            continue;
+        }
         if (value.charAt(0) == "{") {
             value = parseBindings(value);
         }

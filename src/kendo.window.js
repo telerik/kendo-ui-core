@@ -1894,7 +1894,7 @@ import { htmlService } from "./core/services/html.service";
                 }[name.toLowerCase()];
                 if (iconName == "restore") { iconName = "window-restore"; }
 
-                return kendo.html.renderButton(`<button ${actionRef ? `ref-window-${actionRef}` : ""} class='k-window-titlebar-action' aria-label='${name}'></button>`, { icon: iconName, fillMode: "flat", size: "xsmall" });
+                return kendo.html.renderButton(`<button ${actionRef ? `ref-window-${actionRef}` : ""} class='k-window-titlebar-action' aria-label='${kendo.htmlEncode(name)}'></button>`, { icon: iconName, fillMode: "flat", size: "xsmall" });
             }),
             titlebar: template(({ title }) =>
                 "<div class='k-window-titlebar'>" +
