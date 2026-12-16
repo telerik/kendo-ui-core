@@ -54,5 +54,5 @@ The calculation of the completeness % percents can happen with the `.value()` AP
 ## See Also
 
 * [Vertical ProgressBar for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/progressbar/vertical)
-* [Server-Side API of the ProgressBar](/api/progressbar)
-* [Client-Side API of the ProgressBar](https://docs.telerik.com/kendo-ui/api/ui/progressbar)
+* [Server-Side API of the ProgressBar](/api/kendo.mvc.ui.fluent.progressbarbuilder)
+* [Client-Side API of the ProgressBar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/progressbar)

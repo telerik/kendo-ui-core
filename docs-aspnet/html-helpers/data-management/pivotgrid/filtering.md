@@ -11,9 +11,9 @@ position: 3
 
 The PivotGrid supports filtering both in the OLAP and flat data-binding scenarios.
 
-The PivotGrid uses [`kendo.data.PivotDataSource`](/api/pivotdatasource) to perform `label` filtration. However, it filters only by the caption value of the members.
+The PivotGrid uses [`kendo.data.PivotDataSource`](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/pivotdatasource) to perform `label` filtration. However, it filters only by the caption value of the members.
 
-The filter descriptor is similar to [the filter option of the `kendo.data.DataSource`](/api/datasource) and contains the following options:
+The filter descriptor is similar to [the filter option of the `kendo.data.DataSource`](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/datasource/configuration/filter) and contains the following options:
 - `field`&mdash;The full path to the tuple member. For example, `[Date].[Calendar].[Calendar Year].&[2005]`.
 - `operator`&mdash;All operators that work with strings. Note that the widget treats field values as strings.
 - `value`&mdash;The filter value.
@@ -59,7 +59,7 @@ To set a predefined filter when using Xmla data use the above-described approach
 
 ### Filtering when using Flat Data
 
-Build the filter descriptor similar to [the filter option of the `kendo.data.DataSource`](https://docs.telerik.com/kendo-ui/api/data/datasource/configuration/filter).
+Build the filter descriptor similar to [the filter option of the `kendo.data.DataSource`](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/datasource/configuration/filter).
 
 ```HtmlHelper
     .Filter(f =>
@@ -90,4 +90,4 @@ Build the filter descriptor similar to [the filter option of the `kendo.data.Dat
 {% if site.core %}
 * [Basic Usage of the PivotGrid TagHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pivotgrid/tag-helper)
 {% endif %}
-* [Server-Side API](/api/pivotgrid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.pivotgridbuilder-1)

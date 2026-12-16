@@ -42,4 +42,4 @@ Example of scatter charts are [Bubble charts]({% slug bubblecharts_aspnetcore_ht
 ## See Also
 
 * [Using the API of the Chart HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chart-api/index)
-* [Server-Side API](/api/chart)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)

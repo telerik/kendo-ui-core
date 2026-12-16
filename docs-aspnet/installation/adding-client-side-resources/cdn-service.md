@@ -10,7 +10,7 @@ position: 2
 
 # Using CDN with {{ site.product }}
 
-The client-side JavaScript and CSS resources for {{ site.product }} are published as `npm` packages. You can load them from an npm-compatible CDN, such as `jsDelivr` or `unpkg`. Including these resources in your project is essential because the Telerik UI helpers are wrappers over the [Kendo UI widgets](https://docs.telerik.com/kendo-ui/intro/first-steps).
+The client-side JavaScript and CSS resources for {{ site.product }} are published as `npm` packages. You can load them from an npm-compatible CDN, such as `jsDelivr` or `unpkg`. Including these resources in your project is essential because the Telerik UI helpers are wrappers over the [Kendo UI widgets](https://www.telerik.com/kendo-jquery-ui/documentation/intro/first-steps).
 
 > The Telerik-hosted Kendo CDN is discontinued for new releases. Starting with the 2026 Q4 release, new versions are no longer published to `kendo.cdn.telerik.com` or `cdn.kendostatic.com`. Previously published resources remain available. For newer versions, use an npm-compatible CDN such as jsDelivr or unpkg, or host the resources yourself. For more information, see [Using Legacy Kendo CDNs](#using-legacy-kendo-cdns).
 

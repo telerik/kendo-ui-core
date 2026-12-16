@@ -83,7 +83,7 @@ You can initialize the ScrollView either [from HTML](#from-html) or [from a data
 
 ### From the Data Source
 
-1. Create a [Kendo UI for jQuery template](https://docs.telerik.com/kendo-ui/framework/templates/overview).
+1. Create a [Kendo UI for jQuery template](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview).
 1. Use the `TemplateId()` method to pass it and provide a DataSource.
 
 Make sure that the template provides the `pageSize` of the data source. If `serverPaging` is enabled, the ScrollView will request the data in advance so it becomes available before it is required, thus improving user experience. The ScrollView uses virtualization when it is bound to a data source and it only has three pages at all times&mdash;the current, the previous, and the next.
@@ -237,6 +237,6 @@ If you set the `PageSize` option to a larger value, you will need to use a loop 
 ## See Also
 
 * [Using the API of the ScrollView for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/scrollview/api)
-* [Server-Side API of the ScrollView](/api/scrollview)
-* [Client-Side API of the ScrollView](https://docs.telerik.com/kendo-ui/api/ui/scrollview)
+* [Server-Side API of the ScrollView](/api/kendo.mvc.ui.fluent.scrollviewbuilder)
+* [Client-Side API of the ScrollView](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/scrollview)
 * [Knowledge Base Section](/knowledge-base)

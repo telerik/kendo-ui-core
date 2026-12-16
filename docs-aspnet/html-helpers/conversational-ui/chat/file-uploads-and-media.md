@@ -113,7 +113,7 @@ By default, the [SpeechToTextButton](slug:htmlhelpers_overview_speechtotextbutto
 ## See Also
 
 * [Configuring the Chat Quick Actions]({% slug htmlhelpers_quick_actions_chat %})
-* [Server-Side API of the Chat HtmlHelper](/api/chat)
+* [Server-Side API of the Chat HtmlHelper](/api/kendo.mvc.ui.fluent.chatbuilder)
 {% if site.core %}
-* [Server-Side API of the Chat TagHelper](/api/taghelpers/chat)
+* [Server-Side API of the Chat TagHelper](/api/kendo.mvc.taghelpers.chattaghelper)
 {% endif %}

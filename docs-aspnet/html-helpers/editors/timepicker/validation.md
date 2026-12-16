@@ -7,9 +7,9 @@ slug: htmlhelpers_timepicker_aspnetcore_validation
 position: 4
 ---
 {% if site.core %}
-    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent/timepickerbuilder#parseformatssystemstring" %}
+    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent.timepickerbuilder#kendo_mvc_ui_fluent_timepickerbuilder_parseformats_system_string_" %}
 {% else %}
-    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent/timepickerbuilder#parseformatssystemcollectionsgenericienumerable" %}
+    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent.timepickerbuilder#kendo_mvc_ui_fluent_timepickerbuilder_parseformats_system_collections_generic_ienumerable_" %}
 {% endif %}
 
 # Validation
@@ -20,8 +20,8 @@ This behavior is set because of the following reasons:
 - The TimePicker allows you to use different formats for time parsing. For more information, refer to the [`ParseFormats`]({{ ParseFormats }}) option.
 - The TimePicker does not automatically update the typed text when the typed text is invalid. Such changes in the input value may lead to unexpected behavior.
 
-To validate the input value of the TimePicker on the client, use a client-validation framework such as the [Kendo UI Validator for jQuery](https://docs.telerik.com/kendo-ui/controls/validator/overview). In this way, you can provide an error message to end users which prompts them to do the right actions for them to resolve the issue. For more details, refer to the [demo on custom validation](https://demos.telerik.com/kendo-ui/validator/index).
+To validate the input value of the TimePicker on the client, use a client-validation framework such as the [Kendo UI Validator for jQuery](https://www.telerik.com/kendo-jquery-ui/documentation/controls/validator/overview). In this way, you can provide an error message to end users which prompts them to do the right actions for them to resolve the issue. For more details, refer to the [demo on custom validation](https://demos.telerik.com/kendo-ui/validator/index).
 
 ## See Also
 
-* [Server-Side API](/api/timepicker)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.timepickerbuilder)

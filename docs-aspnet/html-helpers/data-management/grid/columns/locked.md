@@ -22,7 +22,7 @@ For the feature to work properly, provide the following configuration settings. 
 * Make sure that the Grid is not [initialized inside a hidden container]({% slug hidden_containers_aspnetcore_grid %}).
 
 >important
-> The client-side API of the Grid [lockColumn()](https://docs.telerik.com/kendo-ui/api/ui/grid/methods/lockcolumn) and [unlockColumn()](https://docs.telerik.com/kendo-ui/api/ui/grid/methods/unlockcolumn) methods allow you to lock and unlock columns on the fly. This behavior is available only if at least one column is initially locked during initialization. The HTML output and script behavior of the Grid are different when you apply frozen columns, so the widget cannot switch between frozen and unfrozen mode after initialization.
+> The client-side API of the Grid [lockColumn()](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid/methods/lockcolumn) and [unlockColumn()](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid/methods/unlockcolumn) methods allow you to lock and unlock columns on the fly. This behavior is available only if at least one column is initially locked during initialization. The HTML output and script behavior of the Grid are different when you apply frozen columns, so the widget cannot switch between frozen and unfrozen mode after initialization.
 >
 > You can position locked columns only on the left side of the Grid. Positioning them on the right side is not supported.
 >
@@ -47,4 +47,4 @@ When you implement custom code and rely on selectors or target the Grid table, t
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Implementing Locked Columns in the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/frozen-columns)
-* [Server-Side API](/api/grid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)

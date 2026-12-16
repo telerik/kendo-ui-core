@@ -64,4 +64,4 @@ The following example demonstrates how to define the interval (in minutes) betwe
 
 ## See Also
 
-* [Server-Side API](/api/datetimepicker)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.datetimepickerbuilder)

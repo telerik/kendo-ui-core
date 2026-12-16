@@ -13,7 +13,7 @@ If the RadioGroup is bound to an array of strings, those will be used as both va
 
 ## Set the Label text
 
-To customize the text of the label, use the [`label`](https://docs.telerik.com/kendo-ui/api/ui/radiogroup/configuration/items.label) option.
+To customize the text of the label, use the [`label`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/radiogroup/configuration/items.label) option.
 
 ```HtmlHelper
     @(Html.Kendo().RadioGroup()
@@ -118,4 +118,4 @@ The labels of all radio buttons in the RadioGroup could be rendered before or af
 
 ## See Also
 
-* [Server-Side API](/api/radiogroup)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.radiogroupbuilder)

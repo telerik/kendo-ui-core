@@ -13,7 +13,7 @@ The Telerik UI ComboBox for {{ site.framework }} allows the users to filter the 
 
 By default, the filtration is turned off. It can be performed over string values only (either the component's data has to be a collection of strings, or the filtering will be applied over the field, configured in the `DataTextField` option).
 
-To enable the ComboBox filtering, set the desired filter operator through the [`Filter()`](/api/kendo.mvc.ui.fluent/comboboxbuilder#filtersystemstring) method. The supported options are `contains`, `startswith` and `endswith`. When the filtering is enabled, the user can decide where the actual filtering happens:
+To enable the ComboBox filtering, set the desired filter operator through the [`Filter()`](/api/kendo.mvc.ui.fluent.comboboxbuilder#kendo_mvc_ui_fluent_comboboxbuilder_filter_system_string_) method. The supported options are `contains`, `startswith` and `endswith`. When the filtering is enabled, the user can decide where the actual filtering happens:
 
 * [Client-side Filtering](#client-filtering)
 * [Server-side Filtering](#server-filtering)
@@ -157,7 +157,7 @@ By default, when the ComboBox is configured for server filtering, the filter val
 
 For a runnable example, visit to the [Server Filtering Demo of the ComboBox](https://demos.telerik.com/{{ site.platform }}/combobox/serverfiltering).
 
-Also, to define a minimum number of characters the user must type before triggering the Read request, specify the [`MinLength()`](/api/kendo.mvc.ui.fluent/comboboxbuilder#minlengthsystemdouble) option. For example, if you set the `MinLength()` to `3`, the ComboBox will not start filtering the dataset until the user enters at least three characters.
+Also, to define a minimum number of characters the user must type before triggering the Read request, specify the [`MinLength()`](/api/kendo.mvc.ui.fluent.comboboxbuilder#kendo_mvc_ui_fluent_comboboxbuilder_minlength_system_double_) option. For example, if you set the `MinLength()` to `3`, the ComboBox will not start filtering the dataset until the user enters at least three characters.
 
 ```HtmlHelper
     @(Html.Kendo().ComboBox()
@@ -183,7 +183,7 @@ Also, to define a minimum number of characters the user must type before trigger
 
 * [Client Filtering of the ComboBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/combobox/clientfiltering)
 * [Server Filtering of the ComboBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/combobox/serverfiltering)
-* [Server-Side HtmlHelper API of the ComboBox](/api/combobox)
+* [Server-Side HtmlHelper API of the ComboBox](/api/kendo.mvc.ui.fluent.comboboxbuilder)
 {% if site.core %}
-* [Server-Side TagHelper API of the ComboBox](/api/taghelpers/combobox)
+* [Server-Side TagHelper API of the ComboBox](/api/kendo.mvc.taghelpers.comboboxtaghelper)
 {% endif %}

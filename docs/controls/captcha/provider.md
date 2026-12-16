@@ -30,7 +30,7 @@ The server-side Kendo UI Captcha provider comes with the **Telerik.Web.Captcha**
 To install the **Telerik.Web.Captcha** NuGet package:
 
 1. Right-click the project and select **Manage NuGet Packages..**.
-1. Make sure that the private [Telerik UI NuGet feed](https://docs.telerik.com/kendo-ui/intro/installation/nuget-install#adding-the-feed-with-nuget-package-manager) is configured.
+1. Make sure that the private [Telerik UI NuGet feed](https://www.telerik.com/kendo-jquery-ui/documentation/intro/installation/nuget-install#adding-the-feed-with-nuget-package-manager) is configured.
 1. Search for and install the **Telerik.Web.Captcha** NuGet package.
 
 In the C# backend file or controller, add references to the following namespaces:

@@ -80,7 +80,7 @@ To configure the Grid for {{ site.framework }} to do local binding:
 
 ## Define the Grid
 
-1. In `Index.cshtml`, configure the Grid to accept the model in its constructor via the [`Grid(System.Collections.Generic.IEnumerable)`](api/kendo.mvc.ui.fluent/widgetfactory#gridsystemcollectionsgenericienumerable) factory method and set `ServerOperation(false)`.
+1. In `Index.cshtml`, configure the Grid to accept the model in its constructor via the [`Grid(System.Collections.Generic.IEnumerable)`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.widgetfactory{% if site.core %}-1{% endif %}) factory method and set `ServerOperation(false)`.
 
     ```HtmlHelper
         @model IEnumerable<AspNetCoreGrid.Models.OrderViewModel>
@@ -160,4 +160,4 @@ Alternatively, you can bind the collection directly with `BindTo` method exposed
 {% endif %}
 * [Custom Ajax Binding by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/customajaxbinding)
 * [Grid Knowledge Base Articles](/knowledge-base)
-* [Grid API Reference](/api/grid)
+* [Grid API Reference](/api/kendo.mvc.ui.fluent.gridbuilder-1)

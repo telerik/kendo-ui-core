@@ -131,7 +131,7 @@ public ActionResult Read_PanelBarData(int? id)
 The PanelBar supports two remote loading scenarios:
 
 * **Remote hierarchical data**&mdash;The `DataSource` sends a `Read` request for the root items and for the children of an expanded item. Inspect the request in the browser developer tools and verify that the response contains the configured text field, the item `id`, the `hasChildren` value, and the children for the requested parent.
-* **Remote HTML content**&mdash;The `LoadContentFrom` method or the `content-url` attribute loads HTML into an item when it is expanded. Verify that the content URL returns HTML and that the item's content `<div>` is empty before the request is made. For more information, see [Loading Content with AJAX in the PanelBar](https://docs.telerik.com/kendo-ui/controls/panelbar/content).
+* **Remote HTML content**&mdash;The `LoadContentFrom` method or the `content-url` attribute loads HTML into an item when it is expanded. Verify that the content URL returns HTML and that the item's content `<div>` is empty before the request is made. For more information, see [Loading Content with AJAX in the PanelBar](https://www.telerik.com/kendo-jquery-ui/documentation/controls/panelbar/content).
 
 For remote hierarchical data, you can customize the loading and retry messages and handle DataSource errors:
 
@@ -166,12 +166,12 @@ For remote hierarchical data, you can customize the loading and retry messages a
 ```
 {% endif %}
 
-The `Messages` settings and built-in retry behavior apply to DataSource binding failures. For remote HTML content requests, use the `contentLoad` and `error` events where supported and inspect the network response. The PanelBar `error` event does not fire with jQuery 3.x. For more information, see [PanelBar Data Binding](https://docs.telerik.com/kendo-ui/controls/panelbar/binding) and the [PanelBar API Reference](https://docs.telerik.com/kendo-ui/api/javascript/ui/panelbar).
+The `Messages` settings and built-in retry behavior apply to DataSource binding failures. For remote HTML content requests, use the `contentLoad` and `error` events where supported and inspect the network response. The PanelBar `error` event does not fire with jQuery 3.x. For more information, see [PanelBar Data Binding](https://www.telerik.com/kendo-jquery-ui/documentation/controls/panelbar/binding) and the [PanelBar API Reference](https://www.telerik.com/kendo-jquery-ui/documentation/api/javascript/ui/panelbar).
 
 ## See Also
 
 * [Remote Data Binding by the PanelBar for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/panelbar/remote-data-binding)
-* [Server-Side API of the PanelBar HtmlHelper](/api/panelbar)
+* [Server-Side API of the PanelBar HtmlHelper](/api/kendo.mvc.ui.fluent.panelbarbuilder)
 {% if site.core %}
-* [Server-Side API of the PanelBar TagHelper](/api/taghelpers/panelbar)
+* [Server-Side API of the PanelBar TagHelper](/api/kendo.mvc.taghelpers.panelbartaghelper)
 {% endif %}

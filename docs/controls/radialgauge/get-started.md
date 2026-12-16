@@ -93,7 +93,7 @@ In this step, you will initialize the RadialGauge from the `<div>` element.
 The RadialGauge allows you to add multiple [`pointers`](/api/dataviz/ui/radialgauge/configuration/pointer). In this step, you will:
 
 * Add two pointers.
-* Configure the [`value`](https://docs.telerik.com/kendo-ui/api/dataviz/ui/radialgauge/configuration/pointer#pointervalue) and [`color`](https://docs.telerik.com/kendo-ui/api/dataviz/ui/radialgauge/configuration/pointer#pointercolor) of the pointers.
+* Configure the [`value`](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/radialgauge/configuration/pointer#pointervalue) and [`color`](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/radialgauge/configuration/pointer#pointercolor) of the pointers.
 
 
 ```dojo

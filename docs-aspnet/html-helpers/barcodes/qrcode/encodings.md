@@ -40,4 +40,4 @@ To encode a point on the earth, including altitude, use a geo URI. For example, 
 ## See Also
 
 * [Basic Usage of the QRCode component for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/qrcode)
-* [Server-Side API](/api/qrcode)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.qrcodebuilder)

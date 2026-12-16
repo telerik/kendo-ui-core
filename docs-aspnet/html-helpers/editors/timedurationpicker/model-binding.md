@@ -69,7 +69,7 @@ The component is designed to work with the `decimal?` (nullable decimal) type. T
 ## See Also
 
 * [TimeDurationPicker Overview]({% slug htmlhelpers_timedurationpickerhelper_overview %})
-* [Server-Side API](/api/timedurationpicker)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.timedurationpickerbuilder)
 {% if site.core %}
-* [TagHelper API](/api/taghelpers/timedurationpicker)
+* [TagHelper API](/api/kendo.mvc.taghelpers.timedurationpickertaghelper)
 {% endif %}

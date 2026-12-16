@@ -18,8 +18,8 @@ For a runnable example, refer to the [demo on exporting the Gantt to PDF](https:
 To enable PDF export:
 
 1. Include the corresponding toolbar command and set the export settings.
-    * [Toolbar configuration](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/ganttbuilder#toolbarsystemaction)
-    * [PDF export configuration](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/ganttbuilder#pdfsystemaction)
+    * [Toolbar configuration]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.ganttbuilder-2#kendo_mvc_ui_fluent_ganttbuilder_2_toolbar_system_action_)
+    * [PDF export configuration]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.ganttbuilder-2#kendo_mvc_ui_fluent_ganttbuilder_2_pdf_system_action_)
 1. Include the `Pako Deflate` library in the page to enable compression.
 
 The following example demonstrates how to enable the PDF export functionality of the Gantt.
@@ -144,7 +144,7 @@ To send the generated file to a remote endpoint, use the `ProxyURL()` and `Force
 
 ## Embedding Unicode Characters
 
-The default fonts in PDF files do not provide Unicode support. To support international characters, you have to embed an external font. For more information on the supported [Deja Vu font family](https://dejavu-fonts.github.io) as part of the Kendo UI distributions and other fonts, refer to the Kendo UI for jQuery article on [custom fonts and PDF](https://docs.telerik.com/kendo-ui/framework/drawing/pdf-output/embedded-fonts).
+The default fonts in PDF files do not provide Unicode support. To support international characters, you have to embed an external font. For more information on the supported [Deja Vu font family](https://dejavu-fonts.github.io) as part of the Kendo UI distributions and other fonts, refer to the Kendo UI for jQuery article on [custom fonts and PDF](https://www.telerik.com/kendo-jquery-ui/documentation/framework/drawing/pdf-output/embedded-fonts).
 
 The following example demonstrates how to handle custom fonts.
 
@@ -167,11 +167,11 @@ The following example demonstrates how to handle custom fonts.
 
 ## Further Reading
 
-* [PDF output by the Kendo UI Drawing library](https://docs.telerik.com/kendo-ui/framework/drawing/pdf-output/overview)
-* [Drawing DOM elements with the Kendo UI Drawing library](https://docs.telerik.com/kendo-ui/framework/drawing/dom-elements/overview)
-* [Saving files with Kendo UI](https://docs.telerik.com/kendo-ui/framework/saving-files)
+* [PDF output by the Kendo UI Drawing library](https://www.telerik.com/kendo-jquery-ui/documentation/framework/drawing/pdf-output/overview)
+* [Drawing DOM elements with the Kendo UI Drawing library](https://www.telerik.com/kendo-jquery-ui/documentation/framework/drawing/dom-elements/overview)
+* [Saving files with Kendo UI](https://www.telerik.com/kendo-jquery-ui/documentation/framework/saving-files)
 
 ## See Also
 
-* [Server-Side API](/api/gantt)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.ganttbuilder-2)
 * [PDF Export of the Telerik UI Gantt for {{ site.framework }} Demo](https://demos.telerik.com/{{ site.platform }}/gantt/pdf-export)

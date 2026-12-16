@@ -173,8 +173,8 @@ For the complete project, refer to the [Timeline in Razor Pages example](https:/
 
 ## See Also
 
-* [Using Telerik UI for ASP.NET Core in Razor Pages](https://docs.telerik.com/aspnet-core/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
-* [Client-Side API of the Timeline](https://docs.telerik.com/kendo-ui/api/ui/timeline)
-* [Server-Side HtmlHelper API of the Timeline](/api/timeline)
-* [Server-Side TagHelper API of the Timeline](/api/taghelpers/timeline)
+* [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
+* [Client-Side API of the Timeline](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/timeline)
+* [Server-Side HtmlHelper API of the Timeline](/api/kendo.mvc.ui.fluent.timelinebuilder-1)
+* [Server-Side TagHelper API of the Timeline](/api/kendo.mvc.taghelpers.timelinetaghelper)
 * [Knowledge Base Section](/knowledge-base)

@@ -581,7 +581,7 @@ How to make dropdown menu items in Kendo UI for jQuery navigate to a specific UR
             items: [
                 { text: "Google", url: "https://www.google.com" },
                 { text: "Kendo UI Demos", url: "https://demos.telerik.com/kendo-ui/" },
-                { text: "Documentation", url: "https://docs.telerik.com/kendo-ui/" },
+                { text: "Documentation", url: "https://www.telerik.com/kendo-jquery-ui/documentation/" },
                 { text: "Support", url: "https://www.telerik.com/support/kendo-ui" }
             ]
         });

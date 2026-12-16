@@ -131,7 +131,7 @@ The Telerik UI ListBox for {{ site.framework }} enables you to bind it to remote
 
 
 
-By default, the ListBox will bind to the data during its initialization. To disable this behavior, set the [`AutoBind`](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/listboxbuilder#autobindsystemboolean) option of the component to `false`.
+By default, the ListBox will bind to the data during its initialization. To disable this behavior, set the [`AutoBind`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.listboxbuilder#kendo_mvc_ui_fluent_listboxbuilder_autobind_system_boolean_) option of the component to `false`.
 
 The example below demonstrates how to load the data in the ListBox when a button is clicked.
 
@@ -192,4 +192,4 @@ The example below demonstrates how to load the data in the ListBox when a button
 ## See Also
 
 * [Remote Data Binding of the ListBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listbox/templates)
-* [Server-Side API](/api/listbox)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.listboxbuilder)

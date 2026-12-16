@@ -9,7 +9,7 @@ position: 5
 
 # Events
 
-You can subscribe to the following [ScrollView events](/api/kendo.mvc.ui.fluent/scrollvieweventbuilder) and further customize the functionality of the component:
+You can subscribe to the following [ScrollView events](/api/kendo.mvc.ui.fluent.scrollvieweventbuilder) and further customize the functionality of the component:
 
 * `Change`&mdash;Fires when the ScrollView page is changed.
 * `Refresh`&mdash;Fires when the ScrollView refreshes.
@@ -232,5 +232,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the ScrollView for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/scrollview/api)
-* [ScrollView Server-Side API](/api/scrollview)
-* [ScrollView Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/scrollview)
+* [ScrollView Server-Side API](/api/kendo.mvc.ui.fluent.scrollviewbuilder)
+* [ScrollView Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/scrollview)

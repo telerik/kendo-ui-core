@@ -9,7 +9,7 @@ position: 4
 
 # Events
 
-The Telerik UI AppBar for {{ site.framework }} exposes the [`Resize` event](/api/kendo.mvc.ui.fluent/appbareventbuilder) that allows you to implement any custom logic during the component resizing.
+The Telerik UI AppBar for {{ site.framework }} exposes the [`Resize` event](/api/kendo.mvc.ui.fluent.appbareventbuilder) that allows you to implement any custom logic during the component resizing.
 
 ## Handling by Handler Name
 
@@ -71,7 +71,7 @@ The following example demonstrates how to subscribe to the `Resize` event by a t
 
 ## See Also
 
-* [Server-Side API of the AppBar HtmlHelper](/api/appbar)
+* [Server-Side API of the AppBar HtmlHelper](/api/kendo.mvc.ui.fluent.appbarbuilder)
 {% if site.core %}
-* [Server-Side API of the AppBar TagHelper](/api/taghelpers/appbar)
+* [Server-Side API of the AppBar TagHelper](/api/kendo.mvc.taghelpers.appbartaghelper)
 {% endif %}

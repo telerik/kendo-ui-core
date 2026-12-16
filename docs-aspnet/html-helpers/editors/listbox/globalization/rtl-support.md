@@ -16,4 +16,4 @@ For more information, refer to the [demo on RTL support by the ListBox](https://
 ## See Also
 
 * [RTL Support by the ListBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listbox/right-to-left-support)
-* [Server-Side API](/api/listbox)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.listboxbuilder)

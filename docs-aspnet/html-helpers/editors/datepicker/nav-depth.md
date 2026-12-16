@@ -11,7 +11,7 @@ position: 4
 
 The DatePicker enables you to set the initial view it renders and define the navigation depth of the views.
 
-To define the initially rendered view, use the [`Start`](/api/kendo.mvc.ui.fluent/datepickerbuilder#startkendomvcuicalendarview) option. to control the navigation depth, use the [`Depth`](/api/kendo.mvc.ui.fluent/datepickerbuilder#depthkendomvcuicalendarview) option.
+To define the initially rendered view, use the [`Start`](/api/kendo.mvc.ui.fluent.datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_start_kendo_mvc_ui_calendarview_) option. to control the navigation depth, use the [`Depth`](/api/kendo.mvc.ui.fluent.datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_depth_kendo_mvc_ui_calendarview_) option.
 
 The **Calendar** view supports the following predefined views:
 * `Month`&mdash;Shows the days of the month.
@@ -56,4 +56,4 @@ The following example demonstrates how to create a DatePicker that allows the us
 ## See Also
 
 * [Specifying the Start View and Selection Depth in the DatePicker HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/datepicker/index)
-* [Server-Side API](/api/datepicker)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.datepickerbuilder)

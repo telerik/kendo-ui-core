@@ -35,7 +35,7 @@ To define static content, use the `Content()` configuration method.
 
 To specify the layout of the content and that will be displayed, use the `ContentTemplateId` configuration method.
 
-For more information on the capabilities and syntax of the templates, refer to the [Kendo UI Templates Overview documentation article](https://docs.telerik.com/kendo-ui/framework/templates/overview). For a runnable example, refer to the [Templates demo](https://demos.telerik.com/{{ site.platform }}/tooltip/template).
+For more information on the capabilities and syntax of the templates, refer to the [Kendo UI Templates Overview documentation article](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview). For a runnable example, refer to the [Templates demo](https://demos.telerik.com/{{ site.platform }}/tooltip/template).
 
 The following example demonstrates how to customize the Tooltip by referencing a script tag by its `id`.
 

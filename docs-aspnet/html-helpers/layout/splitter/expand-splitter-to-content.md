@@ -135,4 +135,4 @@ You can expand the height of the Splitter based on the content inside a pane.
 
 ## See Also
 
-* [Server-Side API](/api/splitter)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.splitterbuilder)

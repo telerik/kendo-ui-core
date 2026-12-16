@@ -89,4 +89,4 @@ The `FillMode()` option controls how the color is applied to the toolbar and its
 
 ## See Also
 
-* [FloatingToolBar Client-Side API](https://docs.telerik.com/kendo-ui/api/javascript/ui/floatingtoolbar)
+* [FloatingToolBar Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/javascript/ui/floatingtoolbar)

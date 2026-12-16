@@ -46,4 +46,4 @@ By design, the last column of the TreeList has no right border, so that no doubl
 ## See Also
 
 * [Column Resizing by the TreeList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treelist/column-resizing)
-* [Server-Side API](/api/treelist)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)

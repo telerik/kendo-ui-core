@@ -93,4 +93,4 @@ The columns in the TreeList section of the Gantt can be resized by clicking on t
 
 ## See Also
 
-* [Server-Side API](/api/scheduler)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)

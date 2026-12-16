@@ -416,8 +416,8 @@ public class WizardAjaxSubmitModel : PageModel
 
 ## See Also
 
-* [Using Telerik UI for ASP.NET Core in Razor Pages](https://docs.telerik.com/aspnet-core/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
-* [Client-Side API of the Wizard](https://docs.telerik.com/kendo-ui/api/ui/wizard)
-* [Server-Side HtmlHelper API of the Wizard](/api/wizard)
-* [Server-Side TagHelper API of the Wizard](/api/taghelpers/wizard)
+* [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
+* [Client-Side API of the Wizard](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/wizard)
+* [Server-Side HtmlHelper API of the Wizard](/api/kendo.mvc.ui.fluent.wizardbuilder)
+* [Server-Side TagHelper API of the Wizard](/api/kendo.mvc.taghelpers.wizardtaghelper)
 * [Knowledge Base Section](/knowledge-base)

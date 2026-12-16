@@ -14,7 +14,7 @@ The Scheduler provides adaptive enhancements that adjust its styling and behavio
 
 For example, when editing on a mobile device, the edit container slides in on full screen instead of appearing as a popup&mdash;providing a more mobile-friendly experience.
 
-To enable the adaptive rendering feature, set the [`Mobile`](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/schedulerbuilder#mobile) property to `MobileMode.Auto` or `MobileMode.Phone`:
+To enable the adaptive rendering feature, set the [`Mobile`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.schedulerbuilder-1#kendo_mvc_ui_fluent_schedulerbuilder_1_mobile) property to `MobileMode.Auto` or `MobileMode.Phone`:
 
 * If set to `MobileMode.Auto`, the component uses adaptive rendering when viewed in a mobile browser.
 * If set to `MobileMode.Phone`, the component always uses adaptive rendering, regardless of the browser type.
@@ -106,4 +106,4 @@ The following example demonstrates how to configure the adaptive rendering mode 
 ## See Also
 
 * [Adaptive Rendering by the Scheduler HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/scheduler/adaptive-rendering)
-* [Server-Side API](/api/scheduler)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)

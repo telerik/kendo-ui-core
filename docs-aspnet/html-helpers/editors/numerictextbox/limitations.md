@@ -17,7 +17,7 @@ To keep its value, the NumericTextBox uses a JavaScript `Number` object which ha
 
 This limitation comes from JavaScript and cannot be worked around in a feasible way. You are recommended to use an `<input>` element with server validation because some server languages can parse long numbers.
 
-On the other hand, if the user enters a number with a greater precision than is currently configured through the `decimals` property, the widget value will be rounded. For more details and examples, refer to the [API documentation on `Decimals`](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/numerictextboxbuilder#decimalssystemint32).
+On the other hand, if the user enters a number with a greater precision than is currently configured through the `decimals` property, the widget value will be rounded. For more details and examples, refer to the [API documentation on `Decimals`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.numerictextboxbuilder-1#kendo_mvc_ui_fluent_numerictextboxbuilder_1_decimals_system_int32_).
 
 ## Input Type
 
@@ -26,7 +26,7 @@ The NumericTextBox uses `<input type="text" />` elements. If initialized from an
 The side effect of using a `text` input type is that it prevents the numeric keyboard from appearing on mobile devices with context-specific software keyboards.
 
 To render a numeric software keyboard, use either of the following workarounds:
-* Use a plain numeric input for mobile devices and add a [`k-textbox`](https://docs.telerik.com/kendo-ui/styles-and-layout/appearance-styling#primitives) CSS class to apply Telerik UI styling.
+* Use a plain numeric input for mobile devices and add a [`k-textbox`](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/appearance-styling#primitives) CSS class to apply Telerik UI styling.
 * Change the input type back to `number` after the NumericTextBox initializes. This is possible only for cultures that use a dot (`.`) as a decimal separator.
 
         /* Helper configuration. */
@@ -48,4 +48,4 @@ To render a numeric software keyboard, use either of the following workarounds:
 ## See Also
 
 * [Using the API of the NumericTextBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/numerictextbox/api)
-* [Server-Side API](/api/numerictextbox)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.numerictextboxbuilder-1)

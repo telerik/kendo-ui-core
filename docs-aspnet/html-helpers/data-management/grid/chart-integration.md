@@ -245,9 +245,9 @@ To create different types of charts from the Grid row and cell selection, procee
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Integrating the Grid HtmlHelper for {{ site.framework }} with Chart Wizard (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/chart-integration)
-* [Server-Side API of the Grid for {{ site.framework }}](/api/grid)
+* [Server-Side API of the Grid for {{ site.framework }}](/api/kendo.mvc.ui.fluent.gridbuilder-1)
 {% if site.core %}
-* [Server-Side TagHelper API of the Grid for {{ site.framework }}](/api/taghelpers/grid)
+* [Server-Side TagHelper API of the Grid for {{ site.framework }}](/api/kendo.mvc.taghelpers.gridtaghelper)
 {% endif %}
-* [Client-Side API of the Grid](https://docs.telerik.com/kendo-ui/api/ui/grid)
-* [Client-Side API of the Chart Wizard](https://docs.telerik.com/kendo-ui/api/ui/chartwizard)
+* [Client-Side API of the Grid](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid)
+* [Client-Side API of the Chart Wizard](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chartwizard)

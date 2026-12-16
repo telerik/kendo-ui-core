@@ -162,8 +162,8 @@ Select the desired icons from the comprehensive list of available <a href="https
 ## See Also
 
 * [Appearance of the SpeechToTextButton for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/speechtotextbutton/appearance)
-* [Server-Side API of the SpeechToTextButton](/api/speechtotextbutton)
+* [Server-Side API of the SpeechToTextButton](/api/kendo.mvc.ui.fluent.speechtotextbuttonbuilder)
 {% if site.core %}
-* [Server-Side API of the SpeechToTextButton TagHelper](/api/taghelpers/speechtotextbutton)
+* [Server-Side API of the SpeechToTextButton TagHelper](/api/kendo.mvc.taghelpers.speechtotextbuttontaghelper)
 {% endif %}
-* [Client-Side API of the SpeechToTextButton](https://docs.telerik.com/kendo-ui/api/ui/speechtotextbutton)
+* [Client-Side API of the SpeechToTextButton](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/speechtotextbutton)

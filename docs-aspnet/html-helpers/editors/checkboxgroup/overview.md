@@ -88,9 +88,9 @@ The following example demonstrates the basic configuration for the CheckBoxGroup
 ## See Also
 
 * [Using the API of the CheckBoxGroup HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/checkboxgroup/api)
-* [Client-Side API of the CheckBoxGroup](https://docs.telerik.com/kendo-ui/api/ui/checkboxgroup)
+* [Client-Side API of the CheckBoxGroup](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/checkboxgroup)
 {% if site.core %}
 * [CheckBoxGroup in Razor Pages]({% slug htmlhelpers_checkboxgroup_aspnetcore_razor_page %})
 {% endif %}
-* [Server-Side API](/api/checkboxgroup)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.checkboxgroupbuilder)
 * [Knowledge Base Section](/knowledge-base)

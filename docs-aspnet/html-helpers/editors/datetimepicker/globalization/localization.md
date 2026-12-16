@@ -7,9 +7,9 @@ slug: localization_datetimepicker_aspnetcore
 position: 2
 ---
 {% if site.core %}
-    {% assign Culture = "/api/kendo.mvc.ui.fluent/datetimepickerbuilder#culturesystemstring" %}
+    {% assign Culture = "/api/kendo.mvc.ui.fluent.datetimepickerbuilder#kendo_mvc_ui_fluent_datetimepickerbuilder_culture_system_string_" %}
 {% else %}
-    {% assign Culture = "/api/kendo.mvc.ui.fluent/datepickerbuilderbase#culturesystemstring" %}
+    {% assign Culture = "/api/kendo.mvc.ui.fluent.datepickerbuilderbase#kendo_mvc_ui_fluent_datepickerbuilderbase_culture_system_string_" %}
 {% endif %}
 
 # Localization
@@ -36,4 +36,4 @@ To enable the desired culture, add a reference to the script file before the Dat
 ## See Also
 
 * [Globalization Support by the DateTimePicker HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/datetimepicker/globalization)
-* [Server-Side API](/api/datetimepicker)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.datetimepickerbuilder)

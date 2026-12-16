@@ -108,7 +108,7 @@ With the badge you can customize the content using templates.
 
 ## Referencing Existing Instances
 
-You can access an existing Button instance by using the [`jQuery.data()`](https://api.jquery.com/jQuery.data/) method which gets executed by the jQuery object of the originating element. Once a reference is established, use the [Badge client-side API](https://docs.telerik.com/kendo-ui/api/ui/badge#methods) to control its behavior.
+You can access an existing Button instance by using the [`jQuery.data()`](https://api.jquery.com/jQuery.data/) method which gets executed by the jQuery object of the originating element. Once a reference is established, use the [Badge client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/badge#methods) to control its behavior.
 
 ```
     <a class="k-button k-badge-overlay">
@@ -124,4 +124,4 @@ You can access an existing Button instance by using the [`jQuery.data()`](https:
 ## See Also
 
 * [Basic Usage of the Badge TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/badge/tag_helper)
-* [Server-Side API](/api/badge)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.badgebuilder)

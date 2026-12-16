@@ -18,4 +18,4 @@ For more information on using localization and right-to-left languages with {{ s
 ## See Also
 
 * [Globalization in {{ site.product }}]({% slug overview_globalization_core %})
-* [Server-Side API](/api/pager)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.pagerbuilder)

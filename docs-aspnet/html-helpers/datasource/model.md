@@ -66,4 +66,4 @@ Specifies the default value which will be used for the field when a new model in
 
 ## See Also
 
-* [Server-Side API](/api/datasource)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.datasourcewidgetbuilder-1)

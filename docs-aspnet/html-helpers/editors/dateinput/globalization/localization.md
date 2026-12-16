@@ -64,4 +64,4 @@ To control the date format, use the `Format()` method. The specified format also
 
 ## See Also
 * [Localization in {{ site.product }}]({% slug overview_localization_core %})
-* [Server-Side API](/api/dateinput)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.dateinputbuilder)

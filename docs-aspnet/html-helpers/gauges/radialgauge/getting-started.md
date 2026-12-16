@@ -77,7 +77,7 @@ Use the Radial Gauge HtmlHelper {% if site.core %}or TagHelper{% endif %} to add
 
 ## 3. Configure the Radial Gauge
 
-Configure the [Scale](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/radialgaugebuilder#scalesystemaction) configuration method of the Radial Gauge. It exposes the [RadialGaugeSettingsBuilder](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/radialgaugescalesettingsbuilder) which allows you to then set up the `Min`, `Max`, `MajorTicks`, `MinorTicks`, `Labels` and `Reverse` properties.
+Configure the [Scale]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.radialgaugebuilder#kendo_mvc_ui_fluent_radialgaugebuilder_scale_system_action_) configuration method of the Radial Gauge. It exposes the [RadialGaugeSettingsBuilder]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.radialgaugescalesettingsbuilder) which allows you to then set up the `Min`, `Max`, `MajorTicks`, `MinorTicks`, `Labels` and `Reverse` properties.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -161,5 +161,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Radial Gauge for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/radial-gauge)
 * [Client-Side API of the Radial Gauge](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/radialgauge)
-* [Server-Side API of the Radial Gauge](/api/radialgauge)
+* [Server-Side API of the Radial Gauge](/api/kendo.mvc.ui.fluent.radialgaugebuilder)
 * [Knowledge Base Section](/knowledge-base)

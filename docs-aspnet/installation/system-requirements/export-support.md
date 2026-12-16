@@ -23,7 +23,7 @@ The [Pako Deflate library](https://nodeca.github.io/pako/#Deflate) enables the c
 <script src="https://unpkg.com/pako@3.0.3/dist/browser/pako_deflate.umd.min.js"></script>
 ```
 
-For more information on the available PDF export options by Kendo UI, refer to the articles on [PDF Export](https://docs.telerik.com/kendo-ui/framework/pdf/overview) and [PDF output by the Drawing library](https://docs.telerik.com/kendo-ui/framework/drawing/pdf-output/overview).
+For more information on the available PDF export options by Kendo UI, refer to the articles on [PDF Export](https://www.telerik.com/kendo-jquery-ui/documentation/framework/pdf/overview) and [PDF output by the Drawing library](https://www.telerik.com/kendo-jquery-ui/documentation/framework/drawing/pdf-output/overview).
 
 ## JSZip Library
 
@@ -32,7 +32,7 @@ Since Excel files are a zipped collection of XML files, the [JSZip library](http
 Include the JSZip library:
 
 * To support client-side Excel export (all components)
-* To support Excel imports with the [`fromFile()`](https://docs.telerik.com/kendo-ui/api/ui/spreadsheet/methods/fromfile) method (Spreadsheet component)
+* To support Excel imports with the [`fromFile()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/spreadsheet/methods/fromfile) method (Spreadsheet component)
 
 > Starting with v2024.1.130 the JSZip library is no longer distributed with the rest of the Kendo UI for jQuery scripts. You must use one of the official distribution channels such as `unpkg` instead.
 
@@ -63,12 +63,12 @@ To use [Globalizejs](https://github.com/globalizejs/globalize) in your project, 
 
 ## Browser Support
 
-Excel generation is available for all [supported browsers]({% slug ossupport_core %}). Saving a file needs a server-side proxy for older browser versions. For more information, refer to the [article on saving files with Kendo UI for jQuery](https://docs.telerik.com/kendo-ui/framework/saving-files).
+Excel generation is available for all [supported browsers]({% slug ossupport_core %}). Saving a file needs a server-side proxy for older browser versions. For more information, refer to the [article on saving files with Kendo UI for jQuery](https://www.telerik.com/kendo-jquery-ui/documentation/framework/saving-files).
 
 > Some mobile browsers do not support the saving of files.
 
 ## See Also
 
-* [PDF Export by Kendo UI for jQuery](https://docs.telerik.com/kendo-ui/framework/pdf/overview)
-* [PDF Output by the Kendo UI for jQuery Drawing Library](https://docs.telerik.com/kendo-ui/framework/drawing/pdf-output/overview)
-* [Excel Export by Kendo UI for jQuery](https://docs.telerik.com/kendo-ui/framework/excel/introduction)
+* [PDF Export by Kendo UI for jQuery](https://www.telerik.com/kendo-jquery-ui/documentation/framework/pdf/overview)
+* [PDF Output by the Kendo UI for jQuery Drawing Library](https://www.telerik.com/kendo-jquery-ui/documentation/framework/drawing/pdf-output/overview)
+* [Excel Export by Kendo UI for jQuery](https://www.telerik.com/kendo-jquery-ui/documentation/framework/excel/introduction)

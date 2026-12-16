@@ -98,7 +98,7 @@ The following example shows how to prevent the `open` and `crop` tools from appe
 {% endif %}
 
 ## 3. Handle the ImageEditor Events
-The ImageEditor exposes various [events](/api/kendo.mvc.ui.fluent/imageeditoreventbuilder) that you can handle and further customize the functionality of the component. In this example, you will use the `Error` event. This event helps you detect a failed attempt to load an image in the ImageEditor.   
+The ImageEditor exposes various [events](/api/kendo.mvc.ui.fluent.imageeditoreventbuilder) that you can handle and further customize the functionality of the component. In this example, you will use the `Error` event. This event helps you detect a failed attempt to load an image in the ImageEditor.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI
@@ -145,7 +145,7 @@ Referencing existing instances allows you to build on top of their configuration
     </script>
     ```
 
-1. Use the [ImageEditor client-side API](https://docs.telerik.com/kendo-ui/api/ui/imageeditor#methods) to control the behavior of the widget. In this example, you will programmatically execute the `ZoomImageEditorCommand` by using the `executeCommand` method.
+1. Use the [ImageEditor client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/imageeditor#methods) to control the behavior of the widget. In this example, you will programmatically execute the `ZoomImageEditorCommand` by using the `executeCommand` method.
 
     ```JS script
     <script>
@@ -176,6 +176,6 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the API of the ImageEditor for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/imageeditor/api)
-* [ImageEditor Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/imageeditor)
-* [Server-Side API of the ImageEditor](/api/imageeditor)
+* [ImageEditor Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/imageeditor)
+* [Server-Side API of the ImageEditor](/api/kendo.mvc.ui.fluent.imageeditorbuilder)
 * [Knowledge Base Section](/knowledge-base)

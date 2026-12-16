@@ -114,5 +114,5 @@ The following values are available for the `FillMode` option:
 
 * [Components Appearance Overview]({% slug components_rendering_overview %})
 * [Appearance of the TextBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/textbox/appearance)
-* [Server-Side API](/api/textbox)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.textboxbuilder-1)
 

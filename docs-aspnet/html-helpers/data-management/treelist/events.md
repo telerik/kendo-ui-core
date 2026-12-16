@@ -9,9 +9,9 @@ position: 6
 
 # Events
 
-You can subscribe to [all TreeList events](/api/kendo.mvc.ui.fluent/treelisteventbuilder) and then use them to further customize the behavior of the control.
+You can subscribe to [all TreeList events](/api/kendo.mvc.ui.fluent.treelisteventbuilder) and then use them to further customize the behavior of the control.
 
-The example below demonstrates how to use the [`DataBound` event](/api/kendo.mvc.ui.fluent/treelisteventbuilder#databoundsystemstring) that the TreeList triggers when it is loaded with data.
+The example below demonstrates how to use the [`DataBound` event](/api/kendo.mvc.ui.fluent.treelisteventbuilder#kendo_mvc_ui_fluent_treelisteventbuilder_databound_system_func_system_object_system_object_) that the TreeList triggers when it is loaded with data.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -86,7 +86,7 @@ The example below demonstrates how to use the [`DataBound` event](/api/kendo.mvc
 
 ## Next Steps
 
-* [API for Configuring the TreeList Events](/api/kendo.mvc.ui.fluent/treelisteventbuilder)
+* [API for Configuring the TreeList Events](/api/kendo.mvc.ui.fluent.treelisteventbuilder)
 * [Using the TreeList Events (Demo)](https://demos.telerik.com/{{ site.platform }}/treelist/events)
 
 ## See Also

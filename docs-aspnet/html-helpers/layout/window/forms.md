@@ -196,4 +196,4 @@ In case the Form is used in a RazorPages application, create the form with no Ac
 ## See Also
 
 * [Constraining the Movement of the Window HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/window/constrain-movement)
-* [Server-Side API](/api/window)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.windowbuilder)

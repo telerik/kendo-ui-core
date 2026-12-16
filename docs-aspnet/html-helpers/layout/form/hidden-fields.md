@@ -111,4 +111,4 @@ To add a method for enabling the injection of the `AntiForgeryToken` input in:
 ## See Also
 
 * [Hidden Fields Demo of the Form HtmlHelper for {{ site.framework }}](https://demos.telerik.com/{{ site.platform }}/form/hidden-fields)
-* [Server-Side API](/api/form)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.formbuilder-1)

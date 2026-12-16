@@ -9,7 +9,7 @@ position: 3
 
 # Binding to a Custom DataSource
 
-The Custom DataSource type of data binding is the default type of binding and provides full control over the [client-side API options of the Kendo UI for jQuery DataSource](https://docs.telerik.com/kendo-ui/api/data/datasource).
+The Custom DataSource type of data binding is the default type of binding and provides full control over the [client-side API options of the Kendo UI for jQuery DataSource](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/datasource).
 
 Using a custom DataSource gives you complete control when it comes to:
 
@@ -19,7 +19,7 @@ Using a custom DataSource gives you complete control when it comes to:
 
 The Custom DataSource supports the following custom types:
 
-* `aspnetmvc-ajax`&mdash;uses the traditional [`Ajax Binding`](https://docs.telerik.com/aspnet-mvc/html-helpers/data-management/grid/binding/ajax-binding).
+* `aspnetmvc-ajax`&mdash;uses the traditional [`Ajax Binding`](https://www.telerik.com/aspnet-mvc/documentation/html-helpers/data-management/grid/binding/ajax-binding).
 * `odata`&mdash;supports the [`OData`](https://www.odata.org/) v.2 protocol
 * `odata-v4`&mdash;partially supports [`OData v4`](https://www.odata.org/documentation/).
 * `signalR`&mdash;simplifies adding real-time web functionality to apps by using the [`SignalR`](https://dotnet.microsoft.com/en-us/apps/aspnet/signalr) open-source library.
@@ -188,8 +188,8 @@ For a complete example on the Custom DataSource Binding, refer to the [demo on c
 ## See Also
 
 * [Custom DataSource Binding in the Scheduler (Demo)](https://demos.telerik.com/{{ site.platform }}/scheduler/custom-datasource)
-* [Server-Side API of the Scheduler HtmlHelper](/api/scheduler)
+* [Server-Side API of the Scheduler HtmlHelper](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Scheduler TagHelper](/api/taghelpers/scheduler)
+* [Server-Side API of the Scheduler TagHelper](/api/kendo.mvc.taghelpers.schedulertaghelper)
 {% endif %}
-* [Client-Side API of the Scheduler](https://docs.telerik.com/kendo-ui/api/ui/scheduler)
+* [Client-Side API of the Scheduler](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/scheduler)

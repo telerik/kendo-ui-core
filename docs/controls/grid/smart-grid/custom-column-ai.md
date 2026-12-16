@@ -123,10 +123,10 @@ You can further customize the InlineAIPrompt with additional commands, output ac
     readonly: false,
 ```
 
-For a complete runnable example, see [jQuery Grid AI Assistant - Custom Column](https://docs.telerik.com/kendo-ui/grid/ai-custom-column).
+For a complete runnable example, see [jQuery Grid AI Assistant - Custom Column](https://www.telerik.com/kendo-jquery-ui/documentation/grid/ai-custom-column).
 
 ## Suggested Links
 
 * [InlineAIPrompt Overview](/api/ui/inlineaiprompt)
-* [Kendo UI for jQuery Grid Documentation](https://docs.telerik.com/kendo-ui/controls/data-management/grid/overview)
-* [jQuery Grid AI Assistant - Custom Column](https://docs.telerik.com/kendo-ui/grid/ai-custom-column)
+* [Kendo UI for jQuery Grid Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/data-management/grid/overview)
+* [jQuery Grid AI Assistant - Custom Column](https://www.telerik.com/kendo-jquery-ui/documentation/grid/ai-custom-column)

@@ -131,4 +131,4 @@ As of the Kendo UI R2 2020 release, the {{ site.product }} TextBox is a componen
 
 You can also check:
 
-[jQuery version support](https://docs.telerik.com/kendo-ui/intro/supporting/jquery-support)
+[jQuery version support](https://www.telerik.com/kendo-jquery-ui/documentation/intro/supporting/jquery-support)

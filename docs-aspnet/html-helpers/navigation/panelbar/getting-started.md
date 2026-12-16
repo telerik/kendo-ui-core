@@ -112,7 +112,7 @@ Use the PanelBar HtmlHelper {% if site.core %}or TagHelper{% endif %} to add the
 
 ## 3. Handle a PanelBar Event
 
-The PanelBar exposes various [events](/api/kendo.mvc.ui.fluent/panelbareventbuilder) that you can handle and further customize the functionality of the component. In this example, you will use the `Select` event, which provides information about the selected item.
+The PanelBar exposes various [events](/api/kendo.mvc.ui.fluent.panelbareventbuilder) that you can handle and further customize the functionality of the component. In this example, you will use the `Select` event, which provides information about the selected item.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI
@@ -200,7 +200,7 @@ You can reference the PanelBar instances that you have created and build on top 
     </script>
     ```
 
-1. Use the [PanelBar client-side API](https://docs.telerik.com/kendo-ui/api/ui/panelbar#methods) to control the behavior of the widget. In this example, you will use the `expand` method to expand a parent item.
+1. Use the [PanelBar client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/panelbar#methods) to control the behavior of the widget. In this example, you will use the `expand` method to expand a parent item.
 
     ```JS script
     <script>
@@ -231,6 +231,6 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the API of the PanelBar for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/panelbar/api)
-* [Client-Side API of the PanelBar](https://docs.telerik.com/kendo-ui/api/ui/panelbar)
-* [Server-Side API of the PanelBar](/api/panelbar)
+* [Client-Side API of the PanelBar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/panelbar)
+* [Server-Side API of the PanelBar](/api/kendo.mvc.ui.fluent.panelbarbuilder)
 * [Knowledge Base Section](/knowledge-base)

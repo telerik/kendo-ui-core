@@ -9,7 +9,7 @@ position: 5
 
 # Events
 
-The Telerik UI Dialog component for {{ site.framework }} exposes the [`Close`, `Hide`, `InitOpen`, `Open`, and `Show` events](/api/kendo.mvc.ui.fluent/dialogeventbuilder). You can handle these events to implement custom functionality.
+The Telerik UI Dialog component for {{ site.framework }} exposes the [`Close`, `Hide`, `InitOpen`, `Open`, and `Show` events](/api/kendo.mvc.ui.fluent.dialogeventbuilder). You can handle these events to implement custom functionality.
 
 For a complete example on basic Dialog events, refer to the [demo on using the events of the Dialog](https://demos.telerik.com/{{ site.platform }}/dialog/events).
 
@@ -56,5 +56,5 @@ The following example demonstrates how to subscribe to events by a handler name.
 ## See Also
 
 * [Using the API of the Dialog for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dialog/api)
-* [Button Server-Side API](/api/dialog)
-* [Button Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/dialog)
+* [Button Server-Side API](/api/kendo.mvc.ui.fluent.dialogbuilder)
+* [Button Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/dialog)

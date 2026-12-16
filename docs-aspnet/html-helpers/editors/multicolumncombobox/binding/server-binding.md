@@ -83,7 +83,7 @@ To configure the MultiColumnComboBox for local data binding, follow the next ste
 
 * [Basic Usage of the MultiColumnComboBox for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multicolumncombobox/basic-usage)
 * [Ajax Data Binding]({% slug htmlhelpers_multicolumncombobox_ajaxbinding_aspnetcore %})
-* [Server-Side API of the MultiColumnComboBox HtmlHelper](/api/multicolumncombobox)
+* [Server-Side API of the MultiColumnComboBox HtmlHelper](/api/kendo.mvc.ui.fluent.multicolumncomboboxbuilder)
 {% if site.core %}
-* [Server-Side API of the MultiColumnComboBox TagHelper](/api/taghelpers/multicolumncombobox)
+* [Server-Side API of the MultiColumnComboBox TagHelper](/api/kendo.mvc.taghelpers.multicolumncomboboxtaghelper)
 {% endif %}

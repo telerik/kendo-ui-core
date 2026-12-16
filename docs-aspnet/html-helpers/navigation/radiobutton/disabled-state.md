@@ -32,5 +32,5 @@ The following example demonstrates how to use the `.Enable()` configuration opti
 
 ## See Also
 
-* [RadioButton Server-Side API](/api/radiobutton)
-* [RadioButtonBuilder Server-Side API](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/radiobuttonbuilder)
+* [RadioButton Server-Side API](/api/kendo.mvc.ui.fluent.radiobuttonbuilder)
+* [RadioButtonBuilder Server-Side API]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.radiobuttonbuilder)

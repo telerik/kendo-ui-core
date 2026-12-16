@@ -163,7 +163,7 @@ Depending on your preferred editor, use any of the following approaches:
 
 ## Initializing the Chat
 
-Initialize the Chat and implement handlers for its [`SendMessage`](/api/kendo.mvc.ui.fluent/chateventbuilder#sendmessagesystemstring) and [`Input`](/api/kendo.mvc.ui.fluent/chateventbuilder#inputsystemstring) events.
+Initialize the Chat and implement handlers for its [`SendMessage`](/api/kendo.mvc.ui.fluent.chateventbuilder#kendo_mvc_ui_fluent_chateventbuilder_sendmessage_system_func_system_object_system_object_) and [`Input`](/api/kendo.mvc.ui.fluent.chateventbuilder#kendo_mvc_ui_fluent_chateventbuilder_input_system_func_system_object_system_object_) events.
 
 ```HtmlHelper
     @{
@@ -473,8 +473,8 @@ Initialize the Chat and implement handlers for its [`SendMessage`](/api/kendo.mv
 ## See Also
 
 * [Basic Usage of the Chat for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chat/index)
-* [Client-Side API of the Chat](https://docs.telerik.com/kendo-ui/api/ui/chat)
-* [Server-Side API of the Chat](/api/chat)
+* [Client-Side API of the Chat](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chat)
+* [Server-Side API of the Chat](/api/kendo.mvc.ui.fluent.chatbuilder)
 {% if site.core %}
-* [Server-Side API of the Chat TagHelper](/api/taghelpers/chat)
+* [Server-Side API of the Chat TagHelper](/api/kendo.mvc.taghelpers.chattaghelper)
 {% endif %}

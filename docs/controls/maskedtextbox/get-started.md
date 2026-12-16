@@ -53,7 +53,7 @@ In this step, you will initialize the MaskedTextBox from the `<input>` element. 
 
 ## 3. Change the Appearance of the MaskedTextBox
 
-To change the appearance of the component, use the `fillMode`, `rounded`, and `size`  options. For more information about the variety of supported styling options, see the [Appearance article](https://docs.telerik.com/kendo-ui/controls/maskedtextbox/appearance).
+To change the appearance of the component, use the `fillMode`, `rounded`, and `size`  options. For more information about the variety of supported styling options, see the [Appearance article](https://www.telerik.com/kendo-jquery-ui/documentation/controls/maskedtextbox/appearance).
 
 ```html
 <input id="maskedtextbox" />

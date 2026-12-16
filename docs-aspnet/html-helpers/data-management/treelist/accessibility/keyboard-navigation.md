@@ -53,9 +53,9 @@ The Pager wrapper can be focused via the `Tab` key. In case of multiple focusabl
         }
     });
 
-The TreeList's pager inherits all of the keyboard navigation functionalities from the [{{ site.framework }} Pager](https://docs.telerik.com/{{ site.platform }}/html-helpers/data-management/pager/overview).
+The TreeList's pager inherits all of the keyboard navigation functionalities from the [{{ site.framework }} Pager]({{ site.product_url }}/documentation/html-helpers/data-management/pager/overview).
 
-For a complete list of all supported key combinations, refer to the [Pager's Keyboard Navigation](https://docs.telerik.com/{{ site.platform }}/html-helpers/data-management/pager/accessibility/keyboard-navigation) article.
+For a complete list of all supported key combinations, refer to the [Pager's Keyboard Navigation]({{ site.product_url }}/documentation/html-helpers/data-management/pager/accessibility/keyboard-navigation) article.
 
 ## See Also
 

@@ -9,7 +9,7 @@ position: 7
 
 # Events
 
-The Telerik UI Menu for {{ site.framework }} [exposes a number of events](/api/kendo.mvc.ui.fluent/menueventbuilder) that allow you to control and customize the UI component.
+The Telerik UI Menu for {{ site.framework }} [exposes a number of events](/api/kendo.mvc.ui.fluent.menueventbuilder) that allow you to control and customize the UI component.
 
 For a complete example on basic Menu events, refer to the [demo on using the events of the Menu](https://demos.telerik.com/{{ site.platform }}/menu/events).
 
@@ -80,5 +80,5 @@ The following example demonstrates how to subscribe to the `select` event of a s
 ## See Also
 
 * [Using the API of the Menu for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/menu/api)
-* [Menu Server-Side API](/api/menu)
-* [Menu Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/menu)
+* [Menu Server-Side API](/api/kendo.mvc.ui.fluent.menubuilder)
+* [Menu Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/menu)

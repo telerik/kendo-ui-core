@@ -48,8 +48,8 @@ For a runnable example, refer to the [demo on customizing the data source of the
                         })
                         .Schema(schema =>
                         {
-                            schema.Data("Data") // Define the [data](https://docs.telerik.com/kendo-ui/api/data/datasource#configuration-schema.data) option.
-                                .Total("Total"); // Define the [total](https://docs.telerik.com/kendo-ui/api/data/datasource#configuration-schema.total) option.
+                            schema.Data("Data") // Define the [data](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/datasource#configuration-schema.data) option.
+                                .Total("Total"); // Define the [total](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/datasource#configuration-schema.total) option.
                         });
             })
         )
@@ -74,4 +74,4 @@ For a runnable example, refer to the [demo on customizing the data source of the
 ## See Also
 
 * [Customizing the Data Source of the ComboBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/combobox/custom-datasource)
-* [Server-Side API](/api/combobox)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.comboboxbuilder)

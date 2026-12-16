@@ -142,4 +142,4 @@ The following example demonstrates how you can enable the `Directory` upload fea
 
 ## See Also
 * [Directory Upload by the Upload HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/upload/directoryupload)
-* [Server-Side API](/api/upload)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.uploadbuilder)

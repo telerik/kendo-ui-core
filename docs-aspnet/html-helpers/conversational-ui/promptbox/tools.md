@@ -153,8 +153,8 @@ You can restrict the allowed file types for attachments by setting the `AllowedE
 
 * [PromptBox Adornments]({% slug htmlhelpers_promptbox_adornments_aspnetcore %})
 * [Appearance of the PromptBox]({% slug htmlhelpers_promptbox_appearance_aspnetcore %})
-* [Server-Side API of the PromptBox HtmlHelper](/api/promptbox)
+* [Server-Side API of the PromptBox HtmlHelper](/api/kendo.mvc.ui.fluent.promptboxbuilder)
 {% if site.core %}
-* [Server-Side API of the PromptBox TagHelper](/api/taghelpers/promptbox)
+* [Server-Side API of the PromptBox TagHelper](/api/kendo.mvc.taghelpers.promptboxtaghelper)
 {% endif %}
 * [JavaScript API Reference of the PromptBox](/api/ui/promptbox)

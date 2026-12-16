@@ -14,7 +14,7 @@ The following table lists the Kendo UI supplementary scripts for integration wit
 
 | Component | Individual Scripts | Comments |
 | :---   | :---         | :---     |
-| [ASP.NET MVC](https://docs.telerik.com/kendo-ui/aspnet-mvc/introduction) | jquery.js | |
+| [ASP.NET MVC](https://www.telerik.com/kendo-jquery-ui/documentation/aspnet-mvc/introduction) | jquery.js | |
 | | kendo.core.js | |
 | | kendo.data.js | |
 | | kendo.popup.js | |

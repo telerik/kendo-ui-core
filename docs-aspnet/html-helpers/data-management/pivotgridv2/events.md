@@ -9,7 +9,7 @@ position: 7
 
 # Events
 
-The Telerik UI PivotGridV2 for {{ site.framework }} [exposes multiple events](/api/kendo.mvc.ui.fluent/pivotgridv2eventbuilder) that allow you to control the behavior of the UI component.
+The Telerik UI PivotGridV2 for {{ site.framework }} [exposes multiple events](/api/kendo.mvc.ui.fluent.pivotgridv2eventbuilder) that allow you to control the behavior of the UI component.
 
 The following example demonstrates how you can subscribe to the `ExpandMember` and `CollapseMember` events of the component.
 
@@ -61,8 +61,8 @@ The following example demonstrates how you can subscribe to the `ExpandMember` a
 
 ## See Also
 
-* [Client-Side API of the PivotGridV2](https://docs.telerik.com/kendo-ui/api/ui/pivotgridv2)
-* [Server-Side API of the PivotGridV2 HtmlHelper](/api/pivotgridv2)
+* [Client-Side API of the PivotGridV2](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pivotgridv2)
+* [Server-Side API of the PivotGridV2 HtmlHelper](/api/kendo.mvc.ui.fluent.pivotgridv2builder-1)
 {% if site.core %}
-* [Server-Side API of the PivotGridV2 TagHelper](/api/taghelpers/pivotgridv2)
+* [Server-Side API of the PivotGridV2 TagHelper](/api/kendo.mvc.taghelpers.pivotgridv2taghelper)
 {% endif %}

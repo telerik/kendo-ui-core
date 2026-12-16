@@ -29,7 +29,7 @@ The following example demonstrates how to enable the adaptive mode of the ColorP
 
 * [Using the ColorPicker in Adaptive Mode (Demo)](https://demos.telerik.com/{{ site.platform }}/colorpicker/adaptive-mode)
 * [Adaptive Rendering of the Components]({% slug adaptive_rendering%})
-* [Server-Side API of the ColorPicker HtmlHelper](/api/colorpicker)
+* [Server-Side API of the ColorPicker HtmlHelper](/api/kendo.mvc.ui.fluent.colorpickerbuilder)
 {% if site.core %}
-* [Server-Side API of the ColorPicker TagHelper](/api/taghelpers/colorpicker)
+* [Server-Side API of the ColorPicker TagHelper](/api/kendo.mvc.taghelpers.colorpickertaghelper)
 {% endif %}

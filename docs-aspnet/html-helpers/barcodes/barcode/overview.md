@@ -49,7 +49,7 @@ To configure the Barcode, pass the configuration options as attributes:
 
 * The name of the Barcode is mandatory. It specifies the "id" attribute of the widget.
 
-* You can select the appropriate encoding (symbology) from the [available options](https://docs.telerik.com/kendo-ui/api/dataviz/ui/barcode/configuration/type). Specify it by passing an `enum` value to the encoding method.
+* You can select the appropriate encoding (symbology) from the [available options](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/barcode/configuration/type). Specify it by passing an `enum` value to the encoding method.
 
 ```HtmlHelper
     @(Html.Kendo().Barcode()
@@ -82,4 +82,4 @@ The Barcode supports a set of [encoding types]({% slug encodings_aspnetcore_barc
 
 * [Basic Usage of the Barcode component for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/barcode/index)
 * [Using the API of the Barcode component for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/barcode/api)
-* [Server-Side API](/api/barcode)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.barcodebuilder)

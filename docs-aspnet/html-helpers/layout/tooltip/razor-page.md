@@ -102,8 +102,8 @@ public class TooltipIndexModel : PageModel
 
 ## See Also
 
-* [Using Telerik UI for ASP.NET Core in Razor Pages](https://docs.telerik.com/aspnet-core/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
+* [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the Tooltip](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/tooltip)
-* [Server-Side HtmlHelper API of the Tooltip](/api/tooltip)
-* [Server-Side TagHelper API of the Tooltip](/api/taghelpers/tooltip)
+* [Server-Side HtmlHelper API of the Tooltip](/api/kendo.mvc.ui.fluent.tooltipbuilder)
+* [Server-Side TagHelper API of the Tooltip](/api/kendo.mvc.taghelpers.tooltiptaghelper)
 * [Knowledge Base Section](/knowledge-base)

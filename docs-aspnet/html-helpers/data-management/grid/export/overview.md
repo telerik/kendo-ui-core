@@ -18,7 +18,7 @@ For more information about the available export options of the Grid, refer to th
 * [Selection Export]({% slug exportingselection_gridhelper_aspnetcore %})
 * [Server Export]({% slug serverexport_gridhelper_aspnetcore %})
 
-Under the hood, most of the PDF export options use the Kendo UI for jQuery [Drawing library](https://docs.telerik.com/kendo-ui/framework/drawing/overview) and the Excel export builds a [`kendo.ooxml.Workbook`](https://docs.telerik.com/kendo-ui/api/ooxml/workbook).
+Under the hood, most of the PDF export options use the Kendo UI for jQuery [Drawing library](https://www.telerik.com/kendo-jquery-ui/documentation/framework/drawing/overview) and the Excel export builds a [`kendo.ooxml.Workbook`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ooxml/workbook).
 
 To enable the PDF and Excel Export functionality, add the following ToolBar configuration:
 
@@ -48,4 +48,4 @@ To enable the PDF and Excel Export functionality, add the following ToolBar conf
 {% if site.core %}
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
-* [Server-Side API](/api/grid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)

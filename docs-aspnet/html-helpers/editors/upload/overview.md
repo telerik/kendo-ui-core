@@ -232,6 +232,6 @@ An Upload widget configured in such way offers support for multiple file selecti
 ## See Also
 
 * [Using the API of the Upload HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/upload/api)
-* [Server-Side API for {{ site.framework }}](/api/upload)
-* [Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/upload)
+* [Server-Side API for {{ site.framework }}](/api/kendo.mvc.ui.fluent.uploadbuilder)
+* [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/upload)
 * [Knowledge Base Section](/knowledge-base)

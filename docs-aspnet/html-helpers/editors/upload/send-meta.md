@@ -89,7 +89,7 @@ To receive metadata from the `save` handler:
     return Json(new { foo = "bar" });
     ```
 
-2. Declare a handler for the [`success` event](https://docs.telerik.com/kendo-ui/api/ui/upload/events/success) and process the response.
+2. Declare a handler for the [`success` event](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/upload/events/success) and process the response.
 
     ```JS
     function onSuccess(e) {
@@ -119,4 +119,4 @@ To receive metadata from the `save` handler:
 
 ## See Also
 
-* [Server-Side API](/api/upload)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.uploadbuilder)

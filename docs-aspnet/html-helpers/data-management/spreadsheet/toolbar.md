@@ -282,9 +282,9 @@ Every option of the ToolBar can implement the configurations as a group. The fol
 ## See Also
 
 * [Basic Usage of the Spreadsheet HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/spreadsheet/index)
-* [API Reference of the Spreadsheet HtmlHelper for {{ site.framework }}](/api/spreadsheet)
+* [API Reference of the Spreadsheet HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent.spreadsheetbuilder)
 {% if site.core %}
-* [API Reference of the Spreadsheet TagHelper for {{ site.framework }}](/api/taghelpers/spreadsheet)
+* [API Reference of the Spreadsheet TagHelper for {{ site.framework }}](/api/kendo.mvc.taghelpers.spreadsheettaghelper)
 {% endif %}
 
 

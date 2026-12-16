@@ -21,6 +21,6 @@ The globalization functionality of the Calendar is enabled through:
 
 ## See Also
 
-* [Server-Side API](/api/calendar)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.calendarbuilder)
 * [Globalization by the {{ site.framework }} Calendar (demo)](https://demos.telerik.com/{{ site.platform }}/calendar/globalization)
 

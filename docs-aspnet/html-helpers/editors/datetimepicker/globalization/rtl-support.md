@@ -16,4 +16,4 @@ For more information, refer to the [demo on RTL support by the DateTimePicker](h
 ## See Also
 
 * [RTL Support by the DateTimePicker HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/datetimepicker/right-to-left-support)
-* [Server-Side API](/api/datetimepicker)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.datetimepickerbuilder)

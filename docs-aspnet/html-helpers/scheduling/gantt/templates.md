@@ -54,10 +54,10 @@ To customize the way the tasks of the Gantt are rendered, use the `TaskTemplateI
 
 For a runnable example, refer to the [Task Templates demo](https://demos.telerik.com/{{ site.platform }}/gantt/task-template).
 
-For more information on the capabilities and syntax of the templates, refer to the [Kendo UI Templates Overview documentation article](https://docs.telerik.com/kendo-ui/framework/templates/overview). 
+For more information on the capabilities and syntax of the templates, refer to the [Kendo UI Templates Overview documentation article](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview).
 
 ## See Also
 
 * [Task Templates in the Gantt HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/gantt/task-template)
-* [Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/gantt)
-* [Server-Side API](/api/gantt)
+* [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/gantt)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.ganttbuilder-2)

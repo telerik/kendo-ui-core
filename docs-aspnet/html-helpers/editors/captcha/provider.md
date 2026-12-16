@@ -18,7 +18,7 @@ This article explains how to setup the server-side provider for the Telerik UI C
 The server-side Telerik UI Captcha provider comes with the **Telerik.Web.Captcha** NuGet package. To install the package:
 
 1. Right-click the project and select **Manage NuGet Packages..**.
-1. Make sure that the private [Telerik UI NuGet feed](https://docs.telerik.com/kendo-ui/intro/installation/nuget-install#adding-the-feed-with-nuget-package-manager) is configured.
+1. Make sure that the private [Telerik UI NuGet feed](https://www.telerik.com/kendo-jquery-ui/documentation/intro/installation/nuget-install#adding-the-feed-with-nuget-package-manager) is configured.
 1. Search for and install the **Telerik.Web.Captcha** NuGet package.
 
 {% else %}
@@ -65,4 +65,4 @@ For more information about the usage and integration of the Captcha provider in 
 * [Basic Usage of the Captcha TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/captcha/tag-helper)
 {% endif %}
 * [Using the API of the Captcha HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/captcha/api)
-* [Server-Side API](/api/captcha)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.captchabuilder)

@@ -134,4 +134,4 @@ The following example demonstrates how to enable the remote binding for the Tree
 * [Basic Usage of the TreeList TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/treelist/tag-helper)
 {% endif %}
 * [Basic Usage of the TreeList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treelist/index)
-* [Server-Side API](/api/treelist)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)

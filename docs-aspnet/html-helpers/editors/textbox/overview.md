@@ -15,7 +15,7 @@ The Telerik UI TextBox TagHelper and HtmlHelper for {{ site.framework }} are ser
 The Telerik UI TextBox HtmlHelper for {{ site.framework }} is a server-side wrapper for the Kendo UI TextBox widget.
 {% endif %}
 
-The TextBox provides a set of [default API configuration options](/api/textbox) that can be set during its initialization such as value, placeholder, and so on.
+The TextBox provides a set of [default API configuration options](/api/kendo.mvc.ui.fluent.textboxbuilder-1) that can be set during its initialization such as value, placeholder, and so on.
 
 * [Demo page for the TextBox HtmlHelper](https://demos.telerik.com/{{ site.platform }}/textbox/index)
 {% if site.core %}

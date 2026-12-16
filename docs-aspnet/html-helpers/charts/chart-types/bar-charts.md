@@ -136,4 +136,4 @@ Setting the `Series` object to `"Bar"` renders horizontal bars.
 {% if site.core %}
 * [Basic Usage of the Range Bar Chart TagHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/range-bar-charts/tag-helper)
 {% endif %}
-* [Server-Side API](/api/chart)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)

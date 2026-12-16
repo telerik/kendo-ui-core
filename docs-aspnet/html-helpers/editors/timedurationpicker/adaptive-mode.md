@@ -13,7 +13,7 @@ Adaptiveness is an advanced capability that enhances the Telerik UI for {{ site.
 
 ## Adaptive Mode
 
-The TimeDurationPicker supports an adaptive mode that provides a mobile-friendly rendering of its popup. To enable the adaptive rendering mode, set the [`AdaptiveMode()`](/api/kendo.mvc.ui.fluent/timedurationpickerbuilder#adaptivemodekendomvcuiadaptivemode) property to `AdaptiveMode.Auto`.
+The TimeDurationPicker supports an adaptive mode that provides a mobile-friendly rendering of its popup. To enable the adaptive rendering mode, set the [`AdaptiveMode()`](/api/kendo.mvc.ui.fluent.timedurationpickerbuilder#kendo_mvc_ui_fluent_timedurationpickerbuilder_adaptivemode_kendo_mvc_ui_adaptivemode_) property to `AdaptiveMode.Auto`.
 
 > Starting with the 2025 Q2 release, when the adaptive rendering mode is enabled and the component is accessed on a mobile device, the popup will open as soon as the component receives focus. In previous versions, the popup only opened once the user began typing.
 
@@ -56,7 +56,7 @@ The following example demonstrates how to configure the most appropriate on-scre
 ## See Also
 
 * [Adaptive Rendering of the Components]({% slug adaptive_rendering%})
-* [Server-Side API of the TimeDurationPicker HtmlHelper](/api/timedurationpicker)
+* [Server-Side API of the TimeDurationPicker HtmlHelper](/api/kendo.mvc.ui.fluent.timedurationpickerbuilder)
 {% if site.core %}
-* [Server-Side API of the TimeDurationPicker TagHelper](/api/taghelpers/timedurationpicker)
+* [Server-Side API of the TimeDurationPicker TagHelper](/api/kendo.mvc.taghelpers.timedurationpickertaghelper)
 {% endif %}

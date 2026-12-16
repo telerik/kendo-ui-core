@@ -56,4 +56,4 @@ To bind the PanelBar to a sitemap, follow the next steps:
 ## See Also
 
 * [Basic Usage of the PanelBar for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/panelbar)
-* [Server-Side API of the PanelBar](/api/panelbar)
+* [Server-Side API of the PanelBar](/api/kendo.mvc.ui.fluent.panelbarbuilder)

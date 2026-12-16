@@ -275,4 +275,4 @@ A Radar Chart that uses RadarColumn series displays data columns the height of w
 * [Basic Usage of the Radar Chart TagHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/radar-charts/tag-helper)
 {% endif %}
 * [Remote Binding of the Telerik UI for {{ site.framework }} Radar Chart (Demo)](https://demos.telerik.com/{{ site.platform }}/radar-charts/remote-data-binding)
-* [Server-Side API](/api/chart)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)

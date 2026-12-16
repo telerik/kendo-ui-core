@@ -13,7 +13,7 @@ The Telerik UI Spreadsheet for {{ site.framework }} allows you to control the en
 
 ## Set Cell State at Initialization
 
-You can set the state of a cell during the initialization of the Spreadsheet for {{ site.framework }} by using the [`.Enable()`](/api/kendo.mvc.ui.fluent/spreadsheetsheetrowcellbuilder#enablesystemboolean) configuration option:
+You can set the state of a cell during the initialization of the Spreadsheet for {{ site.framework }} by using the [`.Enable()`](/api/kendo.mvc.ui.fluent.spreadsheetsheetrowcellbuilder#kendo_mvc_ui_fluent_spreadsheetsheetrowcellbuilder_enable_system_boolean_) configuration option:
 
 ```HtmlHelper
     @(Html.Kendo().Spreadsheet()
@@ -61,7 +61,7 @@ You can set the state of a cell during the initialization of the Spreadsheet for
 
 ## Set Cell State after Initialization
 
-You can set the state of a cell or range of cells after the initialization by using the [kendo.spreadsheet.Range client-side API](https://docs.telerik.com/kendo-ui/api/spreadsheet/range) and the [enable](https://docs.telerik.com/kendo-ui/api/spreadsheet/range/methods/enable) method.
+You can set the state of a cell or range of cells after the initialization by using the [kendo.spreadsheet.Range client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/spreadsheet/range) and the [enable](https://www.telerik.com/kendo-jquery-ui/documentation/api/spreadsheet/range/methods/enable) method.
 
 The following example demonstrates how to toggle the state of cell `A1` on button click:
 
@@ -81,7 +81,7 @@ $("#myButton").click(function () {
 
 ## See Also
 * [Disabled Cells of the Spreadsheet HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/spreadsheet/disabled-cells)
-* [Server-Side API](/api/spreadsheet)
-* [Spreadsheet Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/spreadsheet)
-* [kendo.spreadsheet.Sheet Client-Side API](https://docs.telerik.com/kendo-ui/api/spreadsheet/sheet)
-* [kendo.spreadsheet.Range Client-Side API](https://docs.telerik.com/kendo-ui/api/spreadsheet/range)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.spreadsheetbuilder)
+* [Spreadsheet Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/spreadsheet)
+* [kendo.spreadsheet.Sheet Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/spreadsheet/sheet)
+* [kendo.spreadsheet.Range Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/spreadsheet/range)

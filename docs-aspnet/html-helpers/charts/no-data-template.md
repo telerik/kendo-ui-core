@@ -267,4 +267,4 @@ The Telerik Template component can be integrated to further enhance the No Data 
 
 * [Using the API of the Chart HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chart-api/index)
 * [Basic Usage of the Area Chart for {{ site.framework }} (Demos)](https://demos.telerik.com/{{ site.platform }}/area-charts/index)
-* [Server-Side API](/api/chart)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)

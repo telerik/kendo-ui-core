@@ -9,7 +9,7 @@ position: 7
 
 # Events
 
-The ToggleButton exposes a [`Toggle()` event](/api/kendo.mvc.ui.fluent/buttoneventbuilder) that you can handle. 
+The ToggleButton exposes a [`Toggle()` event](/api/kendo.mvc.ui.fluent.buttoneventbuilder) that you can handle.
 
 For a complete example on basic ToggleButton events, refer to the [demo on using the events of the ToggleButton](https://demos.telerik.com/{{ site.platform }}/togglebutton/events).
 
@@ -80,5 +80,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the ToggleButton HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/togglebutton/api)
-* [ToggleButton Server-Side API](/api/togglebutton)
-* [ToggleButton Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/togglebutton)
+* [ToggleButton Server-Side API](/api/kendo.mvc.ui.fluent.togglebuttonbuilder)
+* [ToggleButton Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/togglebutton)

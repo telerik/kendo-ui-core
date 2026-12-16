@@ -17,4 +17,4 @@ The globalization functionality of the DateRangePicker is enabled through:
 
 ## See Also
 
-* [Server-Side API](/api/daterangepicker)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.daterangepickerbuilder)

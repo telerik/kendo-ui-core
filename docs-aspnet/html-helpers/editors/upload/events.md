@@ -9,7 +9,7 @@ position: 11
 
 # Events
 
-The Telerik UI Upload for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent/uploadeventbuilder) that allow you to control and customize the behavior of the UI component.
+The Telerik UI Upload for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent.uploadeventbuilder) that allow you to control and customize the behavior of the UI component.
 
 For a complete example on basic Upload events, refer to the [demo on using the events of the Upload](https://demos.telerik.com/{{ site.platform }}/upload/events).
 
@@ -114,5 +114,5 @@ The following example demonstrates how to subscribe to events by using a templat
 ## See Also
 
 * [Using the API of the Upload for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/upload/api)
-* [Upload Server-Side API for {{site.framework}}](/api/upload)
-* [Upload Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/upload)
+* [Upload Server-Side API for {{site.framework}}](/api/kendo.mvc.ui.fluent.uploadbuilder)
+* [Upload Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/upload)

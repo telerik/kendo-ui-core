@@ -23,7 +23,7 @@ To define a custom editor, use `kendo.spreadsheet.registerEditor(name, editor)`:
 
  When `editor` is an Object, it must have an `edit` method, and an `icon` property.
 
- An `Editor()` method is not available in the SpreadsheetSheetRowCellBuilder for the Telerik UI Spreadsheet for {{ site.framework }}. That is why you must configure the custom cell editor by using the [`Range.editor()`](https://docs.telerik.com/kendo-ui/api/spreadsheet/range/methods/editor) method.
+ An `Editor()` method is not available in the SpreadsheetSheetRowCellBuilder for the Telerik UI Spreadsheet for {{ site.framework }}. That is why you must configure the custom cell editor by using the [`Range.editor()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/spreadsheet/range/methods/editor) method.
 
 You can invoke the `edit(options)` method with the following options:
 * `range` - The cell that is currently selected as a `Range` object.
@@ -144,4 +144,4 @@ select a color.
 ## See Also
 
 * [Implementing Custom Cell Editors in the Spreadsheet (Demo)](https://demos.telerik.com/kendo-ui/spreadsheet/custom-editors)
-* [Spreadsheet JavaScript API Reference](https://docs.telerik.com/kendo-ui/api/ui/spreadsheet)
+* [Spreadsheet JavaScript API Reference](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/spreadsheet)

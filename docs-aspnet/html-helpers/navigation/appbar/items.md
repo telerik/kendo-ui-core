@@ -19,7 +19,7 @@ The `Items` represent the content of the AppBar. The `Items` configuration accep
 You can configure the **Content Items** by using templates as per the following approaches:
 
 * Use the `Template` option exposed by `ContentItem` to consume and render HTML.
-* Supply a [Kendo UI template](https://docs.telerik.com/kendo-ui/framework/templates/overview) to the item by using the `TemplateId` option.
+* Supply a [Kendo UI template](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview) to the item by using the `TemplateId` option.
 
 The following example showcases how to use both template options to define the AppBar items.
 
@@ -95,4 +95,4 @@ The `Spacer` item creates a `span` element to add space and separate the content
 ## See Also
 
 * [Overview of the AppBar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/appbar/index)
-* [Server-Side API](/api/appbar)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.appbarbuilder)

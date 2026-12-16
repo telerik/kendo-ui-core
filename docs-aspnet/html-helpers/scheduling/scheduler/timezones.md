@@ -137,5 +137,5 @@ You can find a full working sample with Timezone defined and different cultures 
 
 ## See Also
 
-* [Server-Side API](/api/scheduler)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)
 * [Knowledge Base: Change Timezone in Scheduler Dynamically]({% slug scheduler-change-timezone %})

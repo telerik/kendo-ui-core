@@ -86,4 +86,4 @@ Set `Animation(false)` to disable the TabStrip content animations. {% if site.co
 ## See Also
 
 * [Animations in the TabStrip HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tabstrip/animation)
-* [Server-Side API](/api/tabstrip)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.tabstripbuilder)

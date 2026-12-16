@@ -92,10 +92,10 @@ To specify the location of the tick marks on the Slider, use the `TickPlacement(
 ## See Also
 
 * [Appearance of the Button HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/button/appearance)
-* [Server-Side API](/api/slider)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.sliderbuilder-1)
 {% if site.core %}
-* [Server-Side TagHelper API](/api/taghelpers/slider)
+* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers.slidertaghelper)
 {% endif %}
-* [Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/slider)
+* [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/slider)
 
 

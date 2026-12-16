@@ -47,4 +47,4 @@ The following example demonstrates how to set the attributes of the BottomNaviga
 ## See Also
 
 * [Items of the BottomNavigation HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/bottomnavigation/items)
-* [Server-Side API](/api/bottomnavigation)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.bottomnavigationbuilder)

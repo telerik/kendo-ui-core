@@ -5,7 +5,7 @@ publish: false
 
 # Kendo UI Public Documentation
 
-Welcome to the GitHub documentation repo for [Telerik<sup>®</sup> Kendo UI<sup>®</sup> by Progress](https://www.telerik.com/kendo-ui). This repository contains the source content&mdash;written in Markdown&mdash;that we use to power the Kendo UI Documentation at [docs.telerik.com/kendo-ui](https://docs.telerik.com/kendo-ui/). If you have arrived here wanting to search and peruse our docs, you'd be better served heading over to [docs.telerik.com/kendo-ui](https://docs.telerik.com/kendo-ui) where our content is prettified and searchable.
+Welcome to the GitHub documentation repo for [Telerik<sup>®</sup> Kendo UI<sup>®</sup> by Progress](https://www.telerik.com/kendo-ui). This repository contains the source content&mdash;written in Markdown&mdash;that we use to power the Kendo UI Documentation at [Kendo UI for jQuery documentation](https://www.telerik.com/kendo-jquery-ui/documentation/). If you have arrived here wanting to search and peruse our docs, you'd be better served heading over to [Kendo UI for jQuery documentation](https://www.telerik.com/kendo-jquery-ui/documentation/) where our content is prettified and searchable.
 
 We believe that the documentation for a product is at its best when the content is a collaboration between the builders and consumers of that product. As such, this documentation is both public, and open-sourced under a MIT license (see below). This means you can clone this repository, read the docs offline, or even load the entire thing to an Apple Newton, if that's your thing.
 

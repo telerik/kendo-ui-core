@@ -9,7 +9,7 @@ position: 11
 
 # Events
 
-The Telerik UI Form for {{ site.framework }} [exposes a number of JavaScript events](/api/kendo.mvc.ui.fluent/formeventbuilder) that allow you to control the behavior of the UI component.
+The Telerik UI Form for {{ site.framework }} [exposes a number of JavaScript events](/api/kendo.mvc.ui.fluent.formeventbuilder) that allow you to control the behavior of the UI component.
 
 ## Subscribing to Events
 
@@ -108,5 +108,5 @@ The following example shows a Form configured to handle its `validate`, `submit`
 ## See Also
 
 * [Using the API of the Form for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/form/api)
-* [Server-Side API of the Form](/api/form)
-* [Client-Side API of the Form](https://docs.telerik.com/kendo-ui/api/ui/form)
+* [Server-Side API of the Form](/api/kendo.mvc.ui.fluent.formbuilder-1)
+* [Client-Side API of the Form](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/form)

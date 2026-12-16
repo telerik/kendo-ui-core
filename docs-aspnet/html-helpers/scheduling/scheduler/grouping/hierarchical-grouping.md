@@ -15,8 +15,8 @@ When you enable the hierarchical grouping, the groups consist of parents and chi
 
 To configure the hierarchical grouping of the Scheduler's resources:
 
-1. Add the desired resources in the [`Resources()`](/api/kendo.mvc.ui.fluent/schedulergroupbuilder#resourcessystemstring) configuration. The order of the resources must follow the parent-child relation. The last resource in the `Resources()` configuration must not be a parent.
-1. Use the [`DataParentValueField()`](/api/kendo.mvc.ui.fluent/schedulerresourcebuilder#dataparentvaluefieldsystemstring) option in the child resource to specify the name of the field that holds the parent value (the parent value equals the value of the field defined as `DataValueField` in the parent resource.)
+1. Add the desired resources in the [`Resources()`](/api/kendo.mvc.ui.fluent.schedulergroupbuilder#kendo_mvc_ui_fluent_schedulergroupbuilder_resources_system_string_) configuration. The order of the resources must follow the parent-child relation. The last resource in the `Resources()` configuration must not be a parent.
+1. Use the [`DataParentValueField()`](/api/kendo.mvc.ui.fluent.schedulerresourcebuilder-1#kendo_mvc_ui_fluent_schedulerresourcebuilder_1_dataparentvaluefield_system_string_) option in the child resource to specify the name of the field that holds the parent value (the parent value equals the value of the field defined as `DataValueField` in the parent resource.)
 
     ```HtmlHelper
         @(Html.Kendo().Scheduler<MeetingViewModel>()
@@ -93,8 +93,8 @@ To configure the hierarchical grouping of the Scheduler's resources:
 
     > Only the last one of the resources can be configured to allow [multiple instance resources]({% slug htmlhelpers_scheduler_resources_aspnetcore %}#multiple-resource-types).
 
-1. Add the [`Group()`](/api/kendo.mvc.ui.fluent/schedulerbuilder#groupsystemaction) configuration and specify the names of the resources in the `Resources()` option. 
-1. To group the resources vertically, set the [`Orientation()`](/api/kendo.mvc.ui.fluent/schedulergroupbuilder#orientationkendomvcuischedulergrouporientation) option to `SchedulerGroupOrientation.Vertical`. The available options of the `SchedulerGroupOrientation` setting are `Default` (horizontal), `Horizontal`, and `Vertical`.
+1. Add the [`Group()`](/api/kendo.mvc.ui.fluent.schedulerbuilder-1#kendo_mvc_ui_fluent_schedulerbuilder_1_group_system_action_) configuration and specify the names of the resources in the `Resources()` option.
+1. To group the resources vertically, set the [`Orientation()`](/api/kendo.mvc.ui.fluent.schedulergroupbuilder#kendo_mvc_ui_fluent_schedulergroupbuilder_orientation_kendo_mvc_ui_schedulergrouporientation_) option to `SchedulerGroupOrientation.Vertical`. The available options of the `SchedulerGroupOrientation` setting are `Default` (horizontal), `Horizontal`, and `Vertical`.
 
     ```HtmlHelper
         @(Html.Kendo().Scheduler<MeetingViewModel>()
@@ -126,8 +126,8 @@ To configure the hierarchical grouping of the Scheduler's resources:
 ## See Also
 
 * [Hierarchical Grouping by the Scheduler for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/scheduler/resources-grouping-hierarchical)
-* [Server-Side API of the Scheduler HtmlHelper](/api/scheduler)
+* [Server-Side API of the Scheduler HtmlHelper](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Scheduler TagHelper](/api/taghelpers/scheduler)
+* [Server-Side API of the Scheduler TagHelper](/api/kendo.mvc.taghelpers.schedulertaghelper)
 {% endif %}
-* [Client-Side API of the Scheduler](https://docs.telerik.com/kendo-ui/api/ui/scheduler)
+* [Client-Side API of the Scheduler](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/scheduler)

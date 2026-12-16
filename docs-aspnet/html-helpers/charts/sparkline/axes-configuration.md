@@ -7,11 +7,11 @@ slug: axesconfig_sparklines_aspnetcore
 position: 4
 ---
 {% if site.core %}
-    {% assign BaseUnit = "/api/kendo.mvc.ui.fluent/chartcategoryaxisbuilder#baseunitkendomvcuichartaxisbaseunit" %}
-    {% assign ValueAxis = "/api/kendo.mvc.ui.fluent/sparklinebuilder#valueaxissystemaction" %}
+    {% assign BaseUnit = "/api/kendo.mvc.ui.fluent.chartcategoryaxisbuilder-1#kendo_mvc_ui_fluent_chartcategoryaxisbuilder_1_baseunit_kendo_mvc_ui_chartaxisbaseunit_" %}
+    {% assign ValueAxis = "/api/kendo.mvc.ui.fluent.sparklinebuilder-1#kendo_mvc_ui_fluent_sparklinebuilder_1_valueaxis_system_action_" %}
 {% else %}
     {% assign BaseUnit = "/api/kendo.mvc.ui/chartcategoryaxis#baseunit-nullable" %}
-    {% assign ValueAxis = "/api/kendo.mvc.ui.fluent/sparklinebuilder#valueaxissystemaction" %}
+    {% assign ValueAxis = "/api/kendo.mvc.ui.fluent.sparklinebuilder-1#kendo_mvc_ui_fluent_sparklinebuilder_1_valueaxis_system_action_" %}
 {% endif %}
 
 # Axes Configuration
@@ -367,4 +367,4 @@ You can configure each axis to display bands with different colors for predefine
 ## See Also
 
 * [Basic Usage of the Sparklines HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/sparklines/index)
-* [Server-Side API](/api/sparkline)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.sparklinebuilder-1)

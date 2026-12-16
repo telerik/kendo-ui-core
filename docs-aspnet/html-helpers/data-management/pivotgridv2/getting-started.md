@@ -11,7 +11,7 @@ position: 1
 
 This tutorial explains how to set up a basic Telerik UI for {{ site.framework }} PivotGridV2 and highlights the major steps in the configuration of the component.
 
-You will create a [PivotContainer](https://docs.telerik.com/{{ site.platform }}/api/pivotcontainer) that will hold the [PivotConfiguratorV2]({% slug htmlhelpers_pivotgridv2_aspnetcore_configurator %}), the PivotGridV2 component, and the [PivotConfiguratorButton](https://docs.telerik.com/{{ site.platform }}/api/pivotconfiguratorbutton). Next, you will define the PivotConfiguratorV2 and initialize the PivotGridV2 component configured for Ajax data binding to an [Online Analytical Processing (OLAP)](https://learn.microsoft.com/en-us/previous-versions/sql/sql-server-2005/ms175367(v=sql.90)) cube. After that, you will handle the PivotGridV2 events and call the `saveAsExcel()` method to export the data to Excel. {% if site.core %}Finally, you can run the sample code in [Telerik REPL](https://netcorerepl.telerik.com/) and continue exploring the components.{% endif %}
+You will create a [PivotContainer]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.pivotcontainerbuilder) that will hold the [PivotConfiguratorV2]({% slug htmlhelpers_pivotgridv2_aspnetcore_configurator %}), the PivotGridV2 component, and the [PivotConfiguratorButton]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.pivotconfiguratorbuttonbuilder). Next, you will define the PivotConfiguratorV2 and initialize the PivotGridV2 component configured for Ajax data binding to an [Online Analytical Processing (OLAP)](https://learn.microsoft.com/en-us/previous-versions/sql/sql-server-2005/ms175367(v=sql.90)) cube. After that, you will handle the PivotGridV2 events and call the `saveAsExcel()` method to export the data to Excel. {% if site.core %}Finally, you can run the sample code in [Telerik REPL](https://netcorerepl.telerik.com/) and continue exploring the components.{% endif %}
 
  ![Sample Telerik UI for {{ site.framework }} PivotGridV2](./images/pivotgridv2-getting-started.png)
 
@@ -40,7 +40,7 @@ Optionally, you can structure the View content by adding the desired HTML elemen
 
 ## 2. Declare the PivotContainer and PivotConfiguratorButton
 
-Declare the [PivotContainer](https://docs.telerik.com/{{ site.platform }}/api/pivotcontainer) that will hold the pivot configurator component and the [PivotConfiguratorButton](https://docs.telerik.com/{{ site.platform }}/api/pivotconfiguratorbutton) that toggles the visibility of the related PivotConfiguratorV2.
+Declare the [PivotContainer]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.pivotcontainerbuilder) that will hold the pivot configurator component and the [PivotConfiguratorButton]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.pivotconfiguratorbuttonbuilder) that toggles the visibility of the related PivotConfiguratorV2.
 
 ```HtmlHelper
     @(Html.Kendo().PivotContainer()
@@ -173,7 +173,7 @@ Define the component into the PivotContainer declaration:
 
 ## 5. Handle the PivotGridV2 Events
 
-The PivotGrid exposes [events](/api/kendo.mvc.ui.fluent/pivotgridv2eventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `DataBound` event to access the OLAP cube data.
+The PivotGrid exposes [events](/api/kendo.mvc.ui.fluent.pivotgridv2eventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `DataBound` event to access the OLAP cube data.
 
 ```HtmlHelper
      @(Html.Kendo().PivotGridV2()
@@ -220,7 +220,7 @@ You can reference the PivotGridV2 instances that you have created and build on t
         </script>
     ```
 
-1. Use the [PivotGridV2 client-side API](https://docs.telerik.com/kendo-ui/api/ui/pivotgridv2#methods) to control the behavior of the component. In this example, you will use the `saveAsPDF()` method to export the PivotGridV2 data to PDF (for example, when a button is clicked).
+1. Use the [PivotGridV2 client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pivotgridv2#methods) to control the behavior of the component. In this example, you will use the `saveAsPDF()` method to export the PivotGridV2 data to PDF (for example, when a button is clicked).
 
     ```HtmlHelper
         @(Html.Kendo().Button()
@@ -267,9 +267,9 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Binding the PivotGridV2 for {{ site.framework }} to Local Data (Demo)](https://demos.telerik.com/{{ site.platform }}/pivotgridv2/local-flat-data-binding)
-* [Client-Side API of the PivotGridV2](https://docs.telerik.com/kendo-ui/api/ui/pivotgridv2)
-* [Server-Side API of the PivotGridV2](/api/pivotgridv2)
+* [Client-Side API of the PivotGridV2](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pivotgridv2)
+* [Server-Side API of the PivotGridV2](/api/kendo.mvc.ui.fluent.pivotgridv2builder-1)
 {% if site.core %}
-* [Server-Side API of the PivotGridV2 TagHelper](/api/taghelpers/pivotgridv2)
+* [Server-Side API of the PivotGridV2 TagHelper](/api/kendo.mvc.taghelpers.pivotgridv2taghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

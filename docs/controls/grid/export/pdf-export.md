@@ -340,7 +340,7 @@ The following example demonstrates how to handle custom fonts.
 
 ## Exclude Column From Exporting
 
-In some scenarios, you might want to hide given column or multiple columns from being exported. This can be achieved using the [Exportable](https://docs.telerik.com/kendo-ui/api/ui/grid/configuration/columns#columnsexportable) setting.
+In some scenarios, you might want to hide given column or multiple columns from being exported. This can be achieved using the [Exportable](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid/configuration/columns#columnsexportable) setting.
 
 It can also be set to an Object containing different values for Excel and PDF exporting modes, providing separate options for each:
 

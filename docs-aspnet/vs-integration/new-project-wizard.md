@@ -94,7 +94,7 @@ The following project templates are available:
         </tr>
         <tr>
             <td><strong>Blank</strong></td>
-            <td><p>The Blank template allows you to quickly scaffold Telerik UI for ASP.NET Core applications.</p><p>The template has the package references and the client-side resources loaded in the <code>_Layout.cshtml</code> file. It also features the expected <a href="https://docs.telerik.com/{{ site.platform }}/installation/json-serialization">JSON serialization configuration</a> in the <code>Program.cs</code> file. The default editor templates are included in the <code>~Views\Shared\EditorTemplates</code> folder.</p></td>
+            <td><p>The Blank template allows you to quickly scaffold Telerik UI for ASP.NET Core applications.</p><p>The template has the package references and the client-side resources loaded in the <code>_Layout.cshtml</code> file. It also features the expected <a href="{{ site.product_url }}/documentation/installation/json-serialization">JSON serialization configuration</a> in the <code>Program.cs</code> file. The default editor templates are included in the <code>~Views\Shared\EditorTemplates</code> folder.</p></td>
         </tr>
         <tr>
             <td><strong>Standard</strong></td>
@@ -104,7 +104,7 @@ The following project templates are available:
                     <li> A Responsive Panel and Menu in <code>_Layout.cshtml</code>.</li>
                     <li> A PanelBar in <code>Index.cshtml</code>.</li>
                     <li> A TabStrip in <code>Contact.cshtml</code>.</li>
-                    <li> An HTML styled with <a href="https://docs.telerik.com/{{ site.platform }}/knowledge-base/cards">Cards</a> in <code>About.cshtml</code>.</li>
+                    <li> An HTML styled with <a href="{{ site.product_url }}/documentation/knowledge-base/cards">Cards</a> in <code>About.cshtml</code>.</li>
                 </ul>
             </td>
         </tr>
@@ -115,7 +115,7 @@ The following project templates are available:
                     <li> A Menu in <code>_Layout.cshtml</code>.</li>
                     <li> A Detail Grid with a TabStrip in <code>Index.cshtml</code>.</li>
                     <li> A Child Grid in <code>_Child_Grid.cshtml</code>.</li>
-                    <li> A <a href='https://docs.telerik.com/{{ site.platform }}/html-helpers/helper-basics/deferred-initialization#deferring-components-globally' target="_blank">DeferredToScriptFiles</a> setting in <code>Program.cs</code>.
+                    <li> A <a href='{{ site.product_url }}/documentation/html-helpers/helper-basics/deferred-initialization#deferring-components-globally' target="_blank">DeferredToScriptFiles</a> setting in <code>Program.cs</code>.
                     </li>
                     <li>
                        A <code>KendoDeferredScripts</code> Middleware in <code>Program.cs</code>.
@@ -148,15 +148,15 @@ The following project templates are available:
         </tr>
         <tr>
             <td><strong>Admin</strong></td>
-            <td><p>The Admin template lets you jump quickly into the action of a complete app developed using Telerik UI for ASP.NET Core.</p><p>The Admin is a Razor Pages template configured with <a href="https://docs.telerik.com/aspnet-core/tag-helpers/overview">TagHelpers</a>. It features:</p>
+            <td><p>The Admin template lets you jump quickly into the action of a complete app developed using Telerik UI for ASP.NET Core.</p><p>The Admin is a Razor Pages template configured with <a href="https://www.telerik.com/aspnet-core-ui/documentation/tag-helpers/overview">TagHelpers</a>. It features:</p>
                 <ul>
                     <li>Everything from the <strong>Blank Project</strong>.</li>
                     <li>Authentication functionallity (Registration, Login, and Logout) in <code>Areas/Login/Pages</code>.</li>
-                    <li>A navigation that is created by using the <a href="https://docs.telerik.com/aspnet-core/tag-helpers/navigation/drawer/overview">Drawer</a> and <a href="https://docs.telerik.com/aspnet-core/tag-helpers/navigation/appbar/overview">AppBar</a> components.</li>
-                    <li>A <a href="https://docs.telerik.com/aspnet-core/tag-helpers/layout/tilelayout/overview">TileLayout</a> with <a href="https://docs.telerik.com/aspnet-core/styles-and-layout/cards">Cards</a>, <a href="https://docs.telerik.com/aspnet-core/tag-helpers/gauges/arcgauge/overview">Arc Gauge</a>, <a href="https://docs.telerik.com/aspnet-core/tag-helpers/charts/overview">Chart</a> and <a href="https://docs.telerik.com/aspnet-core/tag-helpers/data-management/grid/overview">Grid</a> in <code>Index.cshtml</code>.</li>
-                    <li>A <a href="https://docs.telerik.com/aspnet-core/tag-helpers/layout/tilelayout/overview">TileLayout</a> with a variety of <a href="https://docs.telerik.com/aspnet-core/tag-helpers/charts/overview">Charts</a> and <a href="https://docs.telerik.com/aspnet-core/tag-helpers/gauges/radialgauge/overview">Gauges</a> in <code>Performance.cshtml</code>.</li>
-                    <li>A <a href="https://docs.telerik.com/aspnet-core/tag-helpers/layout/tilelayout/overview">TileLayout</a> with <a href="https://docs.telerik.com/aspnet-core/tag-helpers/charts/overview">Bubble Chart</a> and <a href="https://docs.telerik.com/aspnet-core/html-helpers/data-management/listview/overview">ListView</a> with editable <a href="https://docs.telerik.com/aspnet-core/styles-and-layout/cards">Cards</a> in <code>Products.cshtml</code> as well as <a href="https://docs.telerik.com/aspnet-core/tag-helpers/data-management/pager/overview">Pager</a> and search panel.</li>
-                    <li>A <a href="https://docs.telerik.com/aspnet-core/tag-helpers/layout/tilelayout/overview">TileLayout</a> with <a href="https://docs.telerik.com/aspnet-core/tag-helpers/layout/form/overview">Form</a> and <a href="https://docs.telerik.com/aspnet-core/tag-helpers/scheduling/calendar/overview">Calendar</a> in <code>Settings.cshtml</code>.</li>
+                    <li>A navigation that is created by using the <a href="https://www.telerik.com/aspnet-core-ui/documentation/tag-helpers/navigation/drawer/overview">Drawer</a> and <a href="https://www.telerik.com/aspnet-core-ui/documentation/tag-helpers/navigation/appbar/overview">AppBar</a> components.</li>
+                    <li>A <a href="https://www.telerik.com/aspnet-core-ui/documentation/tag-helpers/layout/tilelayout/overview">TileLayout</a> with <a href="https://www.telerik.com/aspnet-core-ui/documentation/styles-and-layout/cards">Cards</a>, <a href="https://www.telerik.com/aspnet-core-ui/documentation/tag-helpers/gauges/arcgauge/overview">Arc Gauge</a>, <a href="https://www.telerik.com/aspnet-core-ui/documentation/tag-helpers/charts/overview">Chart</a> and <a href="https://www.telerik.com/aspnet-core-ui/documentation/tag-helpers/data-management/grid/overview">Grid</a> in <code>Index.cshtml</code>.</li>
+                    <li>A <a href="https://www.telerik.com/aspnet-core-ui/documentation/tag-helpers/layout/tilelayout/overview">TileLayout</a> with a variety of <a href="https://www.telerik.com/aspnet-core-ui/documentation/tag-helpers/charts/overview">Charts</a> and <a href="https://www.telerik.com/aspnet-core-ui/documentation/tag-helpers/gauges/radialgauge/overview">Gauges</a> in <code>Performance.cshtml</code>.</li>
+                    <li>A <a href="https://www.telerik.com/aspnet-core-ui/documentation/tag-helpers/layout/tilelayout/overview">TileLayout</a> with <a href="https://www.telerik.com/aspnet-core-ui/documentation/tag-helpers/charts/overview">Bubble Chart</a> and <a href="https://www.telerik.com/aspnet-core-ui/documentation/html-helpers/data-management/listview/overview">ListView</a> with editable <a href="https://www.telerik.com/aspnet-core-ui/documentation/styles-and-layout/cards">Cards</a> in <code>Products.cshtml</code> as well as <a href="https://www.telerik.com/aspnet-core-ui/documentation/tag-helpers/data-management/pager/overview">Pager</a> and search panel.</li>
+                    <li>A <a href="https://www.telerik.com/aspnet-core-ui/documentation/tag-helpers/layout/tilelayout/overview">TileLayout</a> with <a href="https://www.telerik.com/aspnet-core-ui/documentation/tag-helpers/layout/form/overview">Form</a> and <a href="https://www.telerik.com/aspnet-core-ui/documentation/tag-helpers/scheduling/calendar/overview">Calendar</a> in <code>Settings.cshtml</code>.</li>
                 </ul>
             </td>
         </tr>
@@ -232,7 +232,7 @@ The following project templates are available:
                     <li> A Responsive Panel and Menu in <code>_Layout.cshtml</code>.</li>
                     <li> A PanelBar in <code>Index.cshtml</code>.</li>
                     <li> A TabStrip in <code>Contact.cshtml</code>.</li>
-                    <li> An HTML styled with <a href="https://docs.telerik.com/{{ site.platform }}/knowledge-base/cards">Cards</a> in <code>About.cshtml</code>.</li>
+                    <li> An HTML styled with <a href="{{ site.product_url }}/documentation/knowledge-base/cards">Cards</a> in <code>About.cshtml</code>.</li>
                 </ul>
             </td>
         </tr>
@@ -272,11 +272,11 @@ The following project templates are available:
                 <ul>
                     <li>Everything from the <strong>Blank Project</strong>.</li>
                     <li>Authentication functionallity (Registration, Login, and Logout) in <code>Views/Account</code>.</li>
-                    <li>A navigation that is created by using the <a href="https://docs.telerik.com/aspnet-mvc/html-helpers/navigation/drawer/overview">Drawer</a> and <a href="https://docs.telerik.com/aspnet-mvc/html-helpers/navigation/appbar/overview">AppBar</a> components.</li>
-                    <li>A <a href="https://docs.telerik.com/aspnet-mvc/html-helpers/layout/tilelayout/overview">TileLayout</a> with <a href="https://www.telerik.com/aspnet-mvc/documentation/styles-and-layout/cards">Cards</a>, <a href="https://docs.telerik.com/aspnet-mvc/html-helpers/gauges/arcgauge/overview">Arc Gauge</a>, <a href="https://docs.telerik.com/aspnet-mvc/html-helpers/charts/overview">Chart</a> and <a href="https://docs.telerik.com/aspnet-mvc/html-helpers/data-management/grid/overview">Grid</a> in <code>Index.cshtml</code>.</li>
-                    <li>A <a href="https://docs.telerik.com/aspnet-mvc/html-helpers/layout/tilelayout/overview">TileLayout</a> with a variety of <a href="https://docs.telerik.com/aspnet-mvc/html-helpers/charts/overview">Charts</a> and <a href="https://docs.telerik.com/aspnet-mvc/html-helpers/gauges/radialgauge/overview">Gauges</a> in <code>Performance.cshtml</code>.</li>
-                    <li>A <a href="https://docs.telerik.com/aspnet-mvc/html-helpers/layout/tilelayout/overview">TileLayout</a> with <a href="https://docs.telerik.com/aspnet-mvc/html-helpers/charts/overview">Bubble Chart</a> and <a href="https://docs.telerik.com/aspnet-mvc/html-helpers/data-management/listview/overview">ListView</a> with editable <a href="https://www.telerik.com/aspnet-mvc/documentation/styles-and-layout/cards">Cards</a> in <code>Products.cshtml</code> as well as <a href="https://docs.telerik.com/aspnet-mvc/html-helpers/data-management/pager/overview">Pager</a> and search panel.</li>
-                    <li>A <a href="https://docs.telerik.com/aspnet-mvc/html-helpers/layout/tilelayout/overview">TileLayout</a> with <a href="https://docs.telerik.com/aspnet-mvc/html-helpers/layout/form/overview">Form</a> and <a href="https://docs.telerik.com/aspnet-mvc/html-helpers/scheduling/calendar/overview">Calendar</a> in <code>Settings.cshtml</code>.</li>
+                    <li>A navigation that is created by using the <a href="https://www.telerik.com/aspnet-mvc/documentation/html-helpers/navigation/drawer/overview">Drawer</a> and <a href="https://www.telerik.com/aspnet-mvc/documentation/html-helpers/navigation/appbar/overview">AppBar</a> components.</li>
+                    <li>A <a href="https://www.telerik.com/aspnet-mvc/documentation/html-helpers/layout/tilelayout/overview">TileLayout</a> with <a href="https://www.telerik.com/aspnet-mvc/documentation/styles-and-layout/cards">Cards</a>, <a href="https://www.telerik.com/aspnet-mvc/documentation/html-helpers/gauges/arcgauge/overview">Arc Gauge</a>, <a href="https://www.telerik.com/aspnet-mvc/documentation/html-helpers/charts/overview">Chart</a> and <a href="https://www.telerik.com/aspnet-mvc/documentation/html-helpers/data-management/grid/overview">Grid</a> in <code>Index.cshtml</code>.</li>
+                    <li>A <a href="https://www.telerik.com/aspnet-mvc/documentation/html-helpers/layout/tilelayout/overview">TileLayout</a> with a variety of <a href="https://www.telerik.com/aspnet-mvc/documentation/html-helpers/charts/overview">Charts</a> and <a href="https://www.telerik.com/aspnet-mvc/documentation/html-helpers/gauges/radialgauge/overview">Gauges</a> in <code>Performance.cshtml</code>.</li>
+                    <li>A <a href="https://www.telerik.com/aspnet-mvc/documentation/html-helpers/layout/tilelayout/overview">TileLayout</a> with <a href="https://www.telerik.com/aspnet-mvc/documentation/html-helpers/charts/overview">Bubble Chart</a> and <a href="https://www.telerik.com/aspnet-mvc/documentation/html-helpers/data-management/listview/overview">ListView</a> with editable <a href="https://www.telerik.com/aspnet-mvc/documentation/styles-and-layout/cards">Cards</a> in <code>Products.cshtml</code> as well as <a href="https://www.telerik.com/aspnet-mvc/documentation/html-helpers/data-management/pager/overview">Pager</a> and search panel.</li>
+                    <li>A <a href="https://www.telerik.com/aspnet-mvc/documentation/html-helpers/layout/tilelayout/overview">TileLayout</a> with <a href="https://www.telerik.com/aspnet-mvc/documentation/html-helpers/layout/form/overview">Form</a> and <a href="https://www.telerik.com/aspnet-mvc/documentation/html-helpers/scheduling/calendar/overview">Calendar</a> in <code>Settings.cshtml</code>.</li>
                 </ul>
             </td>
         </tr>
@@ -323,7 +323,7 @@ If you need the Modernizr in your application, remove the existing Modernizr and
 When you select a theme, you can select between three main themes: Default, Bootstrap, and Material. In addition to the styles of the main theme, you can select a specific swatch. A swatch is a set of variables which customize the appearance of the selected main visual theme.
 
 * [Using the Build Process of the Themes]({% slug sassbasedthemes_overview %})
-* [How Do I Know Which SASS Theme Corresponds to My Current LESS Theme?](https://docs.telerik.com/aspnet-mvc/styles-and-layout/less-themes-migration#how-do-i-know-which-sass-theme-corresponds-to-my-current-less-theme)
+* [How Do I Know Which SASS Theme Corresponds to My Current LESS Theme?](https://www.telerik.com/aspnet-mvc/documentation/styles-and-layout/less-themes-migration#how-do-i-know-which-sass-theme-corresponds-to-my-current-less-theme)
 {% endif %}
 
 ## Install or Update License Key

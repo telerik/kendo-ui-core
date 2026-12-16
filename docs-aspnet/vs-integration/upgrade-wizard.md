@@ -39,7 +39,7 @@ The **Information Page** of the Upgrade Project Wizard describes the files and a
 On the next page, the Wizard lists all projects from the solution that use {{ site.product }}. This enables you to choose the projects that will be updated and the version to which they will be upgraded. You can select the new version from the locally installed distributions or the ones available on the NuGet feed. It is recommended to upgrade all projects to the selected version. 
 
 {% if site.mvc %} 
-The Compatibility button will invoke the [Upgrade API Analyzer tool](https://docs.telerik.com/aspnet-mvc/vs-integration/upgrade-api-analyzer):
+The Compatibility button will invoke the [Upgrade API Analyzer tool](https://www.telerik.com/aspnet-mvc/documentation/vs-integration/upgrade-api-analyzer):
 
 > The listed projects target all MVC versions that are supported. When you complete the Wizard, all selected projects will be updated.
 {% endif %}

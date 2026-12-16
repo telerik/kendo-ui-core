@@ -11,7 +11,7 @@ components: ["citation"]
 
 In applications powered by Retrieval-Augmented Generation (RAG), such as legal research, medical information, or financial analysis, users must be able to trace every AI claim to a real source.
 
-The [Citation component](/api/citation) places an inline reference chip directly within AI-generated text. Clicking or hovering the chip opens a popover with complete details for each cited resource, giving readers evidence without leaving the page.
+The [Citation component](/api/kendo.mvc.ui.fluent.citationbuilder) places an inline reference chip directly within AI-generated text. Clicking or hovering the chip opens a popover with complete details for each cited resource, giving readers evidence without leaving the page.
 
 ## Configuration
 
@@ -48,8 +48,8 @@ Add [`Description`](/api/citation/sources) to each source so users have enough c
 
 * [Citation Demo for {{ site.framework }}](https://demos.telerik.com/{{ site.platform }}/llm_kit/citation)
 * [LLM Kit Overview]({% slug htmlhelpers_llmkit_aspnetcore %})
-* [Server-Side API of the Citation HtmlHelper](/api/citation)
+* [Server-Side API of the Citation HtmlHelper](/api/kendo.mvc.ui.fluent.citationbuilder)
 {% if site.core %}
-* [Server-Side API of the Citation TagHelper](/api/taghelpers/citation)
+* [Server-Side API of the Citation TagHelper](/api/kendo.mvc.taghelpers.citationtaghelper)
 {% endif %}
 * [JavaScript API Reference of the Citation](/api/ui/citation)

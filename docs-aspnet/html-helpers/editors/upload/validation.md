@@ -67,4 +67,4 @@ Internet Explorer versions prior to version 10 provide no information on the fil
 ## See Also
 
 * [File Validation by the Upload HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/upload/validation)
-* [Server-Side API](/api/upload)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.uploadbuilder)

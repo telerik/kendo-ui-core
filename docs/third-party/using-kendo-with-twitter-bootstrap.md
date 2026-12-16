@@ -16,7 +16,7 @@ The [Kendo UI components](https://demos.telerik.com/kendo-ui/) can be used seaml
 
 To replicate the look and feel of Bootstrap in Kendo UI, follow the steps below:
 
-  1. Use the [`Kendo Bootstrap`](https://docs.telerik.com/kendo-ui/styles-and-layout/sass-themes/overview) theme which applies the Bootstrap colors to the Kendo UI components and choose a theme swatch at your preference. The `Kendo Bootstrap` styles Kendo UI to match the default Bootstrap look and feel. 
+  1. Use the [`Kendo Bootstrap`](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/sass-themes/overview) theme which applies the Bootstrap colors to the Kendo UI components and choose a theme swatch at your preference. The `Kendo Bootstrap` styles Kendo UI to match the default Bootstrap look and feel.
 
 The following example demonstrates the necessary link to these stylesheets.
 

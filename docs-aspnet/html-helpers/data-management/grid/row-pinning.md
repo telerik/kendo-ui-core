@@ -328,5 +328,5 @@ As an alternative to the built-in pin column, you can use the built-in context m
 {% endif %}
 * [Row Pinning in the {{ site.product }} Grid (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/row-pinning)
 * [Grid Events]({% slug grid_events %})
-* [Server-side API](/api/grid)
-* [Client-side API of the Grid](https://docs.telerik.com/kendo-ui/api/ui/grid)
+* [Server-side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Client-side API of the Grid](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid)

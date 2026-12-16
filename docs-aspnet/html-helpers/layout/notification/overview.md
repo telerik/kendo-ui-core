@@ -139,4 +139,4 @@ The following example demonstrates the basic configuration of the Notification.
 ## See Also
 
 * [Using the API of the Notification HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/notification/api)
-* [Server-Side API](/api/notification)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.notificationbuilder)

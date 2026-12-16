@@ -202,7 +202,7 @@ How to mark individual steps as failed in Kendo UI Stepper widget? Control and c
 ### steps.icon `String|Object`
 
 Defines a name of an existing icon in the Kendo UI theme sprite. The icon will be displayed in the indicator element of that Step.
-For a list of available icon names, please refer to the [Web Font Icons article](https://docs.telerik.com/kendo-ui/styles-and-layout/icons-web).
+For a list of available icon names, please refer to the [Web Font Icons article](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/icons-web).
 
 
 Set this option to an icon descriptor such as `{ name: "gear", variant: "outline" }`. The `variant` can be `outline`, `solid`, or `duotone`; it applies to SVG rendering and is ignored for font icons.
@@ -398,7 +398,7 @@ How to set default active step in Kendo UI Stepper widget? Set or configure the 
 ### steps.successIcon `String|Object`
 
 Defines a name of an existing icon in the Kendo UI theme sprite. The icon will be displayed in the indicator element of that Step, when the step is a previous one and it does not have an error.
-For a list of available icon names, please refer to the [Web Font Icons article](https://docs.telerik.com/kendo-ui/styles-and-layout/icons-web).
+For a list of available icon names, please refer to the [Web Font Icons article](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/icons-web).
 
 
 Set this option to an icon descriptor such as `{ name: "gear", variant: "outline" }`. The `variant` can be `outline`, `solid`, or `duotone`; it applies to SVG rendering and is ignored for font icons.

@@ -878,7 +878,7 @@ How do I configure individual steps in a Kendo UI Wizard with custom forms? Conf
 ### steps.icon `String|Object`
 
 Defines a name of an existing icon in the Kendo UI theme sprite. The icon will be displayed in the Stepper step element.
-For a list of available icon names, please refer to the [Web Font Icons article](https://docs.telerik.com/kendo-ui/styles-and-layout/icons-web).
+For a list of available icon names, please refer to the [Web Font Icons article](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/icons-web).
 
 
 Set this option to an icon descriptor such as `{ name: "gear", variant: "outline" }`. The `variant` can be `outline`, `solid`, or `duotone`; it applies to SVG rendering and is ignored for font icons.

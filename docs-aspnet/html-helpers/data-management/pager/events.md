@@ -9,9 +9,9 @@ position: 6
 
 # Events
 
-You can subscribe to [the Pager's Change event](/api/kendo.mvc.ui.fluent/pagereventbuilder) and then use it to further customize the behavior of the Pager.
+You can subscribe to [the Pager's Change event](/api/kendo.mvc.ui.fluent.pagereventbuilder) and then use it to further customize the behavior of the Pager.
 
-The example below demonstrates how to use the [`Change` event](/api/kendo.mvc.ui.fluent/pagereventbuilder#changesystemstring) that the Pager fire when the user interacts with it.
+The example below demonstrates how to use the [`Change` event](/api/kendo.mvc.ui.fluent.pagereventbuilder#kendo_mvc_ui_fluent_pagereventbuilder_change_system_func_system_object_system_object_) that the Pager fire when the user interacts with it.
 
 ```HtmlHelper
 	@(Html.Kendo().Pager()
@@ -39,7 +39,7 @@ The example below demonstrates how to use the [`Change` event](/api/kendo.mvc.ui
 
 ## Next Steps
 
-* [API for Configuring the Pager Events](/api/kendo.mvc.ui.fluent/pagereventbuilder)
+* [API for Configuring the Pager Events](/api/kendo.mvc.ui.fluent.pagereventbuilder)
 
 ## See Also
 

@@ -9,7 +9,7 @@ position: 7
 
 # Reorder Rows through Click-Move-Click
 
-As of {{ site.product }} UI R2 SP1 2023, users can reorder the Gantt's TreeList rows by using the click-move-click functionality provided by the [`Editable.ClickMoveClick`](/api/kendo.mvc.ui.fluent/gantteditablesettingsbuilder#clickmoveclicksystemboolean) option. To use this functionality, you must also add a `.Draggable()` column that allows the draggable icon to appear. Once enabled, users can move the row by clicking the icon to start moving the row, and then clicking again to place the row in its new position.
+As of {{ site.product }} UI R2 SP1 2023, users can reorder the Gantt's TreeList rows by using the click-move-click functionality provided by the [`Editable.ClickMoveClick`](/api/kendo.mvc.ui.fluent.gantteditablesettingsbuilder{% if site.core %}-2{% endif %}#kendo_mvc_ui_fluent_gantteditablesettingsbuilder{% if site.core %}_2{% endif %}_clickmoveclick_system_boolean_) option. To use this functionality, you must also add a `.Draggable()` column that allows the draggable icon to appear. Once enabled, users can move the row by clicking the icon to start moving the row, and then clicking again to place the row in its new position.
 
 ```HtmlHelper
     @(Html.Kendo().Gantt<TaskViewModel, DependencyViewModel>()
@@ -109,7 +109,7 @@ As of {{ site.product }} UI R2 SP1 2023, users can reorder the Gantt's TreeList 
 
 # Reorder Rows by Dragging and Dropping
 
-You can enable users to reorder the Gantt's TreeList rows by using the drag and drop functionality provided by the [`.Editable.Reorder`](/api/kendo.mvc.ui.fluent/gantteditablesettingsbuilder#reordersystemboolean) configuration option.
+You can enable users to reorder the Gantt's TreeList rows by using the drag and drop functionality provided by the [`.Editable.Reorder`](/api/kendo.mvc.ui.fluent.gantteditablesettingsbuilder{% if site.core %}-2{% endif %}#kendo_mvc_ui_fluent_gantteditablesettingsbuilder{% if site.core %}_2{% endif %}_reorder_system_boolean_) configuration option.
 
 The following example demonstrates how you can reorder the TreeList rows of the Gantt component using drag and drop:
 

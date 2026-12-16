@@ -68,7 +68,7 @@ To see this functionality in action, check the [Grid Column Menu demo](https://d
 
 ## Column Grouping
 
-Starting with {{ site.product }} R2 SP1 2023, the Grid column menu provides an option that lets users group or ungroup the Grid by the target column. To display this option in the column menu, enable grouping through the [`Groupable`](/api/kendo.mvc.ui.fluent/gridbuilder#groupable) configuration.
+Starting with {{ site.product }} R2 SP1 2023, the Grid column menu provides an option that lets users group or ungroup the Grid by the target column. To display this option in the column menu, enable grouping through the [`Groupable`](/api/kendo.mvc.ui.fluent.gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_groupable) configuration.
 
 ## Column Title Sorting
 

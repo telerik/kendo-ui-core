@@ -9,11 +9,11 @@ position: 4
 
 # Layout Containers
 
-The Telerik UI TileLayout for {{ site.framework }} component tiles are configured by using the [`Containers`](/api/kendo.mvc.ui.fluent/tilelayoutbuilder#containerssystemaction) configurator. 
+The Telerik UI TileLayout for {{ site.framework }} component tiles are configured by using the [`Containers`](/api/kendo.mvc.ui.fluent.tilelayoutbuilder#kendo_mvc_ui_fluent_tilelayoutbuilder_containers_system_action_) configurator.
 
 ## Dimensions
 
-Each tile can span across several rows and columns. The space that the tile takes up is determined by its container [`RowSpan()`](/api/kendo.mvc.ui.fluent/tilelayoutcontainerbuilder#rowspansystemdouble) and [`ColSpan()`](/api/kendo.mvc.ui.fluent/tilelayoutcontainerbuilder#colspansystemdouble).
+Each tile can span across several rows and columns. The space that the tile takes up is determined by its container [`RowSpan()`](/api/kendo.mvc.ui.fluent.tilelayoutcontainerbuilder#kendo_mvc_ui_fluent_tilelayoutcontainerbuilder_rowspan_system_double_) and [`ColSpan()`](/api/kendo.mvc.ui.fluent.tilelayoutcontainerbuilder#kendo_mvc_ui_fluent_tilelayoutcontainerbuilder_colspan_system_double_).
 
 ## Headers
 
@@ -21,11 +21,11 @@ The tiles can be configured with our without headers.
 
 > Headers are required if using the `Reorderable()` functionality of the widget.
 
-The headers render their content via the [`Header.Text()`](/api/kendo.mvc.ui.fluent/tilelayoutcontainerheadersettingsbuilder#textsystemstring) which is plain text or by utilizing a [`Header.Template()`](/api/kendo.mvc.ui.fluent/tilelayoutcontainerheadersettingsbuilder#templatesystemstring) or [`Header.TemplateId()`](/api/kendo.mvc.ui.fluent/tilelayoutcontainerheadersettingsbuilder#templateidsystemstring).
+The headers render their content via the [`Header.Text()`](/api/kendo.mvc.ui.fluent.tilelayoutcontainerheadersettingsbuilder#kendo_mvc_ui_fluent_tilelayoutcontainerheadersettingsbuilder_text_system_string_) which is plain text or by utilizing a [`Header.Template()`](/api/kendo.mvc.ui.fluent.tilelayoutcontainerheadersettingsbuilder#kendo_mvc_ui_fluent_tilelayoutcontainerheadersettingsbuilder_template_system_string_) or [`Header.TemplateId()`](/api/kendo.mvc.ui.fluent.tilelayoutcontainerheadersettingsbuilder#kendo_mvc_ui_fluent_tilelayoutcontainerheadersettingsbuilder_templateid_system_string_).
 
 ## Body content
 
-The main tile content is rendered from the [`BodyTemplate()`](/api/kendo.mvc.ui.fluent/tilelayoutcontainerbuilder#bodytemplatesystemstring) that can also be plain text or a complex template with widgets in it. for complex widgets, the [`BodyTemplateId()`](/api/kendo.mvc.ui.fluent/tilelayoutcontainerbuilder#bodytemplateidsystemstring) might be more suitable.
+The main tile content is rendered from the [`BodyTemplate()`](/api/kendo.mvc.ui.fluent.tilelayoutcontainerbuilder#kendo_mvc_ui_fluent_tilelayoutcontainerbuilder_bodytemplate_system_string_) that can also be plain text or a complex template with widgets in it. for complex widgets, the [`BodyTemplateId()`](/api/kendo.mvc.ui.fluent.tilelayoutcontainerbuilder#kendo_mvc_ui_fluent_tilelayoutcontainerbuilder_bodytemplateid_system_string_) might be more suitable.
 
 > When using widgets inside the template, their `ToClientTemplate()` method needs to be called.
 
@@ -58,6 +58,6 @@ To override any of the classes, add your own or remove some, insert the new defi
 ## See Also
 
 * [Overview of the Tile Layout (Demo)](https://demos.telerik.com/kendo-ui/tilelayout/index)
-* [API Reference of the Tile Layout](/api/tilelayout)
+* [API Reference of the Tile Layout](/api/kendo.mvc.ui.fluent.tilelayoutbuilder)
 * [Resizing]({% slug htmlhelpers_aspnet_tilelayout_resizing %})
 * [Reordering]({% slug htmlhelpers_aspnet_tilelayout_reordering %})

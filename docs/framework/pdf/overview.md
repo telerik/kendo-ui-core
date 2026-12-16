@@ -72,7 +72,7 @@ For more information on the provided browser support, see the [Web Browser Suppo
 
 * [Getting Started with the PDF Export]({% slug getting_started_kendoui_pdf_export %})
 * [PDF Options JavaScript API Reference](/api/drawing/pdfoptions)
-* [Knowledge Base](https://docs.telerik.com/kendo-ui/knowledge-base)
+* [Knowledge Base](https://www.telerik.com/kendo-jquery-ui/documentation/knowledge-base)
 
 ## See Also
 

@@ -78,12 +78,12 @@ We leverage leading commercial tools to automatically monitor and update third-p
 Content Security Policy (CSP) is a critical security measure that helps detect and mitigate the risks of content injection vulnerabilities, such as cross-site scripting (XSS) and data injection attacks. Telerik and Kendo UI components are designed to be CSP-compliant, ensuring secure integration into customer projects.
 
 For more detailed information on CSP compliance for Kendo UI for jQuery, refer to the following article:
-- [Kendo UI for jQuery - Content Security Policy](https://docs.telerik.com/kendo-ui/intro/widget-basics/content-security-policy) - This resource provides guidelines on how to configure your web application to comply with CSP requirements when using Kendo UI for jQuery components.
+- [Kendo UI for jQuery - Content Security Policy](https://www.telerik.com/kendo-jquery-ui/documentation/intro/widget-basics/content-security-policy) - This resource provides guidelines on how to configure your web application to comply with CSP requirements when using Kendo UI for jQuery components.
 
 The [`Kendo UI for jQuery R1 2023 release`](https://www.telerik.com/support/whats-new/kendo-ui/release-history/kendo-ui-r1-2023-(version-2023-1-117)) addresses the content security policy issues related to the `usafe-eval` directive for all its components except for the Spreadsheet.
 
 More detailed information on Content Security Policy (CSP) Templates for Kendo UI for jQuery, you can find at the following article:
-- [Kendo UI for jQuery - Content Security Policy](https://docs.telerik.com/kendo-ui/intro/widget-basics/content-security-policy) - This guide demonstrates how to define `single-line functional CSP templates`, also `specify CSP templates with simple operations and complex logic`, as well as `convert existing templates into CSP-compatible ones`.
+- [Kendo UI for jQuery - Content Security Policy](https://www.telerik.com/kendo-jquery-ui/documentation/intro/widget-basics/content-security-policy) - This guide demonstrates how to define `single-line functional CSP templates`, also `specify CSP templates with simple operations and complex logic`, as well as `convert existing templates into CSP-compatible ones`.
 
 
 ## OWASP Top 10 Alignment
@@ -96,7 +96,7 @@ Kendo UI for jQuery has a dedicated security-related article with security tips 
 
 The following article lists practical security tips for specific conponents.
 
-- [General Security Best Practices and Useful Tips for Kendo UI for jQuery components](https://docs.telerik.com/kendo-ui/security/security-and-validation)
+- [General Security Best Practices and Useful Tips for Kendo UI for jQuery components](https://www.telerik.com/kendo-jquery-ui/documentation/security/security-and-validation)
 
 For more detailed answers to common security-related questions, please refer to our [Security FAQ page]({%slug security/security-faq%}).      
  

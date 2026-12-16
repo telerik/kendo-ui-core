@@ -14,7 +14,7 @@ The following table lists the individual script files for the Kendo UI shared co
 
 | Component | Individual Scripts | Comments |
 | :---   | :---         | :---     |
-| [AngularJS Directives](https://docs.telerik.com/kendo-ui/AngularJS/introduction) | jquery.js | |
+| [AngularJS Directives](https://www.telerik.com/kendo-jquery-ui/documentation/AngularJS/introduction) | jquery.js | |
 | | kendo.core.js | |
 | | kendo.angular.js | |
 | [Core](https://github.com/telerik/kendo-ui-core) | jquery.js | |

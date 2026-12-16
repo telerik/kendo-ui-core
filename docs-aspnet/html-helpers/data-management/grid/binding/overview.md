@@ -109,7 +109,7 @@ The Grid component exposes two types of loading indicators:
 
 * The `GridLoaderType.LoadingPanel` adds an overlay element with a loading spinner over the main content of the Grid. This is the default type.
 
-* The `GridLoaderType.Skeleton` uses the [SkeletonContainer widget](https://docs.telerik.com/kendo-ui/controls/skeletoncontainer/overview) to show a simplified preview of each Grid cell. The `Skeleton` loading type helps users estimate how the content will look after loading completes. It also makes page load time appear shorter.
+* The `GridLoaderType.Skeleton` uses the [SkeletonContainer widget](https://www.telerik.com/kendo-jquery-ui/documentation/controls/skeletoncontainer/overview) to show a simplified preview of each Grid cell. The `Skeleton` loading type helps users estimate how the content will look after loading completes. It also makes page load time appear shorter.
 
 See the `Skeleton` loading type in action in the live demo:
 
@@ -117,9 +117,9 @@ See the `Skeleton` loading type in action in the live demo:
 
 ## See Also
 
-* [Server-Side API of the Grid HtmlHelper](/api/grid)
+* [Server-Side API of the Grid HtmlHelper](/api/kendo.mvc.ui.fluent.gridbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Grid TagHelper](/api/taghelpers/grid)
+* [Server-Side API of the Grid TagHelper](/api/kendo.mvc.taghelpers.gridtaghelper)
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Local Data Binding by the Grid for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/local-data-binding)

@@ -157,7 +157,7 @@ The following example demonstrates how to initialize the TaskBoard.
 | [Editing]({% slug htmlhelpers_taskboard_aspnetcore_editing %}) | The TaskBoard allows column and card editing. By default, editing in the TaskBoard is enabled for both columns and cards. |
 | [Resources]({% slug htmlhelpers_taskboard_aspnetcore_resources %}) | The component allows you to configure resources&mdash;optional metadata that can be associated with a card. |
 | [Search]({% slug htmlhelpers_taskboard_aspnetcore_search %}) | You can utilize a built-in search tool in the TaskBoard's toolbar that allows you to search through the cards data. |
-| [Templates]({% slug htmlhelpers_taskboard_aspnetcore_templates %}) | You are able to control the rendering of columns, cards, and popup headers with the use of [Kendo UI Templates](https://docs.telerik.com/kendo-ui/framework/templates/overview) or the [Template Component](https://docs.telerik.com/{{ site.platform }}/html-helpers/template/overview). |
+| [Templates]({% slug htmlhelpers_taskboard_aspnetcore_templates %}) | You are able to control the rendering of columns, cards, and popup headers with the use of [Kendo UI Templates](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview) or the [Template Component]({{ site.product_url }}/documentation/html-helpers/template/overview). |
 | [Toolbar]({% slug htmlhelpers_taskboard_aspnetcore_toolbar %}) | The built-in toolbar of the component allows you to use existing tools or to create new custom ones. |
 | [Accessibility]({% slug htmlhelpers_taskboard_accessibility %}) | The TaskBoard is accessible by screen readers and provides WAI-ARIA, Section 508, WCAG 2.2, and keyboard support. |
 | [Globalization]({% slug htmlhelpers_taskboard_aspnetcore_globalization %}) | The globalization process combines the translation of component messages (localization) with adapting them to specific cultures (internationalization and right-to-left support). |
@@ -175,10 +175,10 @@ The following example demonstrates how to initialize the TaskBoard.
 ## See Also
 
 * [Using the API of the TaskBoard for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/taskboard/api)
-* [Client-side API of the TaskBoard](https://docs.telerik.com/kendo-ui/api/ui/taskboard)
-* [Server-Side HtmlHelper API of the TaskBoard](/api/taskboard)
+* [Client-side API of the TaskBoard](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/taskboard)
+* [Server-Side HtmlHelper API of the TaskBoard](/api/kendo.mvc.ui.fluent.taskboardbuilder-2)
 {% if site.core %}
-* [Server-Side TagHelper API of the TaskBoard](/api/taghelpers/taskboard)
+* [Server-Side TagHelper API of the TaskBoard](/api/kendo.mvc.taghelpers.taskboardtaghelper)
 * [Forum Discussions](https://www.telerik.com/forums/aspnet-core-ui?tagId=1735)
 {% else %}
 * [Forum Discussions](https://www.telerik.com/forums/aspnet-mvc?tagId=1736)

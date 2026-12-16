@@ -76,7 +76,7 @@ When selecting a data binding approach for the DropDownList, evaluate the follow
 
 ## See Also
 
-* [Server-Side API of the DropDownList HtmlHelper](/api/dropdownlist)
+* [Server-Side API of the DropDownList HtmlHelper](/api/kendo.mvc.ui.fluent.dropdownlistbuilder)
 {% if site.core %}
-* [Server-Side API of the DropDownList TagHelper](/api/taghelpers/dropdownlist)
+* [Server-Side API of the DropDownList TagHelper](/api/kendo.mvc.taghelpers.dropdownlisttaghelper)
 {% endif %}

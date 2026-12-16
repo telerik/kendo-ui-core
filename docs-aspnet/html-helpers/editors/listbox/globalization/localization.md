@@ -93,4 +93,4 @@ These messages serve as tooltip text when the user hovers over the buttons.
 ## See Also
 
 * [RTL Support by the ListBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listbox/right-to-left-support)
-* [Server-Side API](/api/listbox)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.listboxbuilder)

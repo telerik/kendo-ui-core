@@ -44,7 +44,7 @@ Kendo UI provides options for you to create your own components by inheriting fr
     	    }
     	});
 
->Some components received new rendering improving their style options. This requires adding the styling classes for these components in the `init` function. [Here is a list](https://docs.telerik.com/kendo-ui/styles-and-layout/components-rendering-overview#updated-components) of the updated components.
+>Some components received new rendering improving their style options. This requires adding the styling classes for these components in the `init` function. [Here is a list](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/components-rendering-overview#updated-components) of the updated components.
 
 1. If you are extending a component, the call to the base is what translates your component from declarative initialization or the standard imperative initialization, and merges all the base options and custom options. Declare those options right under the `init` statement. Anything that you declare in the `options` object will be available for the user to pass as either a configuration value or as a `data` attribute.
 
@@ -584,10 +584,10 @@ kendo.cssProperties.propertyDictionary["CustomMultiSelect"] = kendo.cssPropertie
 
 ## Working with Value-Bound Components
 
-In order for a component to support [`value` binding](https://docs.telerik.com/kendo-ui/framework/mvvm/bindings/value), you need to:
+In order for a component to support [`value` binding](https://www.telerik.com/kendo-jquery-ui/documentation/framework/mvvm/bindings/value), you need to:
 
 * Add a `value` method to the component, which sets the current `widget` value and returns the current value if no arguments are passed.
-* [Trigger](https://docs.telerik.com/kendo-ui/api/ui/widget/methods/trigger) the component `change` event when the `widget` value is changed.
+* [Trigger](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/widget/methods/trigger) the component `change` event when the `widget` value is changed.
 
 The following examples demonstrate how to create a simple input v that selects the value on focus.
 

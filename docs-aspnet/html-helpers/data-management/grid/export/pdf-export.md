@@ -7,9 +7,11 @@ slug: pdfexport_gridhelper_aspnetcore
 position: 3
 ---
 {% if site.core %}
-    {% assign pdfbuilder = "gridpdfsettingsbuilder" %}
+    {% assign pdfbuilder = "gridpdfsettingsbuilder-1" %}
+    {% assign pdfbuilder_anchor = "gridpdfsettingsbuilder_1" %}
 {% else %}
     {% assign pdfbuilder = "pdfsettingsbuilder" %}
+    {% assign pdfbuilder_anchor = "pdfsettingsbuilder" %}
 {% endif %}
 
 # PDF Export
@@ -31,13 +33,13 @@ With regard to its PDF export, the Grid enables you to:
 To enable PDF export:
 
 1. Include the corresponding toolbar command and set the export settings.
-    * [Toolbar configuration](/api/kendo.mvc.ui.fluent/gridtoolbarcommandfactory#pdf)
-    * [PDF export configuration](/api/kendo.mvc.ui.fluent/{{ pdfbuilder }})
+    * [Toolbar configuration](/api/kendo.mvc.ui.fluent.gridtoolbarcommandfactorybase-1#kendo_mvc_ui_fluent_gridtoolbarcommandfactorybase_1_pdf)
+    * [PDF export configuration]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.{{ pdfbuilder }})
 1. Include the Pako Deflate library in the page to enable compression.
 
 > Starting with v2023.3.1115 the Pako library is no longer distributed with the rest of the Kendo UI for jQuery scripts. You must use one of the official distribution channels such as `unpkg` instead.
 
-To initiate PDF export, press the **Toolbar** button or use the [Grid client-side API](https://docs.telerik.com/kendo-ui/api/ui/grid) and call the [`saveAsPdf`](https://docs.telerik.com/kendo-ui/api/ui/grid/methods/saveaspdf) method.
+To initiate PDF export, press the **Toolbar** button or use the [Grid client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid) and call the [`saveAsPdf`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid/methods/saveaspdf) method.
 
 > * By default, the Grid exports the current page of the data with sorting, filtering, grouping, and aggregates applied.
 > * The Grid uses the current column order, visibility, and dimensions to generate the PDF file.
@@ -80,7 +82,7 @@ The following example demonstrates how to enable the PDF export functionality of
 
 ## Exporting All Pages
 
-By default, the Grid exports only the current page of data. To export all pages, use the [`AllPages()`](/api/kendo.mvc.ui.fluent/{{ pdfbuilder }}#allpagessystemboolean) method.
+By default, the Grid exports only the current page of data. To export all pages, use the [`AllPages()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.{{ pdfbuilder }}#kendo_mvc_ui_fluent_{{ pdfbuilder_anchor }}_allpages_system_boolean_) method.
 
 > When the `AllPages()` method is used with and server paging (Ajax binding default), the Grid will make a `"read"` request for all data. If the data items are too many, the browser may become unresponsive. In such cases, use server-side export.
 
@@ -115,7 +117,7 @@ By default, the Grid exports only the current page of data. To export all pages,
 
 ## Fitting Content to Paper Size
 
-By default, the paper size of the exported document is determined by the size of the Grid on the screen. This implies that the document can contain pages with different dimensions if the size of the Grid is not uniform for each data page. For detailed information on the conversion from screen to document units, refer to the Kendo UI for jQuery article on [dimensions and CSS units](https://docs.telerik.com/kendo-ui/framework/drawing/pdf-output/dimensions-css-units).
+By default, the paper size of the exported document is determined by the size of the Grid on the screen. This implies that the document can contain pages with different dimensions if the size of the Grid is not uniform for each data page. For detailed information on the conversion from screen to document units, refer to the Kendo UI for jQuery article on [dimensions and CSS units](https://www.telerik.com/kendo-jquery-ui/documentation/framework/drawing/pdf-output/dimensions-css-units).
 
 You can specify a paper size that will be applied to the whole document. The content will be scaled to fit the specified paper size. The automatic scale factor can be overridden, for example, to make room for additional page elements. To use all available space, the Grid will:
 - Adjust the column widths to fill the page so try to avoid setting width on all columns.
@@ -160,7 +162,7 @@ You can specify a paper size that will be applied to the whole document. The con
 
 ## Specifying Page Templates
 
-The Grid allows you to specify a page [`TemplateId`](/api/kendo.mvc.ui.fluent/{{ pdfbuilder }}#templateidsystemstring) and use the template to position the content, add headers, footers, and other elements. The styling of the exported document is done by using CSS. During the PDF export, the template is positioned in a container with the specified paper size.
+The Grid allows you to specify a page [`TemplateId`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.{{ pdfbuilder }}#kendo_mvc_ui_fluent_{{ pdfbuilder_anchor }}_templateid_system_string_) and use the template to position the content, add headers, footers, and other elements. The styling of the exported document is done by using CSS. During the PDF export, the template is positioned in a container with the specified paper size.
 
 > To use a page template, you have to set the paper size.
 
@@ -255,7 +257,7 @@ The following page template uses the `pageNum` and `totalPages` variables to ren
 
 ## Using Server Proxy
 
-Internet Explorer 9 and Safari do not support the option for saving a file and require the implementation of a [server proxy](https://docs.telerik.com/kendo-ui/framework/saving-files). To specify the server proxy URL, use the [`ProxyURL()`](/api/kendo.mvc.ui.fluent/{{ pdfbuilder }}#proxyurlsystemstring) method.
+Internet Explorer 9 and Safari do not support the option for saving a file and require the implementation of a [server proxy](https://www.telerik.com/kendo-jquery-ui/documentation/framework/saving-files). To specify the server proxy URL, use the [`ProxyURL()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.{{ pdfbuilder }}#kendo_mvc_ui_fluent_{{ pdfbuilder_anchor }}_proxyurl_system_string_) method.
 
 ```HtmlHelper
     @(Html.Kendo().Grid<.ProductViewModel>()
@@ -336,7 +338,7 @@ To send the generated file to a remote service, use the `ProxyURL()` and `ForceP
 
 ## Embedding Unicode Characters
 
-The default fonts in PDF files do not provide Unicode support. To support international characters, you have to embed an external font. For more information on the supported [Deja Vu font family](https://dejavu-fonts.github.io) as part of the Kendo UI distributions and other fonts, refer to the Kendo UI for jQuery article on [custom fonts and PDF](https://docs.telerik.com/kendo-ui/framework/drawing/pdf-output/embedded-fonts).
+The default fonts in PDF files do not provide Unicode support. To support international characters, you have to embed an external font. For more information on the supported [Deja Vu font family](https://dejavu-fonts.github.io) as part of the Kendo UI distributions and other fonts, refer to the Kendo UI for jQuery article on [custom fonts and PDF](https://www.telerik.com/kendo-jquery-ui/documentation/framework/drawing/pdf-output/embedded-fonts).
 
 The following example demonstrates how to handle custom fonts.
 
@@ -423,7 +425,7 @@ The following example demonstrates how to handle custom fonts.
 
 ## Exclude Column From Exporting
 
-In some scenarios, you might want to hide given column or multiple columns from being exported. This can be achieved using the [Exportable](https://docs.telerik.com/kendo-ui/api/ui/grid/configuration/columns.exportable) setting.
+In some scenarios, you might want to hide given column or multiple columns from being exported. This can be achieved using the [Exportable](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid/configuration/columns.exportable) setting.
 
 ```HtmlHelper
 columns.Bound(p => p.ProductName).Exportable(false);
@@ -457,23 +459,23 @@ It is also important to understand the difference between .Hidden() and .Visible
 ## Known Limitations
 
 * During export, the Grid initializes a new instance of its DataSource based on the original configuration. This triggers an additional `read` request to fetch the data, regardless of whether the [`AllPages`](#exporting-all-pages) option is enabled or disabled. The behavior ensures that the export process does not alter the state of the original DataSource.
-* All [known limitations](https://docs.telerik.com/kendo-ui/framework/drawing/limitations-browser-support) of the Kendo UI for jQuery HTML Drawing module apply.
+* All [known limitations](https://www.telerik.com/kendo-jquery-ui/documentation/framework/drawing/limitations-browser-support) of the Kendo UI for jQuery HTML Drawing module apply.
 * Exporting a hierarchical Grid is not supported.
 * PDF export is not supported when the Grid has a locked (frozen) column enabled. If the algorithm decides to move a node to the next page, all DOM nodes that follow it will be also moved although there might be enough space for part of them on the current page.
-* The built-in PDF export option of the Kendo UI Grid exports as many columns as it can fit on a page with a defined page size. If the columns do not fit, they will be cropped. If you need to support more columns that can be fit on a page, use the Kendo UI for jQuery [side-to-side PDF export](https://docs.telerik.com/kendo-ui/framework/pdf/pdf-tabular-data) approach instead.
+* The built-in PDF export option of the Kendo UI Grid exports as many columns as it can fit on a page with a defined page size. If the columns do not fit, they will be cropped. If you need to support more columns that can be fit on a page, use the Kendo UI for jQuery [side-to-side PDF export](https://www.telerik.com/kendo-jquery-ui/documentation/framework/pdf/pdf-tabular-data) approach instead.
 
 ## Further Reading
 
-* [Export tabular data as PDF in Kendo UI](https://docs.telerik.com/kendo-ui/framework/pdf/pdf-tabular-data)
-* [PDF output by the Kendo UI Drawing library](https://docs.telerik.com/kendo-ui/framework/drawing/pdf-output/overview)
-* [Drawing DOM elements with the Kendo UI Drawing library](https://docs.telerik.com/kendo-ui/framework/drawing/dom-elements/overview)
-* [Saving files with Kendo UI](https://docs.telerik.com/kendo-ui/framework/saving-files)
+* [Export tabular data as PDF in Kendo UI](https://www.telerik.com/kendo-jquery-ui/documentation/framework/pdf/pdf-tabular-data)
+* [PDF output by the Kendo UI Drawing library](https://www.telerik.com/kendo-jquery-ui/documentation/framework/drawing/pdf-output/overview)
+* [Drawing DOM elements with the Kendo UI Drawing library](https://www.telerik.com/kendo-jquery-ui/documentation/framework/drawing/dom-elements/overview)
+* [Saving files with Kendo UI](https://www.telerik.com/kendo-jquery-ui/documentation/framework/saving-files)
 
 ## See Also
 
 {% if site.core %}
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
-* [Server-Side API](/api/grid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
 * [Rendering and Dimensions of the Grid component for {{ site.framework }}]({% slug width_grid_aspnetcore %})
 * [Adaptive Rendering of the Grid component for {{ site.framework }}]({% slug adaptive_rendering_gridhelper_aspnetcore %})

@@ -185,4 +185,4 @@ The following example demonstrates how to retrieve the HTML of the Grid, inject 
 * [Excel Export by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/excel-export)
 * [Copying to Excel by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/copy-to-excel)
 * [PDF Export of the Grid component for {{ site.framework }}]({% slug pdfexport_gridhelper_aspnetcore %})
-* [Server-Side API](/api/grid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)

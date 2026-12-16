@@ -17,7 +17,7 @@ published: false
 
 Kendo UI maintains the [Kendo UI Core](#kendo-ui-core-on-bower) and the [Kendo UI Professional](#kendo-ui-professional-on-bower) Bower packages. All Kendo UI official releases, service packs, and internal builds are uploaded to both of them.
 
-> The Kendo UI Professional Bower package is available only for commercial license holders. For more information, refer to the [list of the Kendo UI components for jQuery and their bundle support](https://docs.telerik.com/kendo-ui/introduction#list-of-widgets).
+> The Kendo UI Professional Bower package is available only for commercial license holders. For more information, refer to the [list of the Kendo UI components for jQuery and their bundle support](https://www.telerik.com/kendo-jquery-ui/documentation/introduction#list-of-widgets).
 
 ## Kendo UI Core on Bower
 

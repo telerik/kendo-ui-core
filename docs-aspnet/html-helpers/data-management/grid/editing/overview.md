@@ -125,7 +125,7 @@ To enable the editing functionality of the Grid:
     ```
     {% endif %}
         
-    >For more information on the available editable configurations, refer to the {% if site.core %}[HtmlHelper API](/api/kendo.mvc.ui.fluent/grideditingsettingsbuilder) and [TagHelper API](/api/kendo.mvc.taghelpers/grideditablesettingstaghelper) options{% else %}[API options](/api/kendo.mvc.ui.fluent/grideditingsettingsbuilder){% endif %}.
+    >For more information on the available editable configurations, refer to the {% if site.core %}[HtmlHelper API](/api/kendo.mvc.ui.fluent.grideditingsettingsbuilder-1) and [TagHelper API](/api/kendo.mvc.taghelpers/grideditablesettingstaghelper) options{% else %}[API options](/api/kendo.mvc.ui.fluent.grideditingsettingsbuilder-1){% endif %}.
 
 1. Specify the `Id` field in the `Model()` configuration of the DataSource: 
 
@@ -140,7 +140,7 @@ To enable the editing functionality of the Grid:
     ```
     {% endif %}
 
-    >The `Model` method configures the model of the DataSource. For more information, refer to the [`Model` definition](https://docs.telerik.com/{{ site.platform }}/html-helpers/datasource/model) documentation.
+    >The `Model` method configures the model of the DataSource. For more information, refer to the [`Model` definition]({{ site.product_url }}/documentation/html-helpers/datasource/model) documentation.
 
 1. Declare the endpoints for the desired actions (`Create`, `Update`, `Destroy`):
 
@@ -231,7 +231,7 @@ Users execute commands in the following ways:
 * By clicking editable cells in InCell edit mode and then anywhere else on the page.
 * By using the [Grid keyboard navigation](https://demos.telerik.com/{{ site.platform }}/grid/keyboard-navigation).
 
-Command buttons can only reside in Grid [column commands](/api/kendo.mvc.ui.fluent/gridcolumnfactory#commandsystemaction) or the Grid [Toolbar]({% slug htmlhelpers_grid_aspnetcore_toolbar%}). You can also trigger the desired operation programmatically from anywhere on the page using the [client-side methods](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid#methods).
+Command buttons can only reside in Grid [column commands](/api/kendo.mvc.ui.fluent.gridcolumnfactory#kendo_mvc_ui_fluent_gridcolumnfactory_command_system_action_) or the Grid [Toolbar]({% slug htmlhelpers_grid_aspnetcore_toolbar%}). You can also trigger the desired operation programmatically from anywhere on the page using the [client-side methods](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid#methods).
 
 In versions before 2023.1.314, the Grid update command used `k-grid-update`; in versions 2023.1.314 and later, use `k-grid-save-command`. This command class is a client-side CSS and behavior hook and is separate from the `Update()` configuration of the Grid DataSource. ListView editor templates use `k-update-button` and `k-cancel-button` instead. For more information, see the [2023 breaking changes]({% slug breakingchanges_2023 %}).
 
@@ -252,8 +252,8 @@ The following limitations apply when using editing along with other features of 
 * [InCell Editing by the Grid for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/editing)
 * [Custom Editor by the Grid for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/editing-custom)
 * [Custom Validation Editing by the Grid for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/editing-custom-validation)
-* [Find Out More in the Knowledge Base](https://docs.telerik.com/{{ site.platform }}/knowledge-base)
-* [Server-Side HtmlHelper API](/api/grid)
+* [Find Out More in the Knowledge Base]({{ site.product_url }}/documentation/knowledge-base)
+* [Server-Side HtmlHelper API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
 {% if site.core %}
-* [Server-Side TagHelper API](/api/taghelpers/grid)
+* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers.gridtaghelper)
 {% endif %}

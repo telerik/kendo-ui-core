@@ -121,8 +121,8 @@ In the demo, the `RequestStart` and `RequestEnd` handlers show and hide a Loader
 * [SmartPasteButton Overview]({% slug htmlhelpers_overview_smartpastebutton %})
 * [Events of the SmartPasteButton]({% slug smartpastebutton_events %})
 * [AI Service Integration]({% slug smartpastebutton_ai_service_integration %})
-* [Server-Side API of the SmartPasteButton ](/api/smartpastebutton)
+* [Server-Side API of the SmartPasteButton ](/api/kendo.mvc.ui.fluent.smartpastebuttonbuilder)
 {% if site.core %}
-* [Server-Side API of the SmartPasteButton TagHelper](/api/taghelpers/smartpastebutton)
+* [Server-Side API of the SmartPasteButton TagHelper](/api/kendo.mvc.taghelpers.smartpastebuttontaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

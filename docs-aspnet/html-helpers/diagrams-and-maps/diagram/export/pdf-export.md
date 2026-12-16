@@ -32,7 +32,7 @@ To enable PDF export in the Diagram:
 
 1. Include the Pako Deflate library in the page to enable compression.
 
-To enable PDF export in the Diagram through code, call the [`saveAsPdf`](https://docs.telerik.com/kendo-ui/api/dataviz/ui/diagram/methods/saveaspdf) method.
+To enable PDF export in the Diagram through code, call the [`saveAsPdf`](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/diagram/methods/saveaspdf) method.
 
 ```HtmlHelper
 
@@ -148,4 +148,4 @@ To enable PDF export in the Diagram through code, call the [`saveAsPdf`](https:/
 ## See Also
 
 * [PDF Export of the Diagram HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/diagram/pdf-export)
-* [Server-Side API](/api/diagram)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.diagrambuilder-2)

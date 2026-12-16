@@ -70,4 +70,4 @@ The ToolBar enables you to use [FontAwesome icons](https://fontawesome.com/icons
 
 ## See Also
 
-* [Server-Side API](/api/toolbar)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.toolbarbuilder)

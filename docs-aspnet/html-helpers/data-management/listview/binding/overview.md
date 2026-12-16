@@ -68,9 +68,9 @@ When selecting a data binding approach for the ListView, evaluate the following 
 
 ## See Also
 
-* [Server-Side API of the ListView HtmlHelper](/api/listview)
+* [Server-Side API of the ListView HtmlHelper](/api/kendo.mvc.ui.fluent.listviewbuilder-1)
 {% if site.core %}
-* [Server-Side API of the ListView TagHelper](/api/taghelpers/listview)
+* [Server-Side API of the ListView TagHelper](/api/kendo.mvc.taghelpers.listviewtaghelper)
 {% endif %}
 * [Local Data Binding by the ListView for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listview/local-data-binding)
 * [Ajax Data Binding by the ListView for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listview/remote-data-binding)

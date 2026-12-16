@@ -11,7 +11,7 @@ position: 1
 
 The Progress Telerik UI Grid component for {{ site.framework }} provides a number of templating options that can be used to customize the way the data is visualized in the table.
 
-Under the hood, the templates use the [Kendo UI Templates syntax](https://docs.telerik.com/kendo-ui/framework/templates/overview).
+Under the hood, the templates use the [Kendo UI Templates syntax](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview).
 
 The Grid provides the following templating options:
 * [Column templates]({% slug column_templates_aspnetcore_grid %})
@@ -27,4 +27,4 @@ The Grid provides the following templating options:
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Templates by the Grid HtmlHelper for {{ site.framework }} (Demos)](https://demos.telerik.com/{{ site.platform }}/grid/toolbar-template)
-* [Server-Side API](/api/grid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)

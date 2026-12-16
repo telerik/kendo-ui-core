@@ -64,4 +64,4 @@ When you add a function, determine its return value as `true` for the date that 
 ## See Also
 
 * [Disabled Dates in the MultiViewCalendar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multiviewcalendar/disabled-dates)
-* [Server-Side API](/api/multiviewcalendar)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.multiviewcalendarbuilder)

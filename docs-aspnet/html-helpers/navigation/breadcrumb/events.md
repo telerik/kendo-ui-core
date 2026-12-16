@@ -9,7 +9,7 @@ position: 6
 
 # Events
 
-The Breadcrumb [exposes `Click()` and `Change()` events](/api/kendo.mvc.ui.fluent/breadcrumbeventbuilder) that you can handle to customize the functions of the component.
+The Breadcrumb [exposes `Click()` and `Change()` events](/api/kendo.mvc.ui.fluent.breadcrumbeventbuilder) that you can handle to customize the functions of the component.
 
 For a complete example on basic Breadcrumb events, refer to the [demo on using the events of the Breadcrumb](https://demos.telerik.com/{{ site.platform }}/breadcrumb/events).
 
@@ -80,10 +80,10 @@ For a complete example on basic Breadcrumb events, refer to the [demo on using t
 ## Next Steps
 
 * [Using the Breadcrumb Events (Demo)](https://demos.telerik.com/aspnet-core/breadcrumb/events)
-* [API for Configuring Breadcrumb events](/api/kendo.mvc.ui.fluent/breadcrumbeventbuilder)
+* [API for Configuring Breadcrumb events](/api/kendo.mvc.ui.fluent.breadcrumbeventbuilder)
 
 ## See Also
 
 * [Using the API of the Breadcrumb HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/breadcrumb/api)
-* [Breadcrumb Server-Side API](/api/breadcrumb)
-* [Breadcrumb Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/breadcrumb)
+* [Breadcrumb Server-Side API](/api/kendo.mvc.ui.fluent.breadcrumbbuilder)
+* [Breadcrumb Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/breadcrumb)

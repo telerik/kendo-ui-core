@@ -18,8 +18,8 @@ For a runnable example, refer to the [demo on Excel export by the TreeList](http
 To enable the Excel export option of the TreeList:
 
 1. Include the corresponding toolbar command and set the export settings.
-    * [Toolbar configuration](/api/kendo.mvc.ui.fluent/treelisttoolbarfactory#excel)
-    * [Excel export configuration](/api/kendo.mvc.ui.fluent/treelistbuilder#excelsystemaction)
+    * [Toolbar configuration](/api/kendo.mvc.ui.fluent.treelisttoolbarfactory#kendo_mvc_ui_fluent_treelisttoolbarfactory_excel)
+    * [Excel export configuration](/api/kendo.mvc.ui.fluent.treelistbuilder-1#kendo_mvc_ui_fluent_treelistbuilder_1_excel_system_action_)
 1. To take full advantage of the Excel export feature, download the JSZip library and include the file before the Kendo UI JavaScript files in the `Layout.cshtml`. For more information, refer to the article with the [requirements]({% slug exportsupport_core %}#jszip-library).
 
     ```HtmlHelper
@@ -54,7 +54,7 @@ To enable the Excel export option of the TreeList:
     ```
     {% endif %}
 
-To initiate the Excel export, press the **Toolbar** button or use the [TreeList client-side API](https://docs.telerik.com/kendo-ui/api/ui/treelist) and call the [`saveAsExcel`](https://docs.telerik.com/kendo-ui/api/ui/treelist/methods/saveasexcel) method.
+To initiate the Excel export, press the **Toolbar** button or use the [TreeList client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treelist) and call the [`saveAsExcel`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treelist/methods/saveasexcel) method.
 
 ## Outputting the Result
 
@@ -100,4 +100,4 @@ By default, the Telerik UI TreeList for {{ site.framework }} exports only the cu
 ## See Also
 
 * [Excel Export by the TreeList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treelist/excel-export)
-* [Server-Side API](/api/treelist)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)

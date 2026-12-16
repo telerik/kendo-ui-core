@@ -1495,7 +1495,7 @@ The path that uniquely specifies the tuple member that needs to be expanded.
 
 #### Example - expand the second-level tuple member
 
-    <!-- Real life demo: https://docs.telerik.com/kendo-ui/web/pivotgrid/how-to/expand-multiple-dimensions -->
+    <!-- Real life demo: https://www.telerik.com/kendo-jquery-ui/documentation/web/pivotgrid/how-to/expand-multiple-dimensions -->
 
     <script>
     var dataSource = new kendo.data.PivotDataSource({
@@ -1544,7 +1544,7 @@ The path which uniquely specifies the tuple member that needs to be expanded.
 
 #### Example - expand the second-level tuple member
 
-    <!-- Real life demo: https://docs.telerik.com/kendo-ui/web/pivotgrid/how-to/expand-multiple-dimensions -->
+    <!-- Real life demo: https://www.telerik.com/kendo-jquery-ui/documentation/web/pivotgrid/how-to/expand-multiple-dimensions -->
 
     <script>
     var dataSource = new kendo.data.PivotDataSource({

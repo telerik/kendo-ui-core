@@ -67,7 +67,7 @@ The TimePicker TagHelper configuration options are passed as attributes.
 
 ## Model Binding
 
-The TimePicker component respects DataAnnotation attributes when using the `TimePickerFor(m => m.Property)` declaration. Besides the `[Required]` attribute, the TimePicker also supports the `[DisplayFormat]` and `[Range]` attributes. The [`Format`](/api/kendo.mvc.ui.fluent/timepickerbuilder#formatsystemstring) configuration will be set based on the specified `DisplayFormat`. The [`Min`](/api/kendo.mvc.ui.fluent/timepickerbuilder#minsystemstring) and [`Max`](/api/kendo.mvc.ui.fluent/timepickerbuilder#maxsystemstring) options will be set based on the `[Range]` attribute.
+The TimePicker component respects DataAnnotation attributes when using the `TimePickerFor(m => m.Property)` declaration. Besides the `[Required]` attribute, the TimePicker also supports the `[DisplayFormat]` and `[Range]` attributes. The [`Format`](/api/kendo.mvc.ui.fluent.timepickerbuilder#kendo_mvc_ui_fluent_timepickerbuilder_format_system_string_) configuration will be set based on the specified `DisplayFormat`. The [`Min`](/api/kendo.mvc.ui.fluent.timepickerbuilder#kendo_mvc_ui_fluent_timepickerbuilder_min_system_string_) and [`Max`](/api/kendo.mvc.ui.fluent.timepickerbuilder#kendo_mvc_ui_fluent_timepickerbuilder_max_system_string_) options will be set based on the `[Range]` attribute.
 
 ```HtmlHelper
     @(Html.Kendo().TimePickerFor(m => m.MyDateTimeProperty))

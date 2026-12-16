@@ -11,7 +11,7 @@ position: 4
 
 When you bind the TreeView through the `DataSource()` configuration option, each item can acquire specific properties.
 
-The following JSON example demonstrates how to pass item properties to the TreeView. You can configure the `text`, `imageUrl`, `spriteCssClass`, and `url` fields through the [`DataTextField`](/api/kendo.mvc.ui.fluent/treeviewbuilder#datatextfieldsystemstring), [`DataImageUrlField`](/api/kendo.mvc.ui.fluent/treeviewbuilder#dataimageurlfieldsystemstring), [`DataSpriteCssClassField`](/api/kendo.mvc.ui.fluent/treeviewbuilder#dataspritecssclassfieldsystemstring), and [`DataUrlField`](/api/kendo.mvc.ui.fluent/treeviewbuilder#dataurlfieldsystemstring) options respectively.
+The following JSON example demonstrates how to pass item properties to the TreeView. You can configure the `text`, `imageUrl`, `spriteCssClass`, and `url` fields through the [`DataTextField`](/api/kendo.mvc.ui.fluent.treeviewbuilder#kendo_mvc_ui_fluent_treeviewbuilder_datatextfield_system_string_), [`DataImageUrlField`](/api/kendo.mvc.ui.fluent.treeviewbuilder#kendo_mvc_ui_fluent_treeviewbuilder_dataimageurlfield_system_string_), [`DataSpriteCssClassField`](/api/kendo.mvc.ui.fluent.treeviewbuilder#kendo_mvc_ui_fluent_treeviewbuilder_dataspritecssclassfield_system_string_), and [`DataUrlField`](/api/kendo.mvc.ui.fluent.treeviewbuilder#kendo_mvc_ui_fluent_treeviewbuilder_dataurlfield_system_string_) options respectively.
 
 ```JS
     {
@@ -50,4 +50,4 @@ The following JSON example demonstrates how to pass item properties to the TreeV
 
 ## See Also
 
-* [Server-Side API](/api/treeview)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.treeviewbuilder)

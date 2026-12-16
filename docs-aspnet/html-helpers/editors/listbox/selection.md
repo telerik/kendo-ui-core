@@ -12,7 +12,7 @@ position: 5
 
 By default, the ListBox is set into a single-selection mode.
 
-> As of the 2022 R3 release, the [`Change`](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/listboxeventbuilder#changesystemstring) event will now be fired only when Selection/Deselection is performed.
+> As of the 2022 R3 release, the [`Change`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.listboxeventbuilder#kendo_mvc_ui_fluent_listboxeventbuilder_change_system_func_system_object_system_object_) event will now be fired only when Selection/Deselection is performed.
 
 ## Enabling Multiple Selection
 
@@ -112,4 +112,4 @@ The ListBox allows you to reorder the selected items by using any of the followi
 
 ## See Also
 
-* [Server-Side API](/api/listbox)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.listboxbuilder)

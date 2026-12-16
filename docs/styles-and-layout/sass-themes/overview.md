@@ -45,7 +45,7 @@ To register a theme, you must reference its stylesheet in the `<head>` of the we
 There are two ways to load a Kendo UI theme, in terms of physical CSS file location.
 
 * Load a CSS theme as a local file in the root of the application or in the main scripts folder. This option is relevant to the following cases:
-    * When using themes from the Kendo UI for jQuery [Bower package]({%slug kendoui_bower_packages_kendoui_installation%}) or [NuGet .NET package](https://docs.telerik.com/kendo-ui/intro/installation/nuget-install#3-install-the-packages) or [ZIP archive](https://docs.telerik.com/kendo-ui/intro/first-steps#1-download-the-controls). The CSS files are in the `styles` folder.
+    * When using themes from the Kendo UI for jQuery [Bower package]({%slug kendoui_bower_packages_kendoui_installation%}) or [NuGet .NET package](https://www.telerik.com/kendo-jquery-ui/documentation/intro/installation/nuget-install#3-install-the-packages) or [ZIP archive](https://www.telerik.com/kendo-jquery-ui/documentation/intro/first-steps#1-download-the-controls). The CSS files are in the `styles` folder.
     * When using <a href="https://www.telerik.com/design-system/docs/themes/get-started/installation/" target="_blank">NPM</a> to install a specific Kendo UI theme version.
     * When using [custom themes]({%slug sassbasedthemes_customization_kendoui%}).
 * Load a CSS theme from a remote URL, for example, CDN. The dedicated <a href="https://www.telerik.com/design-system/docs/themes/kendo-themes/default/" target="_blank">documentation of each theme provides a list of swatches and their URLs</a>.
@@ -58,7 +58,7 @@ The Kendo UI themes are decoupled from the Kendo UI components, which leads to t
 
 * When using a CSS theme as local file, replace the file every time you change the Kendo UI version.
 
-* When loading <a href="https://www.telerik.com/design-system/docs/themes/kendo-themes/default/swatches/" target="_blank">theme swatches</a> from a CDN, make sure that the theme version is compatible with the Kendo UI for jQuery version. Our [Compatability table](https://docs.telerik.com/kendo-ui/styles-and-layout/sass-themes/compatibility) provide theme compatibility information for each components version. You can also use a <a href="https://www.telerik.com/design-system/docs/themes/get-started/changelog/" target="_blank">newer minor theme version</a>, which doesn't contain breaking changes. In other words, the latest major theme version may be still incompatible with the latest version of Kendo UI.
+* When loading <a href="https://www.telerik.com/design-system/docs/themes/kendo-themes/default/swatches/" target="_blank">theme swatches</a> from a CDN, make sure that the theme version is compatible with the Kendo UI for jQuery version. Our [Compatability table](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/sass-themes/compatibility) provide theme compatibility information for each components version. You can also use a <a href="https://www.telerik.com/design-system/docs/themes/get-started/changelog/" target="_blank">newer minor theme version</a>, which doesn't contain breaking changes. In other words, the latest major theme version may be still incompatible with the latest version of Kendo UI.
 
 ## Next Steps
 

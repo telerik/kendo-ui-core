@@ -105,9 +105,9 @@ The following example demonstrates how to customize the Window of the Chart Wiza
 ## See Also
 
 * [Window Configuration of the Chart Wizard for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chartwizard/window-configuration)
-* [Server-Side API of the Chart Wizard HtmlHelper](/api/chartwizard)
-* [Server-Side API of the Window HtmlHelper](/api/window)
+* [Server-Side API of the Chart Wizard HtmlHelper](/api/kendo.mvc.ui.fluent.chartwizardbuilder-1)
+* [Server-Side API of the Window HtmlHelper](/api/kendo.mvc.ui.fluent.windowbuilder)
 {% if site.core %}
-* [Server-Side API of the Chart Wizard TagHelper](/api/taghelpers/chartwizard)
-* [Server-Side API of the Window TagHelper](/api/taghelpers/window)
+* [Server-Side API of the Chart Wizard TagHelper](/api/kendo.mvc.taghelpers.chartwizardtaghelper)
+* [Server-Side API of the Window TagHelper](/api/kendo.mvc.taghelpers.windowtaghelper)
 {% endif %}

@@ -35,7 +35,7 @@ The example below demonstrates how to define a color palette that will be displa
 
 ## Defining Web-Safe Colors
 
-The ColorPicker provides a color palette of [Web-safe colors](https://en.wikipedia.org/wiki/Web_colors#Web-safe_colors). Use the [`ColorPickerPalette.WebSafe`](https://docs.telerik.com/aspnet-core/api/kendo.mvc.ui/colorpickerpalette) enum to define it.
+The ColorPicker provides a color palette of [Web-safe colors](https://en.wikipedia.org/wiki/Web_colors#Web-safe_colors). Use the [`ColorPickerPalette.WebSafe`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui/colorpickerpalette) enum to define it.
 
 ```HtmlHelper
     @(Html.Kendo().ColorPicker()
@@ -54,7 +54,7 @@ The ColorPicker provides a color palette of [Web-safe colors](https://en.wikiped
 
 ## Specifying the Number of Columns
 
-To specify the number of columns of the palette, set up the [`Columns()`](/api/kendo.mvc.ui.fluent/colorpickerbuilder#columnssystemdouble) option. The number of columns is automatically configured when using the default or the `WebSafe` palettes.
+To specify the number of columns of the palette, set up the [`Columns()`](/api/kendo.mvc.ui.fluent.colorpickerbuilder#kendo_mvc_ui_fluent_colorpickerbuilder_columns_system_double_) option. The number of columns is automatically configured when using the default or the `WebSafe` palettes.
 
 ```HtmlHelper
     @(Html.Kendo().ColorPicker()
@@ -78,8 +78,8 @@ To specify the number of columns of the palette, set up the [`Columns()`](/api/k
 
 ## See Also
 
-* [Server-Side API of the ColorPicker HtmlHelper](/api/colorpicker)
+* [Server-Side API of the ColorPicker HtmlHelper](/api/kendo.mvc.ui.fluent.colorpickerbuilder)
 {% if site.core %}
-* [Server-Side API of the ColorPicker TagHelper](/api/taghelpers/colorpicker)
+* [Server-Side API of the ColorPicker TagHelper](/api/kendo.mvc.taghelpers.colorpickertaghelper)
 {% endif %}
-* [Client-Side API of the ColorPicker](https://docs.telerik.com/kendo-ui/api/ui/colorpicker)
+* [Client-Side API of the ColorPicker](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/colorpicker)

@@ -28,8 +28,8 @@ For a complete example, refer to the [demo on keyboard navigation of the OTPInpu
 
 * [Custom Keyboard Navigation in the OTPInput for {{ site.framework }}]({% slug custom_keyboard_navigation_otpinput_htmlhelper %})
 * [Keyboard Navigation by the OTPInput HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/otpinput/keyboard-navigation)
-* [Server-Side API of the OTPInput HtmlHelper](/api/otpinput)
+* [Server-Side API of the OTPInput HtmlHelper](/api/kendo.mvc.ui.fluent.otpinputbuilder)
 {% if site.core %}
-* [Server-Side API of the OTPInput TagHelper](/api/taghelpers/otpinput)
+* [Server-Side API of the OTPInput TagHelper](/api/kendo.mvc.taghelpers.otpinputtaghelper)
 {% endif %}
-* [Client-Side API of the OTPInput](https://docs.telerik.com/kendo-ui/api/ui/otpinput)
+* [Client-Side API of the OTPInput](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/otpinput)

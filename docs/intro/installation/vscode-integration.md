@@ -43,7 +43,7 @@ To create a Kendo UI for jQuery project with the Kendo UI Template Wizard:
 
 1. Apply the desired styling by selecting a theme.
 
-   To style your application, select one of the built-in [Sass-based themes](https://docs.telerik.com/kendo-ui/styles-and-layout/sass-themes): Default, Bootstrap, Material, Fluent, or Classic.
+   To style your application, select one of the built-in [Sass-based themes](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/sass-themes): Default, Bootstrap, Material, Fluent, or Classic.
    
    ![Kendo UI for jQuery choose theme](../../images/vscode-wizard-select-theme.png)
 

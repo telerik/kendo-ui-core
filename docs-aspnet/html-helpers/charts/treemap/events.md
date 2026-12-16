@@ -9,7 +9,7 @@ position: 3
 
 # Events
 
-You can subscribe to all TreeMap [events](https://docs.telerik.com/kendo-ui/api/dataviz/ui/treemap#events).
+You can subscribe to all TreeMap [events](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/treemap#events).
 
 ## Handling Events by Handler Name
 
@@ -83,5 +83,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Basic Usage of the TreeMap for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treemap)
-* [TreeMap Server-Side API](/api/treemap)
-* [TreeMap Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/treemap)
+* [TreeMap Server-Side API](/api/kendo.mvc.ui.fluent.treemapbuilder)
+* [TreeMap Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treemap)

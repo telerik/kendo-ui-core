@@ -271,8 +271,8 @@ In the demo, the SmartPasteButton is updated through `setOptions()` on the clien
 * [SmartPasteButton Appearance (Demo)](https://demos.telerik.com/{{ site.platform }}/smartpastebutton/appearance)
 * [SmartPasteButton Overview]({% slug htmlhelpers_overview_smartpastebutton %})
 * [SmartPasteButton Events]({% slug smartpastebutton_events %})
-* [Server-Side API of the SmartPasteButton ](/api/smartpastebutton)
+* [Server-Side API of the SmartPasteButton ](/api/kendo.mvc.ui.fluent.smartpastebuttonbuilder)
 {% if site.core %}
-* [Server-Side API of the SmartPasteButton TagHelper](/api/taghelpers/smartpastebutton)
+* [Server-Side API of the SmartPasteButton TagHelper](/api/kendo.mvc.taghelpers.smartpastebuttontaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

@@ -11,7 +11,7 @@ components: ["reasoning"]
 
 When users interact with AI agents, much of the process remains hidden: the model works through a problem, but nothing appears until the response arrives.
 
-The [Reasoning](/api/reasoning) component reveals the model's internal thinking trace in real time through a collapsible disclosure block, confirming that work is underway and giving power users the transparency needed to trust the output.
+The [Reasoning](/api/kendo.mvc.ui.fluent.reasoningbuilder) component reveals the model's internal thinking trace in real time through a collapsible disclosure block, confirming that work is underway and giving power users the transparency needed to trust the output.
 
 ## Configuration
 
@@ -76,8 +76,8 @@ Leave [`Expandable`](/api/reasoning/expandable) enabled so users who do not need
 
 * [Reasoning Demo for {{ site.framework }}](https://demos.telerik.com/{{ site.platform }}/llm_kit/reasoning)
 * [LLM Kit Overview]({% slug htmlhelpers_llmkit_aspnetcore %})
-* [Server-Side API of the Reasoning HtmlHelper](/api/reasoning)
+* [Server-Side API of the Reasoning HtmlHelper](/api/kendo.mvc.ui.fluent.reasoningbuilder)
 {% if site.core %}
-* [Server-Side API of the Reasoning TagHelper](/api/taghelpers/reasoning)
+* [Server-Side API of the Reasoning TagHelper](/api/kendo.mvc.taghelpers.reasoningtaghelper)
 {% endif %}
 * [JavaScript API Reference of the Reasoning](/api/ui/reasoning)

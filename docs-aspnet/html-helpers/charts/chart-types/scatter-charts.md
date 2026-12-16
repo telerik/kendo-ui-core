@@ -8,9 +8,9 @@ position: 3
 ---
 
 {% if site.core %}
-    {% assign Position = "/api/kendo.mvc.ui.fluent/chartcategoryaxislabelssettingsbuilder#positionkendomvcuichartaxislabelsposition" %}
+    {% assign Position = "/api/kendo.mvc.ui.fluent.chartcategoryaxislabelssettingsbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartcategoryaxislabelssettingsbuilder{% if site.core %}_1{% endif %}_position_kendo_mvc_ui_chartaxislabelsposition_" %}
 {% else %}
-    {% assign Position = "/api/kendo.mvc.ui.fluent/chartaxislabelsbuilder#positionkendomvcuichartaxislabelsposition" %}
+    {% assign Position = "/api/kendo.mvc.ui.fluent.chartaxislabelsbuilder#kendo_mvc_ui_fluent_chartaxislabelsbuilder_position_kendo_mvc_ui_chartaxislabelsposition_" %}
 {% endif %}
 
 # Scatter Charts
@@ -223,7 +223,7 @@ The primary Y axis crosses the X axis at point 0 (leftmost). The second, `torque
 ## Smooth Scatter Line
 
 By default, the series in the Scatter Line Chart are connected with a straight line.
-To display a smooth line, use the {% if site.core %}[`Style(ChartScatterLineStyle.Smooth)`](/api/kendo.mvc.ui.fluent/chartseriesbuilder#stylekendomvcuichartscatterlinestyle){% else %}[`Style(ChartScatterLineStyle.Smooth)`](/api/kendo.mvc.ui.fluent/chartseriesbuilder#stylekendomvcuichartlinestyle){% endif %} setting of the `Series` configuration.
+To display a smooth line, use the {% if site.core %}[`Style(ChartScatterLineStyle.Smooth)`](/api/kendo.mvc.ui.fluent.chartseriesbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartseriesbuilder{% if site.core %}_1{% endif %}_style_kendo_mvc_ui_chartscatterlinestyle_){% else %}[`Style(ChartScatterLineStyle.Smooth)`](/api/kendo.mvc.ui.fluent.chartseriesbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartseriesbuilder{% if site.core %}_1{% endif %}_style_kendo_mvc_ui_chartlinestyle_){% endif %} setting of the `Series` configuration.
 
 ```HtmlHelper
     @(Html.Kendo().Chart()
@@ -260,7 +260,7 @@ To display a smooth line, use the {% if site.core %}[`Style(ChartScatterLineStyl
 ## Pan and Zoom
 
 The Pan and Zoom features enable easy navigation and zoom control within the Scatter Chart to observe the data in different segments and portions according to your preferences.
-To enable panning, use the [`Pannable`](/api/kendo.mvc.ui.fluent/chartbuilder#pannablesystemboolean) setting. To turn on the zooming functionality, configure the [`Zoomable`](/api/kendo.mvc.ui.fluent/chartbuilder#zoomablesystemboolean) option.
+To enable panning, use the [`Pannable`](/api/kendo.mvc.ui.fluent.chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_pannable_system_boolean_) setting. To turn on the zooming functionality, configure the [`Zoomable`](/api/kendo.mvc.ui.fluent.chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_zoomable_system_boolean_) option.
 
 ```HtmlHelper
     @(Html.Kendo().Chart()
@@ -304,4 +304,4 @@ To enable panning, use the [`Pannable`](/api/kendo.mvc.ui.fluent/chartbuilder#pa
 {% if site.core %}
 * [Basic Usage of the Line Chart TagHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/line-charts/tag-helper)
 {% endif %}
-* [Server-Side API](/api/chart)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)

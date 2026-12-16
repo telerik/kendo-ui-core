@@ -16,4 +16,4 @@ For more information, refer to the [demo on RTL support by the MaskedTextBox](ht
 ## See Also
 
 * [RTL Support by the MaskedTextBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/maskedtextbox/right-to-left-support)
-* [Server-Side API](/api/maskedtextbox)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.maskedtextboxbuilder)

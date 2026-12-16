@@ -52,4 +52,4 @@ The following example demonstrates how to configure multiple sources with differ
 
 * [Basic Usage of the MediaPlayer HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/mediaplayer/index)
 * [Using the API of the MediaPlayer HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/mediaplayer/api)
-* [Server-Side API of the MediaPlayer for {{ site.framework }}](/api/mediaplayer)
+* [Server-Side API of the MediaPlayer for {{ site.framework }}](/api/kendo.mvc.ui.fluent.mediaplayerbuilder)

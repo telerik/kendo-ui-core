@@ -39,4 +39,4 @@ The following example demonstrates how to render a DatePicker with an initially 
 
 * [Selecting Date Ranges in the DatePicker HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/datepicker/rangeselection)
 * [Selecting Date Ranges in the DateRangePicker HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/daterangepicker/date-range)
-* [Server-Side API](/api/datepicker)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.datepickerbuilder)

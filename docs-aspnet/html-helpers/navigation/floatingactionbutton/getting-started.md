@@ -136,7 +136,7 @@ To change the [appearance]({% slug htmlhelpers_appearance_floatingactionbutton_a
 
 ## 5. Handle the FloatingActionButton Events
 
-The FloatingActionButton [exposes the `Click()`, `Expand()`, and `Collapse()` events](https://docs.telerik.com/aspnet-core/api/kendo.mvc.ui.fluent/floatingactionbuttoneventbuilder) that you can handle and assign specific functions to the component. In this tutorial, you will use these events to log messages in the browser's console.
+The FloatingActionButton [exposes the `Click()`, `Expand()`, and `Collapse()` events](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.floatingactionbuttoneventbuilder) that you can handle and assign specific functions to the component. In this tutorial, you will use these events to log messages in the browser's console.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -230,7 +230,7 @@ You can reference the FloatingActionButton instances that you have created and b
     </script>
     ```
 
-1. Use the [FloatingActionButton client-side API](https://docs.telerik.com/kendo-ui/api/ui/floatingactionbutton#methods) to control the behavior of the widget. In this example, you will use the `enable` method to disable the FloatingActionButton.
+1. Use the [FloatingActionButton client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/floatingactionbutton#methods) to control the behavior of the widget. In this example, you will use the `enable` method to disable the FloatingActionButton.
 
     ```JS script
     <script>
@@ -260,6 +260,6 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the API of the FloatingActionButton for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/floatingactionbutton/api)
-* [FloatingActionButton Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/floatingactionbutton)
-* [Server-Side API of the FloatingActionButton](/api/floatingactionbutton)
+* [FloatingActionButton Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/floatingactionbutton)
+* [Server-Side API of the FloatingActionButton](/api/kendo.mvc.ui.fluent.floatingactionbuttonbuilder)
 * [Knowledge Base Section](/knowledge-base)

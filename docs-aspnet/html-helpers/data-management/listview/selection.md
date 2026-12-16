@@ -11,7 +11,7 @@ position: 8
 
 By default, the selection functionality of the Telerik UI ListView for {{ site.framework }} is disabled.
 
-> As of the 2022 R3 release, the [`Change`](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/listvieweventbuilder#changesystemstring) event will now be fired only when Selection/Deselection is performed.
+> As of the 2022 R3 release, the [`Change`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.listvieweventbuilder#kendo_mvc_ui_fluent_listvieweventbuilder_change_system_func_system_object_system_object_) event will now be fired only when Selection/Deselection is performed.
 
 ## Single Selection
 
@@ -110,4 +110,4 @@ The multiple selection functionality allows the user to select one or more items
 ## See Also
 
 * [Selection by the ListView HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listview/selection)
-* [Server-Side API](/api/listview)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.listviewbuilder-1)

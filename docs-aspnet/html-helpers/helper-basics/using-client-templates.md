@@ -24,7 +24,7 @@ The available template types are:
 
 You can create an inline client template as a `string` or a `JavaScript` function. They are suitable for small templates.
 
-The following example demonstrates how to define the [template for the DropDownList items]({% slug htmlhelpers_dropdownlist_templates_aspnetcore %}) as a `string`. To display the Model properties values as HTML, use the [hash syntax (`#=#`)](https://docs.telerik.com/kendo-ui/framework/templates/essentials#template-syntax).
+The following example demonstrates how to define the [template for the DropDownList items]({% slug htmlhelpers_dropdownlist_templates_aspnetcore %}) as a `string`. To display the Model properties values as HTML, use the [hash syntax (`#=#`)](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/essentials#template-syntax).
 
 
 ```HtmlHelper
@@ -130,7 +130,7 @@ To set an inline template as a function, pass the name of the function in the te
 
 ## External Client Templates
 
-The external client templates are preferable for more advanced and complex scenarios. Within an external template, you can add HTML markup and JavaScript logic, as long as the JavaScript is properly formatted with the [Kendo UI Template syntax](https://docs.telerik.com/kendo-ui/framework/templates/essentials#handling-external-templates-and-expressions).
+The external client templates are preferable for more advanced and complex scenarios. Within an external template, you can add HTML markup and JavaScript logic, as long as the JavaScript is properly formatted with the [Kendo UI Template syntax](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/essentials#handling-external-templates-and-expressions).
 
 The external template is a Kendo UI Template defined by using HTML script blocks, which is suitable for larger templates.
 
@@ -467,24 +467,24 @@ The example below demonstrates how to load the [item template of a ComboBox]({% 
 
 ## How exactly template parameter evaluation works
 
-The templating options use [Kendo UI Templates](https://docs.telerik.com/kendo-ui/framework/templates/overview), which offer a way to create HTML chunks that can be merged automatically with JavaScript code. They are a substitute for traditional HTML string-building in JavaScript.
+The templating options use [Kendo UI Templates](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview), which offer a way to create HTML chunks that can be merged automatically with JavaScript code. They are a substitute for traditional HTML string-building in JavaScript.
 
-> To display the values of the Model properties as HTML, use [CSP compatible(`${}`)templates](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/get-started-csp-templates) or the [hash syntax (`#=#`)](https://docs.telerik.com/kendo-ui/framework/templates/essentials#template-syntax) templates.
+> To display the values of the Model properties as HTML, use [CSP compatible(`${}`)templates](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/get-started-csp-templates) or the [hash syntax (`#=#`)](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/essentials#template-syntax) templates.
 
-The `data` object, available in the template, varies depending on the component and the template type. For example, the [Grid Column FooterTemplate](https://docs.telerik.com/kendo-ui/api/ui/grid/configuration/columns.footertemplate) exposes the aggregates data for the specific column, while the [Chart Series TooltipTemplate](https://docs.telerik.com/kendo-ui/api/dataviz/ui/chart/configuration/series.tooltip.template) exposes the `category`, `value`, `series`, and `dataItem` objects.
+The `data` object, available in the template, varies depending on the component and the template type. For example, the [Grid Column FooterTemplate](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid/configuration/columns.footertemplate) exposes the aggregates data for the specific column, while the [Chart Series TooltipTemplate](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/chart/configuration/series.tooltip.template) exposes the `category`, `value`, `series`, and `dataItem` objects.
 
 >warning Template source, including expressions in component URLs, must be developer-controlled. Do not concatenate untrusted input into template source, and sanitize backticks in user-controlled data. Validate and URL-encode values used to construct URLs as appropriate.
 
 When a component is rendered in a client template via the `ToClientTemplate()` call, the `#...#` expressions in its URLs are written as-is, so quotes inside them keep working. Inside a Template component (`AddComponent()`), only `${...}` expressions are written as-is and `#...#` is treated as literal text. In both cases the rest of the URL is encoded, and outside client templates the entire URL is encoded.
 
-For more information on the data available in the different templates, refer to the [Kendo UI for jQuery API documentation](https://docs.telerik.com/kendo-ui/api/introduction) or search the [Knowledge Base](https://docs.telerik.com/kendo-ui/knowledge-base).
+For more information on the data available in the different templates, refer to the [Kendo UI for jQuery API documentation](https://www.telerik.com/kendo-jquery-ui/documentation/api/introduction) or search the [Knowledge Base](https://www.telerik.com/kendo-jquery-ui/documentation/knowledge-base).
 
 ## See Also
 
 * [Content Security Policy]({% slug troubleshooting_content_security_policy_aspnetmvc%})
 * [Template Overview]({% slug htmlhelpers_overview_template %})
-* [Kendo UI Templates Overview](https://docs.telerik.com/kendo-ui/framework/templates/overview)
-* [Getting Started with the Kendo UI Inline Templates](https://docs.telerik.com/kendo-ui/framework/templates/get-started-inline)
-* [Getting Started with Kendo UI External Templates](https://docs.telerik.com/kendo-ui/framework/templates/get-started-external)
-* [Getting Started with Kendo UI Content Security Policy (CSP) Templates](https://docs.telerik.com/kendo-ui/framework/templates/get-started-csp-templates)
+* [Kendo UI Templates Overview](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview)
+* [Getting Started with the Kendo UI Inline Templates](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/get-started-inline)
+* [Getting Started with Kendo UI External Templates](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/get-started-external)
+* [Getting Started with Kendo UI Content Security Policy (CSP) Templates](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/get-started-csp-templates)
 * [Known Exceptions: Limited Usage of Templates](https://www.telerik.com/{{ site.platform }}/documentation/html-helpers/data-management/grid/troubleshoot/known-exceptions#limited-usage-of-templates)

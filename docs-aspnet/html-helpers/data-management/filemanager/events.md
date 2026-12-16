@@ -9,7 +9,7 @@ position: 7
 
 # Events
 
-The Telerik UI FileManager for {{ site.framework }} exposes multiple [events](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/filemanagereventbuilder) that allow you to control and customize the behavior of the UI component.
+The Telerik UI FileManager for {{ site.framework }} exposes multiple [events]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.filemanagereventbuilder) that allow you to control and customize the behavior of the UI component.
 
 For a complete example on basic FileManager events, refer to the [demo on using the events of the FileManager](https://demos.telerik.com/{{ site.platform }}/filemanager/events).
 
@@ -73,5 +73,5 @@ The following example demonstrates how to subscribe to events by using a templat
 ## See Also
 
 * [Using the API of the FileManager for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/filemanager/api)
-* [FileManager Server-Side API for {{site.framework}}](/api/filemanager)
-* [FileManager Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/filemanager)
+* [FileManager Server-Side API for {{site.framework}}](/api/kendo.mvc.ui.fluent.filemanagerbuilder)
+* [FileManager Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/filemanager)

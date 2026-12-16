@@ -118,8 +118,8 @@ For the complete project, refer to the [Upload in Razor Pages example](https://g
 
 ## See Also
 
-* [Using Telerik UI for ASP.NET Core in Razor Pages](https://docs.telerik.com/aspnet-core/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
-* [Client-Side API of the Upload](https://docs.telerik.com/kendo-ui/api/ui/upload)
-* [Server-Side HtmlHelper API of the Upload](/api/upload)
-* [Server-Side TagHelper API of the Upload](/api/taghelpers/upload)
+* [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
+* [Client-Side API of the Upload](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/upload)
+* [Server-Side HtmlHelper API of the Upload](/api/kendo.mvc.ui.fluent.uploadbuilder)
+* [Server-Side TagHelper API of the Upload](/api/kendo.mvc.taghelpers.uploadtaghelper)
 * [Knowledge Base Section](/knowledge-base)

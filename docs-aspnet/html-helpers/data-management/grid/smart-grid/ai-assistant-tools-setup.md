@@ -490,8 +490,8 @@ The AI Assistant tools provide events for enhanced control over the AI interacti
 </TabStripTab>
 <TabStripTab title="AI Toolbar Assistant">
 
-- [`PromptRequest`](/api/kendo.mvc.ui.fluent/aiprompteventbuilder#promptrequestsystemstring)&mdash;Triggered when the prompt view Generate output button is clicked.
-- [`PromptResponse`](/api/kendo.mvc.ui.fluent/aiprompteventbuilder#promptresponsesystemfunc)&mdash;Triggered when the AI service response is received.
+- [`PromptRequest`](/api/kendo.mvc.ui.fluent.aiprompteventbuilder#kendo_mvc_ui_fluent_aiprompteventbuilder_promptrequest_system_func_system_object_system_object_)&mdash;Triggered when the prompt view Generate output button is clicked.
+- [`PromptResponse`](/api/kendo.mvc.ui.fluent.aiprompteventbuilder#kendo_mvc_ui_fluent_aiprompteventbuilder_promptresponse_system_func_system_object_system_object_)&mdash;Triggered when the AI service response is received.
 - [`PromptRequestCancel`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid/configuration/smartbox.aiassistantresponsesuccess)&mdash;Emits when a prompt request is cancelled.
 - [`CommandExecute`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid/configuration/smartbox.aiassistantresponseerror)&mdash;Emits when a command item from the Commands view is clicked.
 

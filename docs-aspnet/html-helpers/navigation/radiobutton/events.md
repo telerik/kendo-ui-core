@@ -9,7 +9,7 @@ position: 6
 
 # Events
 
-The Telerik UI for {{ site.framework }} RadioButton component exposes [events](/api/kendo.mvc.ui.fluent/radiobuttonbuilder) that allow you to control and customize the behavior of the UI component.
+The Telerik UI for {{ site.framework }} RadioButton component exposes [events](/api/kendo.mvc.ui.fluent.radiobuttonbuilder) that allow you to control and customize the behavior of the UI component.
 
 ## Handling by Handler Name
 
@@ -100,5 +100,5 @@ The following example demonstrates how to subscribe to events by a handler name.
 ## See Also
 
 * [Basic Usage of the RadioButton for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/radiobutton)
-* [PDFViewer Server-Side API](/api/radiobutton)
-* [PDFViewer Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/radiobutton)
+* [PDFViewer Server-Side API](/api/kendo.mvc.ui.fluent.radiobuttonbuilder)
+* [PDFViewer Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/radiobutton)

@@ -394,7 +394,7 @@ How do I customize the cell editor in Kendo UI for jQuery spreadsheet component?
 
 ##### value `String` *optional*
 
-The name of the custom cell editor, registered as [described in this help article](https://docs.telerik.com/kendo-ui/controls/spreadsheet/custom-editors)
+The name of the custom cell editor, registered as [described in this help article](https://www.telerik.com/kendo-jquery-ui/documentation/controls/spreadsheet/custom-editors)
 
 #### Returns
 

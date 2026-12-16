@@ -15,7 +15,7 @@ This article describes how to seamlessly integrate and configure the Telerik UI 
 
 ## Getting Started
 
-To set up the Captcha for a Razor Pages scenario, you need to configure the server-side handler methods that will validate the user's input. The URL in these methods must refer to the name of the `PageModel`. From there, to further configure your application's backend, refer to the [Validation](https://docs.telerik.com/aspnet-core/html-helpers/editors/captcha/validation) article.
+To set up the Captcha for a Razor Pages scenario, you need to configure the server-side handler methods that will validate the user's input. The URL in these methods must refer to the name of the `PageModel`. From there, to further configure your application's backend, refer to the [Validation](https://www.telerik.com/aspnet-core-ui/documentation/html-helpers/editors/captcha/validation) article.
 
 ```HtmlHelper
     @page
@@ -179,8 +179,8 @@ For the complete project, refer to the [Captcha in Razor Pages example](https://
 
 ## See Also
 
-* [Using Telerik UI for ASP.NET Core in Razor Pages](https://docs.telerik.com/aspnet-core/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
+* [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the Captcha](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/captcha)
-* [Server-Side HtmlHelper API of the Captcha](/api/captcha)
-* [Server-Side TagHelper API of the Captcha](/api/taghelpers/captcha)
+* [Server-Side HtmlHelper API of the Captcha](/api/kendo.mvc.ui.fluent.captchabuilder)
+* [Server-Side TagHelper API of the Captcha](/api/kendo.mvc.taghelpers.captchataghelper)
 * [Knowledge Base Section](/knowledge-base)

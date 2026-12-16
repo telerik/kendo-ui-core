@@ -282,8 +282,8 @@ The views displayed by the Scheduler can also use all the Templates listed above
 ## See Also
 
 * [Using the Scheduler Templates (Demo)](https://demos.telerik.com/{{ site.platform }}/scheduler/templates)
-* [Server-Side API of the Scheduler HtmlHelper](/api/scheduler)
+* [Server-Side API of the Scheduler HtmlHelper](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Scheduler TagHelper](/api/taghelpers/scheduler)
+* [Server-Side API of the Scheduler TagHelper](/api/kendo.mvc.taghelpers.schedulertaghelper)
 {% endif %}
-* [Client-Side API of the Scheduler](https://docs.telerik.com/kendo-ui/api/ui/scheduler)
+* [Client-Side API of the Scheduler](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/scheduler)

@@ -168,5 +168,5 @@ The following example demonstrates how to configure the PDFViewer to use PDF.js 
 
 ## See Also
 
-* [Server-Side API](/api/pdfviewer)
-* [Using PDFViewer with PDF.js Version 4.x.x or Later](https://docs.telerik.com/{{ site.platform }}/knowledge-base/pdfviewer-pdfjs-script-workarounds)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.pdfviewerbuilder)
+* [Using PDFViewer with PDF.js Version 4.x.x or Later]({{ site.product_url }}/documentation/knowledge-base/pdfviewer-pdfjs-script-workarounds)

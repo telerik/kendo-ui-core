@@ -11,7 +11,7 @@ components: ["checkpoint"]
 
 Conversations with AI agents rarely follow a straight path. Users explore, change direction, and sometimes need to recover an earlier path.
 
-The [Checkpoint component](/api/checkpoint) adds an anchor between conversation turns and provides two clear recovery actions: restarting the conversation from scratch or regenerating only the latest response without discarding the rest of the thread.
+The [Checkpoint component](/api/kendo.mvc.ui.fluent.checkpointbuilder) adds an anchor between conversation turns and provides two clear recovery actions: restarting the conversation from scratch or regenerating only the latest response without discarding the rest of the thread.
 
 ## Configuration
 
@@ -42,8 +42,8 @@ Handle the [`Action`](/api/checkpoint/action) event and branch on `event.State`:
 
 * [Checkpoint Demo for {{ site.framework }}](https://demos.telerik.com/{{ site.platform }}/llm_kit/checkpoint)
 * [LLM Kit Overview]({% slug htmlhelpers_llmkit_aspnetcore %})
-* [Server-Side API of the Checkpoint HtmlHelper](/api/checkpoint)
+* [Server-Side API of the Checkpoint HtmlHelper](/api/kendo.mvc.ui.fluent.checkpointbuilder)
 {% if site.core %}
-* [Server-Side API of the Checkpoint TagHelper](/api/taghelpers/checkpoint)
+* [Server-Side API of the Checkpoint TagHelper](/api/kendo.mvc.taghelpers.checkpointtaghelper)
 {% endif %}
 * [JavaScript API Reference of the Checkpoint](/api/ui/checkpoint)

@@ -15,9 +15,9 @@ The layout of the Gantt consists of a GanttList and a Timeline sections. They ar
 
 The GanttList of the Gantt extends the TreeList widget and offers its functionality. For more details on the configuration and features of the TreeList, refer to its documentation and demos.
 
-* [TreeList Documentation](https://docs.telerik.com/kendo-ui/controls/treelist/overview)
+* [TreeList Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/treelist/overview)
 * [TreeList Demos](https://demos.telerik.com/kendo-ui/treelist/index)
-* [TreeList Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/treelist)
+* [TreeList Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treelist)
 
 The following features of the TreeList are currently not supported by the GanttList.
 
@@ -55,4 +55,4 @@ The Timeline section visualizes the tasks and diplays start and end dates, progr
 * [Basic Usage of the Gantt TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/gantt/tag-helper)
 {% endif %}
 * [Using the API of the Gantt HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/gantt/api)
-* [Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/gantt)
+* [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/gantt)

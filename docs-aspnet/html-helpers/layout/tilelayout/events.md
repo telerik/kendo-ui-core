@@ -9,7 +9,7 @@ position: 6
 
 # Events
 
-The Telerik UI TileLayout for {{ site.framework }} [exposes a number of events](/api/kendo.mvc.ui.fluent/tilelayouteventbuilder) that allow you to control the behavior of the UI component.
+The Telerik UI TileLayout for {{ site.framework }} [exposes a number of events](/api/kendo.mvc.ui.fluent.tilelayouteventbuilder) that allow you to control the behavior of the UI component.
 
 For a complete example on basic TileLayout events, refer to the [demo on using the events of the TileLayout](https://demos.telerik.com/{{ site.platform }}/tilelayout/events).
 
@@ -77,5 +77,5 @@ The following example demonstrates how to subscribe to events by a template dele
 
 ## See Also
 
-* [Client-Side API of the TileLayout](https://docs.telerik.com/kendo-ui/api/ui/tilelayout)
-* [Server-Side API of the TileLayout](/api/tilelayout)
+* [Client-Side API of the TileLayout](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/tilelayout)
+* [Server-Side API of the TileLayout](/api/kendo.mvc.ui.fluent.tilelayoutbuilder)

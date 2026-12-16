@@ -223,11 +223,11 @@ To send the generated file to a remote service, prevent the default file saving 
 To export large datasets to Excel, use the [RadSpreadStreamProcessing library](https://docs.telerik.com/devtools/document-processing/libraries/radspreadstreamprocessing/overview) which is part of [Telerik Document Processing (TDP) by Progress](https://docs.telerik.com/devtools/document-processing/introduction).
 
 * For examples on exporting Excel files, refer to the [RadSpreadProcessing library](https://docs.telerik.com/devtools/document-processing/libraries/radspreadprocessing/overview).
-* For more information on the Grid server-side processing, refer to the [Telerik UI for ASP.NET MVC Grid server-side Excel export](https://docs.telerik.com/aspnet-mvc/helpers/grid/excel-export#use-server-side-processing).
+* For more information on the Grid server-side processing, refer to the [Telerik UI for ASP.NET MVC Grid server-side Excel export](https://www.telerik.com/aspnet-mvc/documentation/helpers/grid/excel-export#use-server-side-processing).
 
 ## Exclude Column From Exporting
 
-In some scenarios, you may want to hide given column or multiple columns from being exported. This can be achieved using the [Exportable](https://docs.telerik.com/kendo-ui/api/ui/grid/configuration/columns#columnsexportable) setting.
+In some scenarios, you may want to hide given column or multiple columns from being exported. This can be achieved using the [Exportable](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid/configuration/columns#columnsexportable) setting.
 
 You can also set it to an Object containing different values for Excel and PDF exporting modes, providing separate options for each:
 

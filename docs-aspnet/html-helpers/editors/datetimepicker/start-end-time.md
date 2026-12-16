@@ -38,4 +38,4 @@ To define the earliest and latest available time in the built-in TimePicker, use
 ## See Also
 
 * [DateTimePicker Floating Label (Demo)](https://demos.telerik.com/{{ site.platform }}/datetimepicker/floating-label)
-* [Server-Side API](https://docs.telerik.com/{{ site.platform }}/api/datetimepicker)
+* [Server-Side API]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.datetimepickerbuilder)

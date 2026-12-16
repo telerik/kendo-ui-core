@@ -52,8 +52,8 @@ You can use a custom DataSource and bind the AutoComplete to a `ToDataSourceResu
                         })
                         .Schema(schema =>
                         {
-                            schema.Data("Data") // Define the [data](https://docs.telerik.com/kendo-ui/api/data/datasource#configuration-schema.data) option.
-                                .Total("Total"); // Define the [total](https://docs.telerik.com/kendo-ui/api/data/datasource#configuration-schema.total) option.
+                            schema.Data("Data") // Define the [data](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/datasource#configuration-schema.data) option.
+                                .Total("Total"); // Define the [total](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/datasource#configuration-schema.total) option.
                         });
             })
         )
@@ -171,4 +171,4 @@ public JsonResult GetProducts(string text)
 ## See Also
 
 * [Custom Binding by the AutoComplete HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/autocomplete/custom-datasource)
-* [Server-Side API](/api/autocomplete)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.autocompletebuilder)

@@ -74,7 +74,7 @@ To add a custom command to the context menu of the FileManager, follow the instu
 
 ## ContextMenu Icons
 
-The ContextMenu enables you to add the traditional [Kendo Web Font Icons](https://docs.telerik.com/kendo-ui/styles-and-layout/sass-themes/font-icons#list-of-font-icons) in order to enhance the look and feel of the incorporated ContextMenu items.
+The ContextMenu enables you to add the traditional [Kendo Web Font Icons](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/sass-themes/font-icons#list-of-font-icons) in order to enhance the look and feel of the incorporated ContextMenu items.
 
 > If the built-in `Rename` and `Delete` commands are to be added, it is mandatory to configure all the required `text`, `command` and `icon` configurations.
 

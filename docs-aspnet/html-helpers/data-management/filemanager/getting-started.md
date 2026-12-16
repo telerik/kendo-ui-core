@@ -40,7 +40,7 @@ Optionally, you can structure the document by adding the desired HTML elements l
 ## 2. Initialize the FileManager
 
 * Use the `Name()` configuration method to assign a name to the instance of the helper&mdash;this is mandatory as its value is used for the `id` and the `name` attributes of the FileManager element.
-* Add the `DataSource()` configuration option and set the endpoints for the [Read operation](https://docs.telerik.com/aspnet-core/html-helpers/data-management/filemanager/binding/overview#remote-binding).  
+* Add the `DataSource()` configuration option and set the endpoints for the [Read operation](https://www.telerik.com/aspnet-core-ui/documentation/html-helpers/data-management/filemanager/binding/overview#remote-binding).
 * [Configure the ToolBar commands]({% slug htmlhelpers_filemanager_aspnetcore_toolbar %}) of the FileManager.
 
 ```HtmlHelper
@@ -284,12 +284,12 @@ The following example shapes all required methods into one single `Read` operati
 ```
 {% endif %}
 
-For more common helper methods, see the [Remote Binding Helper Methods](https://docs.telerik.com/{{ site.platform }}/html-helpers/data-management/filemanager/binding/remote#common-helper-methods) section.
+For more common helper methods, see the [Remote Binding Helper Methods]({{ site.product_url }}/documentation/html-helpers/data-management/filemanager/binding/remote#common-helper-methods) section.
 
 
 ## 5. Handle a FileManager Event
 
-The FileManager exposes different client-side events that you can handle and use to customize the component's functions. In this tutorial, you will use the `DataBound` event to toggle the `Preview` command by using the component's [Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/filemanager).
+The FileManager exposes different client-side events that you can handle and use to customize the component's functions. In this tutorial, you will use the `DataBound` event to toggle the `Preview` command by using the component's [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/filemanager).
 
 
 ```HtmlHelper
@@ -376,6 +376,6 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the API of the FileManager for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/filemanager/api)
-* [FileManager Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/filemanager)
-* [FileManager Server-Side API](/api/filemanager)
+* [FileManager Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/filemanager)
+* [FileManager Server-Side API](/api/kendo.mvc.ui.fluent.filemanagerbuilder)
 * [Knowledge Base Section](/knowledge-base)

@@ -36,4 +36,4 @@ To disable that behavior, set the hint to an empty function by using [`jQuery.no
 
 ## See Also
 
-* [Server-Side API](/api/sortable)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.sortablebuilder)

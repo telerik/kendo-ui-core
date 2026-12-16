@@ -89,4 +89,4 @@ After a tab is sorted, update its order in the TabStrip.
 
 ## See Also
 
-* [Server-side API](/api/sortable)
+* [Server-side API](/api/kendo.mvc.ui.fluent.sortablebuilder)

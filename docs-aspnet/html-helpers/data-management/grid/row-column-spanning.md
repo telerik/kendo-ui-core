@@ -13,7 +13,7 @@ The Row and Column spanning functionality provides the option to customize the a
 
 ## Row Spanning
 
-The Row spanning functionality of the Grid enables you to span a cell between multiple rows. You can use one of the [`Columns.HtmlAttributes`](/api/kendo.mvc.ui.fluent/gridboundcolumnbuilder#htmlattributessystemstring) overload and pass the name of the JavaScript handler function that will set the attributes for the column. The function will receive the dataItem as a parameter and you use the data to calculate the span of each cell. In the attributes function you can apply the rowSpan and hidden attributes to the cells.
+The Row spanning functionality of the Grid enables you to span a cell between multiple rows. You can use one of the [`Columns.HtmlAttributes`](/api/kendo.mvc.ui.fluent.gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_htmlattributes_system_string_) overload and pass the name of the JavaScript handler function that will set the attributes for the column. The function will receive the dataItem as a parameter and you use the data to calculate the span of each cell. In the attributes function you can apply the rowSpan and hidden attributes to the cells.
 
 The [`rowspan`](https://www.w3schools.com/tags/att_rowspan.asp) attribute defines the number of rows a table cell needs to span. The [`hidden`](https://www.w3schools.com/tags/att_hidden.asp) attribute must be added to cells that should not be displayed when a condition or hiding a cell is met.
 
@@ -136,7 +136,7 @@ Configure the target column with `.HtmlAttributes("setRowSpanForAllRows")` inste
 
 ## Column Spanning
 
-The Column spanning functionality enables you to span multiple columns in the Grid. To implement Column spanning use one of the [`Columns.HtmlAttributes`](/api/kendo.mvc.ui.fluent/gridboundcolumnbuilder#htmlattributessystemstring) overload and pass the name of the JavaScript handler function that will set the attributes for the column. You can then set the colSpan and hidden attributes to the cells.
+The Column spanning functionality enables you to span multiple columns in the Grid. To implement Column spanning use one of the [`Columns.HtmlAttributes`](/api/kendo.mvc.ui.fluent.gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_htmlattributes_system_string_) overload and pass the name of the JavaScript handler function that will set the attributes for the column. You can then set the colSpan and hidden attributes to the cells.
 
 The [`colspan`](https://www.w3schools.com/tags/att_colspan.asp) attribute defines the number of columns a table cell needs to span. The [`hidden`](https://www.w3schools.com/tags/att_hidden.asp) attribute must be added to cells that should not be displayed when a condition is met. Additionally, you can also add different styling attributes or CSS classes to the `<td>` element of the cell. This allows you to style the spanned cells.
 
@@ -289,4 +289,4 @@ The example below demonstrates how to define the conditions based on which the v
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Row and Column Spanning of the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/row-column-spanning)
-* [Server-Side API](/api/grid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)

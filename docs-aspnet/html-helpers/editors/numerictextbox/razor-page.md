@@ -71,8 +71,8 @@ For the complete project, refer to the [NumericTextBox in Razor Pages example](h
 
 ## See Also
 
-* [Using Telerik UI for ASP.NET Core in Razor Pages](https://docs.telerik.com/aspnet-core/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
+* [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the NumericTextBox](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/numerictextbox)
-* [Server-Side HtmlHelper API of the NumericTextBox](/api/numerictextbox)
-* [Server-Side TagHelper API of the NumericTextBox](/api/taghelpers/numerictextbox)
+* [Server-Side HtmlHelper API of the NumericTextBox](/api/kendo.mvc.ui.fluent.numerictextboxbuilder-1)
+* [Server-Side TagHelper API of the NumericTextBox](/api/kendo.mvc.taghelpers.numerictextboxtaghelper)
 * [Knowledge Base Section](/knowledge-base)

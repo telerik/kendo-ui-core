@@ -15,7 +15,7 @@ The Telerik UI Pager TagHelper and HtmlHelper for {{ site.framework }} are serve
 The Telerik UI Pager HtmlHelper for {{ site.framework }} is a server-side wrapper for the Kendo UI Pager widget.
 {% endif %}
 
-The Pager enables you to split a set of data into pages with flexible and intuitive UI. The user interface of the Pager is useful for paging data-bound components that have a [data source](/api/datasource) and do not have a built-in UI for paging such as the ListView or scenarios that require  paging options&mdash;for example, Kendo Templates with a data source.
+The Pager enables you to split a set of data into pages with flexible and intuitive UI. The user interface of the Pager is useful for paging data-bound components that have a [data source](/api/kendo.mvc.ui.fluent.datasourcewidgetbuilder-1) and do not have a built-in UI for paging such as the ListView or scenarios that require  paging options&mdash;for example, Kendo Templates with a data source.
 
  You can customize the page number templates or use an input for navigation to a specific page, toggle the visibility of previous and next buttons, include a pagesize dropdown and alter the information messages. The pager API also offers the ability to [localize its messages]({% slug localization_pager_aspnet %}).
 
@@ -127,8 +127,8 @@ The following example demonstrates how to tie a pager to a data source and enabl
 
 ## See Also
 
-* [Pager Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/pager)
-* [Pager Server-Side API](/api/pager)
+* [Pager Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pager)
+* [Pager Server-Side API](/api/kendo.mvc.ui.fluent.pagerbuilder)
 * [Knowledge Base Section](/knowledge-base)
 {% if site.core %}
 * [Razor Pages binding]({% slug htmlhelpers_pager_razorpage_aspnetcore %})

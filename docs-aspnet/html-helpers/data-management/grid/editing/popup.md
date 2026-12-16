@@ -24,7 +24,7 @@ To enable the Popup Grid editing, set the `Mode()` option of the `Editable()` co
 * Click the **Add** toolbar command to open an empty form to add a new row.
 * Click the **Delete** command button to delete the respective row.
 
-You can modify the default options and appearance of the popup window through the [`Window()`](/api/kendo.mvc.ui.fluent/grideditingsettingsbuilder#windowsystemaction) settings of the `Editable()` configuration.
+You can modify the default options and appearance of the popup window through the [`Window()`](/api/kendo.mvc.ui.fluent.grideditingsettingsbuilder-1#kendo_mvc_ui_fluent_grideditingsettingsbuilder_1_window_system_action_) settings of the `Editable()` configuration.
 
 ```HtmlHelper
 @(Html.Kendo().Grid<ProductViewModel>()
@@ -54,7 +54,7 @@ Popup add, edit, and delete operations use the following [command buttons]({% sl
 * **Save** (popup form button)
 * **Cancel** (popup form button)
 
-In Popup edit mode, the Grid commands execute row by row and the corresponding [Grid client-side events](/api/kendo.mvc.ui.fluent/grideventbuilder) also fire row by row. This is similar to [Inline editing]({% slug inlineediting_grid_aspnetcore%}) and unlike [InCell editing]({% slug batchediting_grid_aspnetcore%}), where commands and events relate to cells.
+In Popup edit mode, the Grid commands execute row by row and the corresponding [Grid client-side events](/api/kendo.mvc.ui.fluent.grideventbuilder) also fire row by row. This is similar to [Inline editing]({% slug inlineediting_grid_aspnetcore%}) and unlike [InCell editing]({% slug batchediting_grid_aspnetcore%}), where commands and events relate to cells.
 
 ## Setting the Popup Edit Mode
 
@@ -353,7 +353,7 @@ The following example shows how to customize the default popup editor template o
     ```
     {% endif %}
 
-1. Specify the name of the created view (for example, **CustomPopupEditor**) in the [`TemplateName()`](/api/kendo.mvc.ui.fluent/grideditingsettingsbuilder#templatenamesystemstring) option in the `Editable()` configuration:
+1. Specify the name of the created view (for example, **CustomPopupEditor**) in the [`TemplateName()`](/api/kendo.mvc.ui.fluent.grideditingsettingsbuilder-1#kendo_mvc_ui_fluent_grideditingsettingsbuilder_1_templatename_system_string_) option in the `Editable()` configuration:
 
     ```HtmlHelper
     @(Html.Kendo().Grid<OrderViewModel>()
@@ -417,5 +417,5 @@ In order to edit `DateOnly` or `TimeOnly` properties when using a Grid configure
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Popup Editing by the Grid for {{ site.framework }} (Demos)](https://demos.telerik.com/{{ site.platform }}/grid/editing-popup)
-* [Server-Side HtmlHelper API](/api/grid)
-{% if site.core %}* [Server-Side TagHelper API](/api/taghelpers/grid){% endif %}
+* [Server-Side HtmlHelper API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+{% if site.core %}* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers.gridtaghelper){% endif %}

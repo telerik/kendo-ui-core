@@ -81,4 +81,4 @@ The Splitter enables you to keep its pane size in percentage upon user resizes.
 
 ## See Also
 
-* [Server-Side API](/api/splitter)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.splitterbuilder)

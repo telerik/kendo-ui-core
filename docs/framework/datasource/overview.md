@@ -31,7 +31,7 @@ The DataSource is an abstraction for using local data (arrays of JavaScript obje
 * [CORS Data Fetching from Another Domain]({% slug corsdatafetching_anotherdomain_datasourcecomponent %})
 * [DataSource JavaScript API Reference](/api/data/datasource)
 * [DataSource Demos](https://demos.telerik.com/kendo-ui/datasource/index)
-* [Knowledge Base](https://docs.telerik.com/kendo-ui/knowledge-base)
+* [Knowledge Base](https://www.telerik.com/kendo-jquery-ui/documentation/knowledge-base)
 
 ## See Also 
 

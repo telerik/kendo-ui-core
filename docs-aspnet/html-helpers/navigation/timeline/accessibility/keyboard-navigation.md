@@ -46,4 +46,4 @@ The component supports the following keyboard shortcuts in **Horizontal mode**:
 
 * [Custom Keyboard Navigation in the Timeline for {{ site.framework }}]({% slug custom_keyboard_navigation_timeline_htmlhelper %})
 * [Keyboard Navigation by the Timeline HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/timeline/keyboard-navigation)
-* [Server-Side API](/api/timeline)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.timelinebuilder-1)

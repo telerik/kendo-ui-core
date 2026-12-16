@@ -15,7 +15,7 @@ This article provides solutions for some known exceptions you might encounter wh
 
 The reason for this exception is that the [`JavaScriptSerializer`](https://msdn.microsoft.com/en-us/library/system.web.script.serialization.javascriptserializer.aspx) class used by the [`Json`](https://msdn.microsoft.com/en-us/library/system.web.mvc.controller.json.aspx) method cannot serialize object graphs which contain circular references (refer to each other).
 
-**Solution** Use View Model objects and avoid serializing the properties which create the circular reference. For further information on this issue, refer to the [article on avoiding circular reference exceptions](https://docs.telerik.com/{{ site.platform }}/html-helpers/data-management/grid/faq#how-to-avoid-circular-reference-exceptions).
+**Solution** Use View Model objects and avoid serializing the properties which create the circular reference. For further information on this issue, refer to the [article on avoiding circular reference exceptions]({{ site.product_url }}/documentation/html-helpers/data-management/grid/faq#how-to-avoid-circular-reference-exceptions).
 
 ## JSON JavaScriptSerializer Serialization or Deserialization Error
 
@@ -24,7 +24,7 @@ This exception is thrown when the length of the JSON response exceeds the defaul
 **Solution** To fix this issue, use any of the following suggestions:
 
 * Enable paging by calling the `Pageable` method.
-* Serialize only the required properties of your model by [using a View Model](https://docs.telerik.com/{{ site.platform }}/html-helpers/data-management/grid/faq#how-to-convert-my-models-to-view-model-objects).
+* Serialize only the required properties of your model by [using a View Model]({{ site.product_url }}/documentation/html-helpers/data-management/grid/faq#how-to-convert-my-models-to-view-model-objects).
 * Manually serialize the `DataSourceResult`.
 
     ```C#
@@ -93,7 +93,7 @@ For more information on how to resolve this issue, refer to the following resour
 * [Popup editing in the Telerik UI for ASP.NET MVC Grid HtmlHelper (demo)](https://demos.telerik.com/aspnet-mvc/grid/editing-popup)
 * [Binding to a DataTable by the Telerik UI for ASP.NET MVC Grid HtmlHelper (how-to online example)](/helpers/grid/how-to/Binding/grid-bind-to-datatable)
 * [Editor templates in the Telerik UI for ASP.NET MVC Grid HtmlHelper]({% slug htmlhelpers_grid_aspnetcore_editing_overview %})&mdash;use a separate editor template for each data field.
-* [The TemplateName setting in the Telerik UI for ASP.NET MVC Grid HtmlHelper](/api/kendo.mvc.ui.fluent/grideditingsettingsbuilder#methods-TemplateName(System.String))&mdash;use it to set a single edit form template for the whole edit form.
+* [The TemplateName setting in the Telerik UI for ASP.NET MVC Grid HtmlHelper](/api/kendo.mvc.ui.fluent.grideditingsettingsbuilder-1#kendo_mvc_ui_fluent_grideditingsettingsbuilder_1_templatename_system_string_))&mdash;use it to set a single edit form template for the whole edit form.
 {% endif %}
 
 ## Invalid Template Error When Nesting Client Templates
@@ -120,4 +120,4 @@ In the above scenario, the widget **C** will not be rendered correctly and will 
 {% endif %}
 * [Basic Usage of the Grid HtmlHelper for ASP.NET MVC (Demo)](https://demos.telerik.com/aspnet-mvc/grid)
 * [Using the API of the Grid HtmlHelper for ASP.NET MVC (Demo)](https://demos.telerik.com/aspnet-mvc/grid/api)
-* [Server-Side API](/api/grid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)

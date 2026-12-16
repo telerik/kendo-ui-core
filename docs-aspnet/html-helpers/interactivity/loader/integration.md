@@ -225,5 +225,5 @@ The following example demonstrates how the Loader can be used as a building bloc
 ## See Also
 
 * [Integration of the Loader HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/loader/integration)
-* [Loader Server-Side API](/api/loader)
-* [Loader Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/loader)
+* [Loader Server-Side API](/api/kendo.mvc.ui.fluent.loaderbuilder)
+* [Loader Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/loader)

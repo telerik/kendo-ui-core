@@ -8,7 +8,7 @@ slug: htmlhelper_datasourcegroup
 
 # Grouping
 
-To request grouped data on initial load, configure the groups in the [`GroupDescriptorFactory`](/api/kendo.mvc.ui.fluent/datasourcegroupdescriptorfactory). the `ToDataSourceResult()` extension method will return only the grouped data in the response object.
+To request grouped data on initial load, configure the groups in the [`GroupDescriptorFactory`](/api/kendo.mvc.ui.fluent.datasourcegroupdescriptorfactory-1). the `ToDataSourceResult()` extension method will return only the grouped data in the response object.
 
 * The `Group` method sets the initial groups.
 
@@ -41,4 +41,4 @@ To request grouped data on initial load, configure the groups in the [`GroupDesc
 
 ## See Also
 
-* [Server-Side API](/api/datasource)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.datasourcewidgetbuilder-1)

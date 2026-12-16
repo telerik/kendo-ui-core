@@ -110,7 +110,7 @@ The following example shows how to set the `Hint` of an item. The hint is displa
 
 ## Configure Editor
 
-With the `Editor` option you can explicitly configure an editor to be used for a specific field. See the [editor](https://docs.telerik.com/kendo-ui/api/ui/form/configuration/items#itemseditor) configuration option in the client-side API documentation, for a list of the supported editors.
+With the `Editor` option you can explicitly configure an editor to be used for a specific field. See the [editor](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/form/configuration/items#itemseditor) configuration option in the client-side API documentation, for a list of the supported editors.
 
 ```HtmlHelper
     @(Html.Kendo().Form<MyApplication.Models.FormItemsViewModels>()
@@ -329,4 +329,4 @@ You can implement custom editor by using the editor option as a function as foll
 ## See Also
 
 * [Items Demo of the Form HtmlHelper for {{ site.framework }}](https://demos.telerik.com/{{ site.platform }}/form/items)
-* [Server-Side API](/api/form)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.formbuilder-1)

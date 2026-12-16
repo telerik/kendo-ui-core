@@ -38,4 +38,4 @@ The following example demonstrates how to configure the TabStrip items using the
 
 * [Basic Usage of the TabStrip for ASP.NET MVC (Demo)](https://demos.telerik.com/aspnet-mvc/tabstrip)
 * [Using the API of the TabStrip for ASP.NET MVC (Demo)](https://demos.telerik.com/aspnet-mvc/tabstrip/api)
-* [Server-Side API of the TabStrip](/api/tabstrip)
+* [Server-Side API of the TabStrip](/api/kendo.mvc.ui.fluent.tabstripbuilder)

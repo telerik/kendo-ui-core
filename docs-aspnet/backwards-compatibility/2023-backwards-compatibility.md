@@ -56,7 +56,7 @@ As of the 2023 R1 SP1 release, to unify their support for the new [ThemeBuilder 
 
 ### State Classes
 
-All `k-state-{name of state}` classes are transposed to `k-{name of state}`. A list of all the updated state classes can be found in the existing [State Classes](https://docs.telerik.com/{{ site.platform }}/styles-and-layout/components-rendering-overview#state-classes) article.
+All `k-state-{name of state}` classes are transposed to `k-{name of state}`. A list of all the updated state classes can be found in the existing [State Classes]({{ site.product_url }}/documentation/styles-and-layout/components-rendering-overview#state-classes) article.
 
 ### Animation Containers
 

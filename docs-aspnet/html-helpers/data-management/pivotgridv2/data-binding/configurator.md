@@ -9,7 +9,7 @@ position: 5
 
 # PivotConfiguratorV2
 
-The [Telerik UI PivotConfiguratorV2 HtmlHelper for {{ site.framework }}](/api/pivotconfigurator) represents an OLAP cube structure.
+The [Telerik UI PivotConfiguratorV2 HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent.pivotconfiguratorbuilder) represents an OLAP cube structure.
 
 The PivotConfiguratorV2 can be used for configuring the column and row dimensions, and the measure fields of the [PivotGridV2](https://demos.telerik.com/{{ site.platform }}/pivotgrid/index). It is a supplementary component which is strongly related to the Telerik UI PivotDataSourceV2 component.
 
@@ -110,7 +110,7 @@ The following image demonstrates the output from the previous example.
 
 ## Referencing Existing Instances
 
-To reference an existing PivotConfigurator instance, use the [`jQuery.data()`](http://api.jquery.com/jQuery.data/) method. Once a reference has been established, use the [PivotConfigurator client-side API](https://docs.telerik.com/kendo-ui/api/ui/pivotconfiguratorv2#methods) to control its behavior.
+To reference an existing PivotConfigurator instance, use the [`jQuery.data()`](http://api.jquery.com/jQuery.data/) method. Once a reference has been established, use the [PivotConfigurator client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pivotconfiguratorv2#methods) to control its behavior.
 
 ```JS
 var pivotconfiguratorv2 = $("#pivotconfiguratorv2").data("kendoPivotConfiguratorV2");
@@ -120,4 +120,4 @@ var pivotconfiguratorv2 = $("#pivotconfiguratorv2").data("kendoPivotConfigurator
 
 * [OLAP Cube Fundamentals]({% slug htmlhelpers_pivotgridv2_aspnetcore_fundamentals %})
 * [OLAP Cube Setup]({% slug htmlhelpers_pivotgridv2_aspnetcore_olap_cube_setup %})
-* [PivotConfiguratorV2 JavaScript API Reference](https://docs.telerik.com/kendo-ui/api/ui/pivotconfiguratorv2)
+* [PivotConfiguratorV2 JavaScript API Reference](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pivotconfiguratorv2)

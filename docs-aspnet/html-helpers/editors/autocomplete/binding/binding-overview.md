@@ -76,7 +76,7 @@ When selecting a data binding approach for the AutoComplete, evaluate the follow
 
 ## See Also
 
-* [Server-Side API of the AutoComplete HtmlHelper](/api/autocomplete)
+* [Server-Side API of the AutoComplete HtmlHelper](/api/kendo.mvc.ui.fluent.autocompletebuilder)
 {% if site.core %}
-* [Server-Side API of the AutoComplete TagHelper](/api/taghelpers/autocomplete)
+* [Server-Side API of the AutoComplete TagHelper](/api/kendo.mvc.taghelpers.autocompletetaghelper)
 {% endif %}

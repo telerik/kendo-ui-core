@@ -11,7 +11,7 @@ position: 3
 
 Telerik UI for ASP.NET MVC lets you use the CustomDataSource builder with helpers that support data binding.
 
-The CustomDataSource builder class gives you full control over the [DataSource client-side API options](https://docs.telerik.com/kendo-ui/api/data/datasource) through Razor syntax. It lets you keep Telerik UI helper benefits&mdash;for example, generated validation attributes and editors&mdash;while still using JavaScript-level DataSource flexibility. You can also use the CustomDataSource builder in advanced scenarios where the regular DataSource builders limit full DataSource customization.
+The CustomDataSource builder class gives you full control over the [DataSource client-side API options](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/datasource) through Razor syntax. It lets you keep Telerik UI helper benefits&mdash;for example, generated validation attributes and editors&mdash;while still using JavaScript-level DataSource flexibility. You can also use the CustomDataSource builder in advanced scenarios where the regular DataSource builders limit full DataSource customization.
 
 ## DataSource and Custom DataSource
 
@@ -129,6 +129,6 @@ The following example demonstrates a CustomDataSourceBuilder definition.
 {% if site.core %}
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
-* [Custom DataSource for {{ site.framework }}](https://docs.telerik.com/{{ site.platform }}/html-helpers/datasource/custom-datasource)
-* [Grid Server-Side API Reference](/api/grid)
+* [Custom DataSource for {{ site.framework }}]({{ site.product_url }}/documentation/html-helpers/datasource/custom-datasource)
+* [Grid Server-Side API Reference](/api/kendo.mvc.ui.fluent.gridbuilder-1)
 * [Custom DataSource in Grid for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/custom-datasource)

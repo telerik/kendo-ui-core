@@ -56,4 +56,4 @@ You can use these properties in the template to make additional calculations.
 ## See Also
 
 * [Rendering the Week Column in the Calendar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/calendar/week-column)
-* [Server-Side API](/api/calendar)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.calendarbuilder)

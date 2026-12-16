@@ -676,7 +676,7 @@ The `hold` event represents a jQuery `mousedown` event and contains all the even
 
 > **Important**
 >
-> As of the Kendo UI R3 2019 SP1 release, setting the holdToDrag option to `false` does not cancel the [hold event](https://docs.telerik.com/kendo-ui/api/ui/draggable/events/hold).
+> As of the Kendo UI R3 2019 SP1 release, setting the holdToDrag option to `false` does not cancel the [hold event](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/draggable/events/hold).
 
 
 <div class="meta-api-description">

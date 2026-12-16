@@ -57,4 +57,4 @@ The following example showcases how to define a shortcut:
 
 * [Overview by the TimeDurationPicker HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/timedurationpicker)
 * [Using the API of the TimeDurationPicker HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/timedurationpicker/api)
-* [Server-Side API](/api/timedurationpicker)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.timedurationpickerbuilder)

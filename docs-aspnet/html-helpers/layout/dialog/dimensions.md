@@ -17,4 +17,4 @@ The lack of restrictions over the dimensions for vertical expanding of the Dialo
 
 ## See Also
 
-* [Server-Side API](/api/dialog)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.dialogbuilder)

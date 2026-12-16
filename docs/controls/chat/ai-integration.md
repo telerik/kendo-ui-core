@@ -460,4 +460,4 @@ For the complete example, visit the [AI Integration Demo of the Chat component](
 ## See Also
 
 * [Person-to-Bot Conversation using the Chat for jQuery (Demo)](https://demos.telerik.com/kendo-ui/chat/person-to-bot)
-* [JavaScript API Reference of the Chat](https://docs.telerik.com/kendo-ui/api/ui/chat)
+* [JavaScript API Reference of the Chat](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chat)

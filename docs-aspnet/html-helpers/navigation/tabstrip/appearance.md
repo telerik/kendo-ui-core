@@ -239,10 +239,10 @@ Swimming has been recorded since prehistoric times.
 ## See Also
 
 * [Appearance of the TabStrip for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tabstrip/appearance)
-* [Server-Side API of the TabStrip HtmlHelper](/api/tabstrip)
+* [Server-Side API of the TabStrip HtmlHelper](/api/kendo.mvc.ui.fluent.tabstripbuilder)
 {% if site.core %}
-* [Server-Side API of the TabStrip TagHelper](/api/taghelpers/tabstrip)
+* [Server-Side API of the TabStrip TagHelper](/api/kendo.mvc.taghelpers.tabstriptaghelper)
 {% endif %}
-* [Client-Side API of the TabStrip](https://docs.telerik.com/kendo-ui/api/ui/tabstrip)
+* [Client-Side API of the TabStrip](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/tabstrip)
 
 

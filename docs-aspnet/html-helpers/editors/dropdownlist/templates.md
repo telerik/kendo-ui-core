@@ -11,7 +11,7 @@ position: 4
 
 The DropDownList provides full control over the way an item, a selected value, or a pop-up header is rendered through the Kendo UI for jQuery templates.
 
-For more information on the capabilities and syntax of the templates, refer to this [documentation article](https://docs.telerik.com/kendo-ui/framework/templates/overview). For a runnable example, refer to the [demo on customizing the templates in the DropDownList](https://demos.telerik.com/{{ site.platform }}/dropdownlist/template).
+For more information on the capabilities and syntax of the templates, refer to this [documentation article](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview). For a runnable example, refer to the [demo on customizing the templates in the DropDownList](https://demos.telerik.com/{{ site.platform }}/dropdownlist/template).
 
 ## Basic Usage
 
@@ -335,4 +335,4 @@ The DropDownList displays an `OptionLabelTemplate` when the `OptionLabel` has be
 ## See Also
 
 * [Customizing Templates in the DropDownList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdownlist/template)
-* [Server-Side API](/api/dropdownlist)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.dropdownlistbuilder)

@@ -121,4 +121,4 @@ Use the client-side API of the FloatingToolBar to change its position after init
 
 ## See Also
 
-* [FloatingToolBar Client-Side API](https://docs.telerik.com/kendo-ui/api/javascript/ui/floatingtoolbar)
+* [FloatingToolBar Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/javascript/ui/floatingtoolbar)

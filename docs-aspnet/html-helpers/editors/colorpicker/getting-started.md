@@ -155,7 +155,7 @@ To change the [appearance]({% slug appearance_colorpicker_aspnetcore %}) of the 
 
 ## 6. Handle the ColorPicker Events
 
-The ColorPicker component exposes various [events](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/colorpickerbuilder#eventssystemaction) that you can handle and further customize the functionality of the component or other proprietary HTML elements. In this tutorial, you will use the `Change` event to change the color of another container.
+The ColorPicker component exposes various [events]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.colorpickerbuilder#kendo_mvc_ui_fluent_colorpickerbuilder_events_system_action_) that you can handle and further customize the functionality of the component or other proprietary HTML elements. In this tutorial, you will use the `Change` event to change the color of another container.
 
 ```HtmlHelper
     @(Html.Kendo().ColorPicker()
@@ -215,7 +215,7 @@ You can reference the ColorPicker instances that you have created and build on t
              })
          </script>
     ```
-1. Toggle the popup of the component by using the [`toggle()`](https://docs.telerik.com/kendo-ui/api/ui/colorpicker/methods/toggle) client-side method.
+1. Toggle the popup of the component by using the [`toggle()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/colorpicker/methods/toggle) client-side method.
 
     ```JS script
         <script>
@@ -249,6 +249,6 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the API of the ColorPicker for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/colorpicker/api)
-* [Client-Side API of the ColorPicker](https://docs.telerik.com/kendo-ui/api/ui/colorpicker)
-* [Server-Side API of the ColorPicker for {{ site.framework }}](/api/colorpicker)
+* [Client-Side API of the ColorPicker](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/colorpicker)
+* [Server-Side API of the ColorPicker for {{ site.framework }}](/api/kendo.mvc.ui.fluent.colorpickerbuilder)
 * [Knowledge Base Section](/knowledge-base)

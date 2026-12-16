@@ -9,7 +9,7 @@ position: 5
 
 # Events
 
-The Telerik UI Chart Wizard for {{ site.framework }} [exposes multiple events](/api/kendo.mvc.ui.fluent/chartwizardeventbuilder) like `Change`, `Open`, `Close`, and more, that allow you to control the behavior of the UI component.
+The Telerik UI Chart Wizard for {{ site.framework }} [exposes multiple events](/api/kendo.mvc.ui.fluent.chartwizardeventbuilder) like `Change`, `Open`, `Close`, and more, that allow you to control the behavior of the UI component.
 
 For a complete example on basic Chart Wizard events, refer to the [demo on using the events of the Chart Wizard](https://demos.telerik.com/{{ site.platform }}/chartwizard/events).
 
@@ -76,8 +76,8 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the Chart Wizard for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chartwizard/api)
-* [Client-Side API of the Chart Wizard](https://docs.telerik.com/kendo-ui/api/ui/chartwizard)
-* [Server-Side API of the Chart Wizard](/api/chartwizard)
+* [Client-Side API of the Chart Wizard](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chartwizard)
+* [Server-Side API of the Chart Wizard](/api/kendo.mvc.ui.fluent.chartwizardbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Chart Wizard TagHelper](/api/taghelpers/chartwizard)
+* [Server-Side API of the Chart Wizard TagHelper](/api/kendo.mvc.taghelpers.chartwizardtaghelper)
 {% endif %}

@@ -183,7 +183,7 @@ Next, use the `Animation()` method to configure the effects that the component r
 
 ## 4. Handle the Menu Events
 
-The Menu [exposes various events](/api/kendo.mvc.ui.fluent/menueventbuilder) that you can handle and further customize the functionality of the component. in this tutorial, you will use the `Open()`, `Close()`, and `Select()` events to log messages in the browser's console.
+The Menu [exposes various events](/api/kendo.mvc.ui.fluent.menueventbuilder) that you can handle and further customize the functionality of the component. in this tutorial, you will use the `Open()`, `Close()`, and `Select()` events to log messages in the browser's console.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -303,7 +303,7 @@ You can reference the Menu instances that you have created and build on top of t
     </script>
     ```
 
-1. Use the [Menu client-side API](https://docs.telerik.com/kendo-ui/api/ui/menu#methods) to control the behavior of the widget. In this example, you will use the `enable` method to disable one of the Menu items.
+1. Use the [Menu client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/menu#methods) to control the behavior of the widget. In this example, you will use the `enable` method to disable one of the Menu items.
 
     ```JS script
     <script>
@@ -335,6 +335,6 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the API of the Menu for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/menu/api)
-* [Client-Side API of the Menu](https://docs.telerik.com/kendo-ui/api/ui/menu)
-* [Server-Side API of the Menu](/api/menu)
+* [Client-Side API of the Menu](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/menu)
+* [Server-Side API of the Menu](/api/kendo.mvc.ui.fluent.menubuilder)
 * [Knowledge Base Section](/knowledge-base)

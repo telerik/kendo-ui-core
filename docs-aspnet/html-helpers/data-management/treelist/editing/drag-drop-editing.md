@@ -9,7 +9,7 @@ position: 5
 
 # Editing by using the Click-Move-Click functionality
 
-As of {{site.product}} UI R2 SP1 2023, users can reorder the TreeList's rows by using the click-move-click functionality provided by the [`Editable.Move.ClickMoveClick`](/api/kendo.mvc.ui.fluent/treelisteditablemovesettingsbuilder#clickmoveclicksystemboolean) configuration option. To allow the user to use the functionality make sure to also add a column with a drag handle via the [`.Draggable()`](/api/kendo.mvc.ui.fluent/treelistcolumnbuilder#draggable) configuration method. To start moving the row, users can click the drag icon, and then click again to place the row in its new position.
+As of {{site.product}} UI R2 SP1 2023, users can reorder the TreeList's rows by using the click-move-click functionality provided by the [`Editable.Move.ClickMoveClick`](/api/kendo.mvc.ui.fluent.treelisteditablemovesettingsbuilder-1#kendo_mvc_ui_fluent_treelisteditablemovesettingsbuilder_1_clickmoveclick_system_boolean_) configuration option. To allow the user to use the functionality make sure to also add a column with a drag handle via the [`.Draggable()`](/api/kendo.mvc.ui.fluent.treelistcolumnbuilder-1#kendo_mvc_ui_fluent_treelistcolumnbuilder_1_draggable) configuration method. To start moving the row, users can click the drag icon, and then click again to place the row in its new position.
 Refer to the example below for the configuration details:
 
 ```HtmlHelper
@@ -136,4 +136,4 @@ To persist the new hierarchy, configure the TreeList data source for CRUD operat
 ## See Also
 
 * [Editing by Dragging and Dropping in the TreeList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treelist/dragdrop)
-* [Server-Side API](/api/treelist)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)

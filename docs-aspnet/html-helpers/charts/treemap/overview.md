@@ -163,4 +163,4 @@ You can customize the TreeMap through the `Colors` configuration option by addin
 {% if site.core %}
 * [TreeMap in Razor Pages]({% slug razorpages_treemap_aspnetcore %})
 {% endif %}
-* [Server-Side API](/api/treemap)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.treemapbuilder)

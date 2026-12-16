@@ -143,7 +143,7 @@ Another option is to manually add the `title` and `desc` elements to the `SVG` e
         </script>
     ```
 
-1. Load the HTML content to the [`kendo.template()`](https://docs.telerik.com/kendo-ui/api/kendo/methods/template) method and render the template by using the `chartDetails` object.
+1. Load the HTML content to the [`kendo.template()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/kendo/methods/template) method and render the template by using the `chartDetails` object.
 1. Use jQuery to select the `svg` element inside the `div` of the Chart and prepend the `title` and `description` to the beginning of that element.
 
     ```JS
@@ -166,7 +166,7 @@ For the complete example, refer to the following [Telerik REPL sample](https://n
 
 ### Generating Accessible Data Tables from Data Sources
 
-This approach deals with creating a data table to serve as an alternative or a supplement to the Chart or graph. Assuming you are using a DataSource to populate the Chart, you can use the same DataSource and the [Kendo UI templates](https://docs.telerik.com/kendo-ui/framework/templates/overview) to create a tabular representation of the same data. 
+This approach deals with creating a data table to serve as an alternative or a supplement to the Chart or graph. Assuming you are using a DataSource to populate the Chart, you can use the same DataSource and the [Kendo UI templates](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview) to create a tabular representation of the same data.
 
 1. Create a template `script` block for the table.
 
@@ -188,7 +188,7 @@ This approach deals with creating a data table to serve as an alternative or a s
         </script>
     ```
 
-1. Subscribe to the [`Change`](/api/kendo.mvc.ui.fluent/datasourceeventbuilder#changesystemstring) event of the DataSource and provide a handler. Inside the handler, pass the template script into a [Kendo UI template](https://docs.telerik.com/kendo-ui/framework/templates/overview), render it with the DataSource, and add the table to the page.
+1. Subscribe to the [`Change`](/api/kendo.mvc.ui.fluent.datasourceeventbuilder#kendo_mvc_ui_fluent_datasourceeventbuilder_change_system_func_system_object_system_object_) event of the DataSource and provide a handler. Inside the handler, pass the template script into a [Kendo UI template](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview), render it with the DataSource, and add the table to the page.
 
     ```JS
         <script>

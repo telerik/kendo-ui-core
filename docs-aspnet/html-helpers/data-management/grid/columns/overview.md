@@ -18,7 +18,7 @@ Bound columns support many settings, and the most commonly used settings are:
 ## For Appearance
 
 * Encoded - configures the HTML encoding of the bound property value. By default, it is set to `true` which means that the column values are encoded.
-* Format - specifies the format used when displaying the value of the bound property. By default, it is empty. For more information on the supported formats, refer to the [article about globalization](https://docs.telerik.com/kendo-ui/framework/globalization/overview).
+* Format - specifies the format used when displaying the value of the bound property. By default, it is empty. For more information on the supported formats, refer to the [article about globalization](https://www.telerik.com/kendo-jquery-ui/documentation/framework/globalization/overview).
 * Title - sets the text displayed in the header of the column. By default, the property name is used. The `Title` must not include non-encoded HTML content. Use a `ClientHeaderTemplate` instead.
 * Width - sets the width of the column in pixels or other units. By default, the width is not set and the column would try to accommodate its content.
 * Hidden
@@ -143,9 +143,9 @@ When the corresponding Grid features are enabled, you can disable them for an in
 ```
 {% endif %}
 
-The [`Columns`](/api/kendo.mvc.ui.fluent/gridbuilder#columnssystemaction) method configures the Grid columns. If not used, the Grid creates a column for every public property of the model.
+The [`Columns`](/api/kendo.mvc.ui.fluent.gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_columns_system_action_) method configures the Grid columns. If not used, the Grid creates a column for every public property of the model.
 
-* A [Kendo UI for jQuery template](https://docs.telerik.com/kendo-ui/framework/templates/overview) that specifies how the column is displayed.
+* A [Kendo UI for jQuery template](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview) that specifies how the column is displayed.
 
     >note The `ClientTemplate` is used when the Grid is configured for [Ajax binding]({% slug htmlhelpers_grid_aspnetcore_ajaxbinding %}) {% if site.mvc %}or when [server binding]({% slug serverbinding_grid_aspnetmvc %}) is combined with client-side data operations - when [`ServerOperation` is set to `false`]({% slug htmlhelpers_datasource_aspnetcore %}#enabling-client-data-processing){% endif %}.
 

@@ -287,7 +287,7 @@ You can reference the TabStrip instances that you have created and build on top 
     </script>
     ```
 
-1. Use the [TabStrip client-side API](https://docs.telerik.com/kendo-ui/api/ui/tabstrip#methods) to control the behavior of the widget. In this example, you will use the `select` method to select an item.
+1. Use the [TabStrip client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/tabstrip#methods) to control the behavior of the widget. In this example, you will use the `select` method to select an item.
 
     ```JS script
     <script>
@@ -308,13 +308,13 @@ You can continue experimenting with the code sample above by running it in the T
 
 ## Next Steps
 
-* [Binding the TabStrip Items](https://docs.telerik.com/{{ site.platform }}/html-helpers/navigation/tabstrip/binding/items-binding)
+* [Binding the TabStrip Items]({{ site.product_url }}/documentation/html-helpers/navigation/tabstrip/binding/items-binding)
 * [Configuring the TabStrip Content Area]({% slug htmlhelpers_tabstrip_aspnetcore_content %})
 * [Configuring the Animation Effects of the TabStrip]({% slug htmlhelpers_tabstrip_animations_aspnetcore %})
 
 ## See Also
 
 * [Using the API of the TabStrip for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tabstrip/api)
-* [TabStrip Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/tabstrip)
-* [Server-Side API of the TabStrip](/api/tabstrip)
+* [TabStrip Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/tabstrip)
+* [Server-Side API of the TabStrip](/api/kendo.mvc.ui.fluent.tabstripbuilder)
 * [Knowledge Base Section](/knowledge-base)

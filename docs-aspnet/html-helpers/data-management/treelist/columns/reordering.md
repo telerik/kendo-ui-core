@@ -27,4 +27,4 @@ To enable the user to reorder the columns of the TreeList by dragging, set the `
 ## See Also
 
 * [Column Reordering by the TreeList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treelist/column-reordering)
-* [Server-Side API](/api/treelist)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)

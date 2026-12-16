@@ -18,8 +18,8 @@ For a runnable example, refer to the [demo on Excel export by the Grid](https://
 
 To enable the Excel export option of the Grid:
 
-1. Include the [toolbar configuration](/api/kendo.mvc.ui.fluent/gridtoolbarcommandfactory#excel).
-1. Set the [export options](/api/kendo.mvc.ui.fluent/gridexcel{% if site.core %}settings{% endif %}builder).
+1. Include the [toolbar configuration](/api/kendo.mvc.ui.fluent.gridtoolbarcommandfactorybase-1#kendo_mvc_ui_fluent_gridtoolbarcommandfactorybase_1_excel).
+1. Set the [export options](/api/kendo.mvc.ui.fluent.gridexcel{% if site.core %}settings{% endif %}builder).
 1. To take full advantage of the Excel export feature, download the JSZip library and include the file before the Kendo UI JavaScript files in the `Layout.cshtml`. For more information, refer to the article with the [requirements]({% slug exportsupport_core %}#jszip-library).
 
     ```HtmlHelper
@@ -59,7 +59,7 @@ To enable the Excel export option of the Grid:
     {% endif %}
 
 
-To initiate the Excel export, press the **Toolbar** button or use the [Grid client-side API](https://docs.telerik.com/kendo-ui/api/ui/grid) and call the [`saveAsExcel`](https://docs.telerik.com/kendo-ui/api/ui/grid/methods/saveasexcel) method.
+To initiate the Excel export, press the **Toolbar** button or use the [Grid client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid) and call the [`saveAsExcel`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid/methods/saveasexcel) method.
 
 > Browser versions, such as Internet Explorer 9 and earlier, and Safari, require the implementation of a server proxy.
 
@@ -120,7 +120,7 @@ By default, the Telerik UI Grid for {{ site.framework }} exports only the curren
 
 ## Customizing Excel Documents
 
-The [`ExcelExport()`](/api/kendo.mvc.ui.fluent/grideventbuilder#excelexportsystemstring) event allows the customization of the generated Excel document. The `workbook` event argument exposes the generated Excel workbook configuration. For more information on how Excel documents work, refer to the article on [Excel export in Kendo UI for jQuery](https://docs.telerik.com/kendo-ui/framework/excel/introduction).
+The [`ExcelExport()`](/api/kendo.mvc.ui.fluent.grideventbuilder#kendo_mvc_ui_fluent_grideventbuilder_excelexport_system_func_system_object_system_object_) event allows the customization of the generated Excel document. The `workbook` event argument exposes the generated Excel workbook configuration. For more information on how Excel documents work, refer to the article on [Excel export in Kendo UI for jQuery](https://www.telerik.com/kendo-jquery-ui/documentation/framework/excel/introduction).
 
 1. Attach an Excel export handler.
 
@@ -143,7 +143,7 @@ The [`ExcelExport()`](/api/kendo.mvc.ui.fluent/grideventbuilder#excelexportsyste
     ```
     {% endif %}
 
-1. In the handler, manipulate the generated workbook. The example alternates the [background color of the row cells](https://docs.telerik.com/kendo-ui/api/ooxml/workbook/configuration/sheets.rows.cells.background).
+1. In the handler, manipulate the generated workbook. The example alternates the [background color of the row cells](https://www.telerik.com/kendo-jquery-ui/documentation/api/ooxml/workbook/configuration/sheets.rows.cells.background).
 
     ```JS
     <script>
@@ -163,7 +163,7 @@ The [`ExcelExport()`](/api/kendo.mvc.ui.fluent/grideventbuilder#excelexportsyste
 
 ## Exporting Right-to-Left Content
 
-The [`ExcelExport()`](/api/kendo.mvc.ui.fluent/grideventbuilder#excelexportsystemstring) event allows you to reverse the cells and set the text alignment to support right-to-left (RTL) languages. To render the document in the right-to-left flow in Excel, enable the [`rtl`](https://docs.telerik.com/kendo-ui/api/ooxml/workbook/configuration/rtl) option of the workbook.
+The [`ExcelExport()`](/api/kendo.mvc.ui.fluent.grideventbuilder#kendo_mvc_ui_fluent_grideventbuilder_excelexport_system_func_system_object_system_object_) event allows you to reverse the cells and set the text alignment to support right-to-left (RTL) languages. To render the document in the right-to-left flow in Excel, enable the [`rtl`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ooxml/workbook/configuration/rtl) option of the workbook.
 
 Each row has a `type` field that can be used to distinguish between the various row types in the Grid. The supported values are:
 - `"header"`
@@ -207,7 +207,7 @@ The Telerik UI Grid for {{ site.framework }} does not use the `ClientTemplate` d
     ```
     {% endif %}
 
-1. In the handler, manipulate the generated workbook. The example applies the column template to the cell by assigning it to the [rows.cells.value](https://docs.telerik.com/kendo-ui/api/ooxml/workbook/configuration/sheets.rows.cells.value).
+1. In the handler, manipulate the generated workbook. The example applies the column template to the cell by assigning it to the [rows.cells.value](https://www.telerik.com/kendo-jquery-ui/documentation/api/ooxml/workbook/configuration/sheets.rows.cells.value).
 
     ```JS
     <script>
@@ -224,7 +224,7 @@ The Telerik UI Grid for {{ site.framework }} does not use the `ClientTemplate` d
 
 ## Defining the Column Format
 
-The Telerik UI Grid for {{ site.framework }} does not use the `Format` option during Excel export because some formats are incompatible with Excel. To format the cell values, set the Kendo UI for jQuery [`format`](https://docs.telerik.com/kendo-ui/api/ooxml/workbook.html#configuration-sheets.rows.cells.format) option of the cells.
+The Telerik UI Grid for {{ site.framework }} does not use the `Format` option during Excel export because some formats are incompatible with Excel. To format the cell values, set the Kendo UI for jQuery [`format`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ooxml/workbook.html#configuration-sheets.rows.cells.format) option of the cells.
 
 The [page on creating a custom number format](https://support.office.com/en-us/article/Create-a-custom-number-format-78f2a361-936b-4c03-8772-09fab54be7f4) describes the formats that are supported by Excel.
 
@@ -259,7 +259,7 @@ The [page on creating a custom number format](https://support.office.com/en-us/a
     ```
     {% endif %}
 
-1. In the handler, manipulate the generated workbook. The example applies a format to the cell by assigning it to the [rows.cells.format](https://docs.telerik.com/kendo-ui/api/ooxml/workbook/configuration/sheets.rows.cells.format)
+1. In the handler, manipulate the generated workbook. The example applies a format to the cell by assigning it to the [rows.cells.format](https://www.telerik.com/kendo-jquery-ui/documentation/api/ooxml/workbook/configuration/sheets.rows.cells.format)
 
     ```JS
     <script>
@@ -286,12 +286,12 @@ For more information on how to export multiple Grids to a separate Excel sheet i
 
 ## Server-Side Processing
 
-To export large datasets to Excel, use the [RadSpreadStreamProcessing library](https://docs.telerik.com/devtools/document-processing/libraries/radspreadstreamprocessing/overview) which is part of [Telerik Document Processing (TDP) by Progress](https://docs.telerik.com/devtools/document-processing/introduction).
+To export large datasets to Excel, use the [RadSpreadStreamProcessing library](https://docs.telerik.com/devtools/document-processing/libraries/radspreadstreamprocessing/overview) which is part of [Telerik Document Processing (TDP) by Progress](https://www.telerik.com/document-processing-libraries/documentation/introduction).
 
 
 ## Excluding Columns from Exporting
 
-In some scenarios, you will want to hide given column or multiple columns from being exported. This can be achieved using the [`Exportable`](https://docs.telerik.com/kendo-ui/api/ui/grid/configuration/columns.exportable) setting.
+In some scenarios, you will want to hide given column or multiple columns from being exported. This can be achieved using the [`Exportable`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid/configuration/columns.exportable) setting.
 
 ```HtmlHelper
     columns.Bound(p => p.ProductName).Exportable(false);
@@ -347,11 +347,11 @@ The column remains hidden in the Grid and appears in the exported Excel file. `.
 
 * During export, the Grid initializes a new instance of its DataSource based on the original configuration. This triggers an additional `read` request to fetch the data, regardless of whether the [`AllPages`](#exporting-all-data) option is enabled or disabled. The behavior ensures that the export process does not alter the state of the original DataSource.
 * The Grid and its DataSource contain only the data items from the current page during client-side export. As a result, either make the export in chunks, or disable the paging feature.
-* The maximum size of the exported file has a system-specific limit. For large data sets, use the server-side solution which is provided by the [RadSpreadStreamProcessing](https://docs.telerik.com/devtools/document-processing/libraries/radspreadstreamprocessing/overview) as part of the [Document Processing Library](https://docs.telerik.com/devtools/document-processing/introduction).
-* Exporting the Grid to Excel in older browsers, such as Internet Explorer 9 and Safari, requires the implementation of a server proxy. For more information, refer to [the `ProxyURL` configuration section](/api/kendo.mvc.ui.fluent/gridexcel{% if site.core %}settings{% endif %}builder#proxyurlsystemstring).
-* The Grid does not use the column [`ClientTemplate`](/api/kendo.mvc.ui.fluent/gridboundcolumnbuilder#clienttemplatesystemstring) during the Excel export&mdash;it exports only the data. The reason for this behavior is that a column template has a chance to contain arbitrary HTML which cannot be converted to Excel column values. For more information on how to use a column template that does not contain HTML, refer to [this column template example](#setting-the-column-templates).
-* The Grid does not export its [`ClientDetailTemplateId`](/api/kendo.mvc.ui.fluent/gridbuilder#clientdetailtemplateidsystemstring) for the same reason as it does not export its column templates.
-* The Grid does not use [column formats](/api/kendo.mvc.ui.fluent/gridboundcolumnbuilder#formatsystemstring) during the Excel export because some Kendo UI formats are incompatible with Excel. To format the cell values, set the cell [`format`](https://docs.telerik.com/kendo-ui/api/ooxml/workbook/configuration/sheets.rows.cells.format) option of the cells.
+* The maximum size of the exported file has a system-specific limit. For large data sets, use the server-side solution which is provided by the [RadSpreadStreamProcessing](https://docs.telerik.com/devtools/document-processing/libraries/radspreadstreamprocessing/overview) as part of the [Document Processing Library](https://www.telerik.com/document-processing-libraries/documentation/introduction).
+* Exporting the Grid to Excel in older browsers, such as Internet Explorer 9 and Safari, requires the implementation of a server proxy. For more information, refer to [the `ProxyURL` configuration section](/api/kendo.mvc.ui.fluent.gridexcel{% if site.core %}settings{% endif %}builder#proxyurlsystemstring).
+* The Grid does not use the column [`ClientTemplate`](/api/kendo.mvc.ui.fluent.gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_clienttemplate_system_string_) during the Excel export&mdash;it exports only the data. The reason for this behavior is that a column template has a chance to contain arbitrary HTML which cannot be converted to Excel column values. For more information on how to use a column template that does not contain HTML, refer to [this column template example](#setting-the-column-templates).
+* The Grid does not export its [`ClientDetailTemplateId`](/api/kendo.mvc.ui.fluent.gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_clientdetailtemplateid_system_string_) for the same reason as it does not export its column templates.
+* The Grid does not use [column formats](/api/kendo.mvc.ui.fluent.gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_format_system_string_) during the Excel export because some Kendo UI formats are incompatible with Excel. To format the cell values, set the cell [`format`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ooxml/workbook/configuration/sheets.rows.cells.format) option of the cells.
 
 For more information on the formats that are supported by Excel, refer to [this page](https://support.office.com/en-us/article/Create-a-custom-number-format-78f2a361-936b-4c03-8772-09fab54be7f4).
 
@@ -362,4 +362,4 @@ For more information on the formats that are supported by Excel, refer to [this 
 {% endif %}
 * [Excel Export by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/excel-export)
 * [Copying to Excel by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/copy-to-excel)
-* [Server-Side API](/api/grid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)

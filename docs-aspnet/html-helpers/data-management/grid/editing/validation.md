@@ -15,7 +15,7 @@ The editable Grid supports built-in validation that is enabled by default. This 
 
 By default, the Grid consumes the `DataAnnotation` attributes that are added to the model. The [`HTML5 data-*`](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/data-*) attributes are generated in the HTML markup of each editor based on the `DataAnnotation` attributes applied to the properties of the model that binds to the Grid. For more information on the supported `DataAnnotation` attributes, refer to the [general validation documentation]({% slug validation_aspnetmvc%}).
 
-The editable Grid initializes the [Kendo UI for jQuery Validator](https://docs.telerik.com/kendo-ui/controls/validator/overview) internally to perform client-side validation based on the defined `DataAnnotation` attributes. The Validator creates [validation rules](https://www.telerik.com/kendo-jquery-ui/documentation/controls/validator/rules) based on the unobtrusive HTML attributes. 
+The editable Grid initializes the [Kendo UI for jQuery Validator](https://www.telerik.com/kendo-jquery-ui/documentation/controls/validator/overview) internally to perform client-side validation based on the defined `DataAnnotation` attributes. The Validator creates [validation rules](https://www.telerik.com/kendo-jquery-ui/documentation/controls/validator/rules) based on the unobtrusive HTML attributes.
 
 In [all edit modes]({% slug htmlhelpers_grid_aspnetcore_editing_overview%}#edit-modes) of the Grid, the validation messages are displayed as tooltips for the invalid inputs.
 
@@ -245,7 +245,7 @@ This section demonstrates how to use the `AddModelError()` method to add model e
     }
     ```
 
-1. Subscribe to the [`Error()`](/api/kendo.mvc.ui.fluent/datasourceeventbuilder#errorsystemstring) event of the DataSource. The event fires when the response of the DataSource request contains errors (for example, `ModelState` errors).
+1. Subscribe to the [`Error()`](/api/kendo.mvc.ui.fluent.datasourceeventbuilder#kendo_mvc_ui_fluent_datasourceeventbuilder_error_system_func_system_object_system_object_) event of the DataSource. The event fires when the response of the DataSource request contains errors (for example, `ModelState` errors).
 
     ```HtmlHelper
     @(Html.Kendo().Grid<ProductViewModel>()
@@ -319,5 +319,5 @@ This section demonstrates how to use the `AddModelError()` method to add model e
 {% endif %}
 * [Custom Validator Editing by the Grid for {{ site.framework }} (Demos)](https://demos.telerik.com/{{ site.platform }}/grid/editing-custom-validation)
 * [Remote Validation by the Grid for {{ site.framework }} (Demos)](https://demos.telerik.com/{{ site.platform }}/grid/editing-remote-validation)
-* [Server-Side HtmlHelper API](/api/grid)
-{% if site.core %}* [Server-Side TagHelper API](/api/taghelpers/grid){% endif %}
+* [Server-Side HtmlHelper API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+{% if site.core %}* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers.gridtaghelper){% endif %}

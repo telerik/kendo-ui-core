@@ -11,7 +11,7 @@ position: 4
 
 The MultiColumnComboBox provides full control over the way the items are displayed. In addition, the component supports template options for customizing the header and footer of its pop-up.
 
-For more information on the capabilities and syntax of the templates, refer to the [Kendo UI templates article](https://docs.telerik.com/kendo-ui/framework/templates/overview). For a runnable example, refer to the [demo on customizing the templates in the MultiColumnComboBox](https://demos.telerik.com/{{ site.platform }}/multicolumncombobox/template).
+For more information on the capabilities and syntax of the templates, refer to the [Kendo UI templates article](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview). For a runnable example, refer to the [demo on customizing the templates in the MultiColumnComboBox](https://demos.telerik.com/{{ site.platform }}/multicolumncombobox/template).
 
 ## Basic Usage
 
@@ -87,4 +87,4 @@ The following example demonstrates how to customize the `.Template()`, `.HeaderT
 ## See Also
 
 * [Customizing Templates in the MultiColumnComboBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multicolumncombobox/template)
-* [Server-Side API](/api/multicolumncombobox)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.multicolumncomboboxbuilder)

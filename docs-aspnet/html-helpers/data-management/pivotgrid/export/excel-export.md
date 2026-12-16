@@ -13,10 +13,10 @@ The PivotGrid enables you to export its content to Excel.
 
 By default, the Excel export is enabled when `kendo.ooxml.min.js` is loaded on the page. `kendo.ooxml.min.js` is included in `kendo.all.min.js` and `kendo.web.min.js`.
 
-To initiate Excel export by using code, call the [`saveAsExcel`](https://docs.telerik.com/kendo-ui/api/ui/pivotgrid/methods/saveasexcel) method.
+To initiate Excel export by using code, call the [`saveAsExcel`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pivotgrid/methods/saveasexcel) method.
 
 For more information, refer to the following resources:
-* [Configuring the export to Excel](https://docs.telerik.com/kendo-ui/api/ui/pivotgrid/methods/saveasexcel)
+* [Configuring the export to Excel](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pivotgrid/methods/saveasexcel)
 * [Exporting the PivotGrid to Excel (demo)](https://demos.telerik.com/{{ site.platform }}/pivotgrid/excel-export)
 
 ## Exporting the Content
@@ -27,7 +27,7 @@ The `dataCellTemplate`, `columnHeaderTemplate`, and the `rowHeaderTemplate` opti
 
 ## Customizing the Appearance
 
-`ExcelExport()` allows the customization of the generated Excel document. The workbook event argument exposes the generated Excel workbook configuration. For more information on how the Excel documents work, refer to the article on [Excel export in Kendo UI for jQuery](https://docs.telerik.com/kendo-ui/framework/excel/introduction).
+`ExcelExport()` allows the customization of the generated Excel document. The workbook event argument exposes the generated Excel workbook configuration. For more information on how the Excel documents work, refer to the article on [Excel export in Kendo UI for jQuery](https://www.telerik.com/kendo-jquery-ui/documentation/framework/excel/introduction).
 
 To apply customizations during the export to Excel:
 
@@ -49,7 +49,7 @@ To apply customizations during the export to Excel:
         </kendo-pivotgrid>
     ```
 
-1. In the handler, manipulate the generated workbook. The example alternates the [background color of the rows cells](https://docs.telerik.com/kendo-ui/api/ooxml/workbook/configuration/sheets.rows.cells.background).
+1. In the handler, manipulate the generated workbook. The example alternates the [background color of the rows cells](https://www.telerik.com/kendo-jquery-ui/documentation/api/ooxml/workbook/configuration/sheets.rows.cells.background).
 
     ```JS
     <script>
@@ -74,4 +74,4 @@ The PivotGrid does not use `dataCellTemplate`, `columnHeaderTemplate`, and `rowH
 ## See Also
 
 * [Excel Export by the PivotGrid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pivotgrid/excel-export)
-* [Server-Side API](/api/pivotgrid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.pivotgridbuilder-1)

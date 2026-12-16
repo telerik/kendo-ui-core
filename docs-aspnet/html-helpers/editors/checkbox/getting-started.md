@@ -103,7 +103,7 @@ To change the [appearance]({% slug checkbox_appearance %}) of the CheckBox, use 
 
 ## 5. Handle the CheckBox Events
 
-The CheckBox component exposes an [event](/api/kendo.mvc.ui.fluent/checkboxbuilder#eventssystemaction) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Change` event to display a popup message when the value of the CheckBox changes through user interaction.
+The CheckBox component exposes an [event](/api/kendo.mvc.ui.fluent.checkboxbuilder#kendo_mvc_ui_fluent_checkboxbuilder_events_system_action_) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Change` event to display a popup message when the value of the CheckBox changes through user interaction.
 
 ```HtmlHelper
     @(Html.Kendo().CheckBox()
@@ -150,7 +150,7 @@ You can reference the CheckBox instances that you have created and build on top 
              })
          </script>
     ```
-1. Set the check state of the component by using the [`check()`](https://docs.telerik.com/kendo-ui/api/ui/checkbox/methods/check) client-side method.
+1. Set the check state of the component by using the [`check()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/checkbox/methods/check) client-side method.
 
     ```JS script
         <script>
@@ -180,6 +180,6 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Basic Overview of the CheckBox for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/checkbox)
-* [Client-Side API of the CheckBox](https://docs.telerik.com/kendo-ui/api/ui/checkbox)
-* [Server-Side API of the CheckBox for {{ site.framework }}](/api/checkbox)
+* [Client-Side API of the CheckBox](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/checkbox)
+* [Server-Side API of the CheckBox for {{ site.framework }}](/api/kendo.mvc.ui.fluent.checkboxbuilder)
 * [Knowledge Base Section](/knowledge-base)

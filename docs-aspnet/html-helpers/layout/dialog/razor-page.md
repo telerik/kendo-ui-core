@@ -92,9 +92,9 @@ For the complete project, refer to the [Dialog in Razor Pages example](https://g
 
 ## See Also
 
-* [Using Telerik UI for ASP.NET Core in Razor Pages](https://docs.telerik.com/aspnet-core/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
+* [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the Dialog](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/dialog)
-* [Server-Side HtmlHelper API of the Dialog](/api/dialog)
-* [Server-Side TagHelper API of the Dialog](/api/taghelpers/dialog)
+* [Server-Side HtmlHelper API of the Dialog](/api/kendo.mvc.ui.fluent.dialogbuilder)
+* [Server-Side TagHelper API of the Dialog](/api/kendo.mvc.taghelpers.dialogtaghelper)
 * [Knowledge Base Section](/knowledge-base)
 

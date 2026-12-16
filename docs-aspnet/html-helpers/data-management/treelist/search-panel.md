@@ -57,5 +57,5 @@ You can also customize which fields to search through the data when a value is e
 
 ## See Also
 
-* [Server-Side API](/api/treelist)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)
 * [Knowledge Base Section](/knowledge-base)

@@ -16,7 +16,7 @@ For more information on the structure of the Chart, refer to the articles on the
 
 ## Predefined Themes
 
-The Charts come with [a set of predefined themes](https://docs.telerik.com/kendo-ui/styles-and-layout/appearance-styling). To select a theme, use the `Theme` option. The theme name is case-insensitive.
+The Charts come with [a set of predefined themes](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/appearance-styling). To select a theme, use the `Theme` option. The theme name is case-insensitive.
 
 ```HtmlHelper
     @(Html.Kendo().Chart()
@@ -92,7 +92,7 @@ The Charts come with [a set of predefined themes](https://docs.telerik.com/kendo
 
 ## Sass Themes
 
-As of the R2 2017 SP1 release, the Chart provides styling options through [Sass-based themes](https://docs.telerik.com/kendo-ui/styles-and-layout/sass-themes). When the theme is set to `sass`, the Chart reads colors and fonts from the theme variables.
+As of the R2 2017 SP1 release, the Chart provides styling options through [Sass-based themes](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/sass-themes). When the theme is set to `sass`, the Chart reads colors and fonts from the theme variables.
 
 ```HtmlHelper
     @(Html.Kendo().Chart()
@@ -252,5 +252,5 @@ You can also customize the chart's animation by taking advantage of the [Kendo M
 
 - [Using the API of the Chart HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chart-api/index)
 - [Basic Usage of the Area Chart for {{ site.framework }} (Demos)](https://demos.telerik.com/{{ site.platform }}/area-charts/index)
-- [Server-Side API](/api/chart)
+- [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)
 - [Kendo Motion System](https://www.telerik.com/design-system/docs/foundation/motion/)

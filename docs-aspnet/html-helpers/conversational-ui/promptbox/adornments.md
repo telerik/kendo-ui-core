@@ -99,8 +99,8 @@ By default, the adornments are part of the PromptBox. When you set the `Enable` 
 
 * [PromptBox Modes]({% slug htmlhelpers_promptbox_modes_aspnetcore %})
 * [Appearance of the PromptBox]({% slug htmlhelpers_promptbox_appearance_aspnetcore %})
-* [Server-Side API of the PromptBox HtmlHelper](/api/promptbox)
+* [Server-Side API of the PromptBox HtmlHelper](/api/kendo.mvc.ui.fluent.promptboxbuilder)
 {% if site.core %}
-* [Server-Side API of the PromptBox TagHelper](/api/taghelpers/promptbox)
+* [Server-Side API of the PromptBox TagHelper](/api/kendo.mvc.taghelpers.promptboxtaghelper)
 {% endif %}
 * [JavaScript API Reference of the PromptBox](/api/ui/promptbox)

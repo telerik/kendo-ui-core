@@ -37,7 +37,7 @@ The following example demonstrates how to configure the most appropriate on-scre
 ## See Also
 
 * [Adaptive Rendering of the Components]({% slug adaptive_rendering%})
-* [Server-Side API of the NumericTextBox HtmlHelper](/api/numerictextbox)
+* [Server-Side API of the NumericTextBox HtmlHelper](/api/kendo.mvc.ui.fluent.numerictextboxbuilder-1)
 {% if site.core %}
-* [Server-Side API of the NumericTextBox TagHelper](/api/taghelpers/numerictextbox)
+* [Server-Side API of the NumericTextBox TagHelper](/api/kendo.mvc.taghelpers.numerictextboxtaghelper)
 {% endif %}

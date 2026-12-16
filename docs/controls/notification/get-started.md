@@ -59,7 +59,7 @@ In this step, you will initialize the Notification from the `<span>` element.
 
 ## 3. Display the Notification
 
-To render the Notification, use the [`show`](https://docs.telerik.com/kendo-ui/api/ui/notification/methods/show) or [`showText`](https://docs.telerik.com/kendo-ui/api/ui/notification/methods/showtext) methods.
+To render the Notification, use the [`show`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/notification/methods/show) or [`showText`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/notification/methods/showtext) methods.
 
 ```html
 	<span id="notification"></span>
@@ -74,7 +74,7 @@ To render the Notification, use the [`show`](https://docs.telerik.com/kendo-ui/a
 
 ## 4. Configure the Position
 
-You can customize the [`position`](https://docs.telerik.com/kendo-ui/api/ui/notification/configuration/position) of the displayed component and whether the notifications will move together with the page content during scrolling.
+You can customize the [`position`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/notification/configuration/position) of the displayed component and whether the notifications will move together with the page content during scrolling.
 
 ```html
 	<span id="notification"></span>

@@ -9,7 +9,7 @@ position: 4
 
 # Events
 
-The Telerik UI ContextMenu for {{ site.framework }} [exposes a number of events](/api/kendo.mvc.ui.fluent/contextmenueventbuilder) that allow you to control and customize the UI component.
+The Telerik UI ContextMenu for {{ site.framework }} [exposes a number of events](/api/kendo.mvc.ui.fluent.contextmenueventbuilder) that allow you to control and customize the UI component.
 
 
 ## Handling by Handler Names
@@ -123,6 +123,6 @@ The following example demonstrates how to subscribe to the `select` event of a s
 ## See Also
 
 * [Using the API of the Menu for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/menu/api)
-* [Menu Server-Side API](/api/menu)
-* [Menu Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/menu)
+* [Menu Server-Side API](/api/kendo.mvc.ui.fluent.menubuilder)
+* [Menu Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/menu)
 * [Knowledge Base Section](/knowledge-base)

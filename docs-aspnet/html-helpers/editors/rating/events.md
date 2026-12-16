@@ -9,7 +9,7 @@ position: 8
 
 # Events
 
-You can subscribe to [all Rating events](/api/kendo.mvc.ui.fluent/ratingeventbuilder) and then use them to further customize the behavior of the component.
+You can subscribe to [all Rating events](/api/kendo.mvc.ui.fluent.ratingeventbuilder) and then use them to further customize the behavior of the component.
 
 For a complete example on basic Rating events, refer to the [demo on using the events of the Rating](https://demos.telerik.com/{{ site.platform }}/rating/events).
 
@@ -74,5 +74,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the Rating for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/rating/api)
-* [Server-Side API of the Rating](/api/rating)
-* [Client-Side API of the Rating](https://docs.telerik.com/kendo-ui/api/ui/rating)
+* [Server-Side API of the Rating](/api/kendo.mvc.ui.fluent.ratingbuilder)
+* [Client-Side API of the Rating](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/rating)

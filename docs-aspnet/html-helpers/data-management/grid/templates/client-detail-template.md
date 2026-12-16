@@ -123,7 +123,7 @@ To configure the Grid for {{ site.framework }} to display additional details of 
     ```
     {% endif %}
 
-1. Define the client template using the [Kendo UI for jQuery template](https://docs.telerik.com/kendo-ui/framework/templates/overview) syntax. The context of the template is the data item&mdash;Product entity&mdash; bound to the Grid.
+1. Define the client template using the [Kendo UI for jQuery template](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview) syntax. The context of the template is the data item&mdash;Product entity&mdash; bound to the Grid.
 
     > Each `#` symbol that is not part of a template expression&mdash;`#: #`, `# #` or `#= #`&mdash;must be escaped&mdash;`\\#`.
 
@@ -314,7 +314,7 @@ To configure the Grid for {{ site.framework }} to display all **Product** entiti
     ```
     {% endif %}
 
-1. Define the client template using [Kendo UI Template](https://docs.telerik.com/kendo-ui/framework/templates/overview) syntax. The context of the template is the **Category** entity bound to the Grid. The template itself contains another Grid bound to the `Products_Read` action.
+1. Define the client template using [Kendo UI Template](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview) syntax. The context of the template is the **Category** entity bound to the Grid. The template itself contains another Grid bound to the `Products_Read` action.
 
     > * Always call the `ToClientTemplate` method when using {{ site.product }} helpers in a client template.
     > * Escape the `#` characters used for a template expression when using a column `ClientTemplate` in a detail template, so that the expression is evaluated in the correct context.
@@ -423,4 +423,4 @@ Nesting client templates are not an out-of-the-box feature the Kendo UI Core wra
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Client Detail Templates by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/detailtemplate)
-* [Server-Side API](/api/grid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)

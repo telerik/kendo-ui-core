@@ -9,7 +9,7 @@ position: 6
 
 # Events
 
-The Telerik UI TabStrip for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent/tabstripeventbuilder) that allow you to control and customize the behavior of the UI component.
+The Telerik UI TabStrip for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent.tabstripeventbuilder) that allow you to control and customize the behavior of the UI component.
 
 For a complete example on basic TabStrip events, refer to the [demo on using the events of the TabStrip](https://demos.telerik.com/{{ site.platform }}/tabstrip/events).
 
@@ -90,5 +90,5 @@ The following example demonstrates how to subscribe to events by a handler name.
 ## See Also
 
 * [Using the API of the TabStrip HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tabstrip/api)
-* [TabStrip Server-Side API](/api/tabstrip)
-* [TabStrip Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/tabstrip)
+* [TabStrip Server-Side API](/api/kendo.mvc.ui.fluent.tabstripbuilder)
+* [TabStrip Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/tabstrip)

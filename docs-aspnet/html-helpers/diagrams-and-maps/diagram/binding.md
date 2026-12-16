@@ -292,7 +292,7 @@ To create a network of visuals and customize the appearance of the Diagram, set 
 ## See Also
 
 * [Basic Usage of the Diagram HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/diagram)
-* [Server-Side API](/api/diagram)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.diagrambuilder-2)
 {% if site.core %}
 * [Diagram in Razor Pages](slug:razorpages_diagramhelper_aspnetcore)
 {% endif %}

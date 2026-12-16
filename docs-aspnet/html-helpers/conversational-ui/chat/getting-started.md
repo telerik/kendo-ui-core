@@ -476,7 +476,7 @@ Referencing existing component instances allows you to build on top of their con
         </script>
     ```
 
-1. Use the [Chat client-side API](https://docs.telerik.com/kendo-ui/api/ui/chat#methods) to control the behavior of the component. In this example, you will clear the message history of the Chat (for example, when a button is clicked).
+1. Use the [Chat client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chat#methods) to control the behavior of the component. In this example, you will clear the message history of the Chat (for example, when a button is clicked).
 
     ```HtmlHelper
         @(Html.Kendo().Button()
@@ -519,8 +519,8 @@ For more information on referencing specific helper instances, see the [Methods 
 ## See Also
 
 * [Using the API of the Chat for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chat/api)
-* [Client-Side API of the Chat](https://docs.telerik.com/kendo-ui/api/ui/chat)
-* [Server-Side API of the Chat](/api/chat)
+* [Client-Side API of the Chat](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chat)
+* [Server-Side API of the Chat](/api/kendo.mvc.ui.fluent.chatbuilder)
 {% if site.core %}
-* [Server-Side API of the Chat TagHelper](/api/taghelpers/chat)
+* [Server-Side API of the Chat TagHelper](/api/kendo.mvc.taghelpers.chattaghelper)
 {% endif %}

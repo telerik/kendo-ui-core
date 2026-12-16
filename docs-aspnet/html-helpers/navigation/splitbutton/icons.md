@@ -11,7 +11,7 @@ position: 4
 
 The SplitButton provides options for visually enhancing its textual content by adding icons. You can specify them through the following configuration methods:
 
-* `Icon()`&mdash;This method displays the appropriate [Kendo UI for jQuery font icon.](https://docs.telerik.com/kendo-ui/styles-and-layout/sass-themes/font-icons)
+* `Icon()`&mdash;This method displays the appropriate [Kendo UI for jQuery font icon.](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/sass-themes/font-icons)
 
     ```HtmlHelper
         @(Html.Kendo().SplitButton()
@@ -110,4 +110,4 @@ You can integrate FontAwesome or other font icons by setting the required third-
 ## See Also
 
 * [Icons in the SplitButton (Demo)](https://demos.telerik.com/{{ site.platform }}/splitbutton/icons)
-* [Server-Side API](/api/splitbutton)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.splitbuttonbuilder)

@@ -118,7 +118,7 @@ Use the BottomNavigation HtmlHelper {% if site.core %}or TagHelper{% endif %} to
 
 ## 3. Configure the Appearance
 
-To alter the [appearance]({% slug htmlhelpers_appearance_bottomnavigation_aspnetcore %}) of the component, use the [ThemeColor](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/bottomnavigationbuilder#themecolorkendomvcuibottomnavigationthemecolor) and [fill](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/bottomnavigationbuilder#fillkendomvcuibottomnavigationfill) options. Additionally, you can set the desired HTML attributes.
+To alter the [appearance]({% slug htmlhelpers_appearance_bottomnavigation_aspnetcore %}) of the component, use the [ThemeColor]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.bottomnavigationbuilder#kendo_mvc_ui_fluent_bottomnavigationbuilder_themecolor_kendo_mvc_ui_bottomnavigationthemecolor_) and [fill]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.bottomnavigationbuilder#kendo_mvc_ui_fluent_bottomnavigationbuilder_fill_kendo_mvc_ui_bottomnavigationfill_) options. Additionally, you can set the desired HTML attributes.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -350,7 +350,7 @@ You can reference the BottomNavigation instances that you have created and build
     </script>
     ```
 
-1. Use the [BottomNavigation client-side API](https://docs.telerik.com/kendo-ui/api/ui/bottomnavigation#methods) to control the behavior of the widget. In this example, you will use the `enable` method to control the state of the BottomNavigation items.
+1. Use the [BottomNavigation client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/bottomnavigation#methods) to control the behavior of the widget. In this example, you will use the `enable` method to control the state of the BottomNavigation items.
 
     ```JS script
     <script>
@@ -380,6 +380,6 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the API of the BottomNavigation for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/bottomnavigation/api)
-* [BottomNavigation Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/bottomnavigation)
-* [Server-Side API of the BottomNavigation](/api/bottomnavigation)
+* [BottomNavigation Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/bottomnavigation)
+* [Server-Side API of the BottomNavigation](/api/kendo.mvc.ui.fluent.bottomnavigationbuilder)
 * [Knowledge Base Section](/knowledge-base)

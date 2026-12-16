@@ -189,8 +189,8 @@ The example toggles a Loader component (`loader`) during the request lifecycle a
 * [SmartPasteButton Overview]({% slug htmlhelpers_overview_smartpastebutton %})
 * [AI Service Integration]({% slug smartpastebutton_ai_service_integration %})
 * [Error Handling]({% slug smartpastebutton_error_handling %})
-* [Server-Side API of the SmartPasteButton ](/api/smartpastebutton)
+* [Server-Side API of the SmartPasteButton ](/api/kendo.mvc.ui.fluent.smartpastebuttonbuilder)
 {% if site.core %}
-* [Server-Side API of the SmartPasteButton TagHelper](/api/taghelpers/smartpastebutton)
+* [Server-Side API of the SmartPasteButton TagHelper](/api/kendo.mvc.taghelpers.smartpastebuttontaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

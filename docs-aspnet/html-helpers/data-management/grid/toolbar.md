@@ -9,7 +9,7 @@ position: 15
 
 # ToolBar
 
-The [`ToolBar()`](/api/kendo.mvc.ui.fluent/gridtoolbarcommandfactory) configuration option of the Grid allows you to add command buttons and allow the user to invoke built-in Grid functionalities. You can also define custom commands or use templates to customize the Toolbar of the {{ site.product }} Grid.
+The [`ToolBar()`](/api/kendo.mvc.ui.fluent.gridtoolbarcommandfactory-1) configuration option of the Grid allows you to add command buttons and allow the user to invoke built-in Grid functionalities. You can also define custom commands or use templates to customize the Toolbar of the {{ site.product }} Grid.
 
 ## Built-In Commands
 
@@ -269,10 +269,10 @@ If you are using the `Toolbar.Items` configuration (available since the Q2 2025 
 
 ## Toolbar Template
 
-The Grid also supports using a template for the Toolbar. {% if site.core %}You can define the template as a string or an [external Kendo UI template](https://docs.telerik.com/kendo-ui/framework/templates/get-started-external), load it through a partial view, or return its content using a JavaScript function.{% else %}You can define the template as a string or return its content using a JavaScript function.{% endif %} For more information on the available template options, refer to the [`ToolBar()`](/api/kendo.mvc.ui.fluent/gridtoolbarcommandfactory) API.
+The Grid also supports using a template for the Toolbar. {% if site.core %}You can define the template as a string or an [external Kendo UI template](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/get-started-external), load it through a partial view, or return its content using a JavaScript function.{% else %}You can define the template as a string or return its content using a JavaScript function.{% endif %} For more information on the available template options, refer to the [`ToolBar()`](/api/kendo.mvc.ui.fluent.gridtoolbarcommandfactory-1) API.
 
 {% if site.core %}
-The following example shows how to create a template for the Toolbar using an [external Kendo UI template](https://docs.telerik.com/kendo-ui/framework/templates/get-started-external).
+The following example shows how to create a template for the Toolbar using an [external Kendo UI template](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/get-started-external).
 
 ```HtmlHelper
     .ToolBar(toolbar => {
@@ -289,7 +289,7 @@ The following example shows how to create a template for the Toolbar using an [e
     </script>
 ```
 {% else %}
-The following example shows how to create a template for the Toolbar using the `ClientTemplateHandler()` option, which returns an [external Kendo UI template](https://docs.telerik.com/kendo-ui/framework/templates/get-started-external).
+The following example shows how to create a template for the Toolbar using the `ClientTemplateHandler()` option, which returns an [external Kendo UI template](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/get-started-external).
 
 ```HtmlHelper
     .ToolBar(toolbar => {
@@ -489,7 +489,7 @@ The following example demonstrates how you can add [Button]({% slug htmlhelpers_
 {% if site.mvc %}
 ### Server-Side Rendering of the Toolbar Template
 
-Rendering of the Toolbar on the server is supported by using the [`Template()`](/api/kendo.mvc.ui.fluent/gridtoolbarcommandfactory#templatesystemaction) configuration option.
+Rendering of the Toolbar on the server is supported by using the [`Template()`](/api/kendo.mvc.ui.fluent.gridtoolbarcommandfactory-1#kendo_mvc_ui_fluent_gridtoolbarcommandfactory_1_template_system_action_) configuration option.
 
 The following example demonstrates how to define a server-side Toolbar template.
 
@@ -578,7 +578,7 @@ The following example demonstrates how to define a server-side Toolbar template.
 {% endif %}
 * [Toolbar Template of the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/toolbar-template)
 * [Toolbar Columns Menu of the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/toolbar-columns-menu)
-* [Server-Side API of the Grid HtmlHelper](/api/grid)
+* [Server-Side API of the Grid HtmlHelper](/api/kendo.mvc.ui.fluent.gridbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Grid TagHelper](/api/taghelpers/grid)
+* [Server-Side API of the Grid TagHelper](/api/kendo.mvc.taghelpers.gridtaghelper)
 {% endif %}

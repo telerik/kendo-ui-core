@@ -42,4 +42,4 @@ The following example demonstrates how to configure the SplitButton items.
 ## See Also
 
 * [Items of the SplitButton (Demo)](https://demos.telerik.com/{{site.platform}}/splitbutton/items)
-* [Server-Side API](/api/splitbutton)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.splitbuttonbuilder)

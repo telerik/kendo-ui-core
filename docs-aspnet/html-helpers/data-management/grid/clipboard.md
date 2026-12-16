@@ -203,7 +203,7 @@ The following example demonstrates how to subscribe to the `Paste` event.
 * [Copy to Excel by using the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/copy-to-excel)
 * [Paste from Excel by using the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/paste-from-excel)
 * [Select and Export to Excel by using the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/selection-export)
-* [Server-Side API of the Grid for {{ site.framework }}](/api/grid)
+* [Server-Side API of the Grid for {{ site.framework }}](/api/kendo.mvc.ui.fluent.gridbuilder-1)
 {% if site.core %}
-* [Server-Side TagHelper API of the Grid for {{ site.framework }}](/api/taghelpers/grid)
+* [Server-Side TagHelper API of the Grid for {{ site.framework }}](/api/kendo.mvc.taghelpers.gridtaghelper)
 {% endif %}

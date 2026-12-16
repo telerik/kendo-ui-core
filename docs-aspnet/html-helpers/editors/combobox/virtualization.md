@@ -223,4 +223,4 @@ The UI virtualization technique uses a fixed amount of list items in the popup l
 ## See Also
 
 * [Virtualization by the ComboBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/combobox/virtualization)
-* [Server-Side API](/api/combobox)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.comboboxbuilder)

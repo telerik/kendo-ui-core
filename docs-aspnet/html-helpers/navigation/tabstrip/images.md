@@ -124,4 +124,4 @@ To include sprites in the Telerik UI for {{ site.framework }} TabStrip items, us
 ## See Also
 
 * [Images in the TabStrip HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tabstrip/images)
-* [TabStrip Server-Side API](/api/tabstrip)
+* [TabStrip Server-Side API](/api/kendo.mvc.ui.fluent.tabstripbuilder)

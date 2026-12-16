@@ -90,4 +90,4 @@ The following example demonstrates how to configure a basic Pyramid chart.
 ## See Also
 
 * [Basic Usage of the Pyramid Chart for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pyramid-charts/index)
-* [Server-Side API](/api/chart)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)

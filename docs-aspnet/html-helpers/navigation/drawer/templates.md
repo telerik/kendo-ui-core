@@ -60,7 +60,7 @@ With the TagHelper, place the page markup inside the `<content>` element. Use th
 ```
 {% endif %}
 
-You can add icons with a span with the `k-icon` class combined with the desired [Kendo UI for jQuery web font icon](https://docs.telerik.com/kendo-ui/styles-and-layout/icons-web#list-of-font-icons) class. To ensure that the icons and text have a sufficient padding, wrap the item template text in a span with class `k-item-text`.
+You can add icons with a span with the `k-icon` class combined with the desired [Kendo UI for jQuery web font icon](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/icons-web#list-of-font-icons) class. To ensure that the icons and text have a sufficient padding, wrap the item template text in a span with class `k-item-text`.
 
     @"<ul>
         <li data-role='drawer-item'>
@@ -100,4 +100,4 @@ You can add icons with a span with the `k-icon` class combined with the desired 
 
 ## See Also
 
-* [Server-Side API](/api/drawer)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.drawerbuilder)

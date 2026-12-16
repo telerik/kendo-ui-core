@@ -54,14 +54,14 @@ The following implementation demonstrates how to configure the image type in the
 ```HtmlHelper
     @(Html.Kendo().QRCode()
         .Name("qrImage")
-        .Value("https://docs.telerik.com/aspnet-mvc/html-helpers/barcodes/qrcode/types")
+        .Value("https://www.telerik.com/aspnet-mvc/documentation/html-helpers/barcodes/qrcode/types")
         .Overlay(o => o.ImageUrl("https://demos.telerik.com/kendo-ui/content/shared/images/site/kendoka-cta.svg").Height(40).Width(40))
         .Size(173)
     )
 ```
 {% if site.core %}
 ```TagHelper
-    <kendo-qrcode name="qrImage" value="https://docs.telerik.com/aspnet-core/html-helpers/barcodes/qrcode/types" size="173">
+    <kendo-qrcode name="qrImage" value="https://www.telerik.com/aspnet-core-ui/documentation/html-helpers/barcodes/qrcode/types" size="173">
         <overlay image-url="https://demos.telerik.com/kendo-ui/content/shared/images/site/kendoka-cta.svg" height="40" width="40" />
     </kendo-qrcode>
 ```
@@ -75,4 +75,4 @@ For runnable sample on the QRCode defined with an Image type, refer to the follo
 
 * [Basic Usage of the QRCode component for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/qrcode/index)
 * [Using the API of the QRCode component for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/qrcode/api)
-* [Server-Side API](/api/qrcode)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.qrcodebuilder)

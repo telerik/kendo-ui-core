@@ -122,7 +122,7 @@ The following example shows the Form with `grid` layout set.
 
 ## Responsive Form
 
-You can use [Media Queries](https://docs.telerik.com/kendo-ui/styles-and-layout/using-kendo-in-responsive-web-pages#media-queries) to enhance the Form appearance on different form factors. [The following example](https://netcorerepl.telerik.com/cmaibrbF27FhokP833) demonstrates how you can use Media Queries to override the default CSS rules in order to change the Form Layout from two columns to a single column on devices with screen width of 600px or less:
+You can use [Media Queries](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/using-kendo-in-responsive-web-pages#media-queries) to enhance the Form appearance on different form factors. [The following example](https://netcorerepl.telerik.com/cmaibrbF27FhokP833) demonstrates how you can use Media Queries to override the default CSS rules in order to change the Form Layout from two columns to a single column on devices with screen width of 600px or less:
 
 {% if site.core %}
 ```HtmlHelper
@@ -296,4 +296,4 @@ For more information on the Grid layout of the Form, refer to [the official CSS 
 ## See Also
 
 * [Layout Demo of the Form HtmlHelper for {{ site.framework }}](https://demos.telerik.com/{{ site.platform }}/form/layout)
-* [Server-Side API](/api/form)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.formbuilder-1)

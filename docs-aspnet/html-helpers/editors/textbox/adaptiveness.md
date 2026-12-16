@@ -37,7 +37,7 @@ The following example demonstrates how to configure the most appropriate on-scre
 ## See Also
 
 * [Adaptive Rendering of the Components]({% slug adaptive_rendering%})
-* [Server-Side API of the TextBox HtmlHelper](/api/textbox)
+* [Server-Side API of the TextBox HtmlHelper](/api/kendo.mvc.ui.fluent.textboxbuilder-1)
 {% if site.core %}
-* [Server-Side API of the TextBox TagHelper](/api/taghelpers/textbox)
+* [Server-Side API of the TextBox TagHelper](/api/kendo.mvc.taghelpers.textboxtaghelper)
 {% endif %}

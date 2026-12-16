@@ -335,8 +335,8 @@ See the implementation details in the example below, where the JSON errors are a
 
 ## See Also
 
-* [Using Telerik UI for ASP.NET Core in Razor Pages](https://docs.telerik.com/aspnet-core/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
+* [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the Form](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/form)
-* [Server-Side HtmlHelper API of the Form](/api/form)
-* [Server-Side TagHelper API of the Form](/api/taghelpers/form)
+* [Server-Side HtmlHelper API of the Form](/api/kendo.mvc.ui.fluent.formbuilder-1)
+* [Server-Side TagHelper API of the Form](/api/kendo.mvc.taghelpers.formtaghelper)
 * [Knowledge Base Section](/knowledge-base)

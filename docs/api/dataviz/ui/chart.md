@@ -61713,7 +61713,7 @@ How can I dynamically change the series type in a Kendo UI chart? Configure or m
     </script>
 
 ### surface `kendo.drawing.Surface`
-The drawing surface of the Chart. See [Drawing API](https://docs.telerik.com/kendo-ui/api/drawing).
+The drawing surface of the Chart. See [Drawing API](https://www.telerik.com/kendo-jquery-ui/documentation/api/drawing).
 
 
 <div class="meta-api-description">
@@ -61734,7 +61734,7 @@ How do I access the drawing area of a Kendo UI chart to add custom graphics? Acc
         });
 
         function onShapeMouseEnter(e) {
-            // https://docs.telerik.com/kendo-ui/api/drawing/surface/events/mouseenter
+            // https://www.telerik.com/kendo-jquery-ui/documentation/api/drawing/surface/events/mouseenter
 	/* The result can be observed in the DevTools(F12) console of the browser. */
             console.log(e);
         }

@@ -194,7 +194,7 @@ The PropertyGrid provides a variety of options for the items configuration, tool
 
 ## Toolbar
 
-The [`Toolbar()`](/api/kendo.mvc.ui.fluent/propertygridtoolbarfactory) configuration option of the PropertyGrid allows you to add command buttons and allow the user to invoke built-in PropertyGrid functionalities. You can also define custom commands or use templates to customize the Toolbar of the {{ site.product }} PropertyGrid.
+The [`Toolbar()`](/api/kendo.mvc.ui.fluent.propertygridtoolbarfactory) configuration option of the PropertyGrid allows you to add command buttons and allow the user to invoke built-in PropertyGrid functionalities. You can also define custom commands or use templates to customize the Toolbar of the {{ site.product }} PropertyGrid.
 
 ### Built-In Commands
 
@@ -310,8 +310,8 @@ For more information on the available overflow options, refer to the [Appearance
 ## See Also
 
 * [Using the API of the PropertyGrid for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/propertygrid/api)
-* [Server-Side API of the PropertyGrid HtmlHelper](/api/propertygrid)
+* [Server-Side API of the PropertyGrid HtmlHelper](/api/kendo.mvc.ui.fluent.propertygridbuilder-1)
 {% if site.core %}
-* [Server-Side API of the PropertyGrid TagHelper](/api/taghelpers/propertygrid)
+* [Server-Side API of the PropertyGrid TagHelper](/api/kendo.mvc.taghelpers.propertygridtaghelper)
 {% endif %}
-* [Client-Side API of the PropertyGrid](https://docs.telerik.com/kendo-ui/api/ui/propertygrid)
+* [Client-Side API of the PropertyGrid](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/propertygrid)

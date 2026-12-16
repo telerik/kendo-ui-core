@@ -427,4 +427,4 @@ The next snippet shows how to replace the inline client TaskBoard templating opt
 * [Basic Usage of the Template (Demo)](https://demos.telerik.com/{{ site.platform }}/template/index)
 * [Content Security Policy]({% slug troubleshooting_content_security_policy_aspnetmvc%})
 * [Knowledge Base Section](/knowledge-base)
-* [Server-Side API](/api/template)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.templatebuilder-1)

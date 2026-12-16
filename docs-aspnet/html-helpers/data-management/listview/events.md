@@ -9,14 +9,14 @@ position: 4
 
 # Events
 
-The Telerik UI ListView for {{ site.framework }} [exposes a number of JavaScript events](/api/kendo.mvc.ui.fluent/listvieweventbuilder) that allow you to control the behavior of the UI component.
+The Telerik UI ListView for {{ site.framework }} [exposes a number of JavaScript events](/api/kendo.mvc.ui.fluent.listvieweventbuilder) that allow you to control the behavior of the UI component.
 
 For a complete example of how to handle all ListView events triggered by user interaction, refer to the [demo on using the events of the ListView ](https://demos.telerik.com/{{ site.platform }}/listview/events).
 
 
 ## Subscribing to Events
 
-The following example demonstrates how to subscribe to the [`DataBound`](https://docs.telerik.com/kendo-ui/api/ui/listview/events/databound) event.
+The following example demonstrates how to subscribe to the [`DataBound`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/listview/events/databound) event.
 
 ```HtmlHelper
     @(Html.Kendo().ListView<Kendo.Mvc.Examples.Models.ProductViewModel>()
@@ -86,5 +86,5 @@ Replace `ProductID` with the ID field in your data item. You can also read other
 
 ## See Also
 
-* [Server-Side API of the ListView](/api/listview)
-* [Client-Side API of the ListView](https://docs.telerik.com/kendo-ui/api/ui/listview)
+* [Server-Side API of the ListView](/api/kendo.mvc.ui.fluent.listviewbuilder-1)
+* [Client-Side API of the ListView](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/listview)

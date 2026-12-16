@@ -19,4 +19,4 @@ To translate the messages of the TreeList, use either of the following approache
 ## See Also
 
 * [Localization by {{ site.product }}]({% slug overview_localization_core %})
-* [Server-Side API](/api/treelist)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)

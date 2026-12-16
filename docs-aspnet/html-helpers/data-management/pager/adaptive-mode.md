@@ -28,7 +28,7 @@ The following example demonstrates how to enable the adaptive mode of the Pager 
 ## See Also
 
 * [Adaptive Rendering of the Components]({% slug adaptive_rendering%})
-* [Server-Side API of the Pager HtmlHelper](/api/pager)
+* [Server-Side API of the Pager HtmlHelper](/api/kendo.mvc.ui.fluent.pagerbuilder)
 {% if site.core %}
-* [Server-Side API of the Pager TagHelper](/api/taghelpers/pager)
+* [Server-Side API of the Pager TagHelper](/api/kendo.mvc.taghelpers.pagertaghelper)
 {% endif %}

@@ -150,4 +150,4 @@ For a complete example, refer to the [demo on binding the Scheduler to remote da
 ## See Also
 
 * [Binding the Scheduler HtmlHelper for {{ site.framework }} to Remote Data (demo)](https://demos.telerik.com/{{ site.platform }}/scheduler/resources)
-* [Server-Side API](/api/scheduler)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)

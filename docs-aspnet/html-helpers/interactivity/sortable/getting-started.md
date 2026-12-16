@@ -177,7 +177,7 @@ Use the Sortable HtmlHelper {% if site.core %}or TagHelper{% endif %} to add the
 
 ## 5. Handle the Sortable Events
 
-The Sortable exposes [events](/api/kendo.mvc.ui.fluent/sortableeventbuilder) that you can handle and implement a custom logic. In this tutorial, you will use the `Change` event that triggers when the item's position is changed and get the indexes of the previous and the new position.
+The Sortable exposes [events](/api/kendo.mvc.ui.fluent.sortableeventbuilder) that you can handle and implement a custom logic. In this tutorial, you will use the `Change` event that triggers when the item's position is changed and get the indexes of the previous and the new position.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -226,7 +226,7 @@ You can reference the Sortable instances that you have created and build on top 
         </script>
     ```
 
-1. Use the [Sortable client-side API](https://docs.telerik.com/kendo-ui/api/ui/sortable#methods) to control the behavior of the component. In this example, you will use the `items()` method to get all Sortable items when a button is clicked.
+1. Use the [Sortable client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/sortable#methods) to control the behavior of the component. In this example, you will use the `items()` method to get all Sortable items when a button is clicked.
 
     ```HtmlHelper
         @(Html.Kendo().Button()
@@ -277,9 +277,9 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Implementing linked lists by using the Sortable for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/sortable/linkedlists)
-* [Client-Side API of the Sortable](https://docs.telerik.com/kendo-ui/api/ui/sortable)
-* [Server-Side API of the Sortable](/api/sortable)
+* [Client-Side API of the Sortable](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/sortable)
+* [Server-Side API of the Sortable](/api/kendo.mvc.ui.fluent.sortablebuilder)
 {% if site.core %}
-* [Server-Side API of the Sortable TagHelper](/api/taghelpers/sortable)
+* [Server-Side API of the Sortable TagHelper](/api/kendo.mvc.taghelpers.sortabletaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

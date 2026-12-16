@@ -95,4 +95,4 @@ To enable the dragging of items between two lists, create a Sortable for each li
 * [Disabling and Filtering Items in the Sortable HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/sortable/filter-disable)
 * [Dragging Items within Containers by the Sortable HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/sortable/sortable-panels)
 * [Dragging Items between Lists in the Sortable HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/sortable/linkedlists)
-* [Server-Side API](/api/sortable)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.sortablebuilder)

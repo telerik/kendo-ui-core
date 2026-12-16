@@ -114,7 +114,7 @@ The following example shows how to set the `hint` of an item. The hint is displa
 
 ## Configure Editor
 
-With the `editor` option you can explicitly configure an editor to be used for a specific field. See the [editor](https://docs.telerik.com/kendo-ui/api/ui/form/configuration/items#itemseditor) configuration option in the client-side API documentation, for a list of the supported editors.
+With the `editor` option you can explicitly configure an editor to be used for a specific field. See the [editor](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/form/configuration/items#itemseditor) configuration option in the client-side API documentation, for a list of the supported editors.
 
 ```dojo
     <form id="form"></form>

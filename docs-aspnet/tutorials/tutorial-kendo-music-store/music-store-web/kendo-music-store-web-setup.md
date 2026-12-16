@@ -19,7 +19,7 @@ To set up the project, three steps must be applied:
 
 ## Add Kendo UI to Project
 
-Start by adding Kendo UI to the project. The Kendo UI distribution can be downloaded from [telerik.com](https://www.telerik.com/download/kendo-ui-complete), [referenced from the CDN](https://docs.telerik.com/kendo-ui/intro/installation/cdn-service), or fetched with NuGet.
+Start by adding Kendo UI to the project. The Kendo UI distribution can be downloaded from [telerik.com](https://www.telerik.com/download/kendo-ui-complete), [referenced from the CDN](https://www.telerik.com/kendo-jquery-ui/documentation/intro/installation/cdn-service), or fetched with NuGet.
 
 ### Download Kendo UI
 
@@ -31,7 +31,7 @@ The `\js` and `\styles` folders in the root of the `.zip` file contain the minif
 
 ### Fetch from CDN
 
-Kendo UI enables you to fetch it from a CDN instead of downloading its files. For more information and the CDN URLs, see [Use Kendo UI CDN Services](https://docs.telerik.com/kendo-ui/intro/installation/cdn-service).
+Kendo UI enables you to fetch it from a CDN instead of downloading its files. For more information and the CDN URLs, see [Use Kendo UI CDN Services](https://www.telerik.com/kendo-jquery-ui/documentation/intro/installation/cdn-service).
 
 ### Fetch from NuGet
 
@@ -43,7 +43,7 @@ Kendo UI is also available using the NuGet package manager in Visual Studio. Sea
 
 In the Music Store project, the `kendo.all.min.js` file and the `Default` Kendo UI theme are referenced, because the project intends to use the Kendo UI widgets rendering data visualization together with other Kendo UI widgets. If the project was intended to use a few selected portions of Kendo UI, it would have taken individual JavaScript files and make a separate bundle for them, reducing the download size for the end user.
 
-For more information on this topic, refer to the [article on how to get started with Kendo UI](https://docs.telerik.com/kendo-ui/intro/first-steps).
+For more information on this topic, refer to the [article on how to get started with Kendo UI](https://www.telerik.com/kendo-jquery-ui/documentation/intro/first-steps).
 
 ## Create MVC Bundles
 
