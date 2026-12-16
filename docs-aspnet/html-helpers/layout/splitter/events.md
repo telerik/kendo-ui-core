@@ -11,7 +11,7 @@ position: 7
 
 # Events
 
-The Telerik UI Splitter for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent/splittereventbuilder) that allow you to control and customize the behavior of the UI component.
+The Telerik UI Splitter for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent.splittereventbuilder) that allow you to control and customize the behavior of the UI component.
 
 For a complete example on basic Splitter events, refer to the [demo on using the events of the Splitter](https://demos.telerik.com/{{ site.platform }}/splitter/events).
 
@@ -123,5 +123,5 @@ The following example demonstrates how to subscribe to events by using a templat
 ## See Also
 
 * [Using the API of the Splitter HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/splitter/api)
-* [Splitter Server-Side API](/api/splitter)
-* [Splitter Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/splitter)
+* [Splitter Server-Side API](/api/kendo.mvc.ui.fluent.splitterbuilder)
+* [Splitter Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/splitter)

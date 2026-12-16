@@ -204,7 +204,7 @@ The following example shows how to set the properties of the DataSource for the 
 
 ## See Also
 
-* [Server-Side API of the Scheduler HtmlHelper](/api/scheduler)
+* [Server-Side API of the Scheduler HtmlHelper](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Scheduler TagHelper](/api/taghelpers/scheduler)
+* [Server-Side API of the Scheduler TagHelper](/api/kendo.mvc.taghelpers.schedulertaghelper)
 {% endif %}

@@ -28,7 +28,7 @@ You can identify that the Grid is initialized in a hidden state if any of the fo
 
 To handle the behavior that is related to the initialization of the Grid inside a hidden container, use any of the following approaches:
 * Delay the initialization of the Grid or change the order in which various Kendo UI widgets are initialized, so that the Grid is initialized after its element becomes visible.
-* Execute the Kendo UI for jQuery [`resize()`](https://docs.telerik.com/kendo-ui/api/kendo/methods/resize) method after the Grid becomes visible.
+* Execute the Kendo UI for jQuery [`resize()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/kendo/methods/resize) method after the Grid becomes visible.
 * Instead of setting an overall height for the Grid in its configuration, define the height for the scrollable data area only. In this case, no height calculations are made.
 
   >note This approach applies only when frozen columns and virtual scrolling are not enabled.
@@ -56,4 +56,4 @@ To handle the behavior that is related to the initialization of the Grid inside 
 * [Initializing the Grid HtmlHelper for {{ site.framework }} in a TabStrip component]({% slug grid-initialize-in-tabstrip %})
 * [Scrolling by the Grid HtmlHelper for {{ site.framework }} (Demos)](https://demos.telerik.com/{{ site.platform }}/grid/virtualization-remote-data)
 * [Scroll Modes of the Grid HtmlHelper for {{ site.framework }}]({% slug htmlhelpers_grid_aspnetcore_scrolling %})
-* [Server-Side API](/api/grid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)

@@ -32,4 +32,4 @@ The Row Drag and Drop on mobile devices activates on `hold` & `slide` of the row
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Grid Adaptive Rendering](https://demos.telerik.com/{{ site.platform }}/grid/adaptive-rendering)
-* [Server-Side API](/api/grid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)

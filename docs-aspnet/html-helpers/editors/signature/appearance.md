@@ -35,7 +35,7 @@ The following example demonstrates a Signature component with custom appearance 
 
 ## Background Color
 
-To modify the background color of the Signature container, use its [`BackgroundColor`](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/signaturebuilder#backgroundcolor) configuration.
+To modify the background color of the Signature container, use its [`BackgroundColor`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.signaturebuilder#kendo_mvc_ui_fluent_signaturebuilder_backgroundcolor) configuration.
 
 ```HtmlHelper
     @(Html.Kendo().Signature()
@@ -50,7 +50,7 @@ To modify the background color of the Signature container, use its [`BackgroundC
 
 ## Stroke Color
 
-You can also change the stroke color of the Signature by using its [`Color`](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/signaturebuilder#color) configuration.
+You can also change the stroke color of the Signature by using its [`Color`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.signaturebuilder#kendo_mvc_ui_fluent_signaturebuilder_color) configuration.
 
 ```HtmlHelper
     @(Html.Kendo().Signature()
@@ -65,7 +65,7 @@ You can also change the stroke color of the Signature by using its [`Color`](htt
 
 ## Stroke Width
 
-To update the stroke width of the Signature, utilize its [`StrokeWidth`](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/signaturebuilder#strokewidth) configuration.
+To update the stroke width of the Signature, utilize its [`StrokeWidth`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.signaturebuilder#kendo_mvc_ui_fluent_signaturebuilder_strokewidth) configuration.
 
 ```HtmlHelper
     @(Html.Kendo().Signature()
@@ -81,5 +81,5 @@ To update the stroke width of the Signature, utilize its [`StrokeWidth`](https:/
 ## See Also
 
 * [Demo Page for the Signature](https://demos.telerik.com/{{ site.platform }}/signature)
-* [API Reference of the Signature](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/signaturebuilder)
+* [API Reference of the Signature]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.signaturebuilder)
 * [Knowledge Base Section](/knowledge-base)

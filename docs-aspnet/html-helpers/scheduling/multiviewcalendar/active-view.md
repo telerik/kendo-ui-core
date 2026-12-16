@@ -40,4 +40,4 @@ The following example demonstrates how to create a MultiViewCalendar that allows
 
 ## See Also
 
-* [Server-Side API](/api/multiviewcalendar)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.multiviewcalendarbuilder)

@@ -205,7 +205,7 @@ The `ValueAxis` configuration method specifies the value axis configuration opti
 
 ## 5. Handle the Bar Chart Events
 
-The Bar Chart [exposes various events](/api/kendo.mvc.ui.fluent/charteventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `SeriesHover`, `Close`, and `Zoom` events of the Bar Chart to log a message in the Browser's console.
+The Bar Chart [exposes various events](/api/kendo.mvc.ui.fluent.charteventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `SeriesHover`, `Close`, and `Zoom` events of the Bar Chart to log a message in the Browser's console.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI
@@ -309,11 +309,11 @@ The Bar Chart [exposes various events](/api/kendo.mvc.ui.fluent/charteventbuilde
 ```
 {% endif %}
 
-For more examples, refer to the [documentation of the Bar Chart client API Events](https://docs.telerik.com/kendo-ui/api/dataviz/ui/chart#events).
+For more examples, refer to the [documentation of the Bar Chart client API Events](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/chart#events).
 
 ## 6. (Optional) Reference Existing Bar Chart Instances
 
-To use the [client-side API of the Bar Chart](https://docs.telerik.com/kendo-ui/api/ui/chart) and build on top of its initial configuration, you need a reference to the Bar Chart instance. Once you get a valid reference, you can call the respective API methods:
+To use the [client-side API of the Bar Chart](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chart) and build on top of its initial configuration, you need a reference to the Bar Chart instance. Once you get a valid reference, you can call the respective API methods:
 
 1. Use the `.Name()` (`id` attribute) of the component instance to get a reference.
 
@@ -323,7 +323,7 @@ To use the [client-side API of the Bar Chart](https://docs.telerik.com/kendo-ui/
         </script>
     ```
 
-1. Use the [client-side API of the Bar Chart](https://docs.telerik.com/kendo-ui/api/ui/chart) to control the behavior of the widget. In this example, you will use the [`redraw`](https://docs.telerik.com/kendo-ui/api/dataviz/ui/chart/methods/redraw) method to disable the Bar Chart.
+1. Use the [client-side API of the Bar Chart](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chart) to control the behavior of the widget. In this example, you will use the [`redraw`](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/chart/methods/redraw) method to disable the Bar Chart.
 
     ```JS
         <script>
@@ -355,6 +355,6 @@ You can continue experimenting with the code sample above by running it in the T
 
 ## See Also
 
-* [Client-Side API of the Chart](https://docs.telerik.com/kendo-ui/api/dataviz/ui/chart)
-* [Server-Side API of the Chart](/api/chart)
+* [Client-Side API of the Chart](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/chart)
+* [Server-Side API of the Chart](/api/kendo.mvc.ui.fluent.chartbuilder-1)
 * [Knowledge Base Section](/knowledge-base)

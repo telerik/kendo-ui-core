@@ -9,7 +9,7 @@ position: 8
 
 # Templates
 
-The TaskBoard provides full control over the rendering of columns, cards, and popup headers by using [Kendo UI templates](https://docs.telerik.com/kendo-ui/framework/templates/overview).
+The TaskBoard provides full control over the rendering of columns, cards, and popup headers by using [Kendo UI templates](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview).
 
 The TaskBoard supports the following templates:
 
@@ -165,4 +165,4 @@ The following example shows a preview pane header template.
 ## See Also
 
 * [TaskBoard Templates (Demo)](https://demos.telerik.com/{{ site.platform }}/taskboard/templates)
-* [JavaScript API Reference of the TaskBoard](https://docs.telerik.com/kendo-ui/api/ui/taskboard)
+* [JavaScript API Reference of the TaskBoard](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/taskboard)

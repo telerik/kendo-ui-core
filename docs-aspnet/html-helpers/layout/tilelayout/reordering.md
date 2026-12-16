@@ -52,7 +52,7 @@ As of {{ site.product }} R2 SP1 2023, users can reorder the TileLayout's contain
 
 ## Enabling the Drag and Drop Functionality
 
-To enable the reorderable feature of the TileLayout, set the [`Reorderable()`](/api/kendo.mvc.ui.fluent/tilelayoutbuilder#reorderable) method {% if site.mvc %}
+To enable the reorderable feature of the TileLayout, set the [`Reorderable()`](/api/kendo.mvc.ui.fluent.tilelayoutbuilder#kendo_mvc_ui_fluent_tilelayoutbuilder_reorderable) method {% if site.mvc %}
 and pass `true` as a parameter{% endif %}.
 
 > To use the `Reorderable()` functionality, define headers.
@@ -94,7 +94,7 @@ The example below will render a grid with two columns which can be reordered bot
 
 ## Event Handling
 
-The widget triggers a [`Reorder()`](/api/kendo.mvc.ui.fluent/tilelayouteventbuilder#reordersystemstring) event which provides access to the reordered container, the old and the new index.
+The widget triggers a [`Reorder()`](/api/kendo.mvc.ui.fluent.tilelayouteventbuilder#kendo_mvc_ui_fluent_tilelayouteventbuilder_reorder_system_func_system_object_system_object_) event which provides access to the reordered container, the old and the new index.
 
 ```HtmlHelper
     .Events(e=>e.Reorder("onReorder"))
@@ -117,6 +117,6 @@ The widget triggers a [`Reorder()`](/api/kendo.mvc.ui.fluent/tilelayouteventbuil
 ## See Also
 
 * [Overview of the TileLayout (Demo)](https://demos.telerik.com/{{ site.platform }}/tilelayout/index)
-* [API Reference of the TileLayout](/api/tilelayout)
+* [API Reference of the TileLayout](/api/kendo.mvc.ui.fluent.tilelayoutbuilder)
 * [Resizing]({% slug htmlhelpers_aspnet_tilelayout_resizing %})
 * [Containers]({% slug htmlhelpers_aspnet_tilelayout_containers %})

@@ -8,9 +8,9 @@ position: 4
 ---
 
 {% if site.core %}
-    {% assign Position = "/api/Kendo.Mvc.UI.Fluent/ChartCategoryAxisLabelsSettingsBuilder#positionkendomvcuichartaxislabelsposition" %}
+    {% assign Position = "/api/kendo.mvc.ui.fluent.chartcategoryaxislabelssettingsbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartcategoryaxislabelssettingsbuilder{% if site.core %}_1{% endif %}_position_kendo_mvc_ui_chartaxislabelsposition_" %}
 {% else %}
-    {% assign Position = "/api/Kendo.Mvc.UI.Fluent/ChartAxisLabelsBuilder#positionkendomvcuichartaxislabelsposition" %}
+    {% assign Position = "/api/kendo.mvc.ui.fluent.chartaxislabelsbuilder#kendo_mvc_ui_fluent_chartaxislabelsbuilder_position_kendo_mvc_ui_chartaxislabelsposition_" %}
 {% endif %}
 
 # Sankey Diagram
@@ -23,9 +23,9 @@ The {{ site.product }} Sankey Diagram allows you to create diagrams that visuali
 
 Sankey Diagram visualize its data using Nodes (items) and Links (connections). You can add them using their respective collections. In addition to that, you can configure the links, legend, and tooltips displayed on the Sankey Diagram by using the following properties:
 
- - [`Links`](https://docs.telerik.com/kendo-ui/api/dataviz/ui/sankey/configuration/links)&mdash;Provides options to set the [`ColorType`](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/sankey/configuration/links.colortype) of the link to either `Static`, `Source`, or `Target`. It also allows you to control the opacity and highlighting of the link.
- - [`Legend`](https://docs.telerik.com/kendo-ui/api/dataviz/ui/sankey/configuration/legend)&mdash;Provides options to customize the appearance of the diagram legend.
- - [`Tooltip`](https://docs.telerik.com/kendo-ui/api/dataviz/ui/sankey/configuration/labels)&mdash;Provides options to modify the functionality of the diagram element titles.
+ - [`Links`](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/sankey/configuration/links)&mdash;Provides options to set the [`ColorType`](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/sankey/configuration/links.colortype) of the link to either `Static`, `Source`, or `Target`. It also allows you to control the opacity and highlighting of the link.
+ - [`Legend`](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/sankey/configuration/legend)&mdash;Provides options to customize the appearance of the diagram legend.
+ - [`Tooltip`](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/sankey/configuration/labels)&mdash;Provides options to modify the functionality of the diagram element titles.
 
  Here is a sample demonstration:
 
@@ -100,4 +100,4 @@ The {{ site.product }} Sankey Diagram includes the following customizable elemen
 
 * [Using the API of the Diagram HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chart-api/index)
 * [Basic Usage of the Sankey Diagram HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/sankey-charts/index)
-* [Server-Side API](/api/chart)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)

@@ -11,7 +11,7 @@ position: 4
 
 # Events
 
-The Telerik UI for {{ site.framework }} RadioGroup exposes multiple [events](/api/kendo.mvc.ui.fluent/radiogroupeventbuilder) that allow you to control and customize the behavior of the UI component.
+The Telerik UI for {{ site.framework }} RadioGroup exposes multiple [events](/api/kendo.mvc.ui.fluent.radiogroupeventbuilder) that allow you to control and customize the behavior of the UI component.
 
 For a complete example on basic RadioGroup events, refer to the [demo on using the events of the RadioGroup](https://demos.telerik.com/{{ site.platform }}/radiogroup/events).
 
@@ -86,5 +86,5 @@ The following example demonstrates how to subscribe to events by using a templat
 ## See Also
 
 * [Using the API of the RadioGroup HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/radiogroup/api)
-* [RadioGroup Server-Side API](/api/radiogroup)
-* [RadioGroup Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/radiogroup)
+* [RadioGroup Server-Side API](/api/kendo.mvc.ui.fluent.radiogroupbuilder)
+* [RadioGroup Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/radiogroup)

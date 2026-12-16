@@ -47,6 +47,6 @@ For a full implementation of the Add/Remove functionality please refer to the of
 ## See Also
 
 * [Overview of the Tile Layout (Demo)](https://demos.telerik.com/{{ site.platform }}/tilelayout/index)
-* [API Reference of the Tile Layout](/api/tilelayout)
+* [API Reference of the Tile Layout](/api/kendo.mvc.ui.fluent.tilelayoutbuilder)
 * [Resizing]({% slug htmlhelpers_aspnet_tilelayout_resizing %})
 * [Reordering]({% slug htmlhelpers_aspnet_tilelayout_reordering %})

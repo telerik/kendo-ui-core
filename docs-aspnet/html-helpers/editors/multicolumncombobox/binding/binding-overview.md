@@ -76,7 +76,7 @@ When selecting a data binding approach for the MultiColumnComboBox, evaluate the
 
 ## See Also
 
-* [Server-Side API of the MultiColumnComboBox HtmlHelper](/api/multicolumncombobox)
+* [Server-Side API of the MultiColumnComboBox HtmlHelper](/api/kendo.mvc.ui.fluent.multicolumncomboboxbuilder)
 {% if site.core %}
-* [Server-Side API of the MultiColumnComboBox TagHelper](/api/taghelpers/multicolumncombobox)
+* [Server-Side API of the MultiColumnComboBox TagHelper](/api/kendo.mvc.taghelpers.multicolumncomboboxtaghelper)
 {% endif %}

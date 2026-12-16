@@ -159,7 +159,7 @@ The following example shows how to define a template with the `errorTemplate` op
 
 ## Custom Validation
 
-You can implement your own validation logic by using the `validation` option, similarly to the way custom rules can be used in the Validator (see [Custom Rules](https://docs.telerik.com/kendo-ui/controls/validator/rules#custom-rules) for more details).
+You can implement your own validation logic by using the `validation` option, similarly to the way custom rules can be used in the Validator (see [Custom Rules](https://www.telerik.com/kendo-jquery-ui/documentation/controls/validator/rules#custom-rules) for more details).
 
 The following example demonstrates custom validation of the `RetireDate` field. 
 

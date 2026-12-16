@@ -5288,7 +5288,7 @@ How do I handle custom command button clicks in Kendo UI Grid? Configure custom 
 
 ### columns.command.iconClass `String|Object`
 
-The class for the [web font icon](https://docs.telerik.com/kendo-ui/styles-and-layout/icons-web) of the button.
+The class for the [web font icon](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/icons-web) of the button.
 When it is defined as an object it allows to customize the web font icon for the "edit", "update" and "cancel" command buttons.
 
 > Grid commands are rendered as anchors (`<a>`) with a `span` inside. The icon for the button depends on the **iconClass** which is rendered as a class for the inner span.
@@ -5360,7 +5360,7 @@ How do I customize the icon classes for edit, update, and cancel actions in a Ke
 
 ### columns.command.iconClass.cancel `String`
 
-The class for the [web font icon](https://docs.telerik.com/kendo-ui/styles-and-layout/icons-web) of the cancel command button.
+The class for the [web font icon](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/icons-web) of the cancel command button.
 
 
 <div class="meta-api-description">
@@ -5399,7 +5399,7 @@ How to customize cancel button icon in Kendo UI Grid? Configure the cancel butto
 
 ### columns.command.iconClass.edit `String`
 
-The class for the [web font icon](https://docs.telerik.com/kendo-ui/styles-and-layout/icons-web) of the edit command button.
+The class for the [web font icon](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/icons-web) of the edit command button.
 
 
 <div class="meta-api-description">
@@ -5438,7 +5438,7 @@ How to change icon for edit button in Kendo UI grid? Customize the edit button's
 
 ### columns.command.iconClass.update `String`
 
-The class for the [web font icon](https://docs.telerik.com/kendo-ui/styles-and-layout/icons-web) of the update command button.
+The class for the [web font icon](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/icons-web) of the update command button.
 
 
 <div class="meta-api-description">
@@ -8364,7 +8364,7 @@ Each table row consists of table cells (`<td>`) which represent the grid columns
 
 > Use the `template` to customize the way the column displays its value.
 
-For additional and more complex examples that utilize column templates, visit the [`Knowledge Base`](https://docs.telerik.com/kendo-ui/knowledge-base) documentation, and use the following search terms:
+For additional and more complex examples that utilize column templates, visit the [`Knowledge Base`](https://www.telerik.com/kendo-jquery-ui/documentation/knowledge-base) documentation, and use the following search terms:
 
 - column template
 - grid column template
@@ -19665,7 +19665,7 @@ How do I enable column resizing in my Kendo UI Grid? Control the ability to resi
 > Check [Column resizing](https://demos.telerik.com/kendo-ui/grid/column-resizing) for a live demo and
 the [Column widths](/web/grid/appearance#column-widths) help section for additional relevant information.
 
-> For column resizing on mobile devices please refer to the [Grid Adaptive Rendering](https://demos.telerik.com/kendo-ui/grid/adaptive-rendering) official demo and the [Adaptive Rendering](https://docs.telerik.com/kendo-ui/controls/grid/appearance/adaptive) documentation article.
+> For column resizing on mobile devices please refer to the [Grid Adaptive Rendering](https://demos.telerik.com/kendo-ui/grid/adaptive-rendering) official demo and the [Adaptive Rendering](https://www.telerik.com/kendo-jquery-ui/documentation/controls/grid/appearance/adaptive) documentation article.
 
 ### resizable.rows `Boolean` *(default:false)*
 
@@ -22678,7 +22678,7 @@ How do I customize the buttons on my Kendo Grid's toolbar? Customize the grid to
 
 ### toolbar.items.iconClass `String`
 
-The class for the [web font icon](https://docs.telerik.com/kendo-ui/styles-and-layout/icons-web) of the button that will be rendered in the toolbar.
+The class for the [web font icon](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/icons-web) of the button that will be rendered in the toolbar.
 
 > Grid commands are rendered as anchors (`<a>`) with a `span` inside. The icon for the button depends on the **iconClass** which is rendered as a class for the inner span.
 > Built-in commands have a predefined **iconClass** value.
@@ -22857,7 +22857,7 @@ How do I add a clear button to Kendo UI Grid toolbar? Control a toolbar option t
 
 ### toolbar.iconClass `String`
 
-The class for the [web font icon](https://docs.telerik.com/kendo-ui/styles-and-layout/icons-web) of the button that will be rendered in the toolbar.
+The class for the [web font icon](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/icons-web) of the button that will be rendered in the toolbar.
 
 > Grid commands are rendered as anchors (`<a>`) with a `span` inside. The icon for the button depends on the **iconClass** which is rendered as a class for the inner span.
 > Built-in commands have a predefined **iconClass** value.
@@ -24036,7 +24036,7 @@ A string, DOM element or jQuery object which represents the table cell. A string
 
 Clears the currently selected table rows or cells (depending on the current selection [mode](/api/ui/grid/configuration/selectable)).
 
-> By default clearSelection will clear the selected rows on the current page only when [persistSelection](/api/ui/grid/configuration/persistselection) is enabled. In order to clear all selected rows follow the approach in [this Knowledge Base article](https://docs.telerik.com/kendo-ui/knowledge-base/clear-selection-all-pages-grid).
+> By default clearSelection will clear the selected rows on the current page only when [persistSelection](/api/ui/grid/configuration/persistselection) is enabled. In order to clear all selected rows follow the approach in [this Knowledge Base article](https://www.telerik.com/kendo-jquery-ui/documentation/knowledge-base/clear-selection-all-pages-grid).
 
 
 <div class="meta-api-description">

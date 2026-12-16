@@ -9,7 +9,7 @@ position: 26
 
 # Events
 
-You can subscribe to [all Grid events](/api/kendo.mvc.ui.fluent/grideventbuilder) and then use them to further customize the behavior of the Grid.
+You can subscribe to [all Grid events](/api/kendo.mvc.ui.fluent.grideventbuilder) and then use them to further customize the behavior of the Grid.
 
 {% if site.core %}
 In the ASP.NET Core TagHelper, use the event name in kebab case with the `on-` prefix:
@@ -23,7 +23,7 @@ In the ASP.NET Core TagHelper, use the event name in kebab case with the `on-` p
 `on-detail-init` runs when the Grid initializes a detail row. The TagHelper attribute names map to the corresponding JavaScript event names.
 {% endif %}
 
-The example below demonstrates how to use the [`Change` event](/api/kendo.mvc.ui.fluent/grideventbuilder#changesystemstring) that the Grid generates when the user selects a table row or a cell.
+The example below demonstrates how to use the [`Change` event](/api/kendo.mvc.ui.fluent.grideventbuilder#kendo_mvc_ui_fluent_grideventbuilder_change_system_func_system_object_system_object_) that the Grid generates when the user selects a table row or a cell.
 
 ```HtmlHelper
     @(Html.Kendo().Grid<Kendo.Mvc.Examples.Models.CustomerViewModel>()
@@ -96,7 +96,7 @@ The Grid fluent `Events(...)` configuration does not include a double-click even
 
 ## Next Steps
 
-* [API for Configuring the Grid Events](/api/kendo.mvc.ui.fluent/grideventbuilder)
+* [API for Configuring the Grid Events](/api/kendo.mvc.ui.fluent.grideventbuilder)
 * [Using the Grid Events (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/events)
 
 ## See Also

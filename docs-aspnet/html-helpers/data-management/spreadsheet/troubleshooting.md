@@ -24,4 +24,4 @@ The conversion and processing can hang or fail even if the Spreadsheet file does
 {% if site.core %}
 * [Basic Usage of the Spreadsheet TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/spreadsheet/index)
 {% endif %}
-* [API Reference of the Spreadsheet HtmlHelper for {{ site.framework }}](/api/spreadsheet)
+* [API Reference of the Spreadsheet HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent.spreadsheetbuilder)

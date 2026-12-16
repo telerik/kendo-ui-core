@@ -170,5 +170,5 @@ The following example demonstrates how to subscribe to events by using a templat
 ## See Also
 
 * [Using the API of the Timeline for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/timeline/api)
-* [Timeline Server-Side API](/api/timeline)
-* [Timeline Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/timeline)
+* [Timeline Server-Side API](/api/kendo.mvc.ui.fluent.timelinebuilder-1)
+* [Timeline Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/timeline)

@@ -251,7 +251,7 @@ Once you have the Telerik NuGet source set up, follow the instructions to [creat
 
 * [Including Client-Side Resources]({% slug copyclientresources_aspnetmvc6_aspnetmvc %})
 * [Adding Kendo UI Client-Side Resources by Using the CDN Services]({% slug cdnservices_core %})
-* [Set Up Private NuGet Feed for Azure](https://docs.telerik.com/aspnet-core/knowledge-base/setup-private-nuget-feed-azure)
+* [Set Up Private NuGet Feed for Azure](https://www.telerik.com/aspnet-core-ui/documentation/knowledge-base/setup-private-nuget-feed-azure)
 {% if site.core %}
 * [Scaffolding the Telerik UI for ASP.NET Core Project]({% slug scaffolding_aspnetcore %})
 {% else %}

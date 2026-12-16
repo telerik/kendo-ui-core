@@ -168,8 +168,8 @@ The `MessageWidthMode.Standard` setting provides balanced spacing and readabilit
 ## See Also
 
 * [Handling Attachments in the Chat]({% slug htmlhelpers_files_and_media_chat %})
-* [Server-Side API of the Chat HtmlHelper](/api/chat)
+* [Server-Side API of the Chat HtmlHelper](/api/kendo.mvc.ui.fluent.chatbuilder)
 {% if site.core %}
-* [Server-Side API of the Chat TagHelper](/api/taghelpers/chat)
+* [Server-Side API of the Chat TagHelper](/api/kendo.mvc.taghelpers.chattaghelper)
 {% endif %}
-* [Client-Side API of the Chat](https://docs.telerik.com/kendo-ui/api/ui/chat)
+* [Client-Side API of the Chat](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chat)

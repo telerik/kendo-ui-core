@@ -96,7 +96,7 @@ To defer the initialization script of the Telerik UI for {{ site.framework }} co
 
 ### Deferring Specific Components as a Module
 
-To [defer specific components](https://docs.telerik.com/{{ site.platform }}/html-helpers/helper-basics/deferred-initialization#deferring-specific-components) as a module, use the additional `renderAsModule` method argument.
+To [defer specific components]({{ site.product_url }}/documentation/html-helpers/helper-basics/deferred-initialization#deferring-specific-components) as a module, use the additional `renderAsModule` method argument.
 
 > The `renderScriptTags` method argument should be explicitly set to `true`.
 
@@ -145,7 +145,7 @@ To render the deferred initialization script of a particular helper, use the `De
 
 ### Deferring Components Globally as Modules
 
- To [defer components globally](https://docs.telerik.com/{{ site.platform }}/html-helpers/helper-basics/deferred-initialization#deferring-components-globally), use the additional `renderAsModule` method argument.
+ To [defer components globally]({{ site.product_url }}/documentation/html-helpers/helper-basics/deferred-initialization#deferring-components-globally), use the additional `renderAsModule` method argument.
 
 ```HtmlHelper
         @(Html.Kendo().Button()

@@ -91,7 +91,7 @@ Use the OTPInput HtmlHelper{% if site.core %} or TagHelper{% endif %} to add the
 
 ## 3. Configure the Separator
 
-The OTPInput components allows you to add a separator between each of the established input groups. In this tutorial, you will use the available `SeparatorHandler()` option to render an [SVG Icon](https://docs.telerik.com/{{ site.platform }}/styles-and-layout/sass-themes/svg-icons#what-are-svg-icons).
+The OTPInput components allows you to add a separator between each of the established input groups. In this tutorial, you will use the available `SeparatorHandler()` option to render an [SVG Icon]({{ site.product_url }}/documentation/styles-and-layout/sass-themes/svg-icons#what-are-svg-icons).
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -205,7 +205,7 @@ You can reference the OTPInput instances that you have created and build on top 
     </script>
     ```
 
-1. Use the [OTPInput client-side API](https://docs.telerik.com/kendo-ui/api/ui/otpinput#methods) to control the behavior of the widget. In this example, you will use the `enable` method to disable the OTPInput.
+1. Use the [OTPInput client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/otpinput#methods) to control the behavior of the widget. In this example, you will use the `enable` method to disable the OTPInput.
 
     ```JS script
     <script>
@@ -222,9 +222,9 @@ You can reference the OTPInput instances that you have created and build on top 
 ## See Also
 
 * [Using the API of the OTPInput for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/otpinput/api)
-* [Server-Side API of the OTPInput HtmlHelper](/api/otpinput)
+* [Server-Side API of the OTPInput HtmlHelper](/api/kendo.mvc.ui.fluent.otpinputbuilder)
 {% if site.core %}
-* [Server-Side API of the OTPInput TagHelper](/api/taghelpers/otpinput)
+* [Server-Side API of the OTPInput TagHelper](/api/kendo.mvc.taghelpers.otpinputtaghelper)
 {% endif %}
-* [Client-Side API of the OTPInput](https://docs.telerik.com/kendo-ui/api/ui/otpinput)
+* [Client-Side API of the OTPInput](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/otpinput)
 * [Knowledge Base Section](/knowledge-base)

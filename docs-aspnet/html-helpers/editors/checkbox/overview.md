@@ -70,4 +70,4 @@ To use the Telerik UI Checkbox as an editor for a field in your C# Model, declar
 ## See Also
 
 * [Basic Usage of the CheckBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/checkbox/index)
-* [Server-Side API](/api/checkbox)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.checkboxbuilder)

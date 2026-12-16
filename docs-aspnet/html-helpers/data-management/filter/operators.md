@@ -154,4 +154,4 @@ The current TagHelper implementation supports one `<filter-custom-operator>` per
 
 * [Basic Usage of the Filter HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/filter/index)
 * [Localization of Messages in the Filter HtmlHelper for {{ site.framework }}]({%slug htmlhelpers_filter_aspnetcore_localization%})
-* [Server-Side API](/api/filter)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.filterbuilder-1)

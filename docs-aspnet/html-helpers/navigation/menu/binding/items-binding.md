@@ -37,7 +37,7 @@ The following example demonstrates how to configure the Menu items using the `It
 ## See Also
 
 * [Basic Usage of the Menu for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/menu)
-* [Server-Side API of the Menu HtmlHelper](/api/menu)
+* [Server-Side API of the Menu HtmlHelper](/api/kendo.mvc.ui.fluent.menubuilder)
 {% if site.core %}
-* [Server-Side API of the Menu TagHelper](/api/taghelpers/menu)
+* [Server-Side API of the Menu TagHelper](/api/kendo.mvc.taghelpers.menutaghelper)
 {% endif %}

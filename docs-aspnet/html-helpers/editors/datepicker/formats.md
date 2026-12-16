@@ -64,12 +64,12 @@ The following example demonstrates how to render a month's full name.
 ```
 {% endif %}
 
-You can find more information about the available formatting options in our [Date Formatting](https://docs.telerik.com/kendo-ui/globalization/intl/dateformatting) article. At the client-side you are also able to format dates by using the Kendo UI [`kendo.toString`](https://docs.telerik.com/kendo-ui/api/kendo/methods/tostring) method.
+You can find more information about the available formatting options in our [Date Formatting](https://www.telerik.com/kendo-jquery-ui/documentation/globalization/intl/dateformatting) article. At the client-side you are also able to format dates by using the Kendo UI [`kendo.toString`](https://www.telerik.com/kendo-jquery-ui/documentation/api/kendo/methods/tostring) method.
 
 
 
 ## See Also
 
 * [Using the API of the DatePicker HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/datepicker/api)
-* [Server-Side API](/api/datepicker)
-* [Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/datepicker)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.datepickerbuilder)
+* [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/datepicker)

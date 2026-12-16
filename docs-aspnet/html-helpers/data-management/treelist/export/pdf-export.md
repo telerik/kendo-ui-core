@@ -18,11 +18,11 @@ For a runnable example, refer to the [demo on exporting the TreeList to PDF](htt
 To enable PDF export:
 
 1. Include the corresponding toolbar command and set the export settings.
-    * [Toolbar configuration](/api/kendo.mvc.ui.fluent/treelisttoolbarfactory#pdf)
-    * [PDF export configuration](/api/kendo.mvc.ui.fluent/treelistbuilder#pdfsystemaction)
+    * [Toolbar configuration](/api/kendo.mvc.ui.fluent.treelisttoolbarfactory#kendo_mvc_ui_fluent_treelisttoolbarfactory_pdf)
+    * [PDF export configuration](/api/kendo.mvc.ui.fluent.treelistbuilder-1#kendo_mvc_ui_fluent_treelistbuilder_1_pdf_system_action_)
 1. Include the Pako Deflate library in the page to enable compression.
 
-To initiate the PDF export, press the **Toolbar** button or use the [TreeList client-side API](https://docs.telerik.com/kendo-ui/api/ui/treelist) and call the [`saveAsPDF`](https://docs.telerik.com/kendo-ui/api/ui/treelist/methods/saveaspdf) method.
+To initiate the PDF export, press the **Toolbar** button or use the [TreeList client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treelist) and call the [`saveAsPDF`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treelist/methods/saveaspdf) method.
 
 The following example demonstrates how to enable the PDF export functionality of the TreeList.
 
@@ -70,7 +70,7 @@ The following example demonstrates how to enable the PDF export functionality of
 
 ## Embedding Unicode Characters
 
-The default fonts in PDF files do not provide Unicode support. To support international characters, you have to embed an external font. For more information on the supported [Deja Vu font family](https://dejavu-fonts.github.io) as part of the Kendo UI distributions and other fonts, refer to the Kendo UI for jQuery article on [custom fonts and PDF](https://docs.telerik.com/kendo-ui/framework/drawing/pdf-output/embedded-fonts).
+The default fonts in PDF files do not provide Unicode support. To support international characters, you have to embed an external font. For more information on the supported [Deja Vu font family](https://dejavu-fonts.github.io) as part of the Kendo UI distributions and other fonts, refer to the Kendo UI for jQuery article on [custom fonts and PDF](https://www.telerik.com/kendo-jquery-ui/documentation/framework/drawing/pdf-output/embedded-fonts).
 
 The following example demonstrates how to handle custom fonts.
 
@@ -158,4 +158,4 @@ The following example demonstrates how to handle custom fonts.
 ## See Also
 
 * [PDF Export by the TreeList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treelist/pdf-export)
-* [Server-Side API](/api/treelist)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)

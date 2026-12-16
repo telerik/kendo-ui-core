@@ -54,7 +54,7 @@ public ActionResult Index()
 
 * [Basic Usage of the DropDownList for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdownlist/basic-usage)
 * [Ajax Data Binding]({% slug htmlhelpers_dropdownlist_ajaxbinding_aspnetcore %})
-* [Server-Side API of the DropDownList HtmlHelper](/api/dropdownlist)
+* [Server-Side API of the DropDownList HtmlHelper](/api/kendo.mvc.ui.fluent.dropdownlistbuilder)
 {% if site.core %}
-* [Server-Side API of the DropDownList TagHelper](/api/taghelpers/dropdownlist)
+* [Server-Side API of the DropDownList TagHelper](/api/kendo.mvc.taghelpers.dropdownlisttaghelper)
 {% endif %}

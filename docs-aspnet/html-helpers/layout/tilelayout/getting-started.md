@@ -285,7 +285,7 @@ The next step is to integrate a [TabStrip]({% slug htmlhelpers_tabstrip_aspnetco
 
 ## 4. Handle a TileLayout Event
 
-The TileLayout exposes convenient events for implementing your desired logic. In this example, you will use the [`Reorder`](/api/kendo.mvc.ui.fluent/tilelayouteventbuilder#reordersystemstring) event to log the title, previous, and new position of the reordered item in the browser's console.
+The TileLayout exposes convenient events for implementing your desired logic. In this example, you will use the [`Reorder`](/api/kendo.mvc.ui.fluent.tilelayouteventbuilder#kendo_mvc_ui_fluent_tilelayouteventbuilder_reorder_system_func_system_object_system_object_) event to log the title, previous, and new position of the reordered item in the browser's console.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI
@@ -479,6 +479,6 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the Events of the TileLayout for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tilelayout/events)
-* [Client-Side API of the TileLayout](https://docs.telerik.com/kendo-ui/api/ui/tilelayout)
-* [Server-Side API of the TileLayout](/api/tilelayout)
+* [Client-Side API of the TileLayout](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/tilelayout)
+* [Server-Side API of the TileLayout](/api/kendo.mvc.ui.fluent.tilelayoutbuilder)
 * [Knowledge Base Section](/knowledge-base)

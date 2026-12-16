@@ -60,4 +60,4 @@ The following example demonstrates how to set the basic right-to-left configurat
 
 ## See Also
 
-* [Server-Side API](/api/daterangepicker)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.daterangepickerbuilder)

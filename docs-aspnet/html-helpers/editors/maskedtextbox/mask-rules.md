@@ -16,7 +16,7 @@ The MaskedTextBox provides a set of predefined mask rules and enables you to mod
 
 ## Predefined Masks
 
-The MaskedTextBox has [a list of predefined mask rules](https://docs.telerik.com/kendo-ui/controls/maskedtextbox/mask-rules) which can be used to validate its user input.
+The MaskedTextBox has [a list of predefined mask rules](https://www.telerik.com/kendo-jquery-ui/documentation/controls/maskedtextbox/mask-rules) which can be used to validate its user input.
 
 The following example demonstrates how to set a `zip code` mask.
 
@@ -65,4 +65,4 @@ The following example demonstrates how to define a custom rule for the `-` (minu
 ## See Also
 
 * [Validation by the MaskedTextBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/maskedtextbox/validation)
-* [Server-Side API](/api/maskedtextbox)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.maskedtextboxbuilder)

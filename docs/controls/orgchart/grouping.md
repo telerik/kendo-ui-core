@@ -41,7 +41,7 @@ To enable grouping, use the remote `groupField` configuration to specify the fie
 
 ## Customizing the Group Header Template
 
-To customize the label that is rendered for each group, use the [`groupHeaderTemplate`](https://docs.telerik.com/kendo-ui/api/ui/orgchart/configuration/groupHeaderTemplate) configuration. 
+To customize the label that is rendered for each group, use the [`groupHeaderTemplate`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/orgchart/configuration/groupHeaderTemplate) configuration.
 
 The following example demonstrates how to define a custom `groupHeaderTemplate`.
 

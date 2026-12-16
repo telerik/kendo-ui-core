@@ -306,4 +306,4 @@ To implement the OData binding within the boundaries of the Telerik UI for {{ si
 {% else %}
 * [Official Microsoft Documentation on Getting Started with {{ site.framework }} OData-v4](https://learn.microsoft.com/en-us/aspnet/web-api/overview/odata-support-in-aspnet-web-api/odata-v4/create-an-odata-v4-endpoint)
 {% endif %}
-* [Server-Side API](/api/treelist)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)

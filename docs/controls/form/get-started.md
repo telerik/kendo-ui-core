@@ -156,7 +156,7 @@ The Form allows you to configure each of the displayed items. For example, you c
 ## 5. Add Editors for the Form Items
 
 The Form allows you to configure a specific editor for the displayed items. The example below demonstrates how to set one of the predefined [`editors`](/api/ui/form/configuration/items#itemseditor). 
-However, you can also implement a [`custom editor`](https://docs.telerik.com/kendo-ui/controls/form/items#custom-editor) that will fit the needs of your application. 
+However, you can also implement a [`custom editor`](https://www.telerik.com/kendo-jquery-ui/documentation/controls/form/items#custom-editor) that will fit the needs of your application.
 
 ```html
     <form id="form"></form>

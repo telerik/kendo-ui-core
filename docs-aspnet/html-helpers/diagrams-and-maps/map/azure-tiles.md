@@ -133,5 +133,5 @@ The UrlTemplate placeholders (zoom, x, y) are automatically populated by the Map
 ## See Also
 
 * [Azure Tile Map (Demo)](https://demos.telerik.com/{{ site.platform }}/map/azure)
-* [Map Server-Side API](/api/map)
+* [Map Server-Side API](/api/kendo.mvc.ui.fluent.mapbuilder)
 * [Map Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/map)

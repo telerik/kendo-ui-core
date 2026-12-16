@@ -7,9 +7,9 @@ slug: validation_datetimepicker_aspnetcore
 position: 5
 ---
 {% if site.core %}
-    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent/datetimepickerbuilder#parseformatssystemstring" %}
+    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent.datetimepickerbuilder#kendo_mvc_ui_fluent_datetimepickerbuilder_parseformats_system_string_" %}
 {% else %}
-    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent/datetimepickerbuilder#parseformatssystemcollectionsgenericienumerable" %}
+    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent.datetimepickerbuilder#kendo_mvc_ui_fluent_datetimepickerbuilder_parseformats_system_collections_generic_ienumerable_" %}
 {% endif %}
 
 # Validation
@@ -20,7 +20,7 @@ This behavior is set because of the following reasons:
 - The DateTimePicker allows you to use different formats for date parsing which require unrestricted user input. For more information, refer to the [`ParseFormats`]({{ ParseFormats }}) option.
 - The DateTimePicker does not automatically update the typed text when the typed text is invalid. Such a change in the input value may lead to unexpected behavior.
 
-To validate the input value of the DateTimePicker, use a client-validation framework such as the [Kendo UI Validator for jQuery](https://docs.telerik.com/kendo-ui/controls/validator/overview). In this way, you can provide an error message to end users which prompts them to do the right actions for them to resolve the issue.
+To validate the input value of the DateTimePicker, use a client-validation framework such as the [Kendo UI Validator for jQuery](https://www.telerik.com/kendo-jquery-ui/documentation/controls/validator/overview). In this way, you can provide an error message to end users which prompts them to do the right actions for them to resolve the issue.
 
 ## Server-Side Validation
 
@@ -121,4 +121,4 @@ Initialize the Kendo UI Validator on the form to validate the DateTimePicker inp
 
 ## See Also
 
-* [Server-Side API](/api/datetimepicker)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.datetimepickerbuilder)

@@ -11,7 +11,7 @@ position: 1
 
 The Kendo UI RippleContainer component provides [the Material ink ripple effect](https://material.io/design/motion/choreography.html#sequencing) for the Kendo UI components.
 
-The RippleContainer is compatible only with [the SASS-based Material Theme](https://docs.telerik.com/kendo-ui/styles-and-layout/sass-themes). The ripple effect is applied to all components that are located inside the `RippleContainer` element.
+The RippleContainer is compatible only with [the SASS-based Material Theme](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/sass-themes). The ripple effect is applied to all components that are located inside the `RippleContainer` element.
 
 
 ## Functionality and Features

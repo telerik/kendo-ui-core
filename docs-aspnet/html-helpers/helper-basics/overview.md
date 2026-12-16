@@ -34,8 +34,8 @@ The <a href="https://www.telerik.com/kendo-jquery-ui" target="_blank">Kendo UI f
 
 * Allow for a complete server-platform independence.
 * Provide full control over the placement of the initialization scripts.
-* Support the integration with the [MVVM](https://docs.telerik.com/kendo-ui/framework/mvvm/overview), [AngularJS](https://docs.telerik.com/kendo-ui/framework/AngularJS/introduction), and [Single-Page Application](https://docs.telerik.com/kendo-ui/framework/spa/overview) development patterns.
-* Support [Visual Studio IntelliSense](https://docs.telerik.com/kendo-ui/third-party/vs-intellisense) for the client-side API.
+* Support the integration with the [MVVM](https://www.telerik.com/kendo-jquery-ui/documentation/framework/mvvm/overview), [AngularJS](https://www.telerik.com/kendo-jquery-ui/documentation/framework/AngularJS/introduction), and [Single-Page Application](https://www.telerik.com/kendo-jquery-ui/documentation/framework/spa/overview) development patterns.
+* Support [Visual Studio IntelliSense](https://www.telerik.com/kendo-jquery-ui/documentation/third-party/vs-intellisense) for the client-side API.
 
 ## See Also
 
@@ -70,8 +70,8 @@ The <a href="https://www.telerik.com/kendo-jquery-ui" target="_blank">Kendo UI f
 
 * Allow for a complete server-platform independence.
 * Provide full control over the placement of the initialization scripts.
-* Support the integration with the [MVVM](https://docs.telerik.com/kendo-ui/framework/mvvm/overview), [AngularJS](https://docs.telerik.com/kendo-ui/framework/AngularJS/introduction), and [Single-Page Application](https://docs.telerik.com/kendo-ui/framework/spa/overview) development patterns.
-* Support [Visual Studio IntelliSense](https://docs.telerik.com/kendo-ui/third-party/vs-intellisense) for the client-side API.
+* Support the integration with the [MVVM](https://www.telerik.com/kendo-jquery-ui/documentation/framework/mvvm/overview), [AngularJS](https://www.telerik.com/kendo-jquery-ui/documentation/framework/AngularJS/introduction), and [Single-Page Application](https://www.telerik.com/kendo-jquery-ui/documentation/framework/spa/overview) development patterns.
+* Support [Visual Studio IntelliSense](https://www.telerik.com/kendo-jquery-ui/documentation/third-party/vs-intellisense) for the client-side API.
 
 ## Known Issues
 

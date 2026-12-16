@@ -9,7 +9,7 @@ position: 6
 
 # Events
 
-You can subscribe to [all Diagram events](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/diagrambuilder#eventssystemaction) and then use them to further customize the behavior of the Diagram.
+You can subscribe to [all Diagram events]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.diagrambuilder-2#kendo_mvc_ui_fluent_diagrambuilder_2_events_system_action_) and then use them to further customize the behavior of the Diagram.
 
 For a complete example on Diagram events, refer to the [demo on using the events of the Diagram](https://demos.telerik.com/{{ site.platform }}/diagram/events).
 
@@ -76,5 +76,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the Diagram for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/diagram/api)
-* [Diagram Server-Side API for {{ site.framework}}](/api/diagram)
+* [Diagram Server-Side API for {{ site.framework}}](/api/kendo.mvc.ui.fluent.diagrambuilder-2)
 * [Diagram Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/diagram)

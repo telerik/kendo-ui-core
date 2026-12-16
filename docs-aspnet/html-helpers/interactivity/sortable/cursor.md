@@ -87,4 +87,4 @@ The `cursor` option changes the style of the cursor only for the time the item i
 {% if site.core %}
 * [Basic Usage of the Sortable TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/sortable/tag-helper)
 {% endif %}
-* [Server-Side API](/api/sortable)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.sortablebuilder)

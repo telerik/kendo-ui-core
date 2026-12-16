@@ -79,4 +79,4 @@ The configuration options of the Switch are passed as attributes.
 
 * [Basic Usage by the Switch for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/switch)
 * [Using the API of the Switch for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/switch/api)
-* [Server-Side API](/api/switch)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.switchbuilder)

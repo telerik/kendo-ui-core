@@ -310,4 +310,4 @@ When `Selectable` is enabled, pressing `Enter` on a focused slot or event opens 
 ## See Also
 
 * [Using the API of the Scheduler HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/scheduler/api)
-* [Server-Side API](/api/scheduler)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)

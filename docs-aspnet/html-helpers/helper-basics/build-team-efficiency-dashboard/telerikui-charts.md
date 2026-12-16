@@ -196,7 +196,7 @@ Next, add a Line chart, a Line chart shows data as continuous lines that pass th
      - Set `Line` to the `EmployeeSales` property on the model.
      - Set the `Width` to `1.5`.
      - Disable markers by setting the `Markers` visible property to `false`.
-     - Set the tooltip using a valid [number format](https://docs.telerik.com/kendo-ui/globalization/intl/numberformatting) and enabling its visibility.
+     - Set the tooltip using a valid [number format](https://www.telerik.com/kendo-jquery-ui/documentation/globalization/intl/numberformatting) and enabling its visibility.
 
     ```Razor
         .Series(series =>

@@ -60,7 +60,7 @@ Alternatively, download the license key file using your browser:
 3. In the dialog, click **Download License Key**.
 4. Save the `telerik-license.txt` file in the user location for your operating system listed above.
 
->note Starting with the 2025 Q1 release, the name of the downloaded file changes from `kendo-ui-license.txt` to `telerik-license.txt`. This change is required because all Telerik UI and Kendo UI products now use the same licensing mechanism with a common license key. See the [Handling License Key File Name and Environment Variable Name Changes in the 2025 Q1 Release](https://docs.telerik.com/kendo-ui/knowledge-base/license-key-file-name-and-environment-variable) KB article for more information.
+>note Starting with the 2025 Q1 release, the name of the downloaded file changes from `kendo-ui-license.txt` to `telerik-license.txt`. This change is required because all Telerik UI and Kendo UI products now use the same licensing mechanism with a common license key. See the [Handling License Key File Name and Environment Variable Name Changes in the 2025 Q1 Release](https://www.telerik.com/kendo-jquery-ui/documentation/knowledge-base/license-key-file-name-and-environment-variable) KB article for more information.
 
 ## Install or Update the License Key File in Your Project
 

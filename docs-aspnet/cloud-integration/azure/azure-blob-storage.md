@@ -20,7 +20,7 @@ To use {{ site.product }} with Azure Blob Storage, you need:
 * [An Azure account]({% slug azure_getting_started_aspnetcore %})
 * [An Azure Storage Account](https://docs.microsoft.com/en-us/azure/storage/common/storage-account-create?toc=%2Fazure%2Fstorage%2Fblobs%2Ftoc.json&tabs=azure-portal)
 * [An Azure Storage Container](https://docs.microsoft.com/en-us/azure/storage/blobs/storage-quickstart-blobs-portal#create-a-container)
-* [A web application configured to use {{site.product}} components](https://docs.telerik.com/{{site.platform}}/getting-started/first-steps)
+* [A web application configured to use {{site.product}} components]({{ site.product_url }}/documentation/getting-started/first-steps)
 
 ## Setting up Container Permissions
 

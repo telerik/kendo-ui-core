@@ -65,7 +65,7 @@ Use the InlineAIPrompt HtmlHelper {% if site.core %}or TagHelper{% endif %} to c
 
 ## 3. Add the Service URL
 
-Configure the AI service endpoint that will process the prompts. The [`Url`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent/inlineaipromptservicesettingsbuilder#urlsystemstringsystemstring) option specifies the backend endpoint for AI completion requests.
+Configure the AI service endpoint that will process the prompts. The [`Url`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.inlineaipromptservicesettingsbuilder#kendo_mvc_ui_fluent_inlineaipromptservicesettingsbuilder_url_system_string_system_string_) option specifies the backend endpoint for AI completion requests.
 
 The example in this article uses a Telerik-hosted AI service for demonstration purposes only.
 
@@ -223,7 +223,7 @@ Referencing existing component instances allows you to build on top of their con
         </script>
     ```
 
-1.  Use the [InlineAIPrompt client-side API](https://docs.telerik.com/kendo-ui/api/ui/inlineaiprompt#methods) to control the behavior of the widget. In this example, you will see how to change the current active view (for example, when a button is clicked).
+1.  Use the [InlineAIPrompt client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/inlineaiprompt#methods) to control the behavior of the widget. In this example, you will see how to change the current active view (for example, when a button is clicked).
 
     ```HtmlHelper
         @(Html.Kendo().Button()
@@ -274,8 +274,8 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the API of the InlineAIPrompt for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/inlineaiprompt/api)
-* [Client-Side API of the InlineAIPrompt](https://docs.telerik.com/kendo-ui/api/ui/inlineaiprompt)
-* [Server-Side API of the InlineAIPrompt](/api/inlineaiprompt)
+* [Client-Side API of the InlineAIPrompt](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/inlineaiprompt)
+* [Server-Side API of the InlineAIPrompt](/api/kendo.mvc.ui.fluent.inlineaipromptbuilder)
 {% if site.core %}
-* [Server-Side API of the InlineAIPrompt TagHelper](/api/taghelpers/inlineaiprompt)
+* [Server-Side API of the InlineAIPrompt TagHelper](/api/kendo.mvc.taghelpers.inlineaiprompttaghelper)
 {% endif %}

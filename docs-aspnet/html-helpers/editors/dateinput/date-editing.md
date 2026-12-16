@@ -111,6 +111,6 @@ The DateInput has no option for selecting the initial date segment. For a custom
 
 * [Date Editing of the DateInput for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dateinput/date-editing)
 * [Using the API of the DateInput for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dateinput/api)
-* [Client-Side API of the DateInput](https://docs.telerik.com/kendo-ui/api/ui/dateinput)
-* [Server-Side API](/api/dateinput)
+* [Client-Side API of the DateInput](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/dateinput)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.dateinputbuilder)
 * [Knowledge Base Section](/knowledge-base)

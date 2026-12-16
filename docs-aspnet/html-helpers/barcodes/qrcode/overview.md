@@ -58,7 +58,7 @@ To configure the QRCode, pass the configuration options as attributes, for examp
 ```HtmlHelper
     @(Html.Kendo().QRCode()
         .Name("qrUrl")
-        .Value("https://docs.telerik.com/aspnet-core/introduction")
+        .Value("https://www.telerik.com/aspnet-core-ui/documentation/introduction")
         .ErrorCorrection(QRErrorCorrectionLevel.M)
         .Size(150)
         .Border(border => border.Color("#AA11AA").Width(2))
@@ -67,7 +67,7 @@ To configure the QRCode, pass the configuration options as attributes, for examp
 {% if site.core %}
 ```TagHelper
     <kendo-qrcode name="qrUrl" 
-        value="https://docs.telerik.com/aspnet-core/introduction" 
+        value="https://www.telerik.com/aspnet-core-ui/documentation/introduction"
         error-correction="QRErrorCorrectionLevel.M 
         size=" 150">
         <border color="#AA11AA" width="2" />

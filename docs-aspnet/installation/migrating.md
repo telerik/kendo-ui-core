@@ -58,7 +58,7 @@ There are couple of differences worth mentioning to ease your migration process.
           }
   ```
 
-4. The same is true for the `Startup.cs` file. Check out the [JSON serialization in Core](https://docs.telerik.com/aspnet-core/installation/json-serialization) article to see how to configure it.
+4. The same is true for the `Startup.cs` file. Check out the [JSON serialization in Core](https://www.telerik.com/aspnet-core-ui/documentation/installation/json-serialization) article to see how to configure it.
 
 5. You can check the [Migrate from ASP.NET MVC to ASP.NET Core MVC](https://learn.microsoft.com/en-us/aspnet/core/migration/mvc?view=aspnetcore-7.0) MSDN article for general points when migrating.
 

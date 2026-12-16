@@ -11,7 +11,7 @@ position: 4
 
 Telerik UI for ASP.NET MVC enables you to use the CustomDataSource builder that is available to helpers that support Data Binding.
 
-The CustomDataSource builder class allows full control over the [DataSource client-side API options](https://docs.telerik.com/kendo-ui/api/data/datasource), through Razor syntax. The CustomDataSource builder facilitates the usage of the Telerik UI helpers&mdash;for example, the helpers generate validation attributes, editors, and so on, while they utilize the flexibility of JavaScript. The CustomDataSource builder can also be used in more advanced scenarios where the regular DataSource builders prevent you from fully customizing the options of the DataSource.
+The CustomDataSource builder class allows full control over the [DataSource client-side API options](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/datasource), through Razor syntax. The CustomDataSource builder facilitates the usage of the Telerik UI helpers&mdash;for example, the helpers generate validation attributes, editors, and so on, while they utilize the flexibility of JavaScript. The CustomDataSource builder can also be used in more advanced scenarios where the regular DataSource builders prevent you from fully customizing the options of the DataSource.
 
 ## DataSource and Custom DataSource
 
@@ -97,6 +97,6 @@ The following example demonstrates a CustomDataSourceBuilder definition.
 
 ## See Also
 
-* [Custom DataSource for {{ site.framework }} (https://docs.telerik.com/{{ site.platform }}/html-helpers/datasource/custom-datasource)
-* [Server-Side API](/api/listview)
+* [Custom DataSource for {{ site.framework }} ({{ site.product_url }}/documentation/html-helpers/datasource/custom-datasource)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.listviewbuilder-1)
 * [Custom DataSource in ListView for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listview/custom-datasource)

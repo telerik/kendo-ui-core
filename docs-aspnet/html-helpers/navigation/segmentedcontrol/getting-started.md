@@ -54,7 +54,7 @@ Use the SegmentedControl HtmlHelper {% if site.core %}or TagHelper {% endif %}to
 
 ## 3. Add Items
 
-Use the [`Items()`](/api/kendo.mvc.ui.fluent/segmentedcontrolbuilder#itemssystemactionkendomvcuifluentsegeentedcontrolitemfactory) configuration to define the selectable segments. Each item requires a `Text()` and a `Value()`.
+Use the [`Items()`](/api/kendo.mvc.ui.fluent.segmentedcontrolbuilder#kendo_mvc_ui_fluent_segmentedcontrolbuilder_itemssystemaction_kendo_mvc_ui_fluent_segeentedcontrolitemfactory_) configuration to define the selectable segments. Each item requires a `Text()` and a `Value()`.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI
@@ -85,7 +85,7 @@ Use the [`Items()`](/api/kendo.mvc.ui.fluent/segmentedcontrolbuilder#itemssystem
 
 ## 4. Add Icons
 
-Enhance the visual representation of the items by adding icons with the [`Icon()`](/api/kendo.mvc.ui.fluent/segmentedcontrolitembuilder#iconsystemstring) option.
+Enhance the visual representation of the items by adding icons with the [`Icon()`](/api/kendo.mvc.ui.fluent.segmentedcontrolitembuilder#kendo_mvc_ui_fluent_segmentedcontrolitembuilder_icon_system_string_) option.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI
@@ -148,7 +148,7 @@ Use `SelectedValue()` to pre-select one of the items when the component renders.
 
 ## 6. Handle the Change Event
 
-Use the `Events()` configuration to subscribe to the [`Change`](/api/kendo.mvc.ui.fluent/segmentedcontroleventbuilder#changesystemstring) event and react when the user selects a different segment.
+Use the `Events()` configuration to subscribe to the [`Change`](/api/kendo.mvc.ui.fluent.segmentedcontroleventbuilder#kendo_mvc_ui_fluent_segmentedcontroleventbuilder_change_system_func_system_object_system_object_) event and react when the user selects a different segment.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI
@@ -193,12 +193,12 @@ Use the `Events()` configuration to subscribe to the [`Change`](/api/kendo.mvc.u
 
 ## Next Steps
 
-* [Referencing Existing Component Instances](https://docs.telerik.com/kendo-ui/intro/widget-basics/events-and-methods#referencing-existing-component-instances)
+* [Referencing Existing Component Instances](https://www.telerik.com/kendo-jquery-ui/documentation/intro/widget-basics/events-and-methods#referencing-existing-component-instances)
 * [Demo Page for the SegmentedControl](https://demos.telerik.com/{{ site.platform }}/segmentedcontrol)
 
 ## See Also
 
 * [Using the API of the SegmentedControl for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/segmentedcontrol/api)
-* [Client-Side API of the SegmentedControl](https://docs.telerik.com/kendo-ui/api/ui/segmentedcontrol)
-* [Server-Side API of the SegmentedControl HtmlHelper for {{ site.framework }}](/api/segmentedcontrol)
+* [Client-Side API of the SegmentedControl](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/segmentedcontrol)
+* [Server-Side API of the SegmentedControl HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent.segmentedcontrolbuilder)
 * [Knowledge Base Section](/knowledge-base)

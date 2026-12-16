@@ -9,7 +9,7 @@ position: 9
 
 # Events
 
-The Telerik UI Chat for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent/chateventbuilder) that allow you to control and customize the behavior of the component.
+The Telerik UI Chat for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent.chateventbuilder) that allow you to control and customize the behavior of the component.
 
 ## Handling by Handler Name
 
@@ -81,8 +81,8 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the Chat for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chat/api)
-* [Client-Side API of the Chat](https://docs.telerik.com/kendo-ui/api/ui/chat)
-* [Server-Side API of the Chat](/api/chat)
+* [Client-Side API of the Chat](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chat)
+* [Server-Side API of the Chat](/api/kendo.mvc.ui.fluent.chatbuilder)
 {% if site.core %}
-* [Server-Side API of the Chat TagHelper](/api/taghelpers/chat)
+* [Server-Side API of the Chat TagHelper](/api/kendo.mvc.taghelpers.chattaghelper)
 {% endif %}

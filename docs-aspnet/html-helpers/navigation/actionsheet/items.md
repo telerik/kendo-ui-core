@@ -60,7 +60,7 @@ The following example demonstrates the possible options for the `Items` configur
 ## See Also
 
 * [Overview of the ActionSheet HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/actionsheet)
-* [Server-Side API of the ActionSheet HtmlHelper](/api/actionsheet)
+* [Server-Side API of the ActionSheet HtmlHelper](/api/kendo.mvc.ui.fluent.actionsheetbuilder)
 {% if site.core %}
-* [Server-Side API of the ActionSheet TagHelper](/api/taghelpers/actionsheet)
+* [Server-Side API of the ActionSheet TagHelper](/api/kendo.mvc.taghelpers.actionsheettaghelper)
 {% endif %}

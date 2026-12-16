@@ -9,9 +9,9 @@ position: 4
 
 # Badge Button
 
-The Button can accommodate a [Badge](https://docs.telerik.com/{{ site.platform }}/html-helpers/layout/badge/overview) to enhance the meaning of the text content.
+The Button can accommodate a [Badge]({{ site.product_url }}/documentation/html-helpers/layout/badge/overview) to enhance the meaning of the text content.
 
-The Button provides the `Badge()` configuration method for configuring the Button's Badge. The [API](/api/kendo.mvc.ui.fluent/buttonbadgesettingsbuilder) exposes methods you can use, including `size()`, `themecolor()`, `position()`, `fill()`,`visible()` and `align()` to customize the appearance of the Badge:
+The Button provides the `Badge()` configuration method for configuring the Button's Badge. The [API](/api/kendo.mvc.ui.fluent.buttonbadgesettingsbuilder) exposes methods you can use, including `size()`, `themecolor()`, `position()`, `fill()`,`visible()` and `align()` to customize the appearance of the Badge:
 
 ```HtmlHelper
     @(Html.Kendo().Button()
@@ -45,7 +45,7 @@ The Button provides the `Badge()` configuration method for configuring the Butto
 {% endif %}
 
 
- The `Icon()` method displays the appropriate [Kendo UI for jQuery font icon](https://docs.telerik.com/kendo-ui/styles-and-layout/icons-web) icon. The icon is rendered inside the badge by a `span.k-icon` or `span.k-svg-icon` element.
+ The `Icon()` method displays the appropriate [Kendo UI for jQuery font icon](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/icons-web) icon. The icon is rendered inside the badge by a `span.k-icon` or `span.k-svg-icon` element.
 
 ```HtmlHelper
     @(Html.Kendo().Button()
@@ -79,4 +79,4 @@ The Button provides the `Badge()` configuration method for configuring the Butto
 ## See Also
 
 * [Adding Badges to the Button HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/button/badges)
-* [Server-Side API](/api/button)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.buttonbuilder)

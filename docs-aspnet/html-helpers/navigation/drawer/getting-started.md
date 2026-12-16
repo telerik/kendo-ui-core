@@ -44,7 +44,7 @@ Use the Drawer HtmlHelper {% if site.core %}or TagHelper{% endif %} to add the c
 
   * To define each item that you want to render, use the `drawer-item` data role.
   * To render separators between the items, use the `drawer-separator` data role.
-  * To add icons with a span, use the `k-icon` class combined with the desired [Kendo UI for jQuery web font icon class](https://docs.telerik.com/kendo-ui/styles-and-layout/sass-themes/font-icons).
+  * To add icons with a span, use the `k-icon` class combined with the desired [Kendo UI for jQuery web font icon class](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/sass-themes/font-icons).
   * To ensure that the icons and the text have sufficient padding, wrap the item template text in a span with the `k-item-text` class.
 
     >tipTo learn more about the CSS and state classes that you can use to customize the appearance of the components, see the [Components Rendering]({% slug components_rendering_overview %}#styling-options) article.
@@ -225,7 +225,7 @@ Next, add some basic content to the Drawer items by using the `Content()` method
 
 ## 5. Handle a Drawer Event
 
-The Drawer exposes an [`ItemClick()` event](https://docs.telerik.com/aspnet-core/api/kendo.mvc.ui.fluent/drawereventbuilder) that you can handle and assign specific functions to the component. In this tutorial, you will use the `ItemClick()` event to display the content in the selected Drawer item.
+The Drawer exposes an [`ItemClick()` event](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.drawereventbuilder) that you can handle and assign specific functions to the component. In this tutorial, you will use the `ItemClick()` event to display the content in the selected Drawer item.
 
 To hide the content for the items that aren't currently selected, you will apply the `hidden` CSS style.
 
@@ -354,7 +354,7 @@ You can reference the Drawer instances that you have created and build on top of
     </script>
     ```
 
-1. Use the [Drawer client-side API](https://docs.telerik.com/kendo-ui/api/ui/drawer#methods) to control the behavior of the widget. In this example, you will use the `hide` method to hide the Drawer.
+1. Use the [Drawer client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/drawer#methods) to control the behavior of the widget. In this example, you will use the `hide` method to hide the Drawer.
 
     ```JS script
     <script>
@@ -383,6 +383,6 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the API of the Drawer for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/drawer/api)
-* [Drawer Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/drawer)
-* [Server-Side API of the Drawer](/api/drawer)
+* [Drawer Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/drawer)
+* [Server-Side API of the Drawer](/api/kendo.mvc.ui.fluent.drawerbuilder)
 * [Knowledge Base Section](/knowledge-base)

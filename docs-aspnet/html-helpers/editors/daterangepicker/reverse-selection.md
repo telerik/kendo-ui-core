@@ -30,4 +30,4 @@ The {{ site.product }} DateRangePicker enables you to select an end date that is
 ## See Also
 
 * [Reverse Selection HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/daterangepicker/reverse-selection)
-* [Server-Side API](/api/daterangepicker)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.daterangepickerbuilder)

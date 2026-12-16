@@ -153,7 +153,7 @@ The FloatingToolBar exposes events that you can handle to respond to user action
 
 ## 4. (Optional) Reference Existing FloatingToolBar Instances
 
-To use the client-side API of the FloatingToolBar, get a reference to the component instance by using its `Name()`. Then, call the [client-side methods](https://docs.telerik.com/kendo-ui/api/javascript/ui/floatingtoolbar#methods) to control the toolbar.
+To use the client-side API of the FloatingToolBar, get a reference to the component instance by using its `Name()`. Then, call the [client-side methods](https://www.telerik.com/kendo-jquery-ui/documentation/api/javascript/ui/floatingtoolbar#methods) to control the toolbar.
 
 ```HtmlHelper
     @(Html.Kendo().Button()
@@ -211,5 +211,5 @@ You can continue experimenting with the code sample in this tutorial by running 
 
 ## See Also
 
-* [FloatingToolBar Client-Side API](https://docs.telerik.com/kendo-ui/api/javascript/ui/floatingtoolbar)
+* [FloatingToolBar Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/javascript/ui/floatingtoolbar)
 * [Knowledge Base Section](/knowledge-base)

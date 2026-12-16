@@ -192,7 +192,7 @@ To use the client-side API of the Editor and build on top of its initial configu
         </script>
     ```
 
-1. Use the [Editor client-side API](https://docs.telerik.com/kendo-ui/api/ui/editor#methods) to control the behavior of the control. In this example, you will use the `value` method to set the Editor HTML content.
+1. Use the [Editor client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/editor#methods) to control the behavior of the control. In this example, you will use the `value` method to set the Editor HTML content.
 
     ```JS script
         <script>
@@ -222,6 +222,6 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the API of the Editor for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/editor/api)
-* [Client-Side API of the Editor](https://docs.telerik.com/kendo-ui/api/ui/editor)
-* [Server-Side API of the Editor](/api/editor)
+* [Client-Side API of the Editor](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/editor)
+* [Server-Side API of the Editor](/api/kendo.mvc.ui.fluent.editorbuilder)
 * [Knowledge Base Section](/knowledge-base)

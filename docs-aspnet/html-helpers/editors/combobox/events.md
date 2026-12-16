@@ -9,7 +9,7 @@ position: 9
 
 # Events
 
-The Telerik UI ComboBox for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent/comboboxeventbuilder) that allow you to control and customize the behavior of the component.
+The Telerik UI ComboBox for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent.comboboxeventbuilder) that allow you to control and customize the behavior of the component.
 
 For a complete example of the basic ComboBox events, refer to the [demo on using the events of the ComboBox](https://demos.telerik.com/{{ site.platform }}/combobox/events).
 
@@ -155,5 +155,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the ComboBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/combobox/api)
-* [Server-Side API of the ComboBox](/api/combobox)
-* [Client-Side API of the ComboBox](https://docs.telerik.com/kendo-ui/api/ui/combobox)
+* [Server-Side API of the ComboBox](/api/kendo.mvc.ui.fluent.comboboxbuilder)
+* [Client-Side API of the ComboBox](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/combobox)

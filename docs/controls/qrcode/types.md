@@ -71,7 +71,7 @@ The following implementation demonstrates the code needed for the Image Type:
         $(document).ready(function () {
 
             $("#qrImage").kendoQRCode({
-                value: "https://docs.telerik.com/kendo-ui/controls/qrcode/types",
+                value: "https://www.telerik.com/kendo-jquery-ui/documentation/controls/qrcode/types",
                 size: 173,
                 overlay: {
                     imageUrl: "https://demos.telerik.com/kendo-ui/content/shared/images/site/kendoka-cta.svg",

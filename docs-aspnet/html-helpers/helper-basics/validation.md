@@ -10,7 +10,7 @@ position: 5
 
 # Validation
 
-{{ site.product }} enables you to use client-side validation by utilizing the <a href="https://docs.telerik.com/kendo-ui/controls/validator/overview" target="_blank">Kendo UI for jQuery Validator</a> or the default <a href="https://www.nuget.org/packages/jQuery.Validation" target="_blank">jQuery validation</a>.
+{{ site.product }} enables you to use client-side validation by utilizing the <a href="https://www.telerik.com/kendo-jquery-ui/documentation/controls/validator/overview" target="_blank">Kendo UI for jQuery Validator</a> or the default <a href="https://www.nuget.org/packages/jQuery.Validation" target="_blank">jQuery validation</a>.
 
 This article covers the implementation of validation using <a href="https://learn.microsoft.com/en-us/dotnet/api/system.componentmodel.dataannotations?view=net-9.0" target="_blank">`DataAnnotation` attributes</a> to create validation rules based on unobtrusive HTML attributes and describes how to activate the Kendo UI Validator on the client. It also explains how to create custom validation rules, extend the built-in validation rules of the editable UI components, such as [Grid]({% slug htmlhelpers_grid_aspnetcore_overview %}) and [ListView]({% slug htmlhelpers_listview_aspnetcore %}), or use the jQuery validation when using {{ site.product }} components.
 
@@ -31,7 +31,7 @@ The {{ site.product }} editors support the following `DataAnnotation` attributes
 - `UrlAttribute`
 - `ReadOnly`
 
-The `HTML5` <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/data-*" target="_blank">`data-*` attributes</a> are generated in the HTML markup of each editor component based on the `DataAnnotation` attributes applied to the Model properties. To enable the client-side validation, the <a href="https://docs.telerik.com/kendo-ui/controls/validator/overview" target="_blank">Kendo UI for jQuery Validator</a> must be activated on the form that contains the editor components. The Validator automatically creates <a href="https://docs.telerik.com/kendo-ui/controls/validator/rules" target="_blank">validation rules</a> based on the unobtrusive HTML attributes. Also, the Validator creates rules for the unobtrusive attributes that are generated implicitly by {{ site.framework }} for numbers and dates.
+The `HTML5` <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/data-*" target="_blank">`data-*` attributes</a> are generated in the HTML markup of each editor component based on the `DataAnnotation` attributes applied to the Model properties. To enable the client-side validation, the <a href="https://www.telerik.com/kendo-jquery-ui/documentation/controls/validator/overview" target="_blank">Kendo UI for jQuery Validator</a> must be activated on the form that contains the editor components. The Validator automatically creates <a href="https://www.telerik.com/kendo-jquery-ui/documentation/controls/validator/rules" target="_blank">validation rules</a> based on the unobtrusive HTML attributes. Also, the Validator creates rules for the unobtrusive attributes that are generated implicitly by {{ site.framework }} for numbers and dates.
 
 >The `ReadOnly` attribute will not generate a `data-*` attribute or create an internal validator rule, but the respective DOM input element will contain a [`readonly` attribute](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Attributes/readonly).
 
@@ -288,7 +288,7 @@ For a live example, visit the [Basic Usage demo of the Validator](https://demos.
 
 ## Implementing Custom Attributes
 
-To use <a href="https://learn.microsoft.com/en-us/previous-versions/aspnet/cc668224(v=vs.100)" target="_blank">custom `DataAnnotation` attributes</a>, <a href="https://docs.telerik.com/kendo-ui/controls/validator/rules#custom-rules" target="_blank">define the custom rules</a> when initializing the Validator.
+To use <a href="https://learn.microsoft.com/en-us/previous-versions/aspnet/cc668224(v=vs.100)" target="_blank">custom `DataAnnotation` attributes</a>, <a href="https://www.telerik.com/kendo-jquery-ui/documentation/controls/validator/rules#custom-rules" target="_blank">define the custom rules</a> when initializing the Validator.
 
 For example, you can implement a `GreaterDateAttribute` attribute to check whether the selected `ShippedDate` value is greater than the selected `OrderDate`.
 
@@ -788,7 +788,7 @@ To use jQuery for the client-side validation of the Model, follow the steps belo
 ## See Also
 
 * [Validating {{ site.product }} Editors (Demo)](https://demos.telerik.com/{{ site.platform }}/validator)
-* [Kendo UI for jQuery Validator](https://docs.telerik.com/kendo-ui/controls/validator/overview)
+* [Kendo UI for jQuery Validator](https://www.telerik.com/kendo-jquery-ui/documentation/controls/validator/overview)
 {% if site.core %}
 * [Telerik UI for ASP.NET Core Fundamentals]({% slug fundamentals_core %})
 {% else %}

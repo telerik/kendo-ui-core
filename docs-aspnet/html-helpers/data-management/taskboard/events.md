@@ -9,9 +9,9 @@ position: 10
 
 # Events
 
-You can subscribe to [all TaskBoard events](/api/kendo.mvc.ui.fluent/taskboardeventbuilder) and then use them to further customize the behavior of the TaskBoard.
+You can subscribe to [all TaskBoard events](/api/kendo.mvc.ui.fluent.taskboardeventbuilder) and then use them to further customize the behavior of the TaskBoard.
 
-The example below demonstrates how to subscribe to the [`DataBound`](/api/kendo.mvc.ui.fluent/taskboardeventbuilder#databoundsystemstring) and the [`ColumnDataBound`](/api/kendo.mvc.ui.fluent/taskboardeventbuilder#columnsdataboundsystemstring) events.
+The example below demonstrates how to subscribe to the [`DataBound`](/api/kendo.mvc.ui.fluent.taskboardeventbuilder#kendo_mvc_ui_fluent_taskboardeventbuilder_databound_system_func_system_object_system_object_) and the [`ColumnDataBound`](/api/kendo.mvc.ui.fluent.taskboardeventbuilder#kendo_mvc_ui_fluent_taskboardeventbuilder_columnsdatabound_system_func_system_object_system_object_) events.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -48,7 +48,7 @@ The example below demonstrates how to subscribe to the [`DataBound`](/api/kendo.
 
 ## Next Steps
 
-* [API for Configuring the TaskBoard Events](/api/kendo.mvc.ui.fluent/taskboardeventbuilder)
+* [API for Configuring the TaskBoard Events](/api/kendo.mvc.ui.fluent.taskboardeventbuilder)
 * [Using the TaskBoard Events (Demo)](https://demos.telerik.com/{{ site.platform }}/taskboard/events)
 
 ## See Also

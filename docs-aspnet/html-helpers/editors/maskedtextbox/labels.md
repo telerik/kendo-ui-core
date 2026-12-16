@@ -89,13 +89,13 @@ The following example demonstrates how to set a Floating Label for a MaskedTextB
 
 If set to `true`, the component will be wrapped in a container that will allow the floating label functionality.
 
-> **Important:** The [value](https://docs.telerik.com/kendo-ui/api/ui/maskedtextbox/methods/value) client-side method **does not trigger** the `focusout` event of the input.
+> **Important:** The [value](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/maskedtextbox/methods/value) client-side method **does not trigger** the `focusout` event of the input.
 This could affect the floating label functionality.
 You can overcome this behavior by manually invoking the `refresh` method of the Floating Label: `$("#maskedtextbox").data("kendoMaskedTextBox").floatingLabel.refresh();`
 
 ## See Also
 
-* [Server-Side MaskedTextBox API](/api/maskedtextbox)
+* [Server-Side MaskedTextBox API](/api/kendo.mvc.ui.fluent.maskedtextboxbuilder)
 * [Using the API of the MaskedTextBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/maskedtextbox/api)
 {% if site.core %}
 * [Basic Usage of the MaskedTextBox TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/maskedtextbox/tag-helper)

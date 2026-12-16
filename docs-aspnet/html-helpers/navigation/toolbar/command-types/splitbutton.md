@@ -54,5 +54,5 @@ The following example demonstrates how to define a SplitButton in the ToolBar co
 ## See Also
 
 * [Basic Usage of the ToolBar (Demo)](https://demos.telerik.com/{{ site.platform }}/toolbar)
-* [Server-Side API Reference of the ToolBar](/api/toolbar)
-* [Client-Side API Reference of the ToolBar](https://docs.telerik.com/kendo-ui/api/ui/toolbar)
+* [Server-Side API Reference of the ToolBar](/api/kendo.mvc.ui.fluent.toolbarbuilder)
+* [Client-Side API Reference of the ToolBar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/toolbar)

@@ -84,5 +84,5 @@ The following example demonstrates how to insert a button after the TextBox elem
 ## See Also
 
 * [Using the Prefix and Suffix of the TextBox for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/textbox/prefix-suffix)
-* [Server-Side API](https://docs.telerik.com/{{ site.platform }}/api/textbox)
-* [Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/textbox)
+* [Server-Side API]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.textboxbuilder-1)
+* [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/textbox)

@@ -97,7 +97,7 @@ The **Project Settings** page enables you to modify the project settings by conf
 - **Render Right-To-Left**&mdash;Updates the master page with the Right-to-left support class and adds CSS reference for RTL styles.
 - **Copy Editor Templates**&mdash;Copies the predefined editor templates to `~/Views/Shared/EditorTemplates`. Existing editor templates will be overwritten.
 - **Copy Global Resources**&mdash;Copies the localization files to {% if site.core %}`~/wwwroot/lib/kendo-ui/js/messages`{% else %}`~/Scripts/kendo/{version}/cultures`{% endif %}.
-- **Use CDN Support**&mdash;Enables or disables the [Kendo UI CDN support](https://docs.telerik.com/kendo-ui/intro/installation/cdn-service).
+- **Use CDN Support**&mdash;Enables or disables the [Kendo UI CDN support](https://www.telerik.com/kendo-jquery-ui/documentation/intro/installation/cdn-service).
 
 ![{{ site.product_short }} Project settings](../vs-integration/images/images-mvc/convert_settings.png)
 {% endif %}

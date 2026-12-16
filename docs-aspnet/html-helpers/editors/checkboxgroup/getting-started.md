@@ -26,9 +26,9 @@ Optionally, you can structure the document by adding the desired HTML elements l
 Use the CheckBoxGroup HtmlHelper {% if site.core %}or TagHelper{% endif %} to add the component to a page:
 
 * The `Name()` configuration method is mandatory as its value is used for the `id` and the `name` attributes of the CheckBoxGroup element.
-* Configure the [Items](https://docs.telerik.com/aspnet-core/api/kendo.mvc.ui.fluent/checkboxgroupitembuilder) configuration method of the CheckBoxGroup. Each item represents a separate checkbox.
-* The [Label](https://docs.telerik.com/aspnet-core/api/kendo.mvc.ui.fluent/checkboxgroupitembuilder#labelsystemstring) configuration method sets the text of the items. The [Value](https://docs.telerik.com/aspnet-core/api/kendo.mvc.ui.fluent/checkboxgroupbuilder#valuesystemcollectionsgenericienumerable) setting of an item assigns a value to the checkbox.
-* The array of strings passed to the [Value](https://docs.telerik.com/aspnet-core/api/kendo.mvc.ui.fluent/checkboxgroupitembuilder#labelsystemstring) configuration of the CheckBoxGroup determines which items will be selected upon initialization.
+* Configure the [Items](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.checkboxgroupitembuilder) configuration method of the CheckBoxGroup. Each item represents a separate checkbox.
+* The [Label](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.checkboxgroupitembuilder#kendo_mvc_ui_fluent_checkboxgroupitembuilder_label_system_string_) configuration method sets the text of the items. The [Value](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.checkboxgroupbuilder#kendo_mvc_ui_fluent_checkboxgroupbuilder_value_system_collections_generic_ienumerable_) setting of an item assigns a value to the checkbox.
+* The array of strings passed to the [Value](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.checkboxgroupitembuilder#kendo_mvc_ui_fluent_checkboxgroupitembuilder_label_system_string_) configuration of the CheckBoxGroup determines which items will be selected upon initialization.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -83,7 +83,7 @@ Use the CheckBoxGroup HtmlHelper {% if site.core %}or TagHelper{% endif %} to ad
 {% endif %}
 
 ## 3. Handle the CheckBoxGroup Events
-The CheckBoxGroup exposes various [events](/api/kendo.mvc.ui.fluent/checkboxgroupeventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Focus` and `Select` events to determine whether the user utilizes the [Keyboard Navigation](https://docs.telerik.com/aspnet-core/html-helpers/editors/checkboxgroup/accessibility/keyboard-navigation) feature.
+The CheckBoxGroup exposes various [events](/api/kendo.mvc.ui.fluent.checkboxgroupeventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Focus` and `Select` events to determine whether the user utilizes the [Keyboard Navigation](https://www.telerik.com/aspnet-core-ui/documentation/html-helpers/editors/checkboxgroup/accessibility/keyboard-navigation) feature.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -171,7 +171,7 @@ You can reference the CheckBoxGroup instances that you have created and build on
         });
     ```
 
-1. Use the [CheckBoxGroup client-side API](https://docs.telerik.com/kendo-ui/api/ui/checkboxgroup#methods) to control the behavior of the component. In this example, you will use the [`value`](https://docs.telerik.com/kendo-ui/api/ui/checkboxgroup/methods/value) method to select checkboxes programmatically.
+1. Use the [CheckBoxGroup client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/checkboxgroup#methods) to control the behavior of the component. In this example, you will use the [`value`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/checkboxgroup/methods/value) method to select checkboxes programmatically.
 
     ```JavaScript
         $(document).ready(function (e) {
@@ -198,6 +198,6 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the API of the CheckBoxGroup for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/checkboxgroup/api)
-* [Client-Side API of the CheckBoxGroup](https://docs.telerik.com/kendo-ui/api/ui/checkboxgroup)
-* [Server-Side API of the CheckBoxGroup](/api/checkboxgroup)
+* [Client-Side API of the CheckBoxGroup](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/checkboxgroup)
+* [Server-Side API of the CheckBoxGroup](/api/kendo.mvc.ui.fluent.checkboxgroupbuilder)
 * [Knowledge Base Section](/knowledge-base)

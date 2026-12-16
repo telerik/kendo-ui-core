@@ -104,15 +104,15 @@ The following example demonstrates how to configure a simple reasoning block and
 ## See Also
 
 * [LLM Kit Overview Demo for {{ site.framework }}](https://demos.telerik.com/{{ site.platform }}/llm_kit)
-* [Server-Side API of the Reasoning HtmlHelper](/api/reasoning)
-* [Server-Side API of the ChainOfThought HtmlHelper](/api/chainofthought)
-* [Server-Side API of the ToolCall HtmlHelper](/api/toolcall)
-* [Server-Side API of the Checkpoint HtmlHelper](/api/checkpoint)
-* [Server-Side API of the Citation HtmlHelper](/api/citation)
+* [Server-Side API of the Reasoning HtmlHelper](/api/kendo.mvc.ui.fluent.reasoningbuilder)
+* [Server-Side API of the ChainOfThought HtmlHelper](/api/kendo.mvc.ui.fluent.chainofthoughtbuilder)
+* [Server-Side API of the ToolCall HtmlHelper](/api/kendo.mvc.ui.fluent.toolcallbuilder)
+* [Server-Side API of the Checkpoint HtmlHelper](/api/kendo.mvc.ui.fluent.checkpointbuilder)
+* [Server-Side API of the Citation HtmlHelper](/api/kendo.mvc.ui.fluent.citationbuilder)
 {% if site.core %}
-* [Server-Side API of the Reasoning TagHelper](/api/taghelpers/reasoning)
-* [Server-Side API of the ChainOfThought TagHelper](/api/taghelpers/chainofthought)
-* [Server-Side API of the ToolCall TagHelper](/api/taghelpers/toolcall)
-* [Server-Side API of the Checkpoint TagHelper](/api/taghelpers/checkpoint)
-* [Server-Side API of the Citation TagHelper](/api/taghelpers/citation)
+* [Server-Side API of the Reasoning TagHelper](/api/kendo.mvc.taghelpers.reasoningtaghelper)
+* [Server-Side API of the ChainOfThought TagHelper](/api/kendo.mvc.taghelpers.chainofthoughttaghelper)
+* [Server-Side API of the ToolCall TagHelper](/api/kendo.mvc.taghelpers.toolcalltaghelper)
+* [Server-Side API of the Checkpoint TagHelper](/api/kendo.mvc.taghelpers.checkpointtaghelper)
+* [Server-Side API of the Citation TagHelper](/api/kendo.mvc.taghelpers.citationtaghelper)
 {% endif %}

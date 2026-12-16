@@ -46,4 +46,4 @@ The DateRangePicker TagHelper configuration options are passed as attributes of 
 ## See Also
 
 * [Basic Usage of the DateRangePicker TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/daterangepicker/tag-helper)
-* [Server-Side API](/api/daterangepicker)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.daterangepickerbuilder)

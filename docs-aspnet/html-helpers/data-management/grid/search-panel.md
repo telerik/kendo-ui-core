@@ -177,7 +177,7 @@ The stack trace identifies the failure stage, but does not establish a specific 
 {% if site.core %}
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
-* [Server-Side API](/api/grid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
 * [AI Smart Box](slug:ai_toolbar_tool_core_grid)
 * [Smart Grid Overview](slug:overview_smart_grid)
 * [Knowledge Base Section](/knowledge-base)

@@ -29,12 +29,12 @@ The Grid supports the following built-in aggregates for all selected cells:
 
 To display selection aggregates, the Grid must meet the following requirements:
 
-* The Grid must be [`Selectable`](/api/kendo.mvc.ui.fluent/gridselectionsettingsbuilder) where the `CellAggregates` property is specified. The aggregates work with `Cell`, `Row`, and `Checkbox` selection.
-* The [`Model.Id`](/api/kendo.mvc.ui.fluent/datasourcemodeldescriptorfactory#idsystemlinqexpressionsexpression) field must be defined so that the aggregates can be calculated.
+* The Grid must be [`Selectable`](/api/kendo.mvc.ui.fluent.gridselectionsettingsbuilder) where the `CellAggregates` property is specified. The aggregates work with `Cell`, `Row`, and `Checkbox` selection.
+* The [`Model.Id`](/api/kendo.mvc.ui.fluent.datasourcemodeldescriptorfactory#kendo_mvc_ui_fluent_datasourcemodeldescriptorfactory_id_system_linq_expressions_expression_) field must be defined so that the aggregates can be calculated.
 
 To enable the display of aggregates, use either of the following approaches:
 
-* Configure the aggregates inside the `.Selectable` configuration of the Grid by using the [`CellAggregates`](/api/kendo.mvc.ui.fluent/gridselectionsettingsbuilder#cellaggregatessystemboolean) property. In this way, the Grid will display all available selection aggregates.
+* Configure the aggregates inside the `.Selectable` configuration of the Grid by using the [`CellAggregates`](/api/kendo.mvc.ui.fluent.gridselectionsettingsbuilder#kendo_mvc_ui_fluent_gridselectionsettingsbuilder_cellaggregates_system_boolean_) property. In this way, the Grid will display all available selection aggregates.
 
     ```HtmlHelper
         .Selectable(selectable => selectable
@@ -72,7 +72,7 @@ To enable the display of aggregates, use either of the following approaches:
 
 The Grid allows you to render the selection aggregates in a built-in bar under the table cells—the Status Bar.
 
-To show the selection aggregates in the Status Bar, define a template by using [`StatusBarTemplate`](/api/kendo.mvc.ui.fluent/gridbuilder#statusbartemplatesystemstring), and return the desired HTML result.
+To show the selection aggregates in the Status Bar, define a template by using [`StatusBarTemplate`](/api/kendo.mvc.ui.fluent.gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_statusbartemplate_system_string_), and return the desired HTML result.
 
 The following example demonstrates how to access the calculated cell aggregates and display them in a `div` element that is placed in the Grid's Status Bar.
 
@@ -171,7 +171,7 @@ The following example demonstrates how to access the calculated cell aggregates 
 
 ## Displaying Selection Aggregates Externally
 
-To display the aggregates within a custom element or component, handle the Grid [`Change`](/api/kendo.mvc.ui.fluent/grideventbuilder#changesystemstring) event and access the precalculated aggregates from the exposed event data.
+To display the aggregates within a custom element or component, handle the Grid [`Change`](/api/kendo.mvc.ui.fluent.grideventbuilder#kendo_mvc_ui_fluent_grideventbuilder_change_system_func_system_object_system_object_) event and access the precalculated aggregates from the exposed event data.
 
 The following example demonstrates how to access the calculated cell aggregates and display them in an external `div` element.
 
@@ -302,5 +302,5 @@ The following example demonstrates how to access the calculated cell aggregates 
 {% endif %}
 * [Grid Checkbox Selection (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/selection)
 * [Grid Aggregates (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/aggregates)
-* [API Reference of the Grid](https://docs.telerik.com/{{ site.platform }}/api/grid)
-* [JavaScript API Reference of the Grid](https://docs.telerik.com/kendo-ui/api/ui/grid)
+* [API Reference of the Grid]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [JavaScript API Reference of the Grid](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid)

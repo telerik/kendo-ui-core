@@ -9,7 +9,7 @@ position: 4
 
 # PivotConfigurator Overview
 
-The [Telerik UI PivotConfigurator component for {{ site.framework }}](/api/pivotconfigurator) represents an OLAP cube structure.
+The [Telerik UI PivotConfigurator component for {{ site.framework }}](/api/kendo.mvc.ui.fluent.pivotconfiguratorbuilder) represents an OLAP cube structure.
 
 The PivotConfigurator can be used for configuring the column and row dimensions, and the measure fields of the [PivotGrid](https://demos.telerik.com/{{ site.platform }}/pivotgrid/index). It is a supplementary component which is strongly related to the Telerik UI PivotDataSource.
 
@@ -130,7 +130,7 @@ The following image demonstrates the output from the previous example.
 
 ## Referencing Existing Instances
 
-To reference an existing PivotConfigurator instance, use the [`jQuery.data()`](http://api.jquery.com/jQuery.data/) method. Once a reference has been established, use the [PivotConfigurator client-side API](https://docs.telerik.com/kendo-ui/api/ui/pivotconfigurator) to control its behavior.
+To reference an existing PivotConfigurator instance, use the [`jQuery.data()`](http://api.jquery.com/jQuery.data/) method. Once a reference has been established, use the [PivotConfigurator client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pivotconfigurator) to control its behavior.
 
     var pivotconfigurator = $("#pivotconfigurator").data("kendoPivotConfigurator");
 

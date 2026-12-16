@@ -14,7 +14,7 @@ This article lists some of the most frequently asked questions when working with
 
 ## How can I display HTML in Grid columns?
 
-By default, the Telerik UI Grid for {{ site.framework }} encodes the HTML entities that are included in its data. To prevent this, call the [`Encoded`](/api/kendo.mvc.ui.fluent/gridboundcolumnbuilder#formatsystemstring) method and pass `false` as its argument.
+By default, the Telerik UI Grid for {{ site.framework }} encodes the HTML entities that are included in its data. To prevent this, call the [`Encoded`](/api/kendo.mvc.ui.fluent.gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_format_system_string_) method and pass `false` as its argument.
 
 ```HtmlHelper
     columns.Bound(o => o.Description).Encoded(false);
@@ -50,7 +50,7 @@ By default, the Telerik UI Grid for {{ site.framework }} encodes the HTML entiti
           )
     ```
 
-Here is another example that shows how to set the server-side detail template of the Grid through the [DetailTemplate()](https://docs.telerik.com/aspnet-mvc/api/kendo.mvc.ui.fluent/gridbuilder#detailtemplatesystemfunc) option:
+Here is another example that shows how to set the server-side detail template of the Grid through the [DetailTemplate()](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_detailtemplate_system_func_system_object_system_object_) option:
 
 ```HtmlHelper
     @model IEnumerable<Product>
@@ -71,10 +71,10 @@ Here is another example that shows how to set the server-side detail template of
 
 It is important to note that you can use only-server templates when the Grid is `server-bound`. They are not available in Ajax or WebService binding mode. For these cases, you will need to use Client Templates.
 
-* If the Grid is `Ajax-bound`, use the `ClientTemplate` method. The value should be a string, which represents a valid [Kendo UI Template](https://docs.telerik.com/kendo-ui/framework/templates/overview).
+* If the Grid is `Ajax-bound`, use the `ClientTemplate` method. The value should be a string, which represents a valid [Kendo UI Template](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview).
 {% else %}
 
-Use the `ClientTemplate` method. The value should be a string, which represents a valid [Kendo UI Template](https://docs.telerik.com/kendo-ui/framework/templates/overview).
+Use the `ClientTemplate` method. The value should be a string, which represents a valid [Kendo UI Template](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview).
 
 {% endif %}
 
@@ -242,7 +242,7 @@ The following example demonstrates how to use a JavaScript function in the `Clie
 
 ## How can I use Kendo UI widgets inside Grid client column templates?
 
-The `script` tags are not automatically evaluated inside a Grid client column template, so the included widgets are not initialized. The scripts must be evaluated manually in the [Grid's `dataBound` event](https://docs.telerik.com/kendo-ui/api/ui/grid#events-dataBound).
+The `script` tags are not automatically evaluated inside a Grid client column template, so the included widgets are not initialized. The scripts must be evaluated manually in the [Grid's `dataBound` event](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid#events-dataBound).
 
 The following example demonstrates how to add a Kendo UI Menu inside a Grid column template. Note that the Menu requires the Grid cells to allow overflowing, which is disabled by default.
 {% if site.mvc %}
@@ -344,7 +344,7 @@ The following example demonstrates how to add a Kendo UI Menu inside a Grid colu
 
 ## How can I change the format of bound columns?
 
-Use the [`Format`](/api/kendo.mvc.ui.fluent/gridboundcolumnbuilder#formatsystemstring) method. the value should be a valid [`number`](https://docs.telerik.com/kendo-ui/api/kendo#standard-number-formats) or [`date`](https://docs.telerik.com/kendo-ui/api/kendo#standard-date-formats) format.
+Use the [`Format`](/api/kendo.mvc.ui.fluent.gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_format_system_string_) method. the value should be a valid [`number`](https://www.telerik.com/kendo-jquery-ui/documentation/api/kendo#standard-number-formats) or [`date`](https://www.telerik.com/kendo-jquery-ui/documentation/api/kendo#standard-date-formats) format.
 
 The following example demonstrates how to specify the format of a bound column.
 
@@ -464,7 +464,7 @@ The following example demonstrates how to send additional data in an Ajax-bound 
 
 ## How can I reload data in Ajax-bound Grids?
 
-Use the [`read`](https://docs.telerik.com/kendo-ui/api/data/datasource#read) method of the DataSource.
+Use the [`read`](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/datasource#read) method of the DataSource.
 
 The following example demonstrates how to reload an Ajax-bound Grid.
 
@@ -535,7 +535,7 @@ public ActionResult Read([DataSourceRequest] DataSourceRequest request)
 
 ## How can I handle errors in Ajax binding mode?
 
-Use the [`error`](https://docs.telerik.com/kendo-ui/api/data/datasource#error) event of the DataSource. Apply the `Error` method from the fluent API to specify the name of the JavaScript function which will handle the event.
+Use the [`error`](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/datasource#error) event of the DataSource. Apply the `Error` method from the fluent API to specify the name of the JavaScript function which will handle the event.
 
 The following example demonstrates how to handle errors in the Ajax binding mode.
 
@@ -879,7 +879,7 @@ To validate a number by using the Kendo UI NumericTextBox:
 ## How can I distinguish between Add and Edit mode?
 
 To distinguish between the insert and update modes, you can use the `isNew` method in combination with the edit event handler of the grid:
-[Grid Edit Event](http://docs.telerik.com/kendo-ui/api/ui/grid#events-edit)
+[Grid Edit Event](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid#events-edit)
 
 Here is a basic sample for reference:
 
@@ -917,4 +917,4 @@ function onEdit(args) {
 * [Basic Usage of the Grid TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/grid/tag-helper)
 {% endif %}
 * [Using the API of the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/api)
-* [Server-Side API](/api/grid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)

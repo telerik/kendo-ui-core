@@ -167,4 +167,4 @@ The TreeList in versions of {{ site.product_short }} prior to R1 2023 SP1 (2023.
 ## See Also
 
 * [Using Row Templates in the TreeList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treelist/rowtemplate)
-* [Server-Side API](/api/treelist)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)

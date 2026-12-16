@@ -44,7 +44,7 @@ The following example demonstrates the differences between the format of respons
 
 ### Solution
 
-To handle Pascal-Cased formatted responses, alter the default JSON property naming convention by using the available [JSON Serialization Options](https://docs.telerik.com/aspnet-core/installation/json-serialization#json-serialization).
+To handle Pascal-Cased formatted responses, alter the default JSON property naming convention by using the available [JSON Serialization Options](https://www.telerik.com/aspnet-core-ui/documentation/installation/json-serialization#json-serialization).
 
 
 ```C#
@@ -59,4 +59,4 @@ builder.Services
 
 * [Basic Usage of the DropDownList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdownlist)
 * [Using the API of the DropDownList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdownlist/api)
-* [Server-Side API](/api/dropdownlist)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.dropdownlistbuilder)

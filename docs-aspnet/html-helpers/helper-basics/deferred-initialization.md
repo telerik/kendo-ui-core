@@ -62,7 +62,7 @@ To defer individual components:
     ```
     {% endif %}
 
-> Avoid deferring child components such as editors, components initialized inside [client templates]({% slug client_templates_overview %}), or inside ([inline or external Kendo UI templates](https://docs.telerik.com/kendo-ui/framework/templates/overview)). Otherwise, the initialization script of each child component will appear outside the parent component.
+> Avoid deferring child components such as editors, components initialized inside [client templates]({% slug client_templates_overview %}), or inside ([inline or external Kendo UI templates](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview)). Otherwise, the initialization script of each child component will appear outside the parent component.
 
 1. Serialize the component initialization script by using any of the following methods:
 

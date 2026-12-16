@@ -11,7 +11,7 @@ position: 1
 
 This tutorial explains how to set up a basic Telerik UI for {{ site.framework }} ColorPalette and highlights the major steps in the configuration of the component.
 
-You will initialize a ColorPalette control with a custom set of colors. Next, you will handle the {% if site.core %}[`Change` event](/api/kendo.mvc.ui.fluent/colorpaletteeventbuilder){% else %} [`Change` event](/api/kendo.mvc.ui.fluent/simplecolorpickereventbuilder#changesystemfunc){% endif %} of the component to get the selected color and apply it as a background color to [DropDownButtons]({% slug htmlhelpers_dropdownbutton_aspnetcore %}). {% if site.core %}Finally, you can run the sample code in [Telerik REPL](https://netcorerepl.telerik.com/) and continue exploring the components.{% endif %}
+You will initialize a ColorPalette control with a custom set of colors. Next, you will handle the {% if site.core %}[`Change` event](/api/kendo.mvc.ui.fluent.colorpaletteeventbuilder){% else %} [`Change` event](/api/kendo.mvc.ui.fluent.simplecolorpickereventbuilder#kendo_mvc_ui_fluent_simplecolorpickereventbuilder_change_system_func_system_object_system_object_){% endif %} of the component to get the selected color and apply it as a background color to [DropDownButtons]({% slug htmlhelpers_dropdownbutton_aspnetcore %}). {% if site.core %}Finally, you can run the sample code in [Telerik REPL](https://netcorerepl.telerik.com/) and continue exploring the components.{% endif %}
 
  ![Sample Telerik UI for {{ site.framework }} ColorPalette](./images/color-palette-getting-started.png)
 
@@ -217,8 +217,8 @@ The next step is to configure DropDownButtons and handle the ColorPalette color 
 
 You can customize the overall ColorPalette appearance by using the following options:
 
-* Use the [`Columns()`](https://docs.telerik.com/aspnet-core/api/kendo.mvc.ui.fluent/colorpalettebuilder#columnssystemint32) method to specify the required number of columns.
-* The [`TileSize()`](https://docs.telerik.com/aspnet-core/api/kendo.mvc.ui.fluent/colorpalettebuilder#tilesizesystemaction) configuration allows you to define the size of the color cell.
+* Use the [`Columns()`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.colorpalettebuilder#kendo_mvc_ui_fluent_colorpalettebuilder_columns_system_int32_) method to specify the required number of columns.
+* The [`TileSize()`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.colorpalettebuilder#kendo_mvc_ui_fluent_colorpalettebuilder_tilesize_system_action_) configuration allows you to define the size of the color cell.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -270,7 +270,7 @@ You can reference the ColorPalette instances that you have created and build on 
         </script>
    ```
 
-1. Use the [ColorPalette client-side API](https://docs.telerik.com/kendo-ui/api/ui/colorpalette#methods) to control the behavior of the component. In this example, you will use the `enable` method to disable the control dynamically (for example, when a button is clicked).
+1. Use the [ColorPalette client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/colorpalette#methods) to control the behavior of the component. In this example, you will use the `enable` method to disable the control dynamically (for example, when a button is clicked).
 
     ```HtmlHelper
         @(Html.Kendo().Button()
@@ -314,6 +314,6 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the API of the ColorPalette for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/colorpalette/api)
-* [Client-Side API of the ColorPalette](https://docs.telerik.com/kendo-ui/api/ui/colorpalette)
-* [Server-Side API of the ColorPalette](/api/colorpalette)
+* [Client-Side API of the ColorPalette](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/colorpalette)
+* [Server-Side API of the ColorPalette](/api/kendo.mvc.ui.fluent.colorpalettebuilder)
 * [Knowledge Base Section](/knowledge-base)

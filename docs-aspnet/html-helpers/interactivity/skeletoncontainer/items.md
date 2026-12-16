@@ -95,4 +95,4 @@ The following example shows how to create a SkeletonContainer using a grid featu
 ## See Also
 
 * [Overview of the SkeletonContainer (Demo)](https://demos.telerik.com/{{ site.platform }}/skeletoncontainer/index)
-* [Server-Side API](/api/skeletoncontainer)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.skeletoncontainerbuilder)

@@ -233,8 +233,8 @@ The following example shows how to enable and configure the Navigator of the cha
 
 ## See Also
 
-* [Server-Side HtmlHelper API of the StockChart](/api/stockchart)
+* [Server-Side HtmlHelper API of the StockChart](/api/kendo.mvc.ui.fluent.stockchartbuilder-1)
 {% if site.core %}
-* [Server-Side TagHelper API of the StockChart](/api/taghelpers/stockchart)
+* [Server-Side TagHelper API of the StockChart](/api/kendo.mvc.taghelpers.stockcharttaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

@@ -11,7 +11,7 @@ position: 6
 
 The DropDownTree provides full control over the way a node, a selected value, a pop-up header, or footer is rendered through the Kendo UI for jQuery templates.
 
-For more information on the capabilities and syntax of the templates, refer to this [documentation article](https://docs.telerik.com/kendo-ui/framework/templates/overview). For a runnable example, refer to the [dem on using templates in the DropDownTree](https://demos.telerik.com/{{ site.platform }}/dropdowntree/templates).
+For more information on the capabilities and syntax of the templates, refer to this [documentation article](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview). For a runnable example, refer to the [dem on using templates in the DropDownTree](https://demos.telerik.com/{{ site.platform }}/dropdowntree/templates).
 
 ## Basic Usage
 
@@ -296,4 +296,4 @@ The DropDownTree displays `noDataTemplate` in the popup when the data source is 
 ## See Also
 
 * [Templates in the DropDownTree HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdowntree/templates)
-* [Server-Side API](/api/dropdowntree)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.dropdowntreebuilder)

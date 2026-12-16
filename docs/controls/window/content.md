@@ -26,7 +26,7 @@ The following example demonstrates how to access the `window` and `document` obj
     $(function() {
         $("#window").kendoWindow({
             iframe: true,
-            content: "https://docs.telerik.com/kendo-ui/"
+            content: "https://www.telerik.com/kendo-jquery-ui/documentation/"
         });
     });
 

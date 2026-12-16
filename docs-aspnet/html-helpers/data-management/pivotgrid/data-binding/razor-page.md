@@ -184,8 +184,8 @@ The following example demonstrates how to configure the PivotGrid in a Razor Pag
 
 ## See Also
 
-* [Using Telerik UI for ASP.NET Core in Razor Pages](https://docs.telerik.com/aspnet-core/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
-* [Client-Side API of the PivotGrid](https://docs.telerik.com/kendo-ui/api/ui/pivotgrid)
-* [Server-Side HtmlHelper API of the PivotGrid](/api/pivotgrid)
-* [Server-Side TagHelper API of the PivotGrid](/api/taghelpers/pivotgrid)
+* [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
+* [Client-Side API of the PivotGrid](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pivotgrid)
+* [Server-Side HtmlHelper API of the PivotGrid](/api/kendo.mvc.ui.fluent.pivotgridbuilder-1)
+* [Server-Side TagHelper API of the PivotGrid](/api/kendo.mvc.taghelpers.pivotgridtaghelper)
 * [Knowledge Base Section](/knowledge-base)

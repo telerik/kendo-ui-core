@@ -38,4 +38,4 @@ The following example demonstrates how to render a DateTimePicker with an initia
 
 * [Selecting Date Ranges by Using the DateTimePicker (Demo)](https://demos.telerik.com/{{ site.platform }}/datetimepicker/rangeselection)
 * [Selecting Date Ranges by Using the DateRangePicker (Demo)](https://demos.telerik.com/{{ site.platform }}/daterangepicker/date-range)
-* [Server-Side API](/api/datetimepicker)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.datetimepickerbuilder)

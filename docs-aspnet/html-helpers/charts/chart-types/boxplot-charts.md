@@ -190,11 +190,11 @@ You can change the orientation of the Box Plot Chart by setting the series type 
 Outliers are values that appear outside the range between lower and upper values (inner fences). Based on their distance from the inner fences, the outliers in a box plot are mild and extreme. The Box Plot Chart renders them by default as crosses (mild) and circles (extreme).
 
 You can configure the outliers separately and customize them by using:
-* [`series.outliers`](https://docs.telerik.com/kendo-ui/api/dataviz/ui/chart/configuration/series.outliers) for mild outliers.
-* [`series.extremes`](https://docs.telerik.com/kendo-ui/api/dataviz/ui/chart/configuration/series.extremes) for extreme outliers.
+* [`series.outliers`](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/chart/configuration/series.outliers) for mild outliers.
+* [`series.extremes`](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/chart/configuration/series.extremes) for extreme outliers.
 
 ## See Also
 
 * [Basic Usage of the Box Plot Chart HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/box-plot-charts/index)
 * [Box Plot Charts on Wikipedia](https://en.wikipedia.org/wiki/Box_plot)
-* [Server-Side API](/api/chart)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)

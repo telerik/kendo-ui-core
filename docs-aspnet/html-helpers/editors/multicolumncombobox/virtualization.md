@@ -240,4 +240,4 @@ If the `AutoBind` option of the MultiColumnComboBox is set to `false` and you ne
 ## See Also
 
 * [Virtualization by the MultiColumnComboBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multicolumncombobox/virtualization)
-* [Server-Side API](/api/multicolumncombobox)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.multicolumncomboboxbuilder)

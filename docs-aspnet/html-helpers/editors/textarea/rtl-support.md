@@ -16,4 +16,4 @@ For more information, refer to the [demo on RTL support by the TextArea](https:/
 ## See Also
 
 * [RTL Support by the TextArea HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/textarea/right-to-left-support)
-* [Server-Side API](/api/textarea)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.textareabuilder)

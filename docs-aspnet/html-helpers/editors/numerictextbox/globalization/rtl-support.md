@@ -16,4 +16,4 @@ For more information, refer to the [demo on RTL support by the NumericTextBox](h
 ## See Also
 
 * [RTL Support by the NumericTextBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/numerictextbox/right-to-left-support)
-* [Server-Side API](/api/numerictextbox)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.numerictextboxbuilder-1)

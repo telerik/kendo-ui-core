@@ -36,8 +36,8 @@ The example below shows how to change the tooltip of the refresh button and the 
 
 ## See Also
 
-* [Pager Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/pager)
-* [Pager Server-Side API](/api/pager)
+* [Pager Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pager)
+* [Pager Server-Side API](/api/kendo.mvc.ui.fluent.pagerbuilder)
 * [Pager Settings and Types]({% slug settings_pager_aspnet %})
 * [Responsive Pager]({% slug responsive_pager_aspnet  %})
 * [Pager Templates]({% slug templates_pager_aspnet %})

@@ -205,10 +205,10 @@ The following example demonstrates the basic configuration for the ListView.
 
 |Feature|Description|
 |-------|-----------|
-| [Ajax binding]({% slug htmlhelpers_listview_aspnetcore_ajaxbinding %}) | You can bind the ListView to an [Ajax DataSource](https://docs.telerik.com/aspnet-core/html-helpers/datasource/types#ajax-datasource) which formats the request and parses the server response out-of-the-box. |
+| [Ajax binding]({% slug htmlhelpers_listview_aspnetcore_ajaxbinding %}) | You can bind the ListView to an [Ajax DataSource](https://www.telerik.com/aspnet-core-ui/documentation/html-helpers/datasource/types#ajax-datasource) which formats the request and parses the server response out-of-the-box. |
 | [Editing]({% slug htmlhelpers_listview_aspnetcore_editing %}) | To customize the editing functionality of the ListView, configure the provided editing templates. |
 | [Paging]({% slug htmlhelpers_listview_aspnetcore_paging %}) | The ListView component supports the paging functionality. |
-| [Templates]({% slug htmlhelpers_listview_aspnetcore_templates%}) | To customize the visualization of the ListView items, use the provided [Kendo templates](https://docs.telerik.com/kendo-ui/framework/templates/overview). |
+| [Templates]({% slug htmlhelpers_listview_aspnetcore_templates%}) | To customize the visualization of the ListView items, use the provided [Kendo templates](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview). |
 | [Scroll modes]({% slug htmlhelpers_listview_aspnetcore_scrolling %}) | ListView enables you to use the default scroll mode or utilize endless scrolling. |
 | [Selection]({% slug htmlhelpers_listview_aspnetcore_selection %}) | Choose between single or multiple selection mode. |
 | [Globalization]({% slug globalization_htmlhelpers_listview %}) | The ListView component allows you to adapt your apps for international users by translating the component messages and applying a right-to-left layout. |
@@ -225,4 +225,4 @@ The following example demonstrates the basic configuration for the ListView.
 ## See Also
 
 * [Basic Usage of the ListView HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listview/index)
-* [Server-Side API](/api/listview)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.listviewbuilder-1)

@@ -35,7 +35,7 @@ For example, consider an event that starts at 10:00 UTC and ends at 11:00 UTC. I
 
 ## Highlight with Timezone
 
-If a [timezone](/api/kendo.mvc.ui.fluent/schedulerbuilder#timezonesystemstring) is specified, the Scheduler component takes the timezone configuration into account and will adjust the ongoing events highlight accordingly.
+If a [timezone](/api/kendo.mvc.ui.fluent.schedulerbuilder-1#kendo_mvc_ui_fluent_schedulerbuilder_1_timezone_system_string_) is specified, the Scheduler component takes the timezone configuration into account and will adjust the ongoing events highlight accordingly.
 
 Consider an event that starts at 10:00 UTC and ends at 11:00 UTC. The Scheduler component has its timezone configuration set to `Etc/UTC` and the user is located in Europe/Sofia in summer time `UTC +3`. The Scheduler component will render the event from 10:00 to 11:00 (taking into account the timezone set on the component). The event will be highlighted if the current time on the client is from 10:00 to 11:00 (Europe/Sofia, UTC +3). By default, the functionality will use the local (machine/client) timezone to determine which event is highlighted.
 
@@ -64,5 +64,5 @@ The `CurrentTimeMarker` configuration of the Scheduler also exposes a `UseLocalT
 ## See Also
 
 * [Highlight Ongoing Events of the Scheduler HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/scheduler/ongoing-events)
-* [Server-Side API](/api/scheduler)
-* [JavaScript API Reference of the Scheduler](https://docs.telerik.com/kendo-ui/api/ui/scheduler)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)
+* [JavaScript API Reference of the Scheduler](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/scheduler)

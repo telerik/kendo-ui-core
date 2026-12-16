@@ -9,9 +9,9 @@ position: 4
 
 # Signature Image Export
 
-You can export the Telerik UI Signature for {{ site.framework }} to a PNG file through the Kendo UI [`saveAs`](https://docs.telerik.com/kendo-ui/api/kendo/methods/saveas) method.
+You can export the Telerik UI Signature for {{ site.framework }} to a PNG file through the Kendo UI [`saveAs`](https://www.telerik.com/kendo-jquery-ui/documentation/api/kendo/methods/saveas) method.
 
-To achieve this functionality, retrieve the base64 value of the Signature by using the [`value`](https://docs.telerik.com/kendo-ui/api/ui/signature/methods/value) method of the component.
+To achieve this functionality, retrieve the base64 value of the Signature by using the [`value`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/signature/methods/value) method of the component.
 
 ```HtmlHelper
     <button id="export">Export as PNG</button>
@@ -62,4 +62,4 @@ To achieve this functionality, retrieve the base64 value of the Signature by usi
 ## See Also
 
 * [Image Export of the Signature (Demo)](https://demos.telerik.com/{{ site.platform }}/signature/export-image)
-* [API Reference of the Signature](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/signaturebuilder)
+* [API Reference of the Signature]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.signaturebuilder)

@@ -102,5 +102,5 @@ The following example demonstrates how to bind the OrgChart to remote data.
 
 ## See Also
 
-* [Server-Side API](/api/orgchart)
-* [JavaScript API Reference of the OrgChart](https://docs.telerik.com/kendo-ui/api/ui/orgchart)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.orgchartbuilder-1)
+* [JavaScript API Reference of the OrgChart](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/orgchart)

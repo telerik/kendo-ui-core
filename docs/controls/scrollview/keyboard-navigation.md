@@ -51,4 +51,4 @@ The ScrollView supports the following keyboard shortcuts:
 
 * [Keyboard Navigation by the SrollView (Demo)](https://demos.telerik.com/kendo-ui/scrollview/keyboard-navigation)
 * [Keyboard Support in Kendo UI for jQuery]({% slug overview_accessibility_support_kendoui %}#keyboard-navigation)
-* [ScrollView Overview](https://docs.telerik.com/kendo-ui/controls/scrollview/overview)
+* [ScrollView Overview](https://www.telerik.com/kendo-jquery-ui/documentation/controls/scrollview/overview)

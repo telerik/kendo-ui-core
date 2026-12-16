@@ -9,7 +9,7 @@ position: 7
 
 # Events
 
-The Telerik UI PopOver component for {{ site.framework }} exposes the [`Hide`](/api/kendo.mvc.ui.fluent/popovereventbuilder#hidesystemfunc) and [`Show`](/api/kendo.mvc.ui.fluent/popovereventbuilder#showsystemstring) events. You can handle these events to implement custom functionality.
+The Telerik UI PopOver component for {{ site.framework }} exposes the [`Hide`](/api/kendo.mvc.ui.fluent.popovereventbuilder#kendo_mvc_ui_fluent_popovereventbuilder_hide_system_func_system_object_system_object_) and [`Show`](/api/kendo.mvc.ui.fluent.popovereventbuilder#kendo_mvc_ui_fluent_popovereventbuilder_show_system_func_system_object_system_object_) events. You can handle these events to implement custom functionality.
 
 For a complete example on basic PopOver events, refer to the [demo on using the events of the PopOver](https://demos.telerik.com/{{ site.platform }}/popover/events).
 
@@ -101,8 +101,8 @@ The following example demonstrates how to subscribe to the PopOver events.
 ## See Also
 
 * [Using the API of the PopOver for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/popover/api)
-* [PopOver Server-Side HtmlHelper API](/api/popover)
+* [PopOver Server-Side HtmlHelper API](/api/kendo.mvc.ui.fluent.popoverbuilder)
 {% if site.core %}
-* [PopOver Server-Side TagHelper API](/api/taghelpers/popover)
+* [PopOver Server-Side TagHelper API](/api/kendo.mvc.taghelpers.popovertaghelper)
 {% endif %}
-* [PopOver Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/popover)
+* [PopOver Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/popover)

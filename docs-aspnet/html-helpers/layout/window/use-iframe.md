@@ -61,4 +61,4 @@ The following example demonstrates how to access the `window` and `document` obj
 
 ## See Also
 
-* [Server-Side API](/api/window)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.windowbuilder)

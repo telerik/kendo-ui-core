@@ -81,4 +81,4 @@ The following example illustrates configure the pane types.
 
 ## See Also
 
-* [Server-Side API](/api/dockmanager)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.dockmanagerbuilder)

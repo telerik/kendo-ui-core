@@ -73,4 +73,4 @@ In some scenarios it might be necessary to display more than two months. This is
 
 * [Multiple Views in the MultiViewCalendar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multiviewcalendar/multiple-views)
 * [View Selection in the MultiViewCalendar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multiviewcalendar/view-selection)
-* [Server-Side API](/api/multiviewcalendar)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.multiviewcalendarbuilder)

@@ -11,7 +11,7 @@ position: 1
 
 This tutorial explains how to set up the Telerik UI for {{ site.framework }} TaskBoard and highlights the major steps in the configuration of the component.
 
-In this tutorial, you will declare two view models for the TaskBoard and initialize the component. Then, you will bind the TaskBoard to visualize the tasks in separate columns and utilize the [Template Component](https://docs.telerik.com/{{ site.platform }}/html-helpers/template/overview) to customize the cards of the tasks. Next, you will handle events triggered by the user and reference a client-side instance of the component. {% if site.core %}Finally, you can run the sample code in [Telerik REPL](https://netcorerepl.telerik.com/) and continue exploring the components.{% endif %}
+In this tutorial, you will declare two view models for the TaskBoard and initialize the component. Then, you will bind the TaskBoard to visualize the tasks in separate columns and utilize the [Template Component]({{ site.product_url }}/documentation/html-helpers/template/overview) to customize the cards of the tasks. Next, you will handle events triggered by the user and reference a client-side instance of the component. {% if site.core %}Finally, you can run the sample code in [Telerik REPL](https://netcorerepl.telerik.com/) and continue exploring the components.{% endif %}
 
 After completing this guide, you will achieve the following results:
 
@@ -127,8 +127,8 @@ Use the TaskBoard HtmlHelper {% if site.core %}or TagHelper{% endif %} to add th
 
 * Bind the TaskBoard to the designated View Models.
 * Use the `Name()` configuration method to assign a name to the instance of the helper&mdash;this is mandatory as its value is used for the `id` of the TaskBoard element.
-* Configure the `ColumnSettings` property to set up the data fields of the columns and the `Columns` property to specify a [`DataSource`](https://docs.telerik.com/{{ site.platform }}/html-helpers/datasource/overview) that handles the remote data binding.
-* Set up the [data field properties](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/taskboardbuilder#datacategoryfieldsystemstring) of the cards.
+* Configure the `ColumnSettings` property to set up the data fields of the columns and the `Columns` property to specify a [`DataSource`]({{ site.product_url }}/documentation/html-helpers/datasource/overview) that handles the remote data binding.
+* Set up the [data field properties]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.taskboardbuilder-2#kendo_mvc_ui_fluent_taskboardbuilder_2_datacategoryfield_system_string_) of the cards.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI
@@ -196,7 +196,7 @@ Use the TaskBoard HtmlHelper {% if site.core %}or TagHelper{% endif %} to add th
 
 ## 4. Configure a Custom Template to Visualize Task Cards
 
-This example showcases an integrated {{ site.framework }} [`Template`](https://docs.telerik.com/{{ site.platform }}/html-helpers/template/overview) component that renders each TaskBoard card. 
+This example showcases an integrated {{ site.framework }} [`Template`]({{ site.product_url }}/documentation/html-helpers/template/overview) component that renders each TaskBoard card.
 
 ```C#
     string templateHtml = "<div class='template-container'>"+
@@ -289,7 +289,7 @@ This example showcases an integrated {{ site.framework }} [`Template`](https://d
 
 ## 5. Handle a TaskBoard Event
 
-The TaskBoard exposes different [client-side events](https://docs.telerik.com/kendo-ui/api/ui/taskboard#events) that you can handle and use to customize the component's functions. In this tutorial, you will use the `Execute` event to prevent the selection of tasks by the user.
+The TaskBoard exposes different [client-side events](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/taskboard#events) that you can handle and use to customize the component's functions. In this tutorial, you will use the `Execute` event to prevent the selection of tasks by the user.
 
 To achieve the desired behavior, attach a handler in the declaration of the TaskBoard, declare the `onExecute` JavaScript function and prevent the event for the `SelectCardCommand`'s execution.
 
@@ -398,7 +398,7 @@ Referencing existing instances of a component allows you to build on top of thei
         </script>
     ```
 
-1. Use the [TaskBoard client-side API](https://docs.telerik.com/kendo-ui/api/ui/taskboard#methods) to control the behavior of the widget. In this example, you will preview a task's card with the [`previewCard`](https://docs.telerik.com/kendo-ui/api/ui/taskboard/methods/previewcard) method.
+1. Use the [TaskBoard client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/taskboard#methods) to control the behavior of the widget. In this example, you will preview a task's card with the [`previewCard`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/taskboard/methods/previewcard) method.
 
     ```JS script
         <script>
@@ -427,6 +427,6 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the API of the TaskBoard for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/taskboard/api)
-* [TaskBoard client-side API](https://docs.telerik.com/kendo-ui/api/ui/taskboard)
-* [TaskBoard server-side API](/api/taskboard)
+* [TaskBoard client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/taskboard)
+* [TaskBoard server-side API](/api/kendo.mvc.ui.fluent.taskboardbuilder-2)
 * [Knowledge Base Section](/knowledge-base)

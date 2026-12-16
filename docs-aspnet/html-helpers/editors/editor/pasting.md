@@ -13,21 +13,21 @@ Pasting content from HTML and Microsoft (MS) Word documents to the Editor is ess
 
 ## Basic Concepts
 
-The Editor facilitates the DOM clipboard events. Any content that is pasted is first processed by the browser. After the browser processes the content, the Editor applies the [`PasteCleanup()`](/api/kendo.mvc.ui.fluent/editorbuilder#pastecleanupsystemaction) options which help control the content that will be pasted.
+The Editor facilitates the DOM clipboard events. Any content that is pasted is first processed by the browser. After the browser processes the content, the Editor applies the [`PasteCleanup()`](/api/kendo.mvc.ui.fluent.editorbuilder#kendo_mvc_ui_fluent_editorbuilder_pastecleanup_system_action_) options which help control the content that will be pasted.
 
 ## Cleaning HTML on Paste
 
-The following list represents the built-in [`PasteCleanup()`](/api/kendo.mvc.ui.fluent/editorpastecleanupsettingsbuilder) options:
+The following list represents the built-in [`PasteCleanup()`](/api/kendo.mvc.ui.fluent.editorpastecleanupsettingsbuilder) options:
 
-* [`None()`](/api/kendo.mvc.ui.fluent/editorpastecleanupsettingsbuilder#nonesystemboolean)&mdash;Disables all options which means that none of the `pasteCleanup` options will be executed. Disabled by default.
-* [`All()`](/api/kendo.mvc.ui.fluent/editorpastecleanupsettingsbuilder#allsystemboolean)&mdash;Strips all HTML tags and leaves only plain text. Disabled by default.
-* [`KeepNewLines()`](/api/kendo.mvc.ui.fluent/editorpastecleanupsettingsbuilder#keepnewlines)&mdash;Removes all HTML elements, such as the `all` option, but preserves new lines. Disabled by default.
-* [`Span()`](/api/kendo.mvc.ui.fluent/editorpastecleanupsettingsbuilder#spansystemboolean)&mdash;Removes the `span` elements from the copied content. Disabled by default.
-* [`Css()`](/api/kendo.mvc.ui.fluent/editorpastecleanupsettingsbuilder#csssystemboolean)&mdash;Removes the `style` and `class` attributes out of all HTML elements from the copied content. Disabled by default.
-* [`MsTags()`](/api/kendo.mvc.ui.fluent/editorpastecleanupsettingsbuilder#mstagssystemboolean)&mdash;Strips the MS Word specific tags when pasting content and cleans up extra metadata. Enabled by default.
-* [`MsAllFormatting()`](/api/kendo.mvc.ui.fluent/editorpastecleanupsettingsbuilder#msallformatting)&mdash;Strips the MS Word specific tags and removes the font-name and font-size decoration derived from MS Word. Disabled by default.
-* [`MsConvertLists()`](/api/kendo.mvc.ui.fluent/editorpastecleanupsettingsbuilder#msconvertlistssystemboolean)&mdash;Converts MS Word lists to HTML lists. Enabled by default.
-* [`Custom()`](/api/kendo.mvc.ui.fluent/editorpastecleanupsettingsbuilder#customsystemstring)&mdash;uses a callback function to create [a custom `pastecleanup` option](#creating-custom-pastecleanup-functions).
+* [`None()`](/api/kendo.mvc.ui.fluent.editorpastecleanupsettingsbuilder#kendo_mvc_ui_fluent_editorpastecleanupsettingsbuilder_none_system_boolean_)&mdash;Disables all options which means that none of the `pasteCleanup` options will be executed. Disabled by default.
+* [`All()`](/api/kendo.mvc.ui.fluent.editorpastecleanupsettingsbuilder#kendo_mvc_ui_fluent_editorpastecleanupsettingsbuilder_all_system_boolean_)&mdash;Strips all HTML tags and leaves only plain text. Disabled by default.
+* [`KeepNewLines()`](/api/kendo.mvc.ui.fluent.editorpastecleanupsettingsbuilder#kendo_mvc_ui_fluent_editorpastecleanupsettingsbuilder_keepnewlines)&mdash;Removes all HTML elements, such as the `all` option, but preserves new lines. Disabled by default.
+* [`Span()`](/api/kendo.mvc.ui.fluent.editorpastecleanupsettingsbuilder#kendo_mvc_ui_fluent_editorpastecleanupsettingsbuilder_span_system_boolean_)&mdash;Removes the `span` elements from the copied content. Disabled by default.
+* [`Css()`](/api/kendo.mvc.ui.fluent.editorpastecleanupsettingsbuilder#kendo_mvc_ui_fluent_editorpastecleanupsettingsbuilder_css_system_boolean_)&mdash;Removes the `style` and `class` attributes out of all HTML elements from the copied content. Disabled by default.
+* [`MsTags()`](/api/kendo.mvc.ui.fluent.editorpastecleanupsettingsbuilder#kendo_mvc_ui_fluent_editorpastecleanupsettingsbuilder_mstags_system_boolean_)&mdash;Strips the MS Word specific tags when pasting content and cleans up extra metadata. Enabled by default.
+* [`MsAllFormatting()`](/api/kendo.mvc.ui.fluent.editorpastecleanupsettingsbuilder#kendo_mvc_ui_fluent_editorpastecleanupsettingsbuilder_msallformatting)&mdash;Strips the MS Word specific tags and removes the font-name and font-size decoration derived from MS Word. Disabled by default.
+* [`MsConvertLists()`](/api/kendo.mvc.ui.fluent.editorpastecleanupsettingsbuilder#kendo_mvc_ui_fluent_editorpastecleanupsettingsbuilder_msconvertlists_system_boolean_)&mdash;Converts MS Word lists to HTML lists. Enabled by default.
+* [`Custom()`](/api/kendo.mvc.ui.fluent.editorpastecleanupsettingsbuilder#kendo_mvc_ui_fluent_editorpastecleanupsettingsbuilder_custom_system_string_)&mdash;uses a callback function to create [a custom `pastecleanup` option](#creating-custom-pastecleanup-functions).
 
 The following example demonstrates how to copy the HTML content above the Editor and paste it in the content area. Because of the enabled `Span()` option, the `span` tags are removed.
 
@@ -138,4 +138,4 @@ The following example demonstrates a simple logic to strip the `<strong>` tags f
 
 ## See Also
 
-* [Server-Side API](/api/editor)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.editorbuilder)

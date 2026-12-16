@@ -41,4 +41,4 @@ The template wraps the `value` in a `<div>` HTML element. The structure of the d
 
 ## See Also
 
-* [Server-Side API](/api/multiviewcalendar)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.multiviewcalendarbuilder)

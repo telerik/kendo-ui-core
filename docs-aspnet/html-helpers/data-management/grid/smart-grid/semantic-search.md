@@ -211,4 +211,4 @@ The `history` property configures query history specifically for Semantic Search
 * [AI Assistant Tools Setup](slug:ai_assistant_tools_setup)
 * [Smart Grid Overview](slug:overview_smart_grid)
 * [Grid Configuring the ToolBar]({% slug htmlhelpers_grid_aspnetcore_toolbar %})
-* [API Reference of the Grid](/api/grid)
+* [API Reference of the Grid](/api/kendo.mvc.ui.fluent.gridbuilder-1)

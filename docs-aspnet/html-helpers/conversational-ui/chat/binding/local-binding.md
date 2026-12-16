@@ -231,7 +231,7 @@ To configure the Chat to bind to a local data collection, follow these steps:
 ## See Also
 
 * [Binding the Chat to Remote Data]({% slug htmlhelpers_remotebinding_chat %})
-* [Server-Side API of the Chat HtmlHelper](/api/chat)
+* [Server-Side API of the Chat HtmlHelper](/api/kendo.mvc.ui.fluent.chatbuilder)
 {% if site.core %}
-* [Server-Side API of the Chat TagHelper](/api/taghelpers/chat)
+* [Server-Side API of the Chat TagHelper](/api/kendo.mvc.taghelpers.chattaghelper)
 {% endif %}

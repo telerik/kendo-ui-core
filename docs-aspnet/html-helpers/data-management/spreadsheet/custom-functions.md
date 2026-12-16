@@ -562,4 +562,4 @@ In other words, if you use this raw form, you are responsible for type-checking 
 
 ## See Also
 
-* [Server-Side API](/api/spreadsheet)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.spreadsheetbuilder)

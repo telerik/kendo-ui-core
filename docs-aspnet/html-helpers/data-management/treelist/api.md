@@ -13,7 +13,7 @@ The TreeList provides an API which enables you to use its methods, fields, and e
 
 ## Methods and Fields
 
-The TreeList exposes a set of [methods](https://docs.telerik.com/kendo-ui/api/ui/treelist#methods) and [fields](https://docs.telerik.com/kendo-ui/api/ui/treelist#fields).
+The TreeList exposes a set of [methods](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treelist#methods) and [fields](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treelist#fields).
 
 ```HtmlHelper
     @(Html.Kendo().TreeList<dynamic>()
@@ -58,7 +58,7 @@ The TreeList exposes a set of [methods](https://docs.telerik.com/kendo-ui/api/ui
 
 ## Events
 
-The TreeList supports a set of [events](https://docs.telerik.com/kendo-ui/api/ui/treelist#events) to which you can subscribe.
+The TreeList supports a set of [events](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treelist#events) to which you can subscribe.
 
 To handle the events, either:
 * Specify the JavaScript function which will handle the event during the initialization of the widget, or
@@ -155,4 +155,4 @@ The following example demonstrates how to subscribe to a TreeList event by using
 {% if site.core %}
 * [Basic Usage of the TreeList TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/treelist/tag-helper)
 {% endif %}
-* [Server-Side API](/api/treelist)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)

@@ -100,4 +100,4 @@ If the Window uses an `iframe` element, it does not resize automatically accordi
 
 ## See Also
 
-* [Server-Side API](/api/window)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.windowbuilder)

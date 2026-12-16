@@ -11,7 +11,7 @@ position: 6
 
 The {{ site.product }} Menu enables you to apply model binding to populate its items dynamically from the server. You can also bind the HTML attributes of the Menu items to fields from the passed Model.
 
-With the [`MenuItemFactory`](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/menuitemfactory) class you can construct the menu items and their corresponding attributes. Afterwards, you can apply client-side logic based on the item selection.
+With the [`MenuItemFactory`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.menuitemfactory) class you can construct the menu items and their corresponding attributes. Afterwards, you can apply client-side logic based on the item selection.
 
 The following example illustrates how to bind custom attributes.
 
@@ -73,7 +73,7 @@ The following example illustrates how to bind custom attributes.
         }
     }
     ```
-1. Inside the boundaries of the Menu, supplement the composed items by using the [`Items()`](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/menubuilder#itemssystemaction) configuration method.
+1. Inside the boundaries of the Menu, supplement the composed items by using the [`Items()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.menubuilder#kendo_mvc_ui_fluent_menubuilder_items_system_action_) configuration method.
 
     ```HtmlHelper
         @model IEnumerable<Kendo.Mvc.Examples.Models.Category>
@@ -141,7 +141,7 @@ The following example illustrates how to bind custom attributes.
     ```
     {% endif %}
 
-1. **Optional** To perform custom client-side logic based on the constructed attributes, handle the [`Select`](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/menueventbuilder#selectsystemstring) event of the Menu.
+1. **Optional** To perform custom client-side logic based on the constructed attributes, handle the [`Select`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.menueventbuilder#kendo_mvc_ui_fluent_menueventbuilder_select_system_func_system_object_system_object_) event of the Menu.
 
     ```HtmlHelper
     @model IEnumerable<Kendo.Mvc.Examples.Models.Category>
@@ -226,8 +226,8 @@ For a complete example on the Custom Attributes Binding, refer to the [demo on c
 ## See Also
 
 * [Custom Attributes Binding in the Menu (Demo)](https://demos.telerik.com/{{ site.platform }}/menu/menu-bind-attributes)
-* [Server-Side API of the Menu HtmlHelper](/api/menu)
+* [Server-Side API of the Menu HtmlHelper](/api/kendo.mvc.ui.fluent.menubuilder)
 {% if site.core %}
-* [Server-Side API of the Menu TagHelper](/api/taghelpers/menu)
+* [Server-Side API of the Menu TagHelper](/api/kendo.mvc.taghelpers.menutaghelper)
 {% endif %}
-* [Client-Side API of the Menu](https://docs.telerik.com/kendo-ui/api/ui/menu)
+* [Client-Side API of the Menu](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/menu)

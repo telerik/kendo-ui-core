@@ -45,9 +45,9 @@ The following example demonstrates how to render a percentage NumericTextBox by 
 
 More examples of the available formatting options you can find below. The runnable example in the demo represents how to format numbers by using the kendo.toString method in Kendo UI:
 
-[Number Formatting](https://docs.telerik.com/kendo-ui/globalization/intl/numberformatting)
+[Number Formatting](https://www.telerik.com/kendo-jquery-ui/documentation/globalization/intl/numberformatting)
 
 ## See Also
 
 * [Using the API of the NumericTextBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/numerictextbox/api)
-* [Server-Side API](/api/numerictextbox)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.numerictextboxbuilder-1)

@@ -96,7 +96,7 @@ In this step, you will initialize the PivotGrid from the empty `<div>` element w
 
 ## 3. Initialize the Configurator
 
-Next, you will initialize the [PivotConfigurator](https://docs.telerik.com/kendo-ui/controls/pivotgrid/binding/configurator) from the empty `<div>` element with id `configurator`.
+Next, you will initialize the [PivotConfigurator](https://www.telerik.com/kendo-jquery-ui/documentation/controls/pivotgrid/binding/configurator) from the empty `<div>` element with id `configurator`.
 
 ```javascript
     $("#configurator").kendoPivotConfigurator({
@@ -108,7 +108,7 @@ Next, you will initialize the [PivotConfigurator](https://docs.telerik.com/kendo
 
 With the above steps completed, you can now start populating the components with data. In this example, we are going to use an array of objects that is loaded from [this location](https://demos.telerik.com/kendo-ui/content/shared/js/products.js).
 
-First, configure the [`dataSource`](https://docs.telerik.com/kendo-ui/api/data/pivotdatasource) in the PivotGrid component. 
+First, configure the [`dataSource`](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/pivotdatasource) in the PivotGrid component.
 
 ```javascript
     var data = products; // The products are fetched from the above link.

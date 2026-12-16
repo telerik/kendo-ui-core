@@ -81,7 +81,7 @@ For the feature to work properly, the following configuration settings has to be
 {% endif %}
 
 
-> * The client-side [`lockColumn()`](https://docs.telerik.com/kendo-ui/api/ui/treelist/methods/lockcolumn) and [`unlockColumn()`](https://docs.telerik.com/kendo-ui/api/ui/treelist/methods/unlockcolumn) methods allow you to lock and unlock columns on the fly. However, this is possible only if at least one column is initially locked during initialization. The HTML output and script behavior of the TreeList are different when you apply frozen columns. That is why the TreeList cannot switch between its frozen and unfrozen mode after initialization.
+> * The client-side [`lockColumn()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treelist/methods/lockcolumn) and [`unlockColumn()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treelist/methods/unlockcolumn) methods allow you to lock and unlock columns on the fly. However, this is possible only if at least one column is initially locked during initialization. The HTML output and script behavior of the TreeList are different when you apply frozen columns. That is why the TreeList cannot switch between its frozen and unfrozen mode after initialization.
 > * The locked columns can be positioned only to the left side of the TreeList. Positioning them on the right side is not supported.
 > * The row template and detail features are not supported in combination with locked columns. If you use [multi-column headers]({% slug multicolumn_aspnetcore_treelist_helper %}), you can lock a column at the topmost level only.
 
@@ -101,4 +101,4 @@ When you implement custom code and rely on selectors or target the TreeList tabl
 ## See Also
 
 * [Implementing Locked Columns in the TreeList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treelist/frozen-columns)
-* [Server-Side API](/api/treelist)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)

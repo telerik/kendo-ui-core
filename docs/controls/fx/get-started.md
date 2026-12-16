@@ -79,7 +79,7 @@ In this step, you will play the effects.
 ## Next Steps 
 
 * [Referencing Existing Component Instances]({% slug widget_methodsand_events_kendoui_installation %}) 
-* [Demo Page for the FX](https://docs.telerik.com/kendo-ui/controls/fx/overview)
+* [Demo Page for the FX](https://www.telerik.com/kendo-jquery-ui/documentation/controls/fx/overview)
 
 ## See Also 
 

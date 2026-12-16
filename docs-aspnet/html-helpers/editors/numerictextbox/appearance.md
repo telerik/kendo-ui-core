@@ -134,4 +134,4 @@ The following values are available for the `FillMode` option:
 
 * [Components Appearance Overview]({% slug components_rendering_overview %})
 * [Appearance of the NumericTextBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/numerictextbox/appearance)
-* [Server-Side API](/api/numerictextbox)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.numerictextboxbuilder-1)

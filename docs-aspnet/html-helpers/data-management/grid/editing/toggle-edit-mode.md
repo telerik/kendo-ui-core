@@ -100,8 +100,8 @@ To enable the Readonly mode, use the `Editable.Readonly()` configuration method.
 
 The {{ site.product }} Grid allows you to programmatically alter the editable state of the component through the following methods:
 
-* [`disableEditing()`](https://docs.telerik.com/kendo-ui/api/ui/grid/methods/disableediting)&mdash;Disables editing operations.
-* [`enableEditing()`](https://docs.telerik.com/kendo-ui/api/ui/grid/methods/enableediting)&mdash;Enables editing operations.
+* [`disableEditing()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid/methods/disableediting)&mdash;Disables editing operations.
+* [`enableEditing()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid/methods/enableediting)&mdash;Enables editing operations.
 
 
 ```JavaScript
@@ -118,5 +118,5 @@ The {{ site.product }} Grid allows you to programmatically alter the editable st
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Toggle Edit Mode of the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/toggle-edit-mode)
-* [Server-Side API](/api/grid)
-* [Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/grid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid)

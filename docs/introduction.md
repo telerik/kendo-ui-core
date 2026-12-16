@@ -231,19 +231,19 @@ The Kendo UI for jQuery components are integrated with jQuery/JavaScript, provid
 
 ### Progress<sup>®</sup> Telerik<sup>®</sup> UI for ASP.NET Core
 
-[Telerik UI for ASP.NET Core](https://docs.telerik.com/aspnet-core/introduction) supports the .NET Core runtime and includes all Kendo UI components as well as server-side wrappers (Telerik UI Tag Helpers and Telerik UI HTML Helpers). With the server-side wrappers, you can configure Kendo UI components in ASP.NET Core.
+[Telerik UI for ASP.NET Core](https://www.telerik.com/aspnet-core-ui/documentation/introduction) supports the .NET Core runtime and includes all Kendo UI components as well as server-side wrappers (Telerik UI Tag Helpers and Telerik UI HTML Helpers). With the server-side wrappers, you can configure Kendo UI components in ASP.NET Core.
 
 * [Demos](https://demos.telerik.com/aspnet-core/)
-* [Docs](https://docs.telerik.com/aspnet-core/introduction)
+* [Docs](https://www.telerik.com/aspnet-core-ui/documentation/introduction)
 * [Get a License](https://www.telerik.com/purchase/aspnet-mvc)
 * [License Agreement](https://www.telerik.com/purchase/license-agreement/aspnet-mvc)
 
 ### Progress<sup>®</sup> Telerik<sup>®</sup> UI for ASP.NET MVC
 
-[Telerik UI for ASP.NET MVC](https://docs.telerik.com/aspnet-mvc/introduction) is a Kendo UI product flavor which targets ASP.NET MVC developers. It includes all Kendo UI components as well as HtmlHelper extension methods (server-side wrappers) which allow you to configure the Kendo UI components by using C# code.
+[Telerik UI for ASP.NET MVC](https://www.telerik.com/aspnet-mvc/documentation/introduction) is a Kendo UI product flavor which targets ASP.NET MVC developers. It includes all Kendo UI components as well as HtmlHelper extension methods (server-side wrappers) which allow you to configure the Kendo UI components by using C# code.
 
 * [Demos](https://demos.telerik.com/aspnet-mvc/)
-* [Docs](https://docs.telerik.com/aspnet-mvc/introduction)
+* [Docs](https://www.telerik.com/aspnet-mvc/documentation/introduction)
 * [Get a License](https://www.telerik.com/purchase/aspnet-mvc)
 * [License Agreement](https://www.telerik.com/purchase/license-agreement/aspnet-mvc)
 
@@ -251,7 +251,7 @@ The Kendo UI for jQuery components are integrated with jQuery/JavaScript, provid
 
 [RadSpreadProcessing](https://www.telerik.com/products/wpf/spreadsheet-processing.aspx) is a .NET library which allows you to read, create, and write Microsoft Excel (`.xlsx`) documents. It complements the Spreadsheet component and allows you to process the data on the server, but can be used on its own as well.
 
-* [Server-Side Processing with the Telerik UI for ASP.NET MVC Spreadsheet](https://docs.telerik.com/aspnet-mvc/helpers/spreadsheet/spreadsheet-processing)
+* [Server-Side Processing with the Telerik UI for ASP.NET MVC Spreadsheet](https://www.telerik.com/aspnet-mvc/documentation/helpers/spreadsheet/spreadsheet-processing)
 * [Server-Side Processing with the Kendo UI Spreadsheet]({% slug serverside_processing_spreadsheet_widget %})
 * [RadSpreadProcessing Overview](https://docs.telerik.com/devtools/wpf/controls/radspreadprocessing/overview)
 

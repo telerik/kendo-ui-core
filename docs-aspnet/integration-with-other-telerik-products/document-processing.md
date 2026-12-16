@@ -10,7 +10,7 @@ position: 11
 
 # Telerik Document Processing Libraries
 
-<a href="https://docs.telerik.com/devtools/document-processing/introduction" target="_blank">Telerik Document Processing Libraries</a> is a bundle of UI-independent cross-platform libraries that enable you to process the most commonly used flow, fixed and spreadsheet document formats for web and desktop. The Document Processing library allows you to create, import, modify and export documents in the <a href="https://docs.telerik.com/devtools/document-processing/introduction#supported-formats" target="_blank">supported formats</a> without relying on external dependencies like Adobe Acrobat or Microsoft Office:
+<a href="https://www.telerik.com/document-processing-libraries/documentation/introduction" target="_blank">Telerik Document Processing Libraries</a> is a bundle of UI-independent cross-platform libraries that enable you to process the most commonly used flow, fixed and spreadsheet document formats for web and desktop. The Document Processing library allows you to create, import, modify and export documents in the <a href="https://www.telerik.com/document-processing-libraries/documentation/introduction#supported-formats" target="_blank">supported formats</a> without relying on external dependencies like Adobe Acrobat or Microsoft Office:
 
 ![Telerik Document Processing  Libraries](images/Telerik_Document_Processing_Libraries.png) 
 
@@ -40,5 +40,5 @@ The Telerik Document Processing Libraries' <a href="https://docs.telerik.com/dev
 
 * <a href="https://docs.telerik.com/devtools/document-processing/getting-started/getting-started#getting-started-with-telerik-document-processing" target="_blank">Getting Started with Telerik Document Processing Libraries</a>
 * <a href="https://docs.telerik.com/devtools/document-processing/getting-started/installation/installing-on-your-computer" target="_blank">Installing on Your Computer</a>
-* <a href="https://docs.telerik.com/devtools/document-processing/introduction#trial-version-and-commercial-license" target="_blank">Trial and Commercial License</a>
+* <a href="https://www.telerik.com/document-processing-libraries/documentation/introduction#trial-version-and-commercial-license" target="_blank">Trial and Commercial License</a>
 * <a href="https://docs.telerik.com/devtools/document-processing/getting-started/installation/system-requirements" target="_blank">System Requirements</a>

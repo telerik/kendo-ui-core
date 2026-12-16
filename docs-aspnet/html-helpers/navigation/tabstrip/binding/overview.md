@@ -76,7 +76,7 @@ When selecting a data binding approach for the TabStrip, evaluate the following 
 
 ## See Also
 
-* [Server-Side API of the TabStrip](/api/tabstrip)
+* [Server-Side API of the TabStrip](/api/kendo.mvc.ui.fluent.tabstripbuilder)
 {% if site.core %}
-* [Server-Side API of the TabStrip TagHelper](/api/taghelpers/tabstrip)
+* [Server-Side API of the TabStrip TagHelper](/api/kendo.mvc.taghelpers.tabstriptaghelper)
 {% endif %}

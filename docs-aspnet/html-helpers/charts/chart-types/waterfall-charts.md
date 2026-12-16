@@ -116,4 +116,4 @@ The following example demonstrates how to configure the horizontal series of Wat
 
 * [Basic Usage of the Waterfall Chart HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/waterfall-charts/index)
 * [Core Waterfall Charts Horizontal Waterfall for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/waterfall-charts/horizontal)
-* [Server-Side API](/api/chart)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)

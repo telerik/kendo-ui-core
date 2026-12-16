@@ -10,7 +10,7 @@ component: ripplecontainer
 
 Represents the Kendo UI RippleContainer widget. Inherits from [Widget](/api/ui/widget).
 
-> The RippleContainer widget provides ripple effect for elements only with [the Sass-Based Material Theme](https://docs.telerik.com/kendo-ui/styles-and-layout/sass-themes#sass-based-themes).
+> The RippleContainer widget provides ripple effect for elements only with [the Sass-Based Material Theme](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/sass-themes#sass-based-themes).
 
 ## Configuration
 

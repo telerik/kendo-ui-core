@@ -9,7 +9,7 @@ position: 2
 
 # Events
 
-The Telerik UI Responsive Panel for {{ site.framework }} exposes [`Open`](/api/kendo.mvc.ui.fluent/responsivepaneleventbuilder#opensystemstring) and [`Close`](/api/kendo.mvc.ui.fluent/responsivepaneleventbuilder#closesystemstring) events that allow you to control the behavior of the UI component.
+The Telerik UI Responsive Panel for {{ site.framework }} exposes [`Open`](/api/kendo.mvc.ui.fluent.responsivepaneleventbuilder#kendo_mvc_ui_fluent_responsivepaneleventbuilder_open_system_func_system_object_system_object_) and [`Close`](/api/kendo.mvc.ui.fluent.responsivepaneleventbuilder#kendo_mvc_ui_fluent_responsivepaneleventbuilder_close_system_func_system_object_system_object_) events that allow you to control the behavior of the UI component.
 
 The following example demonstrates how to subscribe to the component events. 
 
@@ -58,8 +58,8 @@ The following example demonstrates how to subscribe to the component events.
 
 ## See Also
 
-* [Client-Side API of the Responsive Panel](https://docs.telerik.com/kendo-ui/api/ui/responsivepanel)
-* [Server-Side API of the Responsive Panel HtmlHelper](/api/responsivepanel)
+* [Client-Side API of the Responsive Panel](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/responsivepanel)
+* [Server-Side API of the Responsive Panel HtmlHelper](/api/kendo.mvc.ui.fluent.responsivepanelbuilder)
 {% if site.core %}
-* [Server-Side API of the Responsive Panel TagHelper](/api/taghelpers/responsivepanel)
+* [Server-Side API of the Responsive Panel TagHelper](/api/kendo.mvc.taghelpers.responsivepaneltaghelper)
 {% endif %}

@@ -408,7 +408,7 @@ Referencing existing component instances allows you to build on top of their con
         </script>
     ```
 
-1. Use the [PropertyGrid client-side API](https://docs.telerik.com/kendo-ui/api/ui/propertygrid#methods) to control the behavior of the widget. In this example, you will see how to toggle the expanded or collapsed state of the first group (for example, when a button is clicked).
+1. Use the [PropertyGrid client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/propertygrid#methods) to control the behavior of the widget. In this example, you will see how to toggle the expanded or collapsed state of the first group (for example, when a button is clicked).
 
     ```HtmlHelper
         @(Html.Kendo().Button()
@@ -461,8 +461,8 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the API of the PropertyGrid for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/propertygrid/api)
-* [Client-Side API of the PropertyGrid](https://docs.telerik.com/kendo-ui/api/ui/propertygrid)
-* [Server-Side API of the PropertyGrid](/api/propertygrid)
+* [Client-Side API of the PropertyGrid](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/propertygrid)
+* [Server-Side API of the PropertyGrid](/api/kendo.mvc.ui.fluent.propertygridbuilder-1)
 {% if site.core %}
-* [Server-Side API of the PropertyGrid TagHelper](/api/taghelpers/propertygrid)
+* [Server-Side API of the PropertyGrid TagHelper](/api/kendo.mvc.taghelpers.propertygridtaghelper)
 {% endif %}

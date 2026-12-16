@@ -11,7 +11,7 @@ position: 5
 
 SignalR allows you to add real-time functionality to your Scheduler. SignalR takes care of everything behind the scenes that makes real-time client-to-server and server-to-client communications possible. This is useful in collaborative scenarios where multiple parties are using the Scheduler simultaneously or in apps that utilize push notifications.
 
-You can use it with both the Telerik UI helpers for MVC and Core because they wrap the [Kendo UI for jQuery Scheduler](https://docs.telerik.com/kendo-ui/controls/scheduler/overview).
+You can use it with both the Telerik UI helpers for MVC and Core because they wrap the [Kendo UI for jQuery Scheduler](https://www.telerik.com/kendo-jquery-ui/documentation/controls/scheduler/overview).
 
 For a runnable example, refer to the [demo on SignalR binding of the Scheduler component](https://demos.telerik.com/{{ site.platform }}/scheduler/signalr).
 
@@ -484,4 +484,4 @@ function onPush(e) {
 
 * [SignalR Binding by the Scheduler HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/scheduler/signalr)
 * [Official Microsoft Documentation on Getting Started with {{ site.framework }} SignalR](https://learn.microsoft.com/en-us/aspnet/signalr/overview/getting-started/)
-* [Server-Side API](/api/scheduler)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)

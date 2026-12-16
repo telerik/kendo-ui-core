@@ -80,4 +80,4 @@ When you add a function, determine its return value as `true` for the date that 
 ## See Also
 
 * [Disabling Dates in the Calendar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/calendar/disable-dates)
-* [Server-Side API](/api/calendar)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.calendarbuilder)

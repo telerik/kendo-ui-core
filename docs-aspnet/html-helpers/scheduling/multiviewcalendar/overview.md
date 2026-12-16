@@ -25,7 +25,7 @@ The MultiViewCalendar renders a graphical Gregorian calendar with multiple horiz
 
 ## Initializing the MultiViewCalendar
 
-1. Make sure you followed all the steps from the [introductory article on {{ site.product }}](https://docs.telerik.com/{{ site.platform }}/introduction).
+1. Make sure you followed all the steps from the [introductory article on {{ site.product }}]({{ site.product_url }}/documentation/introduction).
 
 1. Create a new action method which renders the view.
 

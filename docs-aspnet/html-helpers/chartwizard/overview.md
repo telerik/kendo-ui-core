@@ -204,8 +204,8 @@ The following example demonstrates the basic configuration of the Chart Wizard b
 ## See Also
 
 * [Using the API of the Chart Wizard for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chartwizard/api)
-* [Server-Side API of the Chart Wizard HtmlHelper](/api/chartwizard)
+* [Server-Side API of the Chart Wizard HtmlHelper](/api/kendo.mvc.ui.fluent.chartwizardbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Chart Wizard TagHelper](/api/taghelpers/chartwizard)
+* [Server-Side API of the Chart Wizard TagHelper](/api/kendo.mvc.taghelpers.chartwizardtaghelper)
 {% endif %}
-* [Client-Side API of the Chart Wizard](https://docs.telerik.com/kendo-ui/api/ui/chartwizard)
+* [Client-Side API of the Chart Wizard](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chartwizard)

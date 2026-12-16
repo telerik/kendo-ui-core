@@ -236,4 +236,4 @@ public class SampleChartData
 * [Basic Usage of the Filter TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/filter/tag-helper)
 {% endif %}
 * [Persisting the State of the Filter HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/filter/persist-state)
-* [Server-Side API](/api/filter)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.filterbuilder-1)

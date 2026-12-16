@@ -9,7 +9,7 @@ position: 5
 
 # Templates
 
-By default, each Rating item is rendered with a star icon from [the Kendo Web Font Icons](https://docs.telerik.com/kendo-ui/styles-and-layout/icons-web).
+By default, each Rating item is rendered with a star icon from [the Kendo Web Font Icons](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/icons-web).
 
 To modify the default icon, use the `itemTemplate`, `selectedTemplate`, and `hoveredTemplate` options.
 

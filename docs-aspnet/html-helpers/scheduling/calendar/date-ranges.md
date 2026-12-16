@@ -32,4 +32,4 @@ As a result, the Calendar does not navigate to a date that is earlier than the s
 
 ## See Also
 
-* [Server-Side API](/api/calendar)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.calendarbuilder)

@@ -135,4 +135,4 @@ The ScrollView component provides the PagerOverlay property which sets an overla
 ## See Also
 
 * [Basic Usage of the ScrollView HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/scrollview/index)
-* [Server-Side API](/api/scrollview)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.scrollviewbuilder)

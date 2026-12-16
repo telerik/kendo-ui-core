@@ -195,7 +195,7 @@ The `ScrollDistance()` setting specifies the distance (in pixels) the toolbar sc
 ## See Also
 
 * [Appearance of the ToolBar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/toolbar/appearance)
-* [ToolBar Server-Side API](/api/toolbar)
-* [ToolBar Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/toolbar)
+* [ToolBar Server-Side API](/api/kendo.mvc.ui.fluent.toolbarbuilder)
+* [ToolBar Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/toolbar)
 
 

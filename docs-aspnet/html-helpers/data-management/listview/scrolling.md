@@ -106,4 +106,4 @@ The following example demonstrates how to enable the endless scroll mode of the 
 ## See Also
 
 * [Endless Scrolling by the ListView HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listview/endless-scrolling)
-* [Server-Side API](/api/listview)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.listviewbuilder-1)

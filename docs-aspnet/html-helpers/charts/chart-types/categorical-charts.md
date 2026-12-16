@@ -8,11 +8,11 @@ position: 2
 ---
 
 {% if site.core %}
-{% assign Position = "/api/kendo.mvc.ui.fluent/chartcategoryaxislabelssettingsbuilder#positionkendomvcuichartaxislabelsposition" %}
-{% assign ValueAxis = "/api/kendo.mvc.ui.fluent/chartbuilder#valueaxissystemaction" %}
+{% assign Position = "/api/kendo.mvc.ui.fluent.chartcategoryaxislabelssettingsbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartcategoryaxislabelssettingsbuilder{% if site.core %}_1{% endif %}_position_kendo_mvc_ui_chartaxislabelsposition_" %}
+{% assign ValueAxis = "/api/kendo.mvc.ui.fluent.chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_valueaxis_system_action_" %}
 {% else %}
-{% assign Position = "/api/Kendo.Mvc.UI.Fluent/ChartAxisLabelsBuilder#positionkendomvcuichartaxislabelsposition" %}
-{% assign ValueAxis = "/api/Kendo.Mvc.UI.Fluent/ChartBuilder#valueaxissystemactionkendomvcuifluentchartvalueaxisfactoryt" %}
+{% assign Position = "/api/kendo.mvc.ui.fluent.chartaxislabelsbuilder#kendo_mvc_ui_fluent_chartaxislabelsbuilder_position_kendo_mvc_ui_chartaxislabelsposition_" %}
+{% assign ValueAxis = "/api/kendo.mvc.ui.fluent.chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_valueaxissystemaction_kendo_mvc_ui_fluent_chartvalueaxisfactoryt_" %}
 {% endif %}
 
 # Categorical Charts
@@ -360,4 +360,4 @@ You can also control the arrangement of the value axes by specifying the values 
   {% if site.core %}
 - [Basic Usage of the Line Chart TagHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/line-charts/tag-helper)
   {% endif %}
-- [Server-Side API](/api/chart)
+- [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)

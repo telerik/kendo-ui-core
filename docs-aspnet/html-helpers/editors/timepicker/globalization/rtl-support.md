@@ -16,4 +16,4 @@ For more information, refer to the [demo on RTL support by the TimePicker](https
 ## See Also
 
 * [RTL Support by the TimePicker HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/timepicker/right-to-left-support)
-* [Server-Side API](/api/timepicker)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.timepickerbuilder)

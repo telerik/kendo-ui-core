@@ -205,4 +205,4 @@ The following values are available for the `Resize` option:
 
 * [Components Appearance Overview]({% slug components_rendering_overview %})
 * [Appearance of the TextArea HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/textarea/appearance)
-* [Server-Side API](/api/textarea)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.textareabuilder)

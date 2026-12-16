@@ -11,7 +11,7 @@ position: 4
 
 The ComboBox provides full control over the way an item, a selected value, or a pop-up header is rendered through the Kendo UI for jQuery templates.
 
-For more information on the capabilities and syntax of the templates, refer to this [documentation article](https://docs.telerik.com/kendo-ui/framework/templates/overview). For a runnable example, refer to the [demo on customizing the templates in the ComboBox](https://demos.telerik.com/{{ site.platform }}/combobox/template).
+For more information on the capabilities and syntax of the templates, refer to this [documentation article](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview). For a runnable example, refer to the [demo on customizing the templates in the ComboBox](https://demos.telerik.com/{{ site.platform }}/combobox/template).
 
 ## Basic Usage
 
@@ -250,4 +250,4 @@ The ComboBox displays `noDataTemplate` in the popup when the data source is empt
 ## See Also
 
 * [Customizing Templates in the ComboBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/combobox/template)
-* [Server-Side API](/api/combobox)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.comboboxbuilder)

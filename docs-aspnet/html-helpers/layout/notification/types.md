@@ -51,5 +51,5 @@ The following example demonstrates the built-in Notification types. You can defi
 
 ## See Also
 
-* [NotificationBuilder Server-Side API](/api/kendo.mvc.ui.fluent/notificationbuilder)
-* [Notification Server-Side API](/api/notification)
+* [NotificationBuilder Server-Side API](/api/kendo.mvc.ui.fluent.notificationbuilder)
+* [Notification Server-Side API](/api/kendo.mvc.ui.fluent.notificationbuilder)

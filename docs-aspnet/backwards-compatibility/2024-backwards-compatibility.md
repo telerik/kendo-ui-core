@@ -34,7 +34,7 @@ With the Q4 2024 release, {{ site.product }} support for .NET 7 has been dropped
 
 ### Checkbox
 
-The `Rounded` configuration for the HTML Helpers now expects [`Kendo.Mvc.UI.Rounded`](https://docs.telerik.com/aspnet-core/api/kendo.mvc.ui/rounded) enum instead of [`Kendo.Mvc.UI.BasicRounded`](https://docs.telerik.com/aspnet-core/api/kendo.mvc.ui/basicrounded), exposing an additional `Full` option.
+The `Rounded` configuration for the HTML Helpers now expects [`Kendo.Mvc.UI.Rounded`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui/rounded) enum instead of [`Kendo.Mvc.UI.BasicRounded`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui/basicrounded), exposing an additional `Full` option.
 
 ### PanelBar TagHelper
 
@@ -42,7 +42,7 @@ The `PanelBarItemBase(ViewContext)` constructor of the `PanelBarItemBase.cs` cla
 
 ### Form TagHelper
 
-The `Size` attribute now expects [`Kendo.Mvc.UI.ComponentSize`](https://docs.telerik.com/aspnet-core/api/kendo.mvc.ui/componentsize) enum instead of a string.
+The `Size` attribute now expects [`Kendo.Mvc.UI.ComponentSize`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui/componentsize) enum instead of a string.
 {% endif %}
 
 ### Deprecated APIs
@@ -89,15 +89,15 @@ The code is moved to the demo application, where it is used for demo purposes on
 
 | Old                            | New                              |
 | -----------                    | -----------                      |
-| `Editor.Messages.Styles()`     | [`Editor.Messages.Formatting()`](/api/kendo.mvc.ui.fluent/editormessagessettingsbuilder#formattingsystemstring)   |
-| `Editor.Messages.FormatBlock()`| [`Editor.Messages.Formatting()`](/api/kendo.mvc.ui.fluent/editormessagessettingsbuilder#formattingsystemstring)   |
-| `EditorToolFactory.FontColor()`| [`EditorToolFactory.ForeColor()`](/api/kendo.mvc.ui.fluent/editortoolfactory#forecolor)  |
+| `Editor.Messages.Styles()`     | [`Editor.Messages.Formatting()`](/api/kendo.mvc.ui.fluent.editormessagessettingsbuilder#kendo_mvc_ui_fluent_editormessagessettingsbuilder_formatting_system_string_)   |
+| `Editor.Messages.FormatBlock()`| [`Editor.Messages.Formatting()`](/api/kendo.mvc.ui.fluent.editormessagessettingsbuilder#kendo_mvc_ui_fluent_editormessagessettingsbuilder_formatting_system_string_)   |
+| `EditorToolFactory.FontColor()`| [`EditorToolFactory.ForeColor()`](/api/kendo.mvc.ui.fluent.editortoolfactory#kendo_mvc_ui_fluent_editortoolfactory_forecolor)  |
 
 #### TextArea APIs
 
 | Old                            | New                              |
 | -----------                    | -----------                      |
-| `Resizable(String)`            | [`Resize(TextAreaResize)`](/api/kendo.mvc.ui.fluent/textareabuilder#resizekendomvcuitextarearesize)         |
+| `Resizable(String)`            | [`Resize(TextAreaResize)`](/api/kendo.mvc.ui.fluent.textareabuilder#kendo_mvc_ui_fluent_textareabuilder_resize_kendo_mvc_ui_textarearesize_)         |
 
 ### Class Changes in Components
 
@@ -256,8 +256,8 @@ Apart from that, we made changes in the positioning styles of the component. Unt
 
 **Spreadsheet**
 
-* The tabs in the Spreadsheet are now rendered via [`Kendo Menu`](https://docs.telerik.com/kendo-ui/api/ui/menu) instead of a [`Kendo TabStrip`](https://docs.telerik.com/kendo-ui/api/ui/tabstrip).
-* The rendering of the SheetsBar at the bottom is unified with the rendering of a [`Kendo TabStrip`](https://docs.telerik.com/kendo-ui/api/ui/tabstrip).
+* The tabs in the Spreadsheet are now rendered via [`Kendo Menu`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/menu) instead of a [`Kendo TabStrip`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/tabstrip).
+* The rendering of the SheetsBar at the bottom is unified with the rendering of a [`Kendo TabStrip`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/tabstrip).
 * The `Add New Sheet` tool in the SheetsBar is now created from `<button>` element instead of `<a role="button"\>`.
 * The `Quick Access` section in the top toolbar is removed and the `Undo` and `Redo` buttons are moved in the Home tab.
 * The tools in the toolbar are now split into six separate tabs - File, Home, Insert, Format, Data and View.
@@ -318,7 +318,7 @@ As of the Q2 2024 release, the `Kendo.Mvc.Export.dll` assembly targets .NET Fram
 
 ### Chart
 
-The default [`Theme`](/api/kendo.mvc.ui.fluent/chartbuilder#themesystemstring) configuration for the {{ site.product }} Charts is changed to `sass`. By default, the [Chart theme]({% slug htmlhelpers_charts_appearance_aspnetcore %}#sass-themes) will now match the loaded [Sass-based theme]({% slug sassbasedthemes_overview %}).
+The default [`Theme`](/api/kendo.mvc.ui.fluent.chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_theme_system_string_) configuration for the {{ site.product }} Charts is changed to `sass`. By default, the [Chart theme]({% slug htmlhelpers_charts_appearance_aspnetcore %}#sass-themes) will now match the loaded [Sass-based theme]({% slug sassbasedthemes_overview %}).
 
 ## {{ site.product }} Q1 2024
 

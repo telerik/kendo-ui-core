@@ -92,4 +92,4 @@ You can define the `Checkboxes` configuration option by:
 ## See Also
 
 * [Checkboxes in the DropDownTree HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdowntree/checkboxes)
-* [Server-Side API](/api/dropdowntree)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.dropdowntreebuilder)

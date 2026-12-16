@@ -325,7 +325,7 @@ How do I configure the timepicker component to display dates in a specific cultu
         List of available cultures - https://github.com/telerik/kendo-ui-core/tree/master/src/cultures
 
         For more information check this help topic:
-        https://docs.telerik.com/kendo-ui/framework/globalization/overview
+        https://www.telerik.com/kendo-jquery-ui/documentation/framework/globalization/overview
     -->
 
     <script src="https://cdn.jsdelivr.net/npm/@progress/kendo-ui@{{ site.cdnVersion }}/umd/cultures/kendo.culture.de-DE.min.js"></script>

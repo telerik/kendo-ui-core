@@ -96,7 +96,7 @@ Starting with Kendo UI 2024 Q4 release and 9.0.0 version of the Kendo Themes, th
 
 **PDFViewer**
 
-* The PDFViewer starts using the [Pager](https://docs.telerik.com/kendo-ui/controls/pager/overview) component internally and follows its specification. 
+* The PDFViewer starts using the [Pager](https://www.telerik.com/kendo-jquery-ui/documentation/controls/pager/overview) component internally and follows its specification.
 * Added `k-icon` class to the `k-dropzone-icon` in the center of the viewer.
 * Added `k-toolbar-combobox` to the combobox for zoom options.
 * Removed `k-widget`.

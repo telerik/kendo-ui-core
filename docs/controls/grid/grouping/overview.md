@@ -34,7 +34,7 @@ When grouping and keyboard navigation are enabled, focus a groupable column head
 
 ![Kendo UI for jQuery Grid Grouped by Last Name](../grid-grouping-lastname.png)
 
-> Only columns that are [bound to a field](https://docs.telerik.com/kendo-ui/api/ui/grid/configuration/columns#columnsfield) can be groupable. To enable grouping on a column bound to an object, [bind the column to a field of that object](https://docs.telerik.com/kendo-ui/knowledge-base/enable-operations-for-object-column).
+> Only columns that are [bound to a field](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid/configuration/columns#columnsfield) can be groupable. To enable grouping on a column bound to an object, [bind the column to a field of that object](https://www.telerik.com/kendo-jquery-ui/documentation/knowledge-base/enable-operations-for-object-column).
 
 ## Using with Row Templates
 

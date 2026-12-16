@@ -32,7 +32,7 @@ How do I sync Kendo UI breadcrumb with browser location on initialization? Confi
 
 ### delimiterIcon `String|Object` *(default: "chevron-right")*
 
-Defines a name of an existing icon in [the Kendo UI Web Font Icons](https://docs.telerik.com/kendo-ui/styles-and-layout/icons-web). The icon will be applied as separator between the segments of the **Breadcrumb** path.
+Defines a name of an existing icon in [the Kendo UI Web Font Icons](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/icons-web). The icon will be applied as separator between the segments of the **Breadcrumb** path.
 
 
 Set this option to an icon descriptor such as `{ name: "gear", variant: "outline" }`. The `variant` can be `outline`, `solid`, or `duotone`; it applies to SVG rendering and is ignored for font icons.
@@ -506,7 +506,7 @@ How do I control breadcrumb link behavior in Kendo UI for jQuery? Enable or disa
 
 ### rootIcon `String|Object` *(default: "home")*
 
-Defines a name of an existing icon in [the Kendo UI Web Font Icons](https://docs.telerik.com/kendo-ui/styles-and-layout/icons-web). The icon will be applied as the first item(root) of **Breadcrumb** path.
+Defines a name of an existing icon in [the Kendo UI Web Font Icons](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/icons-web). The icon will be applied as the first item(root) of **Breadcrumb** path.
 
 The root icon is clickable and resets the value of the component.
 

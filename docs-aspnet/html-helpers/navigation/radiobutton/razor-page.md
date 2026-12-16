@@ -81,8 +81,8 @@ For the complete project, refer to the [RadioButton in Razor Pages example](http
 
 ## See Also
 
-* [Using Telerik UI for ASP.NET Core in Razor Pages](https://docs.telerik.com/aspnet-core/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
+* [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the RadioButton](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/radiobutton)
-* [Server-Side HtmlHelper API of the RadioButton](/api/radiobutton)
-* [Server-Side TagHelper API of the RadioButton](/api/taghelpers/radiobutton)
+* [Server-Side HtmlHelper API of the RadioButton](/api/kendo.mvc.ui.fluent.radiobuttonbuilder)
+* [Server-Side TagHelper API of the RadioButton](/api/kendo.mvc.taghelpers.radiobuttontaghelper)
 * [Knowledge Base Section](/knowledge-base)

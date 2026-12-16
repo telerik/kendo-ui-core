@@ -59,7 +59,7 @@ Use the Diagram HtmlHelper {% if site.core %}or TagHelper{% endif %} to add the 
 
 1. Use the `Name()` configuration method to assign a name to the instance of the helper&mdash;this is mandatory as its value is used for the `id` and the `name` attributes of the Diagram element.
 1. Add the `DataSource()` configuration option, configure the `ShapeDataSource` and `ConnectionsDataSource`, and set the end points for the [CRUD operations](slug:htmlhelpers_diagram_aspnetcore_editing). 
-1. Customize the [appearance](https://docs.telerik.com/{{ site.platform }}/html-helpers/diagrams-and-maps/diagram/binding/binding#customizing-the-appearance) of the Diagram.
+1. Customize the [appearance]({{ site.product_url }}/documentation/html-helpers/diagrams-and-maps/diagram/binding/binding#customizing-the-appearance) of the Diagram.
 
 ```HtmlHelper
     @(Html.Kendo().Diagram<OrgChartShape, OrgChartConnection>()
@@ -384,7 +384,7 @@ In the `DiagramData` controller, declare the CRUD actions. Use the names of the 
 
 ## 5. Handle a Diagram Event
 
-The Diagram exposes a variety of client-side events that you can explicitly handle to alter the components's built-in functionality as per your requirements. In this tutorial, you will use the [DataBound](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/diagrameventbuilder#databoundsystemstring) event to bring in the previously declared shapes within the boundaries of the component by using the [bringIntoView()](https://docs.telerik.com/kendo-ui/api/dataviz/ui/diagram/methods/bringintoview) client-side method.
+The Diagram exposes a variety of client-side events that you can explicitly handle to alter the components's built-in functionality as per your requirements. In this tutorial, you will use the [DataBound]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.diagrameventbuilder#kendo_mvc_ui_fluent_diagrameventbuilder_databound_system_func_system_object_system_object_) event to bring in the previously declared shapes within the boundaries of the component by using the [bringIntoView()](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/diagram/methods/bringintoview) client-side method.
 
 ```HtmlHelper
     @(Html.Kendo().Diagram<OrgChartShape, OrgChartConnection>()
@@ -556,7 +556,7 @@ Referencing existing instances allows you to build on top of their configuration
     </script>
     ```
 
-1. Use the [Diagram client-side API](https://docs.telerik.com/kendo-ui/api/dataviz/ui/diagram) to control the behavior of the widget. In this example, you will bring the Diagram into focus by using the `focus` method.
+1. Use the [Diagram client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/diagram) to control the behavior of the widget. In this example, you will bring the Diagram into focus by using the `focus` method.
 
     ```JS script
     <script>
@@ -574,6 +574,6 @@ Referencing existing instances allows you to build on top of their configuration
 ## See Also
 
 * [Using the API of the Diagram for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/diagram/api)
-* [Diagram Client-Side API](https://docs.telerik.com/kendo-ui/api/dataviz/ui/diagram)
-* [Diagram Server-Side API](/api/diagram)
+* [Diagram Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/diagram)
+* [Diagram Server-Side API](/api/kendo.mvc.ui.fluent.diagrambuilder-2)
 * [Knowledge Base Section](/knowledge-base)

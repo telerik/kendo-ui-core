@@ -9,7 +9,7 @@ position: 9
 
 # Events
 
-The Telerik UI MultiSelect for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent/multiselecteventbuilder) that allow you to control and customize the behavior of the UI component.
+The Telerik UI MultiSelect for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent.multiselecteventbuilder) that allow you to control and customize the behavior of the UI component.
 
 For a complete example on basic MultiSelect events, refer to the [demo on using the events of the MultiSelect](https://demos.telerik.com/{{ site.platform }}/multiselect/events).
 
@@ -106,5 +106,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the MultiSelect HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multiselect/api)
-* [MultiSelect Server-Side API](/api/multiselect)
-* [MultiSelect Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/multiselect)
+* [MultiSelect Server-Side API](/api/kendo.mvc.ui.fluent.multiselectbuilder)
+* [MultiSelect Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/multiselect)

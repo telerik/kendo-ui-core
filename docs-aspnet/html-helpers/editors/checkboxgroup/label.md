@@ -13,7 +13,7 @@ If the CheckBoxGroup is bound to an array of strings, those will be used as both
 
 ## Set the Label text
 
-To customize the text of the label, use the [`label`](https://docs.telerik.com/kendo-ui/api/ui/checkboxgroup/configuration/items.label) option.
+To customize the text of the label, use the [`label`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/checkboxgroup/configuration/items.label) option.
 
 ```HtmlHelper
     @(Html.Kendo().CheckBoxGroup()
@@ -74,4 +74,4 @@ The labels of all checkboxes in the CheckBoxGroup could be rendered before or af
 {% endif %}
 ## See Also
 
-* [Server-Side API](/api/checkboxgroup)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.checkboxgroupbuilder)

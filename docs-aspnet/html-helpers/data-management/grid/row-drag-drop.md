@@ -107,7 +107,7 @@ Additionally, the row drag clue will be `N items selected` where `N` is the numb
 
 ## Drag and Drop Rows between Grids
 
-You can move items from one instance of the Grid to another by handling the [`RowReorder` event](https://docs.telerik.com/kendo-ui/api/ui/grid/events/rowreorder) of the Grid. It fires on reordering for both Grid instances and allows you to access and modify their data sources. Both Grids must be bound to the same model.
+You can move items from one instance of the Grid to another by handling the [`RowReorder` event](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid/events/rowreorder) of the Grid. It fires on reordering for both Grid instances and allows you to access and modify their data sources. Both Grids must be bound to the same model.
 
 > Dragging and dropping a row into an empty Grid requires a custom implementation that adds a placeholder row to the target Grid.
 
@@ -249,7 +249,7 @@ You can allow the user to reorder the Grid rows by dragging the row through a dr
 
 ## RowReorder Event
 
-The {{site.product}} Grid exposes a [RowReorder](/api/kendo.mvc.ui.fluent/grideventbuilder#rowreordersystemstring) event. The event fires when the user drops a row into a new location. It allows you to manipulate your data collection based on where the user dropped the element.
+The {{site.product}} Grid exposes a [RowReorder](/api/kendo.mvc.ui.fluent.grideventbuilder#kendo_mvc_ui_fluent_grideventbuilder_rowreorder_system_func_system_object_system_object_) event. The event fires when the user drops a row into a new location. It allows you to manipulate your data collection based on where the user dropped the element.
 
 ## Keyboard Navigation
 
@@ -315,5 +315,5 @@ When the [`Multiple` selection]({% slug htmlhelpers_grid_aspnetcore_selection %}
 {% endif %}
 * [Row Drag and Drop by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/drag-drop)
 * [Grid Events]({% slug grid_events %})
-* [Server-Side API](/api/grid)
-* [Grid Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/grid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Grid Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid)

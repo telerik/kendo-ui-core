@@ -8,7 +8,7 @@ slug: htmlhelper_datasource_cancellationtoken
 
 # Description
 
-It is possible to cancel the asynchronous call to database query or some other action if the time limit is reached or due to another problem. This is achieved by passing a [CancellationToken](https://docs.microsoft.com/en-us/dotnet/api/system.threading.cancellationtoken?view=netframework-4.8) parameter to the [ToDataSourceResultAsync](https://docs.telerik.com/{{ site.platform }}/knowledge-base/grid-add-asynchronous-calls-to-action-methods) method of the DataSource instance.
+It is possible to cancel the asynchronous call to database query or some other action if the time limit is reached or due to another problem. This is achieved by passing a [CancellationToken](https://docs.microsoft.com/en-us/dotnet/api/system.threading.cancellationtoken?view=netframework-4.8) parameter to the [ToDataSourceResultAsync]({{ site.product_url }}/documentation/knowledge-base/grid-add-asynchronous-calls-to-action-methods) method of the DataSource instance.
 
 In real-case scenarios, developers usually have also to consider other factors like Connection Time Limit, Invalid Input, etc. To help with this task, we exposed the capability to also pass a **CancellationToken** parameter which comes handy in this type of scenarios.
 

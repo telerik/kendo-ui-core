@@ -210,5 +210,5 @@ The following example demonstrates how to subscribe to the Grid's ContextMenu `O
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [ContextMenu of the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/context-menu)
-* [Server-Side API](/api/grid)
-* [Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/grid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid)

@@ -10,9 +10,9 @@ position: 10
 
 # Server-Side Processing
 
-To export huge datasets to Excel, you can use the [RadSpreadStreamProcessing library](https://docs.telerik.com/devtools/document-processing/libraries/radspreadstreamprocessing/overview) which is part of [Telerik Document Processing (TDP) by Progress](https://docs.telerik.com/devtools/document-processing/introduction).
+To export huge datasets to Excel, you can use the [RadSpreadStreamProcessing library](https://docs.telerik.com/devtools/document-processing/libraries/radspreadstreamprocessing/overview) which is part of [Telerik Document Processing (TDP) by Progress](https://www.telerik.com/document-processing-libraries/documentation/introduction).
 
-> The [Telerik Document Processing libraries](https://docs.telerik.com/devtools/document-processing/introduction#libraries) are distributed as part of the [{{ site.product }}]({% slug overview_aspnetmvc6_aspnetmvc %}) and are available for the Telerik UI Enterprise and DevCraft bundles.
+> The [Telerik Document Processing libraries](https://www.telerik.com/document-processing-libraries/documentation/introduction#libraries) are distributed as part of the [{{ site.product }}]({% slug overview_aspnetmvc6_aspnetmvc %}) and are available for the Telerik UI Enterprise and DevCraft bundles.
 
 For examples on how to export Excel files, refer to the [RadSpreadProcessing library](https://docs.telerik.com/devtools/document-processing/libraries/radspreadprocessing/overview).
 
@@ -198,4 +198,4 @@ You can convert a `Telerik.Spreadsheet.Web.Workbook` Spreadsheet model and to a 
 ## See Also
 
 * [Basic Usage of the Spreadsheet HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/spreadsheet/index)
-* [API Reference of the Spreadsheet HtmlHelper for {{ site.framework }}](/api/spreadsheet)
+* [API Reference of the Spreadsheet HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent.spreadsheetbuilder)

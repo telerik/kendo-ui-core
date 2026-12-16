@@ -153,7 +153,7 @@ To configure the PanelBar for local data binding, follow the next steps:
 ## See Also
 
 * [Local Data Binding by the PanelBar for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/panelbar/local-data-binding)
-* [Server-Side API of the PanelBar HtmlHelper](/api/panelbar)
+* [Server-Side API of the PanelBar HtmlHelper](/api/kendo.mvc.ui.fluent.panelbarbuilder)
 {% if site.core %}
-* [Server-Side API of the PanelBar TagHelper](/api/taghelpers/panelbar)
+* [Server-Side API of the PanelBar TagHelper](/api/kendo.mvc.taghelpers.panelbartaghelper)
 {% endif %}

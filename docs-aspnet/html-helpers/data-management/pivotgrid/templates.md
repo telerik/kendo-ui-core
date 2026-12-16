@@ -11,7 +11,7 @@ position: 5
 
 The Telerik UI PivotGrid component for {{ site.framework }} provides templating options that can be used to customize the way its data is visualized in the table.
 
-Under the hood, the templates use the [Kendo UI Templates syntax](https://docs.telerik.com/kendo-ui/framework/templates/overview).
+Under the hood, the templates use the [Kendo UI Templates syntax](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview).
 
 To use templates in the PivotGrid, apply any of the available template options:
 * [Data cell template](#data-cell-template)
@@ -20,7 +20,7 @@ To use templates in the PivotGrid, apply any of the available template options:
 
 ## Data Cell Template
 
-The data cell template is the [template](https://docs.telerik.com/kendo-ui/api/kendo/methods/template) which renders the content of the data cell. By default, it renders the `fmtValue` formatted value of the data item.
+The data cell template is the [template](https://www.telerik.com/kendo-jquery-ui/documentation/api/kendo/methods/template) which renders the content of the data cell. By default, it renders the `fmtValue` formatted value of the data item.
 
 In the data cell template, you can use the following fields:
 * `columnTuple`&mdash;The tuple of the corresponding column header cell.
@@ -74,7 +74,7 @@ In the data cell template, you can use the following fields:
 
 ## Column Header Template
 
-The column header template is the [template](https://docs.telerik.com/kendo-ui/api/kendo/methods/template) which renders the content of the column header cell. By default, it renders the caption of the tuple member.
+The column header template is the [template](https://www.telerik.com/kendo-jquery-ui/documentation/api/kendo/methods/template) which renders the content of the column header cell. By default, it renders the caption of the tuple member.
 
 In the column header template, you can use the following fields:
 * `member`&mdash;The member of the corresponding column header cell.
@@ -118,7 +118,7 @@ In the column header template, you can use the following fields:
 
 ## Row Header Template
 
-The row header template is the [template](https://docs.telerik.com/kendo-ui/api/kendo/methods/template) which renders the content of the row header cell. By default, it renders the caption of the tuple member.
+The row header template is the [template](https://www.telerik.com/kendo-jquery-ui/documentation/api/kendo/methods/template) which renders the content of the row header cell. By default, it renders the caption of the tuple member.
 
 In the row header template, you can use the following fields:
 * `member`&mdash;The member of the corresponding column header cell.
@@ -163,4 +163,4 @@ In the row header template, you can use the following fields:
 ## See Also
 
 * [Templates in the Telerik UI PivotGrid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pivotgrid/templates)
-* [Server-side API](/api/pivotgrid)
+* [Server-side API](/api/kendo.mvc.ui.fluent.pivotgridbuilder-1)

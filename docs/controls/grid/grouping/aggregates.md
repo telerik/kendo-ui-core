@@ -21,4 +21,4 @@ The [`columns.aggregates`](/api/ui/grid/configuration/columns#columnsaggregates)
 
 * [Grouping with Aggregates by the Grid (Demo)](https://demos.telerik.com/kendo-ui/grid/aggregates)
 * [JavaScript API Reference of the Grid](/api/ui/grid)
-* [Group Templates](https://docs.telerik.com/aspnet-mvc/helpers/grid/templating/client-detail-template)
+* [Group Templates](https://www.telerik.com/aspnet-mvc/documentation/helpers/grid/templating/client-detail-template)

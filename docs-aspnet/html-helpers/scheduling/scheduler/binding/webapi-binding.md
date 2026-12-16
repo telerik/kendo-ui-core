@@ -341,4 +341,4 @@ To enable the CRUD operations that support Web API Binding, explicitly add a `We
 ## See Also
 
 * [Web API Binding by the Scheduler HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/scheduler/webapi)
-* [Server-Side API](/api/scheduler)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)

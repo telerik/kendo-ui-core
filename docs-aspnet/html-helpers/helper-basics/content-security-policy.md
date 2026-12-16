@@ -30,7 +30,7 @@ Starting with 2024 Q4 release, all Telerik UI for {{ site.framework }} component
 
 ## Telerik UI for {{ site.framework }} Versions between R1 2023 and 2024 Q4
 
-As of R1 2023 release, the Kendo UI scripts address the `unsafe-eval` directive for all components except for the [Spreadsheet](https://docs.telerik.com/kendo-ui/controls/spreadsheet/overview).
+As of R1 2023 release, the Kendo UI scripts address the `unsafe-eval` directive for all components except for the [Spreadsheet](https://www.telerik.com/kendo-jquery-ui/documentation/controls/spreadsheet/overview).
 
 The rest of the Kendo UI components and internal mechanisms have been rewritten to discard the usage of the `eval()` and `new Function()` calls.
 
@@ -78,7 +78,7 @@ At this stage, only some of the components support the declarative initializatio
 
 ### Creating Content Security Policy Templates
 
-Most of the components support templating options, which use the [Kendo UI Templates syntax](https://docs.telerik.com/kendo-ui/framework/templates/overview), for example, [Grid templates]({% slug htmlhelpers_grid_aspnetcore_templates_overview %}), [DropDownList templates]({% slug htmlhelpers_dropdownlist_templates_aspnetcore %}), and more. To remove the `unsafe-eval` keyword from the `meta` tag of your Telerik UI for {{ site.framework }} application, you must convert the client templates of all components into CSP-compatible templates. For more information on the CSP-compatible templates, [refer to the CSP-compatible templates section]({% slug client_templates_overview %}#content-security-policy-csp-templates).
+Most of the components support templating options, which use the [Kendo UI Templates syntax](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview), for example, [Grid templates]({% slug htmlhelpers_grid_aspnetcore_templates_overview %}), [DropDownList templates]({% slug htmlhelpers_dropdownlist_templates_aspnetcore %}), and more. To remove the `unsafe-eval` keyword from the `meta` tag of your Telerik UI for {{ site.framework }} application, you must convert the client templates of all components into CSP-compatible templates. For more information on the CSP-compatible templates, [refer to the CSP-compatible templates section]({% slug client_templates_overview %}#content-security-policy-csp-templates).
 
 The example below demonstrates how to use the [Template component]({% slug htmlhelpers_overview_template %}) to define a CSP-compatible [client detail template of a Grid]({% slug clientdetailtemplate_grid_aspnetcore %}).
 
@@ -191,7 +191,7 @@ The example below demonstrates how to use the [Template component]({% slug htmlh
 
 For a runnable example, refer to the [Template component integration with Grid demo](https://demos.telerik.com/{{ site.platform }}/template/integration-grid).
 
-The engine for the Kendo UI [inline](https://docs.telerik.com/kendo-ui/framework/templates/get-started-inline) and [external](https://docs.telerik.com/kendo-ui/framework/templates/get-started-external) templates will remain available. However, if you are using the previous template syntax, you must include the `usafe-eval` directive into the application `meta` tag.
+The engine for the Kendo UI [inline](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/get-started-inline) and [external](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/get-started-external) templates will remain available. However, if you are using the previous template syntax, you must include the `usafe-eval` directive into the application `meta` tag.
 
 ## Telerik UI for {{ site.framework }} Before R1 2023 SP1
 
@@ -246,5 +246,5 @@ The Telerik UI for {{ site.framework }} releases before the R1 2023 SP1 one does
 {% if site.core %}
 * [Declarative Initialization]({% slug declarative_initialization_overview %})
 {% endif %}
-* [Content Security Policy in Kendo UI for jQuery](https://docs.telerik.com/kendo-ui/troubleshoot/content-security-policy)
-* [Getting Started with Content Security Policy (CSP) Templates in Kendo UI for jQuery](https://docs.telerik.com/kendo-ui/framework/templates/get-started-csp-templates)
+* [Content Security Policy in Kendo UI for jQuery](https://www.telerik.com/kendo-jquery-ui/documentation/troubleshoot/content-security-policy)
+* [Getting Started with Content Security Policy (CSP) Templates in Kendo UI for jQuery](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/get-started-csp-templates)

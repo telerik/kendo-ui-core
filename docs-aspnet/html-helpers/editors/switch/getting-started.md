@@ -103,7 +103,7 @@ To change the [appearance]({% slug switch_appearance %}) of the Switch, use any 
 
 ## 5. Handle the Switch Events
 
-The Switch component exposes various [events](/api/kendo.mvc.ui.fluent/switcheventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Change` event to display a popup message when the value of the Switch changes through user interaction.
+The Switch component exposes various [events](/api/kendo.mvc.ui.fluent.switcheventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Change` event to display a popup message when the value of the Switch changes through user interaction.
 
 ```HtmlHelper
     @(Html.Kendo().Switch()
@@ -152,7 +152,7 @@ You can reference the Switch instances that you have created and build on top of
              })
          </script>
     ```
-1. Set the check state of the component by using the [`check()`](https://docs.telerik.com/kendo-ui/api/ui/switch/methods/check) client-side method.
+1. Set the check state of the component by using the [`check()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/switch/methods/check) client-side method.
 
     ```JS script
         <script>
@@ -183,6 +183,6 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the API of the Switch for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/switch/api)
-* [Client-Side API of the Switch](https://docs.telerik.com/kendo-ui/api/ui/switch)
-* [Server-Side API of the Switch for {{ site.framework }}](/api/switch)
+* [Client-Side API of the Switch](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/switch)
+* [Server-Side API of the Switch for {{ site.framework }}](/api/kendo.mvc.ui.fluent.switchbuilder)
 * [Knowledge Base Section](/knowledge-base)

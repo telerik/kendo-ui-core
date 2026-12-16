@@ -11,7 +11,7 @@ position: 1
 
 This tutorial explains how to set up the Telerik UI for {{ site.framework }} Rating and goes through the steps in the configuration of the component.
 
-You will declare the Rating component. Then, you will configure the range of the Rating. Next, you'll set a default value and configure a label by using [Kendo Templates](https://docs.telerik.com/kendo-ui/framework/templates/overview). Finally, you will learn to handle the JavaScript events of the Rating and how to access client-side reference of the component.
+You will declare the Rating component. Then, you will configure the range of the Rating. Next, you'll set a default value and configure a label by using [Kendo Templates](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview). Finally, you will learn to handle the JavaScript events of the Rating and how to access client-side reference of the component.
 
 After completing this guide, you will achieve the following results:
 
@@ -31,7 +31,7 @@ Use the Rating HtmlHelper {% if site.core %}or TagHelper{% endif %} to configure
 
 * Use the `Name()` configuration method to assign a name to the instance of the helper&mdash;this is mandatory as its value is used for the `id` and the `name` attributes of the Rating element.
 * Configure the range of the Rating with the `Min` and `Max` properties, and set a default `Value`.
-* Use a [Kendo Template](https://docs.telerik.com/kendo-ui/framework/templates/overview) to customize the `Label` of the component.
+* Use a [Kendo Template](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview) to customize the `Label` of the component.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -59,7 +59,7 @@ Use the Rating HtmlHelper {% if site.core %}or TagHelper{% endif %} to configure
 
 ## 3. Handle the Rating Events
 
-The Rating exposes a [`Change` event](https://docs.telerik.com/aspnet-core/api/kendo.mvc.ui.fluent/ratingeventbuilder#changesystemstring) that you can handle and assign specific functions to the component. In this tutorial, you will use the `Change` event to log a message in the browser's console when value of the Rating changes.
+The Rating exposes a [`Change` event](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.ratingeventbuilder#kendo_mvc_ui_fluent_ratingeventbuilder_change_system_func_system_object_system_object_) that you can handle and assign specific functions to the component. In this tutorial, you will use the `Change` event to log a message in the browser's console when value of the Rating changes.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -96,7 +96,7 @@ The Rating exposes a [`Change` event](https://docs.telerik.com/aspnet-core/api/k
 
 ## (Optional) Reference Existing Rating Instances
 
-Referencing existing component instances allows you to build on top of their configuration. To reference an existing Rating instance, use the [`jQuery.data()`](http://api.jquery.com/jQuery.data/) method. Once a reference is established, use the [Rating client-side API](https://docs.telerik.com/kendo-ui/api/ui/rating#methods) to control its behavior.
+Referencing existing component instances allows you to build on top of their configuration. To reference an existing Rating instance, use the [`jQuery.data()`](http://api.jquery.com/jQuery.data/) method. Once a reference is established, use the [Rating client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/rating#methods) to control its behavior.
 
 1. Use the `id` attribute of the component instance to establish a reference.
 
@@ -106,7 +106,7 @@ Referencing existing component instances allows you to build on top of their con
         </script>
     ```
 
-1. Use the [Rating client-side API](https://docs.telerik.com/kendo-ui/api/ui/rating#methods) to control the behavior of the widget. In this example, you will see how to adjust the value of Rating programmatically.
+1. Use the [Rating client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/rating#methods) to control the behavior of the widget. In this example, you will see how to adjust the value of Rating programmatically.
 
     ```JS script
         <script>
@@ -134,6 +134,6 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the API of the Rating for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/rating/api)
-* [Client-Side API of the Rating](https://docs.telerik.com/kendo-ui/api/ui/rating)
-* [Server-Side API of the Rating](/api/rating)
+* [Client-Side API of the Rating](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/rating)
+* [Server-Side API of the Rating](/api/kendo.mvc.ui.fluent.ratingbuilder)
 * [Knowledge Base Section](/knowledge-base)

@@ -48,5 +48,5 @@ The following example demonstrates how to manage the hiding of the Notification.
 
 ## See Also
 
-* [NotificationBuilder Server-Side API](/api/kendo.mvc.ui.fluent/notificationbuilder)
-* [Notification Server-Side API](/api/notification)
+* [NotificationBuilder Server-Side API](/api/kendo.mvc.ui.fluent.notificationbuilder)
+* [Notification Server-Side API](/api/kendo.mvc.ui.fluent.notificationbuilder)

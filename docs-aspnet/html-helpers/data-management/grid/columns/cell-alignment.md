@@ -84,4 +84,4 @@ When a column has a footer, change the alignment of its content by using the `Fo
 * [ASP.NET Core Grid overview](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Content Alignment of the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/cell-alignment)
-* [Grid server-side API reference for {{ site.framework }}](/api/grid)
+* [Grid server-side API reference for {{ site.framework }}](/api/kendo.mvc.ui.fluent.gridbuilder-1)

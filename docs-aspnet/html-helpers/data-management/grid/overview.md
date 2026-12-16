@@ -210,7 +210,7 @@ The Grid configuration options are passed as attributes of the helper. The Grid 
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)
-* [Server-Side API](/api/grid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
 * [ASP.NET {{ site.framework_short }} Grid example](https://demos.telerik.com/{{ site.platform }}/grid)
 {% if site.core %}
 * [Forum Discussions](https://www.telerik.com/forums/aspnet-core-ui?tagId=753)

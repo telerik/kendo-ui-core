@@ -13,7 +13,7 @@ The TabStrip provides advanced options for configuring its tabs.
 
 ## Tabs Positioning
 
-The TabStrip API provides the [`TabPosition`](/api/kendo.mvc.ui.fluent/tabstripbuilder#tabpositionkendomvcuitabstriptabposition) configuration option that allows you to set the position of the tabs. You can position the tabs to the top, left, right or bottom of the TabStrip via the [`TabStripTabPosition`](/api/kendo.mvc.ui/tabstriptabposition)
+The TabStrip API provides the [`TabPosition`](/api/kendo.mvc.ui.fluent.tabstripbuilder#kendo_mvc_ui_fluent_tabstripbuilder_tabposition_kendo_mvc_ui_tabstriptabposition_) configuration option that allows you to set the position of the tabs. You can position the tabs to the top, left, right or bottom of the TabStrip via the [`TabStripTabPosition`](/api/kendo.mvc.ui/tabstriptabposition)
 
 The following example demonstrates how to position the TabStrip tabs to the right:
 
@@ -187,9 +187,9 @@ You can place a TabStrip inside a tab's content. Ensure each TabStrip has unique
 
 ## Scrollable Tabs
 
-The TabStrip supports scrollable `top` and `bottom` tabs through `TabPosition()`. During initialization, the TabStrip checks if the tabs fit in the available horizontal space and if not, renders scroll buttons on the sides. By default, the scrollable tabs are enabled. To disable them, use the [`Scrollable(false)`](https://docs.telerik.com/kendo-ui/api/ui/tabstrip/configuration/scrollable) method of the Kendo UI for jQuery widget.
+The TabStrip supports scrollable `top` and `bottom` tabs through `TabPosition()`. During initialization, the TabStrip checks if the tabs fit in the available horizontal space and if not, renders scroll buttons on the sides. By default, the scrollable tabs are enabled. To disable them, use the [`Scrollable(false)`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/tabstrip/configuration/scrollable) method of the Kendo UI for jQuery widget.
 
-If the TabStrip has no fixed width and is placed in a fluid layout, it can re-check whether tab scrolling is necessary or no longer required. To enable this option, execute the [`resize()`](https://docs.telerik.com/kendo-ui/api/ui/widget/methods/resize) method of the Kendo UI TabStrip for jQuery upon `window.resize`. The `resize` method will also render the right scroll button if the last and selected tab becomes invisible as a result of TabStrip shrinking.
+If the TabStrip has no fixed width and is placed in a fluid layout, it can re-check whether tab scrolling is necessary or no longer required. To enable this option, execute the [`resize()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/widget/methods/resize) method of the Kendo UI TabStrip for jQuery upon `window.resize`. The `resize` method will also render the right scroll button if the last and selected tab becomes invisible as a result of TabStrip shrinking.
 
 ```HtmlHelper
     <div style="width: 150px;">
@@ -566,4 +566,4 @@ The following example demonstrates how to use the `Selected()` configuration met
 * [Scrollable Tabs by the TabStrip for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tabstrip/scrollable-tabs)
 * [Sortable Tabs by the TabStrip for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tabstrip/sortable-tabs)
 * [Tab Position in the TabStrip for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tabstrip/tab-position)
-* [Server-Side API](/api/tabstrip)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.tabstripbuilder)

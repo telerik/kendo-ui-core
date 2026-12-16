@@ -337,4 +337,4 @@ The following example shows how to implement the cascading functionality of the 
 ## See Also
 
 * [Cascading MultiColumnComboBoxes (Demo)](https://demos.telerik.com/{{ site.platform }}/multicolumncombobox/cascadingmulticolumncombobox)
-* [Server-Side API](https://docs.telerik.com/{{ site.platform }}/api/multicolumncombobox)
+* [Server-Side API]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.multicolumncomboboxbuilder)

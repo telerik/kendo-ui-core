@@ -60,8 +60,8 @@ The following settings enable you to determine which built-in pager elements wil
 
 ## See Also
 
-* [Pager Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/pager)
-* [Pager Server-Side API](/api/pager)
+* [Pager Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pager)
+* [Pager Server-Side API](/api/kendo.mvc.ui.fluent.pagerbuilder)
 * [Responsive Pager]({% slug responsive_pager_aspnet  %})
 * [Pager Templates]({% slug templates_pager_aspnet %})
 * [Globalization and Messages]({% slug globalization_pager_aspnet %})

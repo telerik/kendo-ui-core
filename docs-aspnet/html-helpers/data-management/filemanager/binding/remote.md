@@ -39,12 +39,12 @@ This ensures that the response for each of the CRUD methods are composed as foll
 
 The FileManager is familiar with the `FileManagerEntry` format and uses it to render the established file hierarchy you want to visualize.
 
-To review the `FileManagerEntry` structure of the folder and files, review the [`Create a FileContentBrowser Helper Class`](https://docs.telerik.com/{{ site.platform }}/html-helpers/data-management/filemanager/getting-started#3-create-a-filecontentbrowser-helper-class).
+To review the `FileManagerEntry` structure of the folder and files, review the [`Create a FileContentBrowser Helper Class`]({{ site.product_url }}/documentation/html-helpers/data-management/filemanager/getting-started#3-create-a-filecontentbrowser-helper-class).
 
 ## Common Helper Methods
 To ensure that the Files are processed correctly not only within the boundaries of the FileManager but also the existing physical file system layer, consider adding the helper methods described below.
 
-The combination of these methods allows you to abstract an additional logical layer for retrieving files and directories by using a [`FileContentBrowser`](https://docs.telerik.com/{{ site.platform }}/html-helpers/data-management/filemanager/getting-started#3-create-a-filecontentbrowser-helper-class) Helper class.
+The combination of these methods allows you to abstract an additional logical layer for retrieving files and directories by using a [`FileContentBrowser`]({{ site.product_url }}/documentation/html-helpers/data-management/filemanager/getting-started#3-create-a-filecontentbrowser-helper-class) Helper class.
 
 * `CreateUserFolder()`&mdash;Has the main responsibility for re-creating folders by using the [`System.IO.DirectoryInfo.CreateDirectory()`](https://learn.microsoft.com/en-us/dotnet/api/system.io.directory.createdirectory?view=net-8.0) method.
 

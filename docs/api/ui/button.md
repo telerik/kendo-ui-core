@@ -435,7 +435,7 @@ How do I customize the appearance of a Kendo UI button using the fillMode proper
 
 Defines a name of an existing icon in the Kendo UI theme sprite. The icon will be applied as background image of a `span` element inside the **Button**.
 The `span` element can be added automatically by the widget, or an existing element can be used, if it has a `k-icon` CSS class applied.
-For a list of available icon names, please refer to the [Icon Button article](https://docs.telerik.com/kendo-ui/controls/button/icons).
+For a list of available icon names, please refer to the [Icon Button article](https://www.telerik.com/kendo-jquery-ui/documentation/controls/button/icons).
 
 
 Set this option to an icon descriptor such as `{ name: "gear", variant: "outline" }`. The `variant` can be `outline`, `solid`, or `duotone`; it applies to SVG rendering and is ignored for font icons.

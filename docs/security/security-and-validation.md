@@ -47,7 +47,7 @@ The Menu [`dataSource.encoded` configuration option](/api/ui/menu/configuration/
 
 **Kendo UI Templates**
 
-The usage of [Kendo Templates allows the developer to decide whether the displayed HTML will be encoded or not](https://docs.telerik.com/kendo-ui/framework/templates/overview#rendering-html-encoded-values). When using Kendo Templates and working with data from unknown sources, it is advisable to use HTML encoding in case users have included malicious HTML markup in the content.
+The usage of [Kendo Templates allows the developer to decide whether the displayed HTML will be encoded or not](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview#rendering-html-encoded-values). When using Kendo Templates and working with data from unknown sources, it is advisable to use HTML encoding in case users have included malicious HTML markup in the content.
 
 ## Cross-Site Request Forgery
 
@@ -65,7 +65,7 @@ The following examples demonstrate the steps for implementing the CSRF token val
 
   > In .NET Environment, the hidden input with the generated value is created by using the AntiForgeryToken() HtmlHelper.
 
-1. Send the token to the server-side by using the `transport.data` option of the DataSource. The [`kendo.antiforgerytokens`](https://docs.telerik.com/kendo-ui/api/kendo/methods/antiforgerytokens) method returns an object that contains common CSRF tokens which are found on the page.
+1. Send the token to the server-side by using the `transport.data` option of the DataSource. The [`kendo.antiforgerytokens`](https://www.telerik.com/kendo-jquery-ui/documentation/api/kendo/methods/antiforgerytokens) method returns an object that contains common CSRF tokens which are found on the page.
 
   ```
       .Read(read=>read.Action("DetailProducts_Read", "Grid").Data("sendForgery"))

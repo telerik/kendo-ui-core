@@ -28,4 +28,4 @@ When the user applies the multiple date selection, the Calendar demonstrates the
 
 * [Custom Keyboard Navigation in the Calendar for {{ site.framework }}]({% slug custom_keyboard_navigation_calendar_htmlhelper %})
 * [Keyboard Navigation by the Calendar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/calendar/keyboard-navigation)
-* [Server-Side API](/api/calendar)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.calendarbuilder)

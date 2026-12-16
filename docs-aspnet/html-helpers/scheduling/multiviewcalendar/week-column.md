@@ -28,4 +28,4 @@ In the MultiViewCalendar, you can render a column which displays the number of t
 ## See Also
 
 * [Week Column in the MultiViewCalendar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multiviewcalendar/week-column)
-* [Server-Side API](/api/multiviewcalendar)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.multiviewcalendarbuilder)

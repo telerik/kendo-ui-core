@@ -11,7 +11,7 @@ position: 3
 # ContextMenu in FileManager
 The {{ site.product }} FileManager's ContextMenu enables you to easily execute FileManager commands on the selected file or folder. 
 
-The component uses the {{ site.product }} ContextMenu, enabling you to get full advantage of its [Client API](https://docs.telerik.com/kendo-ui/api/ui/filemanager). Once an item is selected, the corresponding command is executed. 
+The component uses the {{ site.product }} ContextMenu, enabling you to get full advantage of its [Client API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/filemanager). Once an item is selected, the corresponding command is executed.
 
 The built-in items in the ContextMenu are `rename` and `delete`. You can define your custom items which can execute custom commands. You can also manage what items should be visible, by enumerating the needed ones in the initialization of the component (see Example below)
 
@@ -120,7 +120,7 @@ To add a custom command to the context menu of the FileManager, follow the instu
 
 ## ContextMenu Icons
 
-The ContextMenu enables you to add the traditional [Kendo Web Font Icons](https://docs.telerik.com/aspnet-core/styles-and-layout/sass-themes/font-icons#list-of-font-icons) in order to enhance the look and feel of the incorporated ContextMenu items.
+The ContextMenu enables you to add the traditional [Kendo Web Font Icons](https://www.telerik.com/aspnet-core-ui/documentation/styles-and-layout/sass-themes/font-icons#list-of-font-icons) in order to enhance the look and feel of the incorporated ContextMenu items.
 
 > If the built-in `Rename` and `Delete` commands are to be added, it is mandatory to configure all the required `Text()`, `Command()` and `Icon()` configurations.
 

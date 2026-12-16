@@ -9,7 +9,7 @@ position: 6
 
 # Events
 
-The TextArea for {{ site.framework }} exposes the [`Change()` event](https://docs.telerik.com/aspnet-core/api/kendo.mvc.ui.fluent/textareaeventbuilder) that you can use for capturing the TextArea's value during user interaction. 
+The TextArea for {{ site.framework }} exposes the [`Change()` event](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.textareaeventbuilder) that you can use for capturing the TextArea's value during user interaction.
 
 For a complete example on TextArea events, refer to the [demo on using the events of the TextArea](https://demos.telerik.com/{{ site.platform }}/textarea/events).
 
@@ -76,5 +76,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the TextArea for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/textarea/api)
-* [TextArea Server-Side API for {{ site.framework}}](/api/textarea)
-* [TextArea Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/textarea)
+* [TextArea Server-Side API for {{ site.framework}}](/api/kendo.mvc.ui.fluent.textareabuilder)
+* [TextArea Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/textarea)

@@ -28,7 +28,7 @@ The Material Design guidelines dictate that:
 
 ## Icons
 
-The `icon` configuration option specifies the name of an icon. The selected icon must be available in the Kendo UI theme that is rendered by the FloatingActionButton. For more details on the available Web Font icons, see the [Web Font Icons article](https://docs.telerik.com/kendo-ui/styles-and-layout/icons-web).
+The `icon` configuration option specifies the name of an icon. The selected icon must be available in the Kendo UI theme that is rendered by the FloatingActionButton. For more details on the available Web Font icons, see the [Web Font Icons article](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/icons-web).
 
 ```tagHelper
     <kendo-floatingactionbutton name="fab"
@@ -44,4 +44,4 @@ The `icon` configuration option specifies the name of an icon. The selected icon
 
 * [Basic Usage of the FloatingActionButton TagHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/floatingactionbutton/taghelper)
 * [Using the API of the FloatingActionButton TagHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/floatingactionbutton/api)
-* [Server-Side API](/api/floatingactionbutton)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.floatingactionbuttonbuilder)

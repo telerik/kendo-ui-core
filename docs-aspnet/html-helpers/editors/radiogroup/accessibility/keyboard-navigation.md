@@ -15,4 +15,4 @@ For a complete example, refer to the [demo on keyboard navigation of the RadioGr
 ## See Also
 
 * [Keyboard Navigation by the RadioGroup HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/radiogroup/keyboard-navigation)
-* [Server-Side API](/api/radiogroup)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.radiogroupbuilder)

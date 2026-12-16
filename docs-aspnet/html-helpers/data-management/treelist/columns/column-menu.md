@@ -13,7 +13,7 @@ The TreeList provides a built-in option for triggering column operations through
 
 To enable the column-menu implementation, set `.ColumnMenu()`. As a result, the column headers of the TreeList will render a column menu which allows the user to sort, filter, or change the visibility of the column. The column menu also detects when a specific column operation is disabled through the column definition and excludes the corresponding UI from its rendering.
 
-> When the `ColumnMenu` configuration is enabled, the TreeList fires the client-side [`columnMenuInit`](https://docs.telerik.com/kendo-ui/api/ui/treelist/events/columnmenuinit) and [`columnMenuOpen`](https://docs.telerik.com/kendo-ui/api/ui/treelist/events/columnmenuopen) events instead of [`filterMenuInit`](https://docs.telerik.com/kendo-ui/api/ui/treelist/events/filtermenuinit) and [`filterMenuOpen`](https://docs.telerik.com/kendo-ui/api/ui/treelist/events/filtermenuopen).
+> When the `ColumnMenu` configuration is enabled, the TreeList fires the client-side [`columnMenuInit`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treelist/events/columnmenuinit) and [`columnMenuOpen`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treelist/events/columnmenuopen) events instead of [`filterMenuInit`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treelist/events/filtermenuinit) and [`filterMenuOpen`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treelist/events/filtermenuopen).
 
 ```HtmlHelper
     @(Html.Kendo().TreeList<Kendo.Mvc.Examples.Models.TreeList.EmployeeDirectoryModel>()
@@ -58,4 +58,4 @@ As of {{site.product}} UI R2 SP1 2023, the TreeList's Column Menu provides an op
 ## See Also
 
 * [Column Menu by the TreeList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treelist/column-menu)
-* [Server-Side API](/api/treelist)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)

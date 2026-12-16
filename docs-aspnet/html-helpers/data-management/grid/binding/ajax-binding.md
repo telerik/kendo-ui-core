@@ -16,7 +16,7 @@ When configured for Ajax binding, the Grid for {{ site.framework }} sends Ajax r
 
 The Ajax-bound mode has the following features:
 - The Grid retrieves only the data (in JSON format) representing the current page. As a result, only the Grid is updated.
-- All Grid templates (column, detail) are executed client-side. They follow the [Kendo UI for jQuery template](https://docs.telerik.com/kendo-ui/framework/templates/overview) definition rules and may contain embedded JavaScript code.
+- All Grid templates (column, detail) are executed client-side. They follow the [Kendo UI for jQuery template](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview) definition rules and may contain embedded JavaScript code.
 
 {% if site.core %}
 @[template](/_contentTemplates/core/json-serialization-note.md#json-serialization-note)
@@ -256,4 +256,4 @@ To download a Visual Studio project, refer to the [Grid Ajax binding sample repo
 * [Grid FAQs]({% slug freqaskedquestions_gridhelper_aspnetmvc %})
 * [Custom Ajax Binding by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/customajaxbinding)
 * [Knowledge Base Articles](/knowledge-base)
-* [Server-Side API](/api/grid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)

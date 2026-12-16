@@ -185,8 +185,8 @@ The `Icon()` configuration option accepts a name of an icon. The specified icon 
 
 * [Components Appearance Overview]({% slug components_rendering_overview %})
 * [Appearance of the FloatingActionButton HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/floatingactionbutton/appearance)
-* [Server-Side HtmlHelper API](/api/floatingactionbutton)
+* [Server-Side HtmlHelper API](/api/kendo.mvc.ui.fluent.floatingactionbuttonbuilder)
 {% if site.core %}
-* [Server-Side TagHelper API](/api/taghelpers/floatingactionbutton)
+* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers.floatingactionbuttontaghelper)
 {% endif %}
-* [Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/floatingactionbutton)
+* [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/floatingactionbutton)

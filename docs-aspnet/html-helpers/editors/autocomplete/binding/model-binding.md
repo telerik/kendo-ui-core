@@ -126,4 +126,4 @@ You can configure the AutoComplete to get its data from a remote source by makin
 
 ## See Also
 
-* [Server-Side API](/api/autocomplete)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.autocompletebuilder)

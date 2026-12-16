@@ -43,7 +43,7 @@ The distribution contains the following files and folders:
 |`/license-agreements`| Contains the End User License Agreement (EULA) that has to be read before installing Kendo UI.|
 |`/src`							|Used to hold the source code files but they are now provided in a separate download package. Access the source code package from the [**Downloads** section](https://www.telerik.com/account/downloads) of your account. Note that the source code is not available to trial users.|
 |`/styles`					|Contains the compiled CSS of all the [themes]({% slug sassbasedthemes_kendoui %}) Kendo UI provides. |
-|`/typescript`			|Includes the Kendo UI [TypeScript definitions](https://docs.telerik.com/kendo-ui/third-party/typescript).|
+|`/typescript`			|Includes the Kendo UI [TypeScript definitions](https://www.telerik.com/kendo-jquery-ui/documentation/third-party/typescript).|
 |`changelog.html`		|Provides the Kendo UI release notes.|
 
 ## 3. Copy the Scripts and Styles

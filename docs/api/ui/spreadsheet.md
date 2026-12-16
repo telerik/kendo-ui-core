@@ -3780,7 +3780,7 @@ How do I hide the File tab in Kendo UI Spreadsheet's toolbar? Control the visibi
             toolbar: {
                 file: [
                     // for all available options, see the toolbar items configuration
-                    // https://docs.telerik.com/kendo-ui/api/ui/toolbar/configuration/items
+                    // https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/toolbar/configuration/items
                     {
                         type: "button",
                         text: "Custom",
@@ -3845,7 +3845,7 @@ How can I customize the home tab in Kendo UI Spreadsheet's toolbar? Control the 
             toolbar: {
                 home: [
                     // for all available options, see the toolbar items configuration
-                    // https://docs.telerik.com/kendo-ui/api/ui/toolbar/configuration/items
+                    // https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/toolbar/configuration/items
                     {
                         type: "button",
                         text: "Custom",

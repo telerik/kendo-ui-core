@@ -50,8 +50,8 @@ You can configure the Telerik UI DropDownList for data binding to use a custom D
                     })
                         .Schema(schema =>
                         {
-                            schema.Data("Data") // Define the [data](https://docs.telerik.com/kendo-ui/api/data/datasource#configuration-schema.data) option.
-                                .Total("Total"); // Define the [total](https://docs.telerik.com/kendo-ui/api/data/datasource#configuration-schema.total) option.
+                            schema.Data("Data") // Define the [data](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/datasource#configuration-schema.data) option.
+                                .Total("Total"); // Define the [total](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/datasource#configuration-schema.total) option.
                         });
             })
         )
@@ -76,4 +76,4 @@ You can configure the Telerik UI DropDownList for data binding to use a custom D
 ## See Also
 
 * [Customizing the Data Source of the DropDownList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdownlist/custom-datasource)
-* [Server-Side API](/api/dropdownlist)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.dropdownlistbuilder)

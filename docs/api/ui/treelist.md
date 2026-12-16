@@ -262,7 +262,7 @@ Custom commands are supported by specifying the [`click`](/api/ui/treelist#confi
 
 > * Each custom command requires you to explicitly specify its [`name`](/api/ui/treelist/configuration/columns#columnscommand#columnscommandname).
 > * A command column cannot be [`expandable`](/api/ui/treelist#configuration-columns.expandable).
-> * The built-in commands work only if editing is enabled through the [`editable`](/api/ui/treelist#configuration-editable) option and the DataSource of the TreeList is configured for [CRUD operations](https://docs.telerik.com/kendo-ui/framework/datasource/crud).
+> * The built-in commands work only if editing is enabled through the [`editable`](/api/ui/treelist#configuration-editable) option and the DataSource of the TreeList is configured for [CRUD operations](https://www.telerik.com/kendo-jquery-ui/documentation/framework/datasource/crud).
 
 
 <div class="meta-api-description">

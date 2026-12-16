@@ -9,7 +9,7 @@ position: 6
 
 # ECMAScript Modules
 
-As of the 2022.3.1109 version, the Kendo UI code-base is available in the form of ECMAScript modules. As the Telerik UI helpers are wrappers over the [Kendo UI widgets](https://docs.telerik.com/kendo-ui/intro/first-steps), this allows you to use another method to add the client-side resources to your application.
+As of the 2022.3.1109 version, the Kendo UI code-base is available in the form of ECMAScript modules. As the Telerik UI helpers are wrappers over the [Kendo UI widgets](https://www.telerik.com/kendo-jquery-ui/documentation/intro/first-steps), this allows you to use another method to add the client-side resources to your application.
 
 ## ECMAScript Modules vs. Bundled Scripts
 
@@ -77,9 +77,9 @@ The following image showcases the directory structure of the loaded scripts in t
 
 You can obtain the ECMAScript modules in any of the following ways:
 
-* [Install {{ site.product }}](https://docs.telerik.com/{{ site.platform }}/installation/adding-client-side-resources/using-local-files)
-* [Download the Kendo UI bundle](https://docs.telerik.com/kendo-ui/intro/installation/hosting-kendoui)
-* [Use the CDN](https://docs.telerik.com/{{ site.platform }}/installation/adding-client-side-resources/cdn-service)
+* [Install {{ site.product }}]({{ site.product_url }}/documentation/installation/adding-client-side-resources/using-local-files)
+* [Download the Kendo UI bundle](https://www.telerik.com/kendo-jquery-ui/documentation/intro/installation/hosting-kendoui)
+* [Use the CDN]({{ site.product_url }}/documentation/installation/adding-client-side-resources/cdn-service)
 
 ## Manually Building the Source Code
 

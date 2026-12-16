@@ -69,7 +69,7 @@ Use the Stepper HtmlHelper {% if site.core %}or TagHelper{% endif %} to add the 
 
 ## 4. Handle the Stepper Events
 
-The Stepper [exposes various events](/api/kendo.mvc.ui.fluent/steppereventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Activate` and `Select` events of the Stepper.
+The Stepper [exposes various events](/api/kendo.mvc.ui.fluent.steppereventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Activate` and `Select` events of the Stepper.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -139,7 +139,7 @@ To use the client-side API of the Stepper and build on top of its initial config
     </script>
     ```
 
-1. Use the [Stepper client-side API](https://docs.telerik.com/kendo-ui/api/ui/stepper#methods) to control the behavior of the widget. In this example, you will use the `next` method to selects the step which is immediately after the currently selected step.
+1. Use the [Stepper client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/stepper#methods) to control the behavior of the widget. In this example, you will use the `next` method to selects the step which is immediately after the currently selected step.
 
     ```JS script
     <script>
@@ -171,6 +171,6 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the API of the Stepper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/stepper/api)
-* [Client-Side API of the Stepper](https://docs.telerik.com/kendo-ui/api/ui/stepper)
-* [Server-Side API of the Stepper](/api/stepper)
+* [Client-Side API of the Stepper](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/stepper)
+* [Server-Side API of the Stepper](/api/kendo.mvc.ui.fluent.stepperbuilder)
 * [Knowledge Base Section](/knowledge-base)

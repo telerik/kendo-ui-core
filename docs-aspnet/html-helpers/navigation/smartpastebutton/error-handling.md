@@ -97,8 +97,8 @@ For details on handling request lifecycle and errors during processing, refer to
 * [Error Handling by the SmartPasteButton (Demo)](https://demos.telerik.com/{{ site.platform }}/smartpastebutton/error-handling)
 * [SmartPasteButton Overview]({% slug htmlhelpers_overview_smartpastebutton %})
 * [Events of the SmartPasteButton]({% slug smartpastebutton_events %})
-* [Server-Side API of the SmartPasteButton ](/api/smartpastebutton)
+* [Server-Side API of the SmartPasteButton ](/api/kendo.mvc.ui.fluent.smartpastebuttonbuilder)
 {% if site.core %}
-* [Server-Side API of the SmartPasteButton TagHelper](/api/taghelpers/smartpastebutton)
+* [Server-Side API of the SmartPasteButton TagHelper](/api/kendo.mvc.taghelpers.smartpastebuttontaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

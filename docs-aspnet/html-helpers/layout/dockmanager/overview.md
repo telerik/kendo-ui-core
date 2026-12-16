@@ -187,5 +187,5 @@ You can set the DockManager pane content through the `Content()`, `ContentHandle
 ## See Also
 
 * [Using the API of the DockManager HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dockmanager/api)
-* [Server-Side API](/api/dockmanager)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.dockmanagerbuilder)
 * [Knowledge Base Section](/knowledge-base)

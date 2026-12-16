@@ -17,7 +17,7 @@ This article assumes that you are familiar with the necessary steps to use brows
 
 Telerik UI for ASP.NET Core is a set of server-side wrappers that wrap Kendo UI for jQuery widgets. Kendo UI maintains the [Kendo UI Core](#kendo-ui-core-on-npm) and the [Kendo UI Professional](#kendo-ui-professional-on-npm) NPM packages. All Kendo UI official releases, service packs, and internal builds are uploaded to both of them.
 
-> The Kendo UI Professional NPM package is available only for commercial license holders. For more information, refer to the [list of Kendo UI components and their bundle support](https://docs.telerik.com/kendo-ui/introduction#list-of-widgets).
+> The Kendo UI Professional NPM package is available only for commercial license holders. For more information, refer to the [list of Kendo UI components and their bundle support](https://www.telerik.com/kendo-jquery-ui/documentation/introduction#list-of-widgets).
 
 ## Kendo UI Core on NPM
 

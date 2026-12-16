@@ -76,7 +76,7 @@ When selecting a data binding approach for the MultiSelect, evaluate the followi
 
 ## See Also
 
-* [Server-Side API of the MultiSelect HtmlHelper](/api/multiselect)
+* [Server-Side API of the MultiSelect HtmlHelper](/api/kendo.mvc.ui.fluent.multiselectbuilder)
 {% if site.core %}
-* [Server-Side API of the MultiSelect TagHelper](/api/taghelpers/multiselect)
+* [Server-Side API of the MultiSelect TagHelper](/api/kendo.mvc.taghelpers.multiselecttaghelper)
 {% endif %}

@@ -26,7 +26,7 @@ Customize the Tooltip position by using either of the following approaches:
         @Html.Kendo().NumericTextBoxFor(model => model.UnitPrice)
         @Html.ValidationMessageFor(model => model.UnitPrice)
 
-* Use the approach demonstrated [in the introductory article on the Kendo UI Validator](https://docs.telerik.com/kendo-ui/controls/validator/overview) to add a placeholder.
+* Use the approach demonstrated [in the introductory article on the Kendo UI Validator](https://www.telerik.com/kendo-jquery-ui/documentation/controls/validator/overview) to add a placeholder.
 
 ### Widgets Are Hidden after Postbacks When Using jQuery Validation
 
@@ -60,7 +60,7 @@ If the above solution is not feasible, because a custom date format is used, the
     <script>
         kendo.ui.validator.rules.mvcdate = function (input) {
             //use the custom date format here
-            //kendo.parseDate - https://docs.telerik.com/kendo-ui/api/kendo#methods-parseDate
+            //kendo.parseDate - https://www.telerik.com/kendo-jquery-ui/documentation/api/kendo#methods-parseDate
 
             return input.val() === "" || kendo.parseDate(input.val(), "dd/MM/yyyy") !== null;
         }
@@ -91,9 +91,9 @@ In order for the values to be recognized as valid when using a non-default cultu
 * [Excel Export with the Grid ASP.NET MVC HtmlHelper Extension]({% slug excelissues_gridhelper_aspnetmvc %})
 * [Common Issues in the Spreadsheet ASP.NET MVC HtmlHelper Extension]({% slug troubleshoot_spreadsheethelper_aspnetmvc %})
 * [Common Issues in the Upload ASP.NET MVC HtmlHelper Extension]({% slug troubleshoot_uploadhelper_aspnetmvc %})
-* [JavaScript Errors](https://docs.telerik.com/kendo-ui/troubleshoot/troubleshooting-js-errors)
-* [Performance Issues](https://docs.telerik.com/kendo-ui/troubleshoot/troubleshooting-memory-leaks)
-* [Content Security Policy](https://docs.telerik.com/kendo-ui/troubleshoot/content-security-policy) 
-* [Common Issues in Kendo UI Charts](https://docs.telerik.com/kendo-ui/controls/charts/troubleshoot/common-issues)
-* [Performance Issues in Kendo UI Widgets for Data Visualization](https://docs.telerik.com/kendo-ui/troubleshoot/troubleshooting-memory-leaks)
-* [Common Issues Related to Styling, Appearance, and Rendering](https://docs.telerik.com/kendo-ui/styles-and-layout/troubleshoot/troubleshooting)
+* [JavaScript Errors](https://www.telerik.com/kendo-jquery-ui/documentation/troubleshoot/troubleshooting-js-errors)
+* [Performance Issues](https://www.telerik.com/kendo-jquery-ui/documentation/troubleshoot/troubleshooting-memory-leaks)
+* [Content Security Policy](https://www.telerik.com/kendo-jquery-ui/documentation/troubleshoot/content-security-policy)
+* [Common Issues in Kendo UI Charts](https://www.telerik.com/kendo-jquery-ui/documentation/controls/charts/troubleshoot/common-issues)
+* [Performance Issues in Kendo UI Widgets for Data Visualization](https://www.telerik.com/kendo-jquery-ui/documentation/troubleshoot/troubleshooting-memory-leaks)
+* [Common Issues Related to Styling, Appearance, and Rendering](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/troubleshoot/troubleshooting)

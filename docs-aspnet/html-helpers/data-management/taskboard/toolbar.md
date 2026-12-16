@@ -13,7 +13,7 @@ By default, the toolbar of the TaskBoard displays the `addColumn` and the `searc
 
 ## Built-In Tools
 
-You can control the number and type of the rendered tools by adding only the desired tools in the [`Items()`](/api/kendo.mvc.ui.fluent/taskboardtoolbarsettingsbuilder#itemssystemaction) configuration of the `Toolbar`. 
+You can control the number and type of the rendered tools by adding only the desired tools in the [`Items()`](/api/kendo.mvc.ui.fluent.taskboardtoolbarsettingsbuilder-2#kendo_mvc_ui_fluent_taskboardtoolbarsettingsbuilder_2_items_system_action_) configuration of the `Toolbar`.
 
 The toolbar of the TaskBaord supports the following built-in tools:
 
@@ -178,4 +178,4 @@ For more information on the available overflow options, refer to the [Appearance
 ## See Also
 
 * [Overview of the TaskBoard (Demo)](https://demos.telerik.com/kendo-ui/taskboard/index)
-* [JavaScript API Reference of the TaskBoard](https://docs.telerik.com/kendo-ui/api/ui/taskboard)
+* [JavaScript API Reference of the TaskBoard](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/taskboard)

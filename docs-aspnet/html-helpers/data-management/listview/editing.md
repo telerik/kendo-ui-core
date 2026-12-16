@@ -69,7 +69,7 @@ namespace ListViewExample.Models
 
 The following example demonstrates how to define the item template for the Telerik UI ListView. Add buttons for the create, update and destroy operations.
 
-> `click` events for elements with `k-edit-button` and `k-delete-button` class names will be automatically handled and treated by the Telerik UI ListView as `update` and `destroy` actions. To facilitate the `create` operation add a click handler to the `k-add-button`, get the Telerik UI ListView instance and call the [`add()`](https://docs.telerik.com/kendo-ui/api/ui/listview/methods/add) method.
+> `click` events for elements with `k-edit-button` and `k-delete-button` class names will be automatically handled and treated by the Telerik UI ListView as `update` and `destroy` actions. To facilitate the `create` operation add a click handler to the `k-add-button`, get the Telerik UI ListView instance and call the [`add()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/listview/methods/add) method.
 
 ```HtmlHelper
     <!-- Button for the Create operation. Use it to call the client ListView method add()  -->
@@ -173,7 +173,7 @@ The following example demonstrates how to define the `EditorTemplate` for the mo
 
 > `click` events for elements with `k-update-button` and `k-cancel-button` class names are automatically handled and treated by the Telerik UI ListView as `save` and `cancel` actions. The nested icon classes only control the button appearance. Similar to the item template, you have to wrap the editor template in an HTML container.
 
-The examples below use the legacy `k-icon` font-icon markup. To use these icons, configure the font icon resources as described in [Font Icons Migration](../../../styles-and-layout/sass-themes/font-icons-migration.md). For the default SVG icon type in current releases, use the [`kendo.ui.icon`](https://docs.telerik.com/kendo-ui/api/javascript/ui/ui/methods/icon) method instead.
+The examples below use the legacy `k-icon` font-icon markup. To use these icons, configure the font icon resources as described in [Font Icons Migration](../../../styles-and-layout/sass-themes/font-icons-migration.md). For the default SVG icon type in current releases, use the [`kendo.ui.icon`](https://www.telerik.com/kendo-jquery-ui/documentation/api/javascript/ui/ui/methods/icon) method instead.
 
 ```HtmlHelper
     @model ListViewExample.Models.OrderViewModel
@@ -434,4 +434,4 @@ public ActionResult Orders_Destroy([DataSourceRequest] DataSourceRequest request
 ## See Also
 
 * [Editing by the ListView HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listview/editing)
-* [Server-Side API](/api/listview)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.listviewbuilder-1)

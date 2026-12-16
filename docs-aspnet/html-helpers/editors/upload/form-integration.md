@@ -23,7 +23,7 @@ When used in a form, the Upload editor operates only in [synchronous mode]({% sl
 
 To define the Upload component as an editor in the Form, follow the next steps:
 
-1. Declare a field in the Form's Model that binds to a collection of {% if site.core %}[`IFormFile`](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.http.iformfile?view=aspnetcore-8.0&viewFallbackFrom=aspnetcore-9.0){% else %}[`HttpPostedFileBase`](https://learn.microsoft.com/en-us/dotnet/api/system.web.httppostedfilebase?view=netframework-4.8.1){% endif %} and specify the Upload as an editor in the [`Items`](/api/kendo.mvc.ui.fluent/formbuilder#itemssystemaction) configuration of the Form.
+1. Declare a field in the Form's Model that binds to a collection of {% if site.core %}[`IFormFile`](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.http.iformfile?view=aspnetcore-8.0&viewFallbackFrom=aspnetcore-9.0){% else %}[`HttpPostedFileBase`](https://learn.microsoft.com/en-us/dotnet/api/system.web.httppostedfilebase?view=netframework-4.8.1){% endif %} and specify the Upload as an editor in the [`Items`](/api/kendo.mvc.ui.fluent.formbuilder-1#kendo_mvc_ui_fluent_formbuilder_1_items_system_action_) configuration of the Form.
 
     {% if site.core %}
     ```C# Model
@@ -102,7 +102,7 @@ To define the Upload component as an editor in the Form, follow the next steps:
     ```
     {% endif %}
 
-    When using {{ site.product }} versions before 2025 Q2, you can include the Upload editor by using the `EditorTemplateId()` option that accepts the name of [an external Kendo UI template](https://docs.telerik.com/kendo-ui/framework/templates/get-started-external), and manually handle the Form submission, as demonstrated in the [example with the HTML form](#upload-in-an-html-form).
+    When using {{ site.product }} versions before 2025 Q2, you can include the Upload editor by using the `EditorTemplateId()` option that accepts the name of [an external Kendo UI template](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/get-started-external), and manually handle the Form submission, as demonstrated in the [example with the HTML form](#upload-in-an-html-form).
 
     ```HtmlHelper
     @model FormViewModel
@@ -505,8 +505,8 @@ The following example shows how to integrate the Upload component into a standar
 ## See Also
 
 * [Using Upload in Form for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/upload/form-integration)
-* [Server-Side API of the Upload HtmlHelper](/api/upload)
+* [Server-Side API of the Upload HtmlHelper](/api/kendo.mvc.ui.fluent.uploadbuilder)
 {% if site.core %}
-* [Server-Side API of the Upload TagHelper](/api/taghelpers/upload)
+* [Server-Side API of the Upload TagHelper](/api/kendo.mvc.taghelpers.uploadtaghelper)
 {% endif %}
-* [Client-Side API of the Upload](https://docs.telerik.com/kendo-ui/api/ui/upload)
+* [Client-Side API of the Upload](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/upload)

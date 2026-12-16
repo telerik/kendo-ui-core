@@ -70,4 +70,4 @@ To create the Sparklines, add the component tags to the view and provide it with
 {% if site.core %}
 * [Sparkline in Razor Pages]({% slug htmlhelper_sparkline_razorpages_aspnetcore %})
 {% endif %}
-* [Server-Side API](/api/sparkline)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.sparklinebuilder-1)

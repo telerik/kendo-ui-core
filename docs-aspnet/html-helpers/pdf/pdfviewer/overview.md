@@ -71,7 +71,7 @@ The following example demonstrates how to initialize the PDFViewer by using [PDF
 
 ### Using Telerik Document Processing
 
-The following example demonstrates how to initialize the PDFViewer by using the [Telerik Document Processing library](https://docs.telerik.com/devtools/document-processing/introduction).
+The following example demonstrates how to initialize the PDFViewer by using the [Telerik Document Processing library](https://www.telerik.com/document-processing-libraries/documentation/introduction).
 
 ```HtmlHelper
     @(Html.Kendo().PDFViewer()
@@ -130,7 +130,7 @@ The following example demonstrates how to initialize the PDFViewer by using the 
 * [Events]({% slug events_pdfviewer_aspnetcore %})&mdash;To control the behavior of the component upon user interaction, you can use the events that the component emits.
 * [Accessibility]({% slug htmlhelpers_pdfviewer_accessibility %})&mdash;The PDFViewer is accessible for screen readers, supports WAI-ARIA attributes, and delivers [keyboard shortcuts]({% slug keynav_aspnetcore_pdfviewer %}) for faster navigation.
 
-The PDFViewer does not include a built-in thumbnail panel or an option to display page previews. With PDF.js processing, you can implement a custom thumbnail panel by rendering previews with PDF.js and calling the [PDFViewer `activatePage` method](https://docs.telerik.com/kendo-ui/api/ui/pdfviewer/methods/activatepage) when a user selects a thumbnail. The panel and thumbnail rendering require custom client-side code.
+The PDFViewer does not include a built-in thumbnail panel or an option to display page previews. With PDF.js processing, you can implement a custom thumbnail panel by rendering previews with PDF.js and calling the [PDFViewer `activatePage` method](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pdfviewer/methods/activatepage) when a user selects a thumbnail. The panel and thumbnail rendering require custom client-side code.
 
 ## Next Steps
 

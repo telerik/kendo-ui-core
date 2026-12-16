@@ -9,7 +9,7 @@ position: 11
 
 # Events
 
-You can subscribe to the `Open`, `Close`, and `Change` [DateRangePicker events](/api/kendo.mvc.ui.fluent/daterangepickereventbuilder) and further customize the functionality of the component.
+You can subscribe to the `Open`, `Close`, and `Change` [DateRangePicker events](/api/kendo.mvc.ui.fluent.daterangepickereventbuilder) and further customize the functionality of the component.
 
 For a complete example on basic DateRangePicker events, refer to the [demo on using the events of the DateRangePicker](https://demos.telerik.com/{{ site.platform }}/daterangepicker/events).
 
@@ -108,5 +108,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the DateRangePicker for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/daterangepicker/api)
-* [DateRangePicker Server-Side API](/api/daterangepicker)
-* [DateRangePicker Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/daterangepicker)
+* [DateRangePicker Server-Side API](/api/kendo.mvc.ui.fluent.daterangepickerbuilder)
+* [DateRangePicker Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/daterangepicker)

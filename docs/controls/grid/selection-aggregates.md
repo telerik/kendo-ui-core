@@ -203,4 +203,4 @@ The following example demonstrates how to access the calculated cell aggregates 
 * [Grid Checkbox Selection (Demo)](https://demos.telerik.com/kendo-ui/grid/checkbox-selection)
 * [Grid Selection & Export (Demo)](https://demos.telerik.com/kendo-ui/grid/selection-export)
 * [Grid Aggregates (Demo)](https://demos.telerik.com/kendo-ui/grid/aggregates)
-* [JavaScript API Reference of the Grid](https://docs.telerik.com/kendo-ui/api/ui/grid)
+* [JavaScript API Reference of the Grid](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid)

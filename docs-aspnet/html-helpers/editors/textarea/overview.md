@@ -15,7 +15,7 @@ The Telerik UI TextArea TagHelper and HtmlHelper for {{ site.framework }} are se
 The Telerik UI TextArea HtmlHelper for {{ site.framework }} is a server-side wrapper for the [Kendo UI TextArea](https://demos.telerik.com/kendo-ui/textarea/index) widget.
 {% endif %}
 
-The TextArea provides a set of [default API configuration options](/api/textarea) that can be set during its initialization such as value, placeholder, and so on.
+The TextArea provides a set of [default API configuration options](/api/kendo.mvc.ui.fluent.textareabuilder) that can be set during its initialization such as value, placeholder, and so on.
 
 * [Demo page for the TextArea HtmlHelper](https://demos.telerik.com/{{ site.platform }}/textarea/index)
 {% if site.core %}

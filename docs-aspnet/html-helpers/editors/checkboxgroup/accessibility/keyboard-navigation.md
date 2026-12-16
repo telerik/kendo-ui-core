@@ -15,4 +15,4 @@ For a complete example, refer to the [demo on keyboard navigation of the CheckBo
 ## See Also
 
 * [Keyboard Navigation by the CheckBoxGroup HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/checkboxgroup/keyboard-navigation)
-* [Server-Side API](/api/checkboxgroup)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.checkboxgroupbuilder)

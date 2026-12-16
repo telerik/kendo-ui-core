@@ -46,5 +46,5 @@ The ColorGradient supports both RGB and HEX input formats. You can be specify th
 ## See Also
 
 * [RGB and HEX formats of the ColorGradient (Demo)](https://demos.telerik.com/{{ site.platform }}/colorgradient/rgb-hex)
-* [Server-Side API](/api/colorgradient)
-* [Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/colorgradient)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.colorgradientbuilder)
+* [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/colorgradient)

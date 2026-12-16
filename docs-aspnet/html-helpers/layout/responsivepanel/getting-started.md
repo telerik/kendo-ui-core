@@ -87,7 +87,7 @@ Use the Responsive Panel HtmlHelper {% if site.core %}or TagHelper{% endif %} to
 
 The next step is to define the Menu as a content of the Responsive Panel and the toggle button that will be displayed when the screen width is less than 768 pixels.
 
-When using the Responsive Panel HtmlHelper configuration, you can initialize the [Menu component as Kendo UI for jQuery widget](https://docs.telerik.com/kendo-ui/controls/menu/overview) since the `Content()` method accepts only HTML.
+When using the Responsive Panel HtmlHelper configuration, you can initialize the [Menu component as Kendo UI for jQuery widget](https://www.telerik.com/kendo-jquery-ui/documentation/controls/menu/overview) since the `Content()` method accepts only HTML.
 
 Also, hide the toggle button with CSS and define a media query to show it when the 768 pixels breakpoint is reached.
 
@@ -163,7 +163,7 @@ Also, hide the toggle button with CSS and define a media query to show it when t
 
 ## 4. Handle the Responsive Panel Events
 
-The Responsive Panel exposes [events](/api/kendo.mvc.ui.fluent/responsivepaneleventbuilder) that you can handle and implement a custom logic. In this tutorial, you will use the `Open` event that triggers before the Responsive Panel is opened, get a reference to the nested Menu, and disable the second Menu item.
+The Responsive Panel exposes [events](/api/kendo.mvc.ui.fluent.responsivepaneleventbuilder) that you can handle and implement a custom logic. In this tutorial, you will use the `Open` event that triggers before the Responsive Panel is opened, get a reference to the nested Menu, and disable the second Menu item.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -219,7 +219,7 @@ You can reference the Responsive Panel instances that you have created and build
         </script>
     ```
 
-1. Use the [Responsive Panel client-side API](https://docs.telerik.com/kendo-ui/api/ui/responsivepanel#methods) to control the behavior of the component. In this example, you will use the `open()` and `close()` methods to programmatically toggle the Responsive Panel when a button is clicked.
+1. Use the [Responsive Panel client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/responsivepanel#methods) to control the behavior of the component. In this example, you will use the `open()` and `close()` methods to programmatically toggle the Responsive Panel when a button is clicked.
 
     ```HtmlHelper
         @(Html.Kendo().Button()
@@ -268,9 +268,9 @@ You can continue experimenting with the code sample above by running it in the T
 
 ## See Also
 
-* [Client-Side API of the Responsive Panel](https://docs.telerik.com/kendo-ui/api/ui/responsivepanel)
-* [Server-Side API of the Responsive Panel HtmlHelper](/api/responsivepanel)
+* [Client-Side API of the Responsive Panel](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/responsivepanel)
+* [Server-Side API of the Responsive Panel HtmlHelper](/api/kendo.mvc.ui.fluent.responsivepanelbuilder)
 {% if site.core %}
-* [Server-Side API of the Responsive Panel TagHelper](/api/taghelpers/responsivepanel)
+* [Server-Side API of the Responsive Panel TagHelper](/api/kendo.mvc.taghelpers.responsivepaneltaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

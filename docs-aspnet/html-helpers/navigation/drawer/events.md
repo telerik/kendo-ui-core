@@ -11,7 +11,7 @@ position: 6
 
 The Drawer for {{ site.framework }} exposes the `Show`, `Hide`, and `ItemClick` events that you can handle to customize the functions of the component.
 
-More details about the Drawer events are available in the [Drawer API](https://docs.telerik.com/aspnet-core/api/kendo.mvc.ui.fluent/drawereventbuilder).
+More details about the Drawer events are available in the [Drawer API](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.drawereventbuilder).
 
 The next example shows how to use the `ItemClick()` event to display the content in the selected Drawer item. To hide the content for the items that aren't currently selected, you will apply the `hidden` CSS style.
 
@@ -135,5 +135,5 @@ The next example shows how to use the `ItemClick()` event to display the content
 ## See Also
 
 * [Using the API of the Drawer for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/drawer/api)
-* [Drawer Server-Side API](/api/drawer)
-* [Drawer Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/drawer)
+* [Drawer Server-Side API](/api/kendo.mvc.ui.fluent.drawerbuilder)
+* [Drawer Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/drawer)

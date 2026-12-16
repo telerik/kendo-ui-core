@@ -16,7 +16,7 @@ position: 1
 
 Thank you for choosing Progress<sup>®</sup> Telerik<sup>®</sup> {{ site.product_short }}!
 
-[{{ site.product }}](https://www.telerik.com/{{ telerik_product_url }}) is a set of 110+ performance optimized components that allow you to deliver high-quality applications faster. These components come in the form of HTML{% if site.core %} and Tag{% endif %} helpers that wrap the [HTML/JavaScript Kendo UI widgets](https://docs.telerik.com/kendo-ui/introduction) and bring them to .NET {{ site.framework_short }}. From client-side perspective, the vanilla HTML/JavaScript Kendo UI widgets and their {{ site.framework }} server-side wrappers have the same functionality and provide the same capabilities.
+[{{ site.product }}](https://www.telerik.com/{{ telerik_product_url }}) is a set of 110+ performance optimized components that allow you to deliver high-quality applications faster. These components come in the form of HTML{% if site.core %} and Tag{% endif %} helpers that wrap the [HTML/JavaScript Kendo UI widgets](https://www.telerik.com/kendo-jquery-ui/documentation/introduction) and bring them to .NET {{ site.framework_short }}. From client-side perspective, the vanilla HTML/JavaScript Kendo UI widgets and their {{ site.framework }} server-side wrappers have the same functionality and provide the same capabilities.
 
 
 The {{ site.product }} HTML{% if site.core %} and Tag{% endif %} helpers:
@@ -244,7 +244,7 @@ For any issues you may come across while working with {{ site.product_short }}, 
 
 {% if site.core %}
 * [Online Demos](https://demos.telerik.com/aspnet-core/)
-* [Knowledge Base](https://docs.telerik.com/aspnet-core/knowledge-base.html)
+* [Knowledge Base](https://www.telerik.com/aspnet-core-ui/documentation/knowledge-base.html)
 * [Support Resources Hub Page](https://www.telerik.com/support/aspnet-core)
 * [Code Examples with Telerik UI for ASP.NET Core](https://github.com/telerik/ui-for-aspnet-core-examples)
 {% else %}
@@ -257,7 +257,7 @@ For any issues you may come across while working with {{ site.product_short }}, 
 
 {% endif %}
 
->If you prefer videos, check out the free [Online Technical Training](https://docs.telerik.com/{{site.platform}}/virtual-classroom).
+>If you prefer videos, check out the free [Online Technical Training]({{ site.product_url }}/documentation/virtual-classroom).
 
 ## Next Steps
 

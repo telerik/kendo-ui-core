@@ -115,7 +115,7 @@ The next step is to define the RangeSlider that allows you to select a range of 
 
 ## 4. Handle the Slider Events
 
-The Slider exposes [events](/api/kendo.mvc.ui.fluent/slidereventbuilder) that you can handle and implement a custom logic. In this tutorial, you will use the `Change` event and check the selected Slider value.
+The Slider exposes [events](/api/kendo.mvc.ui.fluent.slidereventbuilder) that you can handle and implement a custom logic. In this tutorial, you will use the `Change` event and check the selected Slider value.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -166,7 +166,7 @@ You can reference the Slider instances that you have created and build on top of
         </script>
     ```
 
-1. Use the [Slider client-side API](https://docs.telerik.com/kendo-ui/api/ui/slider#methods) to control the behavior of the component. In this example, you will use the `enable()` method to disable the Slider when the user selects a value greater than 3000. Then, when the button **Enable** is clicked, the Slider will be enabled again.
+1. Use the [Slider client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/slider#methods) to control the behavior of the component. In this example, you will use the `enable()` method to disable the Slider when the user selects a value greater than 3000. Then, when the button **Enable** is clicked, the Slider will be enabled again.
 
     ```HtmlHelper
         @(Html.Kendo().Slider()
@@ -238,14 +238,14 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the API of the Slider for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/slider/api)
-* [Client-Side API of the Slider](https://docs.telerik.com/kendo-ui/api/ui/slider)
-* [Client-Side API of the RangeSlider](https://docs.telerik.com/kendo-ui/api/ui/rangeslider)
-* [Server-Side API of the Slider](/api/slider)
+* [Client-Side API of the Slider](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/slider)
+* [Client-Side API of the RangeSlider](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/rangeslider)
+* [Server-Side API of the Slider](/api/kendo.mvc.ui.fluent.sliderbuilder-1)
 {% if site.core %}
-* [Server-Side API of the RangeSlider](/api/rangeslider)
-* [Server-Side API of the Slider TagHelper](/api/taghelpers/slider)
+* [Server-Side API of the RangeSlider](/api/kendo.mvc.ui.fluent.rangesliderbuilder-1)
+* [Server-Side API of the Slider TagHelper](/api/kendo.mvc.taghelpers.slidertaghelper)
 {% endif %}
 {% if site.core %}
-* [Server-Side API of the RangeSlider TagHelper](/api/taghelpers/rangeslider)
+* [Server-Side API of the RangeSlider TagHelper](/api/kendo.mvc.taghelpers.rangeslidertaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

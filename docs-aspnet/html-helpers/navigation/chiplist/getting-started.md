@@ -82,7 +82,7 @@ Describe the configuration and event handlers of the ChipList component in C#. O
 
 ## 3. Add Items with Labels
 
-You can add individual Chip items by passing objects to the [`Items`](/api/kendo.mvc.ui.fluent/chiplistbuilder#itemssystemaction) array. for more information about the configurations of the different chips inside the chiplist, refer to the article on [customizing the chiplist]({% slug htmlhelpers_chiplist_aspnetcore_customization %}).
+You can add individual Chip items by passing objects to the [`Items`](/api/kendo.mvc.ui.fluent.chiplistbuilder#kendo_mvc_ui_fluent_chiplistbuilder_items_system_action_) array. for more information about the configurations of the different chips inside the chiplist, refer to the article on [customizing the chiplist]({% slug htmlhelpers_chiplist_aspnetcore_customization %}).
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -142,12 +142,12 @@ Now you can use the `Items.Icon` option which allows you to display a label on t
 
 ## Next Steps 
 
-* [Referencing Existing Component Instances](https://docs.telerik.com/kendo-ui/intro/widget-basics/events-and-methods#referencing-existing-component-instances) 
+* [Referencing Existing Component Instances](https://www.telerik.com/kendo-jquery-ui/documentation/intro/widget-basics/events-and-methods#referencing-existing-component-instances)
 * [Demo Page for the ChipList](https://demos.telerik.com/{{ site.platform }}/chiplist/index)
 
 ## See Also 
 
-* [JavaScript API Reference of the ChipList HtmlHelper for {{ site.framework }}](https://docs.telerik.com/kendo-ui/api/ui/chiplist)
-* [Server-Side API of the ChipList HtmlHelper for {{ site.framework }}](/api/chiplist)
+* [JavaScript API Reference of the ChipList HtmlHelper for {{ site.framework }}](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chiplist)
+* [Server-Side API of the ChipList HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent.chiplistbuilder)
 * [Knowledge Base Section](/knowledge-base)
 

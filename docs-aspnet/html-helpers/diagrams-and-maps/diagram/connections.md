@@ -847,5 +847,5 @@ Control the editing behavior of connections using the `Editable` configuration. 
 
 * [Connections Demo of the Diagram for {{ site.framework }}](https://demos.telerik.com/{{ site.platform }}/diagram/connections)
 * [Basic Usage of the Diagram for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/diagram)
-* [Server-Side API Reference of the Diagram for {{ site.framework }}](/api/diagram)
+* [Server-Side API Reference of the Diagram for {{ site.framework }}](/api/kendo.mvc.ui.fluent.diagrambuilder-2)
 

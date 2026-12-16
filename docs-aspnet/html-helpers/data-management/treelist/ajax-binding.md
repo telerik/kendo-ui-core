@@ -30,7 +30,7 @@ The Ajax-bound mode has the following features:
         public bool hasChildren { get; set; }
     }
     ```
-- All column templates are executed client-side. They follow the [Kendo UI for jQuery template](https://docs.telerik.com/kendo-ui/framework/templates/overview) definition rules and may contain embedded JavaScript code.
+- All column templates are executed client-side. They follow the [Kendo UI for jQuery template](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview) definition rules and may contain embedded JavaScript code.
 
 To configure the TreeList for {{ site.framework }} to do Ajax binding:
 
@@ -165,4 +165,4 @@ To configure the TreeList for {{ site.framework }} to do Ajax binding:
 
 * [Binding to Remote Data by the TreeList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treelist/remote-data-binding)
 * [Binding to OData by the TreeList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treelist/odata)
-* [Server-Side API](/api/treelist)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)

@@ -48,5 +48,5 @@ The following example demonstrates the basic configuration for the Signature.
 
 * [Using the API of the Signature HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/signature/api)
 * [Demo Page for the Signature](https://demos.telerik.com/{{ site.platform }}/signature)
-* [API Reference of the Signature](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/signaturebuilder)
+* [API Reference of the Signature]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.signaturebuilder)
 * [Knowledge Base Section](/knowledge-base)

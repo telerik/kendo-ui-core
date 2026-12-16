@@ -38,7 +38,7 @@ The below example demonstrates how to add a separator as a string.
 ```
 {% endif%}
 
-The next example shows how to add a separator in the form of a function handler by using the [`kendo.ui.icon`](https://docs.telerik.com/kendo-ui/api/ui/ui/methods/icon) method.
+The next example shows how to add a separator in the form of a function handler by using the [`kendo.ui.icon`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/ui/methods/icon) method.
 
 ```HtmlHelper
     @(Html.Kendo().OTPInput()
@@ -72,8 +72,8 @@ The next example shows how to add a separator in the form of a function handler 
 
 ## See Also
 
-* [Server-Side API of the OTPInput HtmlHelper](/api/otpinput)
+* [Server-Side API of the OTPInput HtmlHelper](/api/kendo.mvc.ui.fluent.otpinputbuilder)
 {% if site.core %}
-* [Server-Side API of the OTPInput TagHelper](/api/taghelpers/otpinput)
+* [Server-Side API of the OTPInput TagHelper](/api/kendo.mvc.taghelpers.otpinputtaghelper)
 {% endif %}
-* [Client-Side API of the OTPInput](https://docs.telerik.com/kendo-ui/api/ui/otpinput)
+* [Client-Side API of the OTPInput](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/otpinput)

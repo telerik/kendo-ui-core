@@ -9,7 +9,7 @@ position: 5
 
 # Events
 
-The OrgChart exposes a variety of [events](/api/kendo.mvc.ui.fluent/orgcharteventbuilder) that you can handle and further customize the behavior of the UI component.
+The OrgChart exposes a variety of [events](/api/kendo.mvc.ui.fluent.orgcharteventbuilder) that you can handle and further customize the behavior of the UI component.
 
 For a complete example on the OrgChart events, refer to the [OrgChart Events Demo](https://demos.telerik.com/{{ site.platform }}/orgchart/events).
 
@@ -90,5 +90,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the OrgChart for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/orgchart/api)
-* [Client-Side API of the OrgChart](https://docs.telerik.com/kendo-ui/api/ui/orgchart)
-* [Server-Side API of the OrgChart](/api/orgchart)
+* [Client-Side API of the OrgChart](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/orgchart)
+* [Server-Side API of the OrgChart](/api/kendo.mvc.ui.fluent.orgchartbuilder-1)

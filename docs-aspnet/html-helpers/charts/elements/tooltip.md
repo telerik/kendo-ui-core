@@ -6,9 +6,9 @@ components: ["chart"]
 slug: htmlhelpers_charts_tooltip_aspnetcore
 ---
 {% if site.core %}
-    {% assign TemplateId = "/api/kendo.mvc.ui.fluent/chartaxisdefaultscrosshairtooltipsettingsbuilder#templateidsystemstring" %}
+    {% assign TemplateId = "/api/kendo.mvc.ui.fluent.chartaxisdefaultscrosshairtooltipsettingsbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartaxisdefaultscrosshairtooltipsettingsbuilder{% if site.core %}_1{% endif %}_templateid_system_string_" %}
 {% else %}
-    {% assign TemplateId = "/api/kendo.mvc.ui.fluent/chartaxiscrosshairtooltipbuilder#templatesystemstring" %}
+    {% assign TemplateId = "/api/kendo.mvc.ui.fluent.chartaxiscrosshairtooltipbuilder#kendo_mvc_ui_fluent_chartaxiscrosshairtooltipbuilder_template_system_string_" %}
 {% endif %}
 
 # Tooltip
@@ -150,4 +150,4 @@ You can also use an external template by specifying [`TemplateId`]({{ TemplateId
 
 * [Using the API of the Chart HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chart-api/index)
 * [Basic Usage of the Area Chart for {{ site.framework }} (Demos)](https://demos.telerik.com/{{ site.platform }}/area-charts/index)
-* [Server-Side API of the Chart for {{ site.framework }}](/api/chart)
+* [Server-Side API of the Chart for {{ site.framework }}](/api/kendo.mvc.ui.fluent.chartbuilder-1)

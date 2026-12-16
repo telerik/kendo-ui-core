@@ -15,7 +15,7 @@ For a runnable example, refer to the [demo on endless scrolling of remote data i
 
 ## Getting Started
 
-To enable endless scrolling, set the [`Scrollable.Endless(true)`](/api/kendo.mvc.ui.fluent/gridscrollsettingsbuilder#endlesssystemboolean) property to `true`.
+To enable endless scrolling, set the [`Scrollable.Endless(true)`](/api/kendo.mvc.ui.fluent.gridscrollsettingsbuilder#kendo_mvc_ui_fluent_gridscrollsettingsbuilder_endless_system_boolean_) property to `true`.
 
 > For the functionality to work as expected, provide for the following requirements:
 > - Implement a vertical scrollbar.
@@ -61,9 +61,9 @@ If the Grid displays hierarchical data and an item gets expanded, it will not be
 
 ## Using with DataSource Operations
 
-When a filter, sort, or group is applied through the [`DataSource` methods](https://docs.telerik.com/kendo-ui/api/data/datasource#methods) and not through the Grid UI, the scroll position will not be automatically reset.
+When a filter, sort, or group is applied through the [`DataSource` methods](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/datasource#methods) and not through the Grid UI, the scroll position will not be automatically reset.
 
-In such cases, you have to manually update the scroll position and [`pageSize`](https://docs.telerik.com/kendo-ui/api/data/datasource/configuration/pagesize).
+In such cases, you have to manually update the scroll position and [`pageSize`](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/datasource/configuration/pagesize).
 
 ```HtmlHelper
     @(Html.Kendo().Grid<AspNetCoreGrid.Models.OrderViewModel>()
@@ -118,4 +118,4 @@ In such cases, you have to manually update the scroll position and [`pageSize`](
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Endless Scrolling of Remote Data by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/endless-scrolling-remote)
-* [Server-Side API](/api/grid)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)

@@ -208,7 +208,7 @@ Declare the Read method that returns the data in the Controller. Use the name of
 
 ## 6. Handle the PivotGrid Events
 
-The PivotGrid exposes [events](/api/kendo.mvc.ui.fluent/pivotgrideventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `ExpandMember` event to hide a specified table row based on condition.
+The PivotGrid exposes [events](/api/kendo.mvc.ui.fluent.pivotgrideventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `ExpandMember` event to hide a specified table row based on condition.
 
 ```HtmlHelper
     @(Html.Kendo().PivotGrid<Kendo.Mvc.Examples.Models.CustomerViewModel>()
@@ -268,7 +268,7 @@ You can reference the PivotGrid instances that you have created and build on top
         </script>
     ```
 
-1. Use the [PivotGrid client-side API](https://docs.telerik.com/kendo-ui/api/ui/pivotgrid#methods) to control the behavior of the component. In this example, you will use the `saveAsExcel()` method to export the PivotGrid data to Excel (for example, when a button is clicked).
+1. Use the [PivotGrid client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pivotgrid#methods) to control the behavior of the component. In this example, you will use the `saveAsExcel()` method to export the PivotGrid data to Excel (for example, when a button is clicked).
 
     ```HtmlHelper
         @(Html.Kendo().Button()
@@ -315,9 +315,9 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the templates of the PivotGrid for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pivotgrid/templates)
-* [Client-Side API of the PivotGrid](https://docs.telerik.com/kendo-ui/api/ui/pivotgrid)
-* [Server-Side API of the PivotGrid](/api/pivotgrid)
+* [Client-Side API of the PivotGrid](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pivotgrid)
+* [Server-Side API of the PivotGrid](/api/kendo.mvc.ui.fluent.pivotgridbuilder-1)
 {% if site.core %}
-* [Server-Side API of the PivotGrid TagHelper](/api/taghelpers/pivotgrid)
+* [Server-Side API of the PivotGrid TagHelper](/api/kendo.mvc.taghelpers.pivotgridtaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

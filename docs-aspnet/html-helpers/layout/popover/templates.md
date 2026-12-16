@@ -13,7 +13,7 @@ The PopOver allows you to control the way its header and body sections are rende
 
 ## Header Template
 
-To specify the layout of the header that will be displayed, use either the [`Header()`](/api/kendo.mvc.ui.fluent/popoverbuilder#headersystemstring) option, which accepts a string, or the [`HeaderHandler()`](/api/kendo.mvc.ui.fluent/popoverbuilder#headerhandlersystemstring) option, which returns the template content through a JavaScript function.
+To specify the layout of the header that will be displayed, use either the [`Header()`](/api/kendo.mvc.ui.fluent.popoverbuilder#kendo_mvc_ui_fluent_popoverbuilder_header_system_string_) option, which accepts a string, or the [`HeaderHandler()`](/api/kendo.mvc.ui.fluent.popoverbuilder#kendo_mvc_ui_fluent_popoverbuilder_headerhandler_system_string_) option, which returns the template content through a JavaScript function.
 
 The following example demonstrates how to use the `HeaderHandler()` option to set the header of the PopOver based on the text content of the target element.
 
@@ -65,7 +65,7 @@ The following example demonstrates how to use the `HeaderHandler()` option to se
 
 ## Body Template
 
-You can configure the body section through the [`Body()`](/api/kendo.mvc.ui.fluent/popoverbuilder#bodysystemstring) or [`BodyHandler()`](/api/kendo.mvc.ui.fluent/popoverbuilder#bodyhandlersystemstring) configuration options.
+You can configure the body section through the [`Body()`](/api/kendo.mvc.ui.fluent.popoverbuilder#kendo_mvc_ui_fluent_popoverbuilder_body_system_string_) or [`BodyHandler()`](/api/kendo.mvc.ui.fluent.popoverbuilder#kendo_mvc_ui_fluent_popoverbuilder_bodyhandler_system_string_) configuration options.
 
 When using the `Body()` option, you can specify the content directly as a string or use the [Template component]({% slug htmlhelpers_overview_template%}) to integrate other UI components or HTML elements. 
 
@@ -131,5 +131,5 @@ The following example shows how to use the `BodyHandler()` option to display an 
 ## See Also
 
 * [Templates in the PopOver HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/popover/templates)
-* [Server-Side API of the PopOver HtmlHelper](/api/popover)
-{% if site.core %}* [Server-Side API of the PopOver TagHelper](/api/taghelpers/popover){% endif %}
+* [Server-Side API of the PopOver HtmlHelper](/api/kendo.mvc.ui.fluent.popoverbuilder)
+{% if site.core %}* [Server-Side API of the PopOver TagHelper](/api/kendo.mvc.taghelpers.popovertaghelper){% endif %}

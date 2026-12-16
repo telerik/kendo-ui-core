@@ -40,7 +40,7 @@ The following example demonstrates how to configure the most appropriate on-scre
 ## See Also
 
 * [Adaptive Rendering of the Components]({% slug adaptive_rendering%})
-* [Server-Side API of the OTPInput HtmlHelper](/api/otpinput)
+* [Server-Side API of the OTPInput HtmlHelper](/api/kendo.mvc.ui.fluent.otpinputbuilder)
 {% if site.core %}
-* [Server-Side API of the OTPInput TagHelper](/api/taghelpers/otpinput)
+* [Server-Side API of the OTPInput TagHelper](/api/kendo.mvc.taghelpers.otpinputtaghelper)
 {% endif %}

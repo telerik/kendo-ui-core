@@ -24,7 +24,7 @@ By default, the Form renders **Submit** and **Clear** buttons. To customize the 
 
 ## Setting the Buttons Template
 
-The Form allows you to specify a template that will render of the Form **Submit** and **Clear** buttons. You can use any of the available [`ButtonsTemplate*`](/api/form) overloads{% if site.core %} or the `<buttons-template>` child tag or [`buttons-template*`](/api/taghelpers/form) TagHelper attributes{% endif %}.
+The Form allows you to specify a template that will render of the Form **Submit** and **Clear** buttons. You can use any of the available [`ButtonsTemplate*`](/api/kendo.mvc.ui.fluent.formbuilder-1) overloads{% if site.core %} or the `<buttons-template>` child tag or [`buttons-template*`](/api/kendo.mvc.taghelpers.formtaghelper) TagHelper attributes{% endif %}.
 
 ```HtmlHelper
      @(Html.Kendo().Form()
@@ -63,7 +63,7 @@ As of the 2025 Q1 release, the Form enables you to toggle the visibility state o
 ## See Also
 
 * [API Demo of the Form HtmlHelper for {{ site.framework }}](https://demos.telerik.com/{{ site.platform }}/form/api)
-* [Form Server-Side API](/api/form)
+* [Form Server-Side API](/api/kendo.mvc.ui.fluent.formbuilder-1)
 {% if site.core %}
-* [Form TagHelper API](https://docs.telerik.com/aspnet-core/api/taghelpers/form)
+* [Form TagHelper API](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.taghelpers.formtaghelper)
 {% endif %}

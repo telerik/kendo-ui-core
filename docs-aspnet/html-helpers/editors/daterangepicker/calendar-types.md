@@ -19,4 +19,4 @@ To work around the default behavior of the DateRangePicker and simulate a differ
 
 ## See Also
 
-* [Server-Side API](/api/daterangepicker)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.daterangepickerbuilder)

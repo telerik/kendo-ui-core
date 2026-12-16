@@ -73,4 +73,4 @@ The following example demonstrates how to create a Bubble Chart and visualizes s
 ## See Also
 
 * [Basic Usage of the Bubble Chart for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/bubble-charts/index)
-* [Server-Side API](/api/chart)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)

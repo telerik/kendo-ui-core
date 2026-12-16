@@ -115,7 +115,7 @@ In the following example, the outer Splitter has no siblings and has a 100% heig
 
 ## Resizing to Calculated Heights Manually
 
-If the dimensions of the Splitter do not depend directly on the browser viewport size or if the Splitter has visible siblings, using a 100% height for it may not be applicable. In this case, you need to set the height of the Splitter [Kendo UI for jQuery `wrapper`](https://docs.telerik.com/kendo-ui/intro/widget-basics/wrapper-element) `<div>` manually and then call the `resize` method.
+If the dimensions of the Splitter do not depend directly on the browser viewport size or if the Splitter has visible siblings, using a 100% height for it may not be applicable. In this case, you need to set the height of the Splitter [Kendo UI for jQuery `wrapper`](https://www.telerik.com/kendo-jquery-ui/documentation/intro/widget-basics/wrapper-element) `<div>` manually and then call the `resize` method.
 
 ```HtmlHelper
 <div id="header">Page header</div>
@@ -194,4 +194,4 @@ If the dimensions of the Splitter do not depend directly on the browser viewport
 
 ## See Also
 
-* [Server-Side API](/api/splitter)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.splitterbuilder)

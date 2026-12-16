@@ -33,9 +33,9 @@ The following example demonstrates how to render a DateRangePicker with an initi
 
 You can access the selected start and end range using the .range() method as demonstrated here:
 
-[DateRangePicker range() method](https://docs.telerik.com/kendo-ui/api/ui/daterangepicker/methods/range)
+[DateRangePicker range() method](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/daterangepicker/methods/range)
 
 ## See Also
 
 * [Selecting Date Ranges by Using the DateRangePicker (Demo)](https://demos.telerik.com/{{ site.platform }}/daterangepicker/date-range)
-* [Server-Side API](/api/daterangepicker)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.daterangepickerbuilder)

@@ -11,7 +11,7 @@ position: 11
 
 As of the R1 2017 release, the Telerik UI Editor for {{ site.framework }} enables you to import and export various types of documents through the dedicated export assembly. In current releases, use the `Telerik.Export.Core` NuGet package.
 
-Along with the server-side integration of the [Telerik Document Processing](https://docs.telerik.com/devtools/document-processing/introduction) suite, the new `ExportAs` and `Import` tools which utilize the import and export functionality are available.
+Along with the server-side integration of the [Telerik Document Processing](https://www.telerik.com/document-processing-libraries/documentation/introduction) suite, the new `ExportAs` and `Import` tools which utilize the import and export functionality are available.
 
 ![{{ site.product_short }} Editor importing and exporting animation](import-export-animation.gif)
 
@@ -22,7 +22,7 @@ The import and export capabilities are bundled as part of the [{{ site.product }
 To start using the import and export functionality:
 
 1. Add a reference in your project to the `Telerik.Export.Core` assembly, or install the `Telerik.Export.Core` NuGet package.
-1. Add references in your project to the required [Telerik Document Processing libraries](https://docs.telerik.com/devtools/document-processing/introduction#libraries).
+1. Add references in your project to the required [Telerik Document Processing libraries](https://www.telerik.com/document-processing-libraries/documentation/introduction#libraries).
 
 ## Exporting Content from the Editor
 
@@ -111,12 +111,12 @@ To start using the import and export functionality:
 
     > To send a file to the server, the `Import` tool integrates the [Telerik UI Upload HtmlHelper]({%slug htmlhelpers_upload_aspnetcore %}). You can configure it through the following exposed helper methods:
     >
-    > * [`AllowedExtensions()`](/api/kendo.mvc.ui.fluent/uploadvalidationsettingsbuilder#allowedextensionssystemstring)
-    > * [`MaxFileSize()`](/api/kendo.mvc.ui.fluent/uploadvalidationsettingsbuilder#maxfilesizesystemnullable)
-    > * [`Complete()`](/api/kendo.mvc.ui.fluent/uploadeventbuilder#completesystemstring)
-    > * [`Progress()`](/api/kendo.mvc.ui.fluent/uploadeventbuilder#progresssystemstring)
-    > * [`Select()`](/api/kendo.mvc.ui.fluent/uploadeventbuilder#selectsystemstring)
-    > * [`Success()`](/api/kendo.mvc.ui.fluent/uploadeventbuilder#successsystemstring)
+    > * [`AllowedExtensions()`](/api/kendo.mvc.ui.fluent.uploadvalidationsettingsbuilder#kendo_mvc_ui_fluent_uploadvalidationsettingsbuilder_allowedextensions_system_string_)
+    > * [`MaxFileSize()`](/api/kendo.mvc.ui.fluent.uploadvalidationsettingsbuilder#kendo_mvc_ui_fluent_uploadvalidationsettingsbuilder_maxfilesize_system_nullable_)
+    > * [`Complete()`](/api/kendo.mvc.ui.fluent.uploadeventbuilder#kendo_mvc_ui_fluent_uploadeventbuilder_complete_system_func_system_object_system_object_)
+    > * [`Progress()`](/api/kendo.mvc.ui.fluent.uploadeventbuilder#kendo_mvc_ui_fluent_uploadeventbuilder_progress_system_func_system_object_system_object_)
+    > * [`Select()`](/api/kendo.mvc.ui.fluent.uploadeventbuilder#kendo_mvc_ui_fluent_uploadeventbuilder_select_system_func_system_object_system_object_)
+    > * [`Success()`](/api/kendo.mvc.ui.fluent.uploadeventbuilder#kendo_mvc_ui_fluent_uploadeventbuilder_success_system_func_system_object_system_object_)
 
     ```HtmlHelper
     @(Html.Kendo().Editor()
@@ -261,5 +261,5 @@ using Telerik.Windows.Documents.Flow.FormatProviders.Html;
 ## See Also
 
 * [Document Import and Export by the Editor HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/editor/import-export)
-* [EditorBuilder Server-Side API](/api/editor)
-* [Editor Server-Side API](/api/editor)
+* [EditorBuilder Server-Side API](/api/kendo.mvc.ui.fluent.editorbuilder)
+* [Editor Server-Side API](/api/kendo.mvc.ui.fluent.editorbuilder)

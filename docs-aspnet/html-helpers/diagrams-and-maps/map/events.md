@@ -9,7 +9,7 @@ position: 4
 
 # Events
 
-You can subscribe to the following [Map events](/api/kendo.mvc.ui.fluent/mapeventbuilder) and further customize the functionality of the component:
+You can subscribe to the following [Map events](/api/kendo.mvc.ui.fluent.mapeventbuilder) and further customize the functionality of the component:
 
 * `BeforeReset`&mdash;Fired immediately before the map is reset. This event is used for cleanup by layer implementer.
 * `Click`&mdash;Fired when the user clicks on the map.
@@ -369,5 +369,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the Map for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/map/api)
-* [Map Server-Side API](/api/map)
+* [Map Server-Side API](/api/kendo.mvc.ui.fluent.mapbuilder)
 * [Map Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/map)

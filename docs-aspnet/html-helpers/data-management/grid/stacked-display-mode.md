@@ -108,7 +108,7 @@ The example below demonstrates a Grid in Stacked Layout mode with template colum
 ## See Also
 
 * [Grid Stacked Display Mode (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/stacked-display-mode)
-* [Server-Side API of the Grid](/api/grid)
+* [Server-Side API of the Grid](/api/kendo.mvc.ui.fluent.gridbuilder-1)
 {% if site.core %}
-* [Server-Side TagHelper API of the Grid](/api/taghelpers/grid)
+* [Server-Side TagHelper API of the Grid](/api/kendo.mvc.taghelpers.gridtaghelper)
 {% endif %}

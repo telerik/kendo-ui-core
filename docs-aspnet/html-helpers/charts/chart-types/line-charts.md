@@ -279,5 +279,5 @@ You can also completely draw custom markers for the Line series through the `Vis
 {% if site.core %}
 * [Basic Usage of the Line Chart TagHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/line-charts/tag-helper)
 {% endif %}
-* [Server-Side API](/api/chart)
-* [Client-Side API](https://docs.telerik.com/kendo-ui/api/dataviz/ui/chart)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+* [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/chart)

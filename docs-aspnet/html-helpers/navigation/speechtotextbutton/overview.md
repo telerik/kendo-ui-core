@@ -120,8 +120,8 @@ By default, the SpeechToTextButton component relies on the Web Speech API to per
 ## See Also
 
 * [Using the API of the SpeechToTextButton (Demo)](https://demos.telerik.com/{{ site.platform }}/speechtotextbutton/api)
-* [Server-Side API of the SpeechToTextButton](/api/speechtotextbutton)
+* [Server-Side API of the SpeechToTextButton](/api/kendo.mvc.ui.fluent.speechtotextbuttonbuilder)
 {% if site.core %}
-* [Server-Side API of the SpeechToTextButton TagHelper](/api/taghelpers/speechtotextbutton)
+* [Server-Side API of the SpeechToTextButton TagHelper](/api/kendo.mvc.taghelpers.speechtotextbuttontaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

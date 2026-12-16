@@ -357,4 +357,4 @@ To fine-tune the chunk upload, use any of the following configuration options:
 ## See Also
 
 * [Chunk Upload by the Upload HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/upload/chunkupload)
-* [Server-Side API](/api/upload)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.uploadbuilder)

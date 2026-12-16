@@ -19,7 +19,7 @@ The icons of the items can be configured depending on how the Menu binds to its 
 
 ### Remote Data Binding
 
-When the [Menu is configured for remote data binding]({% slug htmlhelpers_menu_bindingremotedata_aspnetcore%}) or [binds to a Model collection using the `BindTo()` method]({% slug htmlhelpers_menu_modelbinding_aspnetcore%}), specify the Model property that stores the icon's name through the [`DataIconField`](/api/kendo.mvc.ui.fluent/menubuilder#dataiconfieldsystemstring) option. Also, you can define an additional Model property that holds a custom CSS `class` for the respective icon and set it in the Menu configuration using the [`DataIconClassField`](/api/kendo.mvc.ui.fluent/menubuilder#dataiconclassfieldsystemstring) method.
+When the [Menu is configured for remote data binding]({% slug htmlhelpers_menu_bindingremotedata_aspnetcore%}) or [binds to a Model collection using the `BindTo()` method]({% slug htmlhelpers_menu_modelbinding_aspnetcore%}), specify the Model property that stores the icon's name through the [`DataIconField`](/api/kendo.mvc.ui.fluent.menubuilder#kendo_mvc_ui_fluent_menubuilder_dataiconfield_system_string_) option. Also, you can define an additional Model property that holds a custom CSS `class` for the respective icon and set it in the Menu configuration using the [`DataIconClassField`](/api/kendo.mvc.ui.fluent.menubuilder#kendo_mvc_ui_fluent_menubuilder_dataiconclassfield_system_string_) method.
 
 ```HtmlHelper
     @(Html.Kendo().Menu()
@@ -192,9 +192,9 @@ You can define the position of the icons in the Menu items by using the `IconPos
 ## See Also
 
 * [Using the API of the Menu for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/menu/api)
-* [Client-Side API of the Menu](https://docs.telerik.com/kendo-ui/api/ui/menu)
-* [Server-Side API of the Menu](/api/menu)
+* [Client-Side API of the Menu](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/menu)
+* [Server-Side API of the Menu](/api/kendo.mvc.ui.fluent.menubuilder)
 {% if site.core %}
-* [Server-Side API of the Menu TagHelper](/api/taghelpers/menu)
+* [Server-Side API of the Menu TagHelper](/api/kendo.mvc.taghelpers.menutaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

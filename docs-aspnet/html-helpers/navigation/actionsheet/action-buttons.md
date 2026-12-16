@@ -13,7 +13,7 @@ Starting with 2025 Q2 release, the ActionSheet allows configuring of orientation
 
 ## Orientation
 
-By default, the ActionSheet component displays the action buttons in a `Horizontal` mode, but also allows you to set their visualization to `Vertical`. You can control the orientation with the [`ActionButtonsOrientation`](/api/kendo.mvc.ui.fluent/actionsheetbuilder#actionbuttonsorientationkendomvcuiactionbuttonsorientation) configuration option. 
+By default, the ActionSheet component displays the action buttons in a `Horizontal` mode, but also allows you to set their visualization to `Vertical`. You can control the orientation with the [`ActionButtonsOrientation`](/api/kendo.mvc.ui.fluent.actionsheetbuilder#kendo_mvc_ui_fluent_actionsheetbuilder_actionbuttonsorientation_kendo_mvc_ui_actionbuttonsorientation_) configuration option.
 
 The example below demonstrates the action buttons appearance in `Vertical` mode.
 
@@ -63,7 +63,7 @@ The example below demonstrates the action buttons appearance in `Vertical` mode.
 
 ## Alignment
 
-The ActionSheet component supports multiple types of [`ActionButtonsAlignment`](/api/kendo.mvc.ui.fluent/actionsheetbuilder#actionbuttonsalignmentkendomvcuiactionbuttonsalignment). By default, the action buttons are rendered `Stretched`. This alignment of the action buttons works only when the `ActionButtonsOrientation` is set to `Horizontal` mode. 
+The ActionSheet component supports multiple types of [`ActionButtonsAlignment`](/api/kendo.mvc.ui.fluent.actionsheetbuilder#kendo_mvc_ui_fluent_actionsheetbuilder_actionbuttonsalignment_kendo_mvc_ui_actionbuttonsalignment_). By default, the action buttons are rendered `Stretched`. This alignment of the action buttons works only when the `ActionButtonsOrientation` is set to `Horizontal` mode.
 
 The example below demonstrates how to align the action buttons at the start edge of the footer container.
 
@@ -114,8 +114,8 @@ The example below demonstrates how to align the action buttons at the start edge
 ## See Also
 
 * [Action Buttons of the ActionSheet for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/actionsheet/action-buttons)
-* [Server-Side API of the ActionSheet HtmlHelper](/api/actionsheet)
+* [Server-Side API of the ActionSheet HtmlHelper](/api/kendo.mvc.ui.fluent.actionsheetbuilder)
 {% if site.core %}
-* [Server-Side API of the ActionSheet TagHelper](/api/taghelpers/actionsheet)
+* [Server-Side API of the ActionSheet TagHelper](/api/kendo.mvc.taghelpers.actionsheettaghelper)
 {% endif %}
-* [Client-Side API of the ActionSheet](https://docs.telerik.com/kendo-ui/api/ui/actionsheet)
+* [Client-Side API of the ActionSheet](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/actionsheet)

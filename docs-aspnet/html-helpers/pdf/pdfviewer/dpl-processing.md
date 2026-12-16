@@ -10,7 +10,7 @@ position: 3
 
 # DPL Processing
 
-You can configure the PDFViewer to use the [Telerik Document Processing library](https://docs.telerik.com/devtools/document-processing/introduction) for PDF processing.
+You can configure the PDFViewer to use the [Telerik Document Processing library](https://www.telerik.com/document-processing-libraries/documentation/introduction) for PDF processing.
 
 ## Requirements
 
@@ -186,5 +186,5 @@ When using DPL Processing in the PdfViewer, the following limitations may be obs
 ## See Also
 
 * [DPL Processing by the PDFViewer HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pdfviewer/dpl-processing)
-* [Server-Side API](/api/pdfviewer)
-{% if site.core %}* [Server-Side TagHelper API](/api/taghelpers/pdfviewer){% endif %}
+* [Server-Side API](/api/kendo.mvc.ui.fluent.pdfviewerbuilder)
+{% if site.core %}* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers.pdfviewertaghelper){% endif %}

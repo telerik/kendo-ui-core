@@ -148,7 +148,7 @@ To implement navigation, use either of the available approaches:
 
 ## Referencing Existing Instances
 
-You can reference a hybrid Application instance by using the code from the following example. Once a reference is established, use the [hybrid Application client-side API](https://docs.telerik.com/kendo-ui/api/mobile/application#methods) to control its behavior.
+You can reference a hybrid Application instance by using the code from the following example. Once a reference is established, use the [hybrid Application client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/mobile/application#methods) to control its behavior.
 
     @(Html.Kendo().MobileApplication()
             .ServerNavigation(true)
@@ -162,4 +162,4 @@ You can reference a hybrid Application instance by using the code from the follo
 
 ## See Also
 
-* [Hybrid ApplicationBuilder Server-Side API](https://docs.telerik.com/aspnet-mvc/api/kendo.mvc.ui.fluent/mobileapplicationbuilder)
+* [Hybrid ApplicationBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.mobileapplicationbuilder)

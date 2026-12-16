@@ -9,7 +9,7 @@ position: 15
 
 # Events
 
-The Telerik UI Editor for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent/editoreventbuilder) that allow you to control and customize the behavior of the component.
+The Telerik UI Editor for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent.editoreventbuilder) that allow you to control and customize the behavior of the component.
 
 For a complete example of the basic Editor events, refer to the [demo on using the events of the Editor](https://demos.telerik.com/{{ site.platform }}/editor/events).
 
@@ -100,5 +100,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the Editor for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/editor/api)
-* [Server-Side API of the Editor](/api/editor)
-* [Client-Side API of the Editor](https://docs.telerik.com/kendo-ui/api/ui/editor)
+* [Server-Side API of the Editor](/api/kendo.mvc.ui.fluent.editorbuilder)
+* [Client-Side API of the Editor](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/editor)

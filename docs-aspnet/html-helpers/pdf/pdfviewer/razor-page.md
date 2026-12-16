@@ -86,7 +86,7 @@ For the complete project, refer to the [PDFViewer in Razor Pages example](https:
 
 ## DPL Processing
 
-The following example demonstrates how to initialize the PDFViewer by using the [Telerik Document Processing library](https://docs.telerik.com/devtools/document-processing/introduction) in a Razor Pages application.
+The following example demonstrates how to initialize the PDFViewer by using the [Telerik Document Processing library](https://www.telerik.com/document-processing-libraries/documentation/introduction) in a Razor Pages application.
 
 ```HtmlHelper
     @page
@@ -161,8 +161,8 @@ For the complete project, refer to the [PDFViewer in Razor Pages example](https:
 
 ## See Also
 
-* [Using Telerik UI for ASP.NET Core in Razor Pages](https://docs.telerik.com/aspnet-core/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
-* [Client-Side API of the PDFViewer](https://docs.telerik.com/kendo-ui/api/ui/pdfviewer)
-* [Server-Side HtmlHelper API of the PDFViewer](/api/pdfviewer)
-* [Server-Side TagHelper API of the PDFViewer](/api/taghelpers/pdfviewer)
+* [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
+* [Client-Side API of the PDFViewer](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pdfviewer)
+* [Server-Side HtmlHelper API of the PDFViewer](/api/kendo.mvc.ui.fluent.pdfviewerbuilder)
+* [Server-Side TagHelper API of the PDFViewer](/api/kendo.mvc.taghelpers.pdfviewertaghelper)
 * [Knowledge Base Section](/knowledge-base)

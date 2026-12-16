@@ -54,7 +54,7 @@ Use the HeatMap HtmlHelper {% if site.core %}or TagHelper{% endif %} to add the 
 
 * The [`Title`]() configuration method sets up the text that will appear over the component.
 
-* The [`Series()`](/api/kendo.mvc.ui.fluent/chartseriesfactory#heatmapsystemcollectionsienumerable) configuration method determines the configuration of the chart series. To visualize the data in a HeatMap Chart, make sure to specify the `HeatMap` property of the `Series`.
+* The [`Series()`](/api/kendo.mvc.ui.fluent.chartseriesfactory#kendo_mvc_ui_fluent_chartseriesfactory_heatmap_system_collections_ienumerable_) configuration method determines the configuration of the chart series. To visualize the data in a HeatMap Chart, make sure to specify the `HeatMap` property of the `Series`.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -122,7 +122,7 @@ Use the HeatMap HtmlHelper {% if site.core %}or TagHelper{% endif %} to add the 
 
 ## 4. Add Axes to the Chart
 
-Add [`XAxis`](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/chartseriesbuilder#xaxissystemstring) and [`YAxis`](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/chartseriesbuilder#yaxissystemstring) configurations.
+Add [`XAxis`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.chartseriesbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartseriesbuilder{% if site.core %}_1{% endif %}_xaxis_system_string_) and [`YAxis`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.chartseriesbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartseriesbuilder{% if site.core %}_1{% endif %}_yaxis_system_string_) configurations.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -303,7 +303,7 @@ The `Tooltip` configuration method specifies the behavior and the content of the
 
 ## 6. Handle the HeatMap Events
 
-The HeatMap [inherits its various events for the Chart component](/api/kendo.mvc.ui.fluent/charteventbuilder). You can handle them and further customize the functionality of the component. In this tutorial, you will use the `SeriesHover`, `Close`, and `Zoom` events of the HeatMap to log a message in the Browser's console.
+The HeatMap [inherits its various events for the Chart component](/api/kendo.mvc.ui.fluent.charteventbuilder). You can handle them and further customize the functionality of the component. In this tutorial, you will use the `SeriesHover`, `Close`, and `Zoom` events of the HeatMap to log a message in the Browser's console.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -395,11 +395,11 @@ The HeatMap [inherits its various events for the Chart component](/api/kendo.mvc
 ```
 {% endif %}
 
-For more examples, refer to the [documentation of the HeatMap client API Events](https://docs.telerik.com/kendo-ui/api/dataviz/ui/chart#events).
+For more examples, refer to the [documentation of the HeatMap client API Events](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/chart#events).
 
 ## 7. (Optional) Reference Existing HeatMap Instances
 
-To use the [client-side API of the HeatMap](https://docs.telerik.com/kendo-ui/api/ui/chart) and build on top of its initial configuration, you need a reference to the HeatMap instance. Once you get a valid reference, you can call the respective API methods:
+To use the [client-side API of the HeatMap](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chart) and build on top of its initial configuration, you need a reference to the HeatMap instance. Once you get a valid reference, you can call the respective API methods:
 
 1. Use the `.Name()` (`id` attribute) of the component instance to get a reference.
 
@@ -409,7 +409,7 @@ To use the [client-side API of the HeatMap](https://docs.telerik.com/kendo-ui/ap
         </script>
     ```
 
-1. Use the [client-side API of the HeatMap](https://docs.telerik.com/kendo-ui/api/ui/chart) to control the behavior of the widget. In this example, you will use the [`redraw`](https://docs.telerik.com/kendo-ui/api/dataviz/ui/chart/methods/redraw) method to redraw the HeatMap in the DOM.
+1. Use the [client-side API of the HeatMap](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chart) to control the behavior of the widget. In this example, you will use the [`redraw`](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/chart/methods/redraw) method to redraw the HeatMap in the DOM.
 
     ```JS script
         <script>
@@ -442,6 +442,6 @@ You can continue experimenting with the code sample above by running it in the T
 
 ## See Also
 
-* [Client-Side API of the Chart](https://docs.telerik.com/kendo-ui/api/dataviz/ui/chart)
-* [Server-Side API of the Chart](/api/chart)
+* [Client-Side API of the Chart](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/chart)
+* [Server-Side API of the Chart](/api/kendo.mvc.ui.fluent.chartbuilder-1)
 * [Knowledge Base Section](/knowledge-base)

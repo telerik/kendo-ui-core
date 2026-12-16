@@ -92,4 +92,4 @@ The following example demonstrates how to customize the appearance of the drop z
 ## See Also
 
 * [Custom Drop Zones by the Upload HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/upload/customdropzone)
-* [Server-Side API](/api/upload)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.uploadbuilder)

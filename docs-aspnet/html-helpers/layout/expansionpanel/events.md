@@ -9,7 +9,7 @@ position: 3
 
 # Events
 
-The Telerik UI ExpansionPanel for {{ site.framework }} [exposes some events](/api/kendo.mvc.ui.fluent/expansionpaneleventbuilder) that allow you to control the behavior of the UI component.
+The Telerik UI ExpansionPanel for {{ site.framework }} [exposes some events](/api/kendo.mvc.ui.fluent.expansionpaneleventbuilder) that allow you to control the behavior of the UI component.
 
 For a complete example on the available component events, refer to the [demo on using the events of the ExpansionPanel](https://demos.telerik.com/{{ site.platform }}/expansionpanel/events).
 
@@ -78,5 +78,5 @@ The following example demonstrates how to subscribe to events by a template dele
 
 ## See Also
 
-* [ExpansionPanel Server-Side API for {{ site.framework}}](/api/expansionpanel)
-* [ExpansionPanel Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/expansionpanel)
+* [ExpansionPanel Server-Side API for {{ site.framework}}](/api/kendo.mvc.ui.fluent.expansionpanelbuilder)
+* [ExpansionPanel Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/expansionpanel)

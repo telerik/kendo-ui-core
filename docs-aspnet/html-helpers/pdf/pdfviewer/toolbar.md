@@ -16,7 +16,7 @@ You can also define [custom tools](#custom-tools) in the toolbar that trigger cu
 
 ## Built-In Tools
 
-You can control the number and type of the rendered tools by adding only the desired tools in the [`Items()`](/api/kendo.mvc.ui.fluent/pdfviewertoolbarsettingsbuilder#itemssystemaction) configuration of the `Toolbar`. For the full list of configuration options, refer to the [client-side API of the ToolBar items](https://docs.telerik.com/kendo-ui/api/ui/pdfviewer/configuration/toolbar.items).
+You can control the number and type of the rendered tools by adding only the desired tools in the [`Items()`](/api/kendo.mvc.ui.fluent.pdfviewertoolbarsettingsbuilder#kendo_mvc_ui_fluent_pdfviewertoolbarsettingsbuilder_items_system_action_) configuration of the `Toolbar`. For the full list of configuration options, refer to the [client-side API of the ToolBar items](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pdfviewer/configuration/toolbar.items).
 
 The toolbar of the PDFViewer supports the following built-in tools:
 
@@ -86,7 +86,7 @@ The following example demonstrates basic configuration options for the PDFViewer
 ```
 {% endif %}
 
-The `open`, `download`, and `print` built-in tools are displayed on the right-side of the toolbar (next to the `search` tool) by default. To update the default appearance of these tools and display them as options of a [DropDownList]({% slug htmlhelpers_dropdownlist_aspnetcore%}), which is added as first item in the toolbar, enable the [`ContextMenu`](/api/kendo.mvc.ui.fluent/pdfviewertoolbarsettingsbuilder#contextmenu) option of the `Toolbar` configuration.
+The `open`, `download`, and `print` built-in tools are displayed on the right-side of the toolbar (next to the `search` tool) by default. To update the default appearance of these tools and display them as options of a [DropDownList]({% slug htmlhelpers_dropdownlist_aspnetcore%}), which is added as first item in the toolbar, enable the [`ContextMenu`](/api/kendo.mvc.ui.fluent.pdfviewertoolbarsettingsbuilder#kendo_mvc_ui_fluent_pdfviewertoolbarsettingsbuilder_contextmenu) option of the `Toolbar` configuration.
 
 ```HtmlHelper
     @(Html.Kendo().PDFViewer()
@@ -105,7 +105,7 @@ The `open`, `download`, and `print` built-in tools are displayed on the right-si
 ```
 {% endif %}
 
-You can also use the [`add()`](https://docs.telerik.com/kendo-ui/api/ui/toolbar/methods/add) and [`remove()`](https://docs.telerik.com/kendo-ui/api/ui/toolbar/methods/remove) client-side API methods to programmatically manage the rendered tools in the PDFViewer.
+You can also use the [`add()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/toolbar/methods/add) and [`remove()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/toolbar/methods/remove) client-side API methods to programmatically manage the rendered tools in the PDFViewer.
 
 ```HtmlHelper
     @(Html.Kendo().PDFViewer()
@@ -209,8 +209,8 @@ The following example demonstrates how to add a custom tool to the toolbar.
 ## See Also
 
 * [Basic Usage of the PDFViewer HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pdfviewer/index)
-* [Client-Side API Reference of the ToolBar for {{ site.framework }}](https://docs.telerik.com/kendo-ui/api/ui/toolbar)
-* [Server-Side API Reference of the PDFViewer for {{ site.framework }}](/api/pdfviewer)
+* [Client-Side API Reference of the ToolBar for {{ site.framework }}](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/toolbar)
+* [Server-Side API Reference of the PDFViewer for {{ site.framework }}](/api/kendo.mvc.ui.fluent.pdfviewerbuilder)
 {% if site.core %}
-* [Server-Side TagHelper API Reference of the PDFViewer for {{ site.framework }}](/api/taghelpers/pdfviewer)
+* [Server-Side TagHelper API Reference of the PDFViewer for {{ site.framework }}](/api/kendo.mvc.taghelpers.pdfviewertaghelper)
 {% endif %}

@@ -58,7 +58,7 @@ When selecting a data binding approach for the Chart Wizard, evaluate the follow
 
 ## See Also
 
-* [Server-Side API of the Chart Wizard HtmlHelper](/api/chartwizard)
+* [Server-Side API of the Chart Wizard HtmlHelper](/api/kendo.mvc.ui.fluent.chartwizardbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Chart Wizard TagHelper](/api/taghelpers/chartwizard)
+* [Server-Side API of the Chart Wizard TagHelper](/api/kendo.mvc.taghelpers.chartwizardtaghelper)
 {% endif %}

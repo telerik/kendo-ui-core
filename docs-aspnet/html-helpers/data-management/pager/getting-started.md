@@ -29,7 +29,7 @@ Optionally, you can structure the document by adding the desired HTML elements l
 
 The DataSource will consume data from a remote end point. By configuring the `PageSize` of the DataSource, the number of available pages will be determined by the count of the available data items divided by the page size.
 
-For more information about the DataSource component, visit the [Getting Started with the DataSource](https://docs.telerik.com/aspnet-core/html-helpers/datasource/getting-started) article.
+For more information about the DataSource component, visit the [Getting Started with the DataSource](https://www.telerik.com/aspnet-core-ui/documentation/html-helpers/datasource/getting-started) article.
 
 ```HtmlHelper
 	@using Kendo.Mvc.UI
@@ -106,8 +106,8 @@ Use the Pager HtmlHelper {% if site.core %}or TagHelper{% endif %} to configure 
 
 ## (Optional) Visualize the Data Items
 
-* Use a [Kendo template](https://docs.telerik.com/kendo-ui/framework/templates/overview) to configure the appearance of the data items.
-* Subscribe to the [`Change` event](https://docs.telerik.com/kendo-ui/api/data/datasource/events/change) of the DataSource to render any changes to the data.
+* Use a [Kendo template](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview) to configure the appearance of the data items.
+* Subscribe to the [`Change` event](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/datasource/events/change) of the DataSource to render any changes to the data.
 
 ```HtmlHelper
 <script type="text/x-kendo-tmpl" id="template">
@@ -289,7 +289,7 @@ Referencing existing instances allows you to build on top of their configuration
     </script>
     ```
 
-1. Use the [Pager client-side API](https://docs.telerik.com/kendo-ui/api/ui/pager#methods) to control the behavior of the widget. In this example, you will hide one of the Pager columns by using `hideColumn` method.
+1. Use the [Pager client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pager#methods) to control the behavior of the widget. In this example, you will hide one of the Pager columns by using `hideColumn` method.
 
     ```JS script
     <script>
@@ -320,6 +320,6 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Pager for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pager)
-* [Pager client-side API](https://docs.telerik.com/kendo-ui/api/ui/pager)
-* [Pager server-side API](/api/pager)
+* [Pager client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pager)
+* [Pager server-side API](/api/kendo.mvc.ui.fluent.pagerbuilder)
 * [Knowledge Base Section](/knowledge-base)

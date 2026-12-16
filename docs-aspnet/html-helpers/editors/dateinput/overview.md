@@ -61,10 +61,10 @@ As of the 2024 Q4 Release the {{ site.framework }} DateInput is compatible with 
 
 ## Functionality and Features
 
-* [Appearance](https://docs.telerik.com/{{ site.platform }}/html-helpers/editors/dateinput/appearance)&mdash;You are able to customize the appearance of the DateInput by configuring its size, fill mode, and border radius.
-* [Floating Label](https://docs.telerik.com/{{ site.platform }}/html-helpers/editors/dateinput/floating-label)&mdash;You can configure a floating label placeholder text for the DateInput. This label will float above that field and remain visible once the user starts interacting with that input.
-* [Globalization](https://docs.telerik.com/{{ site.platform }}/html-helpers/editors/dateinput/globalization/localization)&mdash;You can employ globalization which adjusts the date formats (localization) and adapts the component to specific cultures (internationalization and right-to-left support).
-* [Accessibility](https://docs.telerik.com/{{ site.platform }}/html-helpers/editors/dateinput/accessibility/overview)&mdash;The DateInput is accessible by screen readers and provides WAI-ARIA, Section 508, WCAG 2.2, and keyboard support.
+* [Appearance]({{ site.product_url }}/documentation/html-helpers/editors/dateinput/appearance)&mdash;You are able to customize the appearance of the DateInput by configuring its size, fill mode, and border radius.
+* [Floating Label]({{ site.product_url }}/documentation/html-helpers/editors/dateinput/floating-label)&mdash;You can configure a floating label placeholder text for the DateInput. This label will float above that field and remain visible once the user starts interacting with that input.
+* [Globalization]({{ site.product_url }}/documentation/html-helpers/editors/dateinput/globalization/localization)&mdash;You can employ globalization which adjusts the date formats (localization) and adapts the component to specific cultures (internationalization and right-to-left support).
+* [Accessibility]({{ site.product_url }}/documentation/html-helpers/editors/dateinput/accessibility/overview)&mdash;The DateInput is accessible by screen readers and provides WAI-ARIA, Section 508, WCAG 2.2, and keyboard support.
 * [Automatic Correction]({% slug htmlhelpers_dateinput_autocorrect_aspnetcore %})&mdash;You can configure whether the component will autocorrect the user's input when the `Min` and `Max` values are set.
 
 ## Next Steps
@@ -79,6 +79,6 @@ As of the 2024 Q4 Release the {{ site.framework }} DateInput is compatible with 
 ## See Also
 
 * [Using the API of the DateInput HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dateinput/api)
-* [Client-Side API of the DateInput](https://docs.telerik.com/kendo-ui/api/ui/dateinput)
-* [Server-Side API](/api/dateinput)
+* [Client-Side API of the DateInput](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/dateinput)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.dateinputbuilder)
 * [Knowledge Base Section](/knowledge-base)

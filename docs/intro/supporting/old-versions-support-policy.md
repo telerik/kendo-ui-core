@@ -29,8 +29,8 @@ Bug fixes are then implemented in the product by the Development team and later 
 To get a bug fix, you have to upgrade your project to the same release as the release that contains the fix, or later.
 
 * [Upgrading your Kendo UI for jQuery project (new script or style referral)]({% slug hosting_kendoui %})
-* [Upgrading your Telerik&reg; UI for ASP.NET MVC project](https://docs.telerik.com/aspnet-mvc/introduction#upgrade)
-* [Upgrading your Telerik&reg; UI for ASP.NET Core project](https://docs.telerik.com/aspnet-core/introduction#upgrade)
+* [Upgrading your Telerik&reg; UI for ASP.NET MVC project](https://www.telerik.com/aspnet-mvc/documentation/introduction#upgrade)
+* [Upgrading your Telerik&reg; UI for ASP.NET Core project](https://www.telerik.com/aspnet-core-ui/documentation/introduction#upgrade)
 
 If a workaround for an earlier version is technically feasible, you may be provided with such in the ticketing system. However, Progress Software Corporation cannot guarantee that bug fixes in earlier versions will be available and cannot give warranty for any workarounds that are provided.
 

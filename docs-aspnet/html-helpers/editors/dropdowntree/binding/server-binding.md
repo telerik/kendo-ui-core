@@ -97,7 +97,7 @@ To configure the DropDownTree for local data binding, follow the next steps:
 
 ## Mapping Objects to DropDownTreeItemModels
 
-When using local binding, map a custom model collection to a collection of `DropDownTreeItemModel` by using the [`BindTo()`](/api/kendo.mvc.ui.fluent/dropdowntreebuilder#bindtosystemcollectionsienumerablesystemaction) overload. By default, the items are serialized with the default JSON configuration of the [DropDownTree items]({% slug htmlhelpers_dropdowntree_items_aspnetcore %}). When an initial value is set or the `DropDownTreeFor(m=>m)` overload is used and the `DataTextField` and `DataValueField` of the mapped objects differ from the default `text` and `value` fields, configure the `DataTextField` and `DataValueField` options to ensure proper model binding.
+When using local binding, map a custom model collection to a collection of `DropDownTreeItemModel` by using the [`BindTo()`](/api/kendo.mvc.ui.fluent.dropdowntreebuilder#kendo_mvc_ui_fluent_dropdowntreebuilder_bindto_system_collections_ienumerable_system_action_) overload. By default, the items are serialized with the default JSON configuration of the [DropDownTree items]({% slug htmlhelpers_dropdowntree_items_aspnetcore %}). When an initial value is set or the `DropDownTreeFor(m=>m)` overload is used and the `DataTextField` and `DataValueField` of the mapped objects differ from the default `text` and `value` fields, configure the `DataTextField` and `DataValueField` options to ensure proper model binding.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI.Fluent
@@ -197,8 +197,8 @@ public class CategoryItem
 ## See Also
 
 * [Local Data Binding by the DropDownTree for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdowntree/local-data-binding)
-* [Server-Side API of the DropDownTree HtmlHelper](/api/dropdowntree)
+* [Server-Side API of the DropDownTree HtmlHelper](/api/kendo.mvc.ui.fluent.dropdowntreebuilder)
 {% if site.core %}
-* [Server-Side API of the DropDownTree TagHelper](/api/taghelpers/dropdowntree)
+* [Server-Side API of the DropDownTree TagHelper](/api/kendo.mvc.taghelpers.dropdowntreetaghelper)
 {% endif %}
 

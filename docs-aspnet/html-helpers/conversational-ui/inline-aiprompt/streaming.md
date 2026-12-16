@@ -75,8 +75,8 @@ To enable streaming in the InlineAIPrompt component, follow these steps:
 ## See Also
 
 * [Using the API of the InlineAIPrompt for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/inlineaiprompt/api)
-* [Client-Side API of the InlineAIPrompt](https://docs.telerik.com/kendo-ui/api/ui/inlineaiprompt)
-* [Server-Side API of the InlineAIPrompt](/api/inlineaiprompt)
+* [Client-Side API of the InlineAIPrompt](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/inlineaiprompt)
+* [Server-Side API of the InlineAIPrompt](/api/kendo.mvc.ui.fluent.inlineaipromptbuilder)
 {% if site.core %}
-* [Server-Side API of the InlineAIPrompt TagHelper](/api/taghelpers/inlineaiprompt)
+* [Server-Side API of the InlineAIPrompt TagHelper](/api/kendo.mvc.taghelpers.inlineaiprompttaghelper)
 {% endif %}

@@ -56,4 +56,4 @@ To bind the Menu to a sitemap, follow the next steps:
 ## See Also
 
 * [SiteMap Binding by the Menu for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/menu/sitemapbinding)
-* [Server-Side API of the Menu](/api/menu)
+* [Server-Side API of the Menu](/api/kendo.mvc.ui.fluent.menubuilder)

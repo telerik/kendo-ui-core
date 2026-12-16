@@ -28,7 +28,7 @@ The configuration wizard handles the following tasks:
 
 ## Theme Selection
 
-The **Theme Selection** page enables you to change the [visual theme](https://docs.telerik.com/kendo-ui/styles-and-layout/appearance-styling#getting-started) of your {{ site.product }} application.
+The **Theme Selection** page enables you to change the [visual theme](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/appearance-styling#getting-started) of your {{ site.product }} application.
 
 {% if site.core %}
 ![{{ site.product_short }} Visual theme configuration page of the Project Configuration Wizard](../vs-integration/images/configure-project.png)
@@ -44,7 +44,7 @@ The **Project Settings** page allows you to modify the project settings by confi
 
 - **Render Right-To-Left**&mdash;Updates the master page with the right-to-left (RTL) support class and adds a CSS reference for RTL styles.
 - **Copy Global Resources**&mdash;Copies the localization files to {% if site.core %}`~/wwwroot/lib/kendo-ui/js/messages`{% else %}`~/Scripts/kendo/{version}/cultures`{% endif %}.
-- **Use CDN Support**&mdash;Enables or disables the [Kendo UI CDN support](https://docs.telerik.com/kendo-ui/intro/installation/cdn-service).
+- **Use CDN Support**&mdash;Enables or disables the [Kendo UI CDN support](https://www.telerik.com/kendo-jquery-ui/documentation/intro/installation/cdn-service).
 
 {% if site.core %}
 ![{{ site.product_short }} Project settings configuration page of the Project Configuration Wizard](../vs-integration/images/settings.png)

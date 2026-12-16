@@ -183,5 +183,5 @@ public class SampleData
 * [Basic Usage of the Filter TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/filter/tag-helper)
 * [Filter in Razor Pages]({% slug razorpages_filterhelper_aspnetcore %})
 {% endif %}
-* [Filter Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/filter)
-* [Filter Server-Side API](/api/filter)
+* [Filter Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/filter)
+* [Filter Server-Side API](/api/kendo.mvc.ui.fluent.filterbuilder-1)

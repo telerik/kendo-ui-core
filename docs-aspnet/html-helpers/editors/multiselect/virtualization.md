@@ -216,4 +216,4 @@ The UI virtualization technique uses a fixed amount of list items in the popup l
 ## See Also
 
 * [Virtualization by the MultiSelect HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multiselect/virtualization)
-* [Server-Side API](/api/multiselect)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.multiselectbuilder)

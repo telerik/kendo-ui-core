@@ -51,9 +51,9 @@ To disable a specific button, use the `Enabled` option within the button configu
 
 ## See Also
 
-* [Server-Side API of the PromptBox HtmlHelper](/api/promptbox)
+* [Server-Side API of the PromptBox HtmlHelper](/api/kendo.mvc.ui.fluent.promptboxbuilder)
 {% if site.core %}
-* [Server-Side API of the PromptBox TagHelper](/api/taghelpers/promptbox)
+* [Server-Side API of the PromptBox TagHelper](/api/kendo.mvc.taghelpers.promptboxtaghelper)
 {% endif %}
 * [JavaScript API Reference of the PromptBox](/api/ui/promptbox)
 * [PromptBox Appearance]({% slug htmlhelpers_promptbox_appearance_aspnetcore %})

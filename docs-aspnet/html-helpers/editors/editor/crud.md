@@ -14,7 +14,7 @@ The following example demonstrates how to save, read, update, and delete text co
 For a runnable project, refer to [this GitHub repository](https://github.com/telerik/ui-for-aspnet-core-examples). The previously linked example assumes you have Telerik UI for ASP.NET Core and Entity framework installed and a local database set up.
 
 
-> This code has no applied XSS attack prevention and it is the responsibility of the developer to manage these security risks. For more information, refer to the article on [preventing cross-site scripting](https://docs.telerik.com/kendo-ui/controls/editor/preventing-xss).
+> This code has no applied XSS attack prevention and it is the responsibility of the developer to manage these security risks. For more information, refer to the article on [preventing cross-site scripting](https://www.telerik.com/kendo-jquery-ui/documentation/controls/editor/preventing-xss).
 
 {% if site.core %}
 The following Core example demonstrates how to define the database model.
@@ -458,4 +458,4 @@ Use the same form pattern for `Edit.cshtml`, replacing the submit text with `Sav
 
 ## See Also
 
-* [Server-Side API](/api/editor)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.editorbuilder)

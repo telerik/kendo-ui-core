@@ -13,7 +13,7 @@ The Telerik UI for {{ site.framework }} Map marker exposes the ability to bind i
 
 ## Configuration
 
-To enable the remote data operations for the markers, use the [`DataSource()`](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/maplayerbuilder#datasourcesystemaction) configuration method. The specified remote service must return an array of objects with a `Location` and an optional `Title` field. 
+To enable the remote data operations for the markers, use the [`DataSource()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.maplayerbuilder#kendo_mvc_ui_fluent_maplayerbuilder_datasource_system_action_) configuration method. The specified remote service must return an array of objects with a `Location` and an optional `Title` field.
 
 > The location field must be an array with two numbers&mdash;`Latitude` and `Longitude` in decimal degrees.
 
@@ -98,4 +98,4 @@ The following example demonstrates how to configure the markers for remote data 
 ## See Also
 
 * [Markers Binding to Remote Data HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/map/remote-markers)
-* [Server-Side API of the Map for {{ site.framework }}](/api/map)
+* [Server-Side API of the Map for {{ site.framework }}](/api/kendo.mvc.ui.fluent.mapbuilder)

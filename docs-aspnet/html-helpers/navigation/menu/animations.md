@@ -155,9 +155,9 @@ The example below shows how to configure the opening animation and use the `Reve
 ## See Also
 
 * [Using Animations in the Menu (Demo)](https://demos.telerik.com/{{ site.platform }}/menu/animation)
-* [Server-Side API of the Menu HtmlHelper](/api/menu)
+* [Server-Side API of the Menu HtmlHelper](/api/kendo.mvc.ui.fluent.menubuilder)
 {% if site.core %}
-* [Server-Side API of the Menu TagHelper](/api/taghelpers/menu)
+* [Server-Side API of the Menu TagHelper](/api/kendo.mvc.taghelpers.menutaghelper)
 {% endif %}
-* [Client-Side API of the Menu](https://docs.telerik.com/kendo-ui/api/ui/menu)
+* [Client-Side API of the Menu](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/menu)
 

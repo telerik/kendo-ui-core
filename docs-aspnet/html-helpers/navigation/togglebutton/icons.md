@@ -22,7 +22,7 @@ Use only one of them with a particular ToggleButton instance. If you define mult
 
 ### Icon
 
-The `Icon()` method displays the appropriate [Kendo UI for jQuery font icon](https://docs.telerik.com/kendo-ui/styles-and-layout/icons-web) as a content of a `<spn> :before` pseudo element. The ToggleButton enables you to completely omit any text to be specified for its contents.
+The `Icon()` method displays the appropriate [Kendo UI for jQuery font icon](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/icons-web) as a content of a `<spn> :before` pseudo element. The ToggleButton enables you to completely omit any text to be specified for its contents.
 
 ```HtmlHelper
 	@(Html.Kendo().ToggleButton()
@@ -102,4 +102,4 @@ Image icons are applied by using the `ImageUrl()` method and are displayed as an
 ## See Also
 
 * [Adding Images to the ToggleButton HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/togglebutton/images)
-* [Server-Side API](/api/togglebutton)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.togglebuttonbuilder)

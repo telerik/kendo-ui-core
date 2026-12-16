@@ -9,7 +9,7 @@ position: 3
 
 # Declarative Initialization
 
-By default, the HTML and Tag Helpers output an initialization script after the helper's HTML markup. However, this behavior may not always be desirable. For instance, when the [Content Security Policy (CSP)](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP) is enabled, the inline scripts are blocked, or when the components are nested within each other and are loaded through [Kendo UI templates](https://docs.telerik.com/kendo-ui/framework/templates/overview), and more. In such scenarios, you can switch to declarative component initialization, where the component serializes an MVVM declarative configuration instead of an inline initialization script.
+By default, the HTML and Tag Helpers output an initialization script after the helper's HTML markup. However, this behavior may not always be desirable. For instance, when the [Content Security Policy (CSP)](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP) is enabled, the inline scripts are blocked, or when the components are nested within each other and are loaded through [Kendo UI templates](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview), and more. In such scenarios, you can switch to declarative component initialization, where the component serializes an MVVM declarative configuration instead of an inline initialization script.
 
 > Currently, the declarative initialization is supported only when using HTML Helpers.
 
@@ -22,7 +22,7 @@ Object and array values in declarative `data-*` configuration must use valid JSO
 To enable the declarative initialization:
 
 1. Add the `UseMvvmInitialization()` method in the HTML Helper declaration. This option will instruct the respective component to serialize its helper declaration as an MVVM declarative configuration.
-1. Call the <a href="https://docs.telerik.com/kendo-ui/api/kendo/methods/bind" target="_blank">`kendo.bind()`</a> method after the component's definition by passing the jQuery selector of the element that wraps the helper declaration or the `Name()` of the component. It is important to call the `kendo.bind()` in the `$(document).ready()` function.
+1. Call the <a href="https://www.telerik.com/kendo-jquery-ui/documentation/api/kendo/methods/bind" target="_blank">`kendo.bind()`</a> method after the component's definition by passing the jQuery selector of the element that wraps the helper declaration or the `Name()` of the component. It is important to call the `kendo.bind()` in the `$(document).ready()` function.
 
 The following example illustrates the generated declarative configuration of a [TextBox]({% slug htmlhelpers_overview_textbox %}) component when declarative initialization is enabled:
 
@@ -63,24 +63,24 @@ The following table provides a list of the Telerik UI for {{ site.framework }} c
 
 | Component | Documentation |
 |-----------|---------------|
-| AutoComplete | [AutoComplete Overview](https://docs.telerik.com/{{site.platform}}/html-helpers/editors/autocomplete/overview) |
-| ColorPicker | [ColorPicker Overview](https://docs.telerik.com/{{site.platform}}/html-helpers/editors/colorpicker/overview) |
-| ComboBox | [ComboBox Overview](https://docs.telerik.com/{{site.platform}}/html-helpers/editors/combobox/overview) |
-| DateInput | [DateInput Overview](https://docs.telerik.com/{{site.platform}}/html-helpers/editors/dateinput/overview) |
-| DatePicker | [DatePicker Overview](https://docs.telerik.com/{{site.platform}}/html-helpers/editors/datepicker/overview) |
-| DateRangePicker | [DateRangePicker Overview](https://docs.telerik.com/{{site.platform}}/html-helpers/editors/daterangepicker/overview) |
-| DateTimePicker | [DateTimePicker Overview](https://docs.telerik.com/{{site.platform}}/html-helpers/editors/datetimepicker/overview) |
-| DropDownList | [DropDownList Overview](https://docs.telerik.com/{{site.platform}}/html-helpers/editors/dropdownlist/overview) |
-| DropDownTree | [DropDownTree Overview](https://docs.telerik.com/{{site.platform}}/html-helpers/editors/dropdowntree/overview) |
-| FlatColorPicker | [FlatColorPicker Overview](https://docs.telerik.com/{{site.platform}}/html-helpers/editors/flatcolorpicker/overview) |
-| MaskedTextBox | [MaskedTextBox Overview](https://docs.telerik.com/{{site.platform}}/html-helpers/editors/maskedtextbox/overview) |
-| MultiSelect | [MultiSelect Overview](https://docs.telerik.com/{{site.platform}}/html-helpers/editors/multiselect/overview) |
-| NumericTextBox | [NumericTextBox Overview](https://docs.telerik.com/{{site.platform}}/html-helpers/editors/numerictextbox/overview) |
-| TextArea | [TextArea Overview](https://docs.telerik.com/{{site.platform}}/html-helpers/editors/textarea/overview) |
-| TextBox | [TextBox Overview](https://docs.telerik.com/{{site.platform}}/html-helpers/editors/textbox/overview) |
-| TimeDurationPicker | [TimeDurationPicker Overview](https://docs.telerik.com/{{site.platform}}/html-helpers/editors/timedurationpicker/overview) |
-| TimePicker | [TimePicker Overview](https://docs.telerik.com/{{site.platform}}/html-helpers/editors/timepicker/overview) |
-| Upload | [Upload Overview](https://docs.telerik.com/{{site.platform}}/html-helpers/editors/upload/overview) |
+| AutoComplete | [AutoComplete Overview]({{ site.product_url }}/documentation/html-helpers/editors/autocomplete/overview) |
+| ColorPicker | [ColorPicker Overview]({{ site.product_url }}/documentation/html-helpers/editors/colorpicker/overview) |
+| ComboBox | [ComboBox Overview]({{ site.product_url }}/documentation/html-helpers/editors/combobox/overview) |
+| DateInput | [DateInput Overview]({{ site.product_url }}/documentation/html-helpers/editors/dateinput/overview) |
+| DatePicker | [DatePicker Overview]({{ site.product_url }}/documentation/html-helpers/editors/datepicker/overview) |
+| DateRangePicker | [DateRangePicker Overview]({{ site.product_url }}/documentation/html-helpers/editors/daterangepicker/overview) |
+| DateTimePicker | [DateTimePicker Overview]({{ site.product_url }}/documentation/html-helpers/editors/datetimepicker/overview) |
+| DropDownList | [DropDownList Overview]({{ site.product_url }}/documentation/html-helpers/editors/dropdownlist/overview) |
+| DropDownTree | [DropDownTree Overview]({{ site.product_url }}/documentation/html-helpers/editors/dropdowntree/overview) |
+| FlatColorPicker | [FlatColorPicker Overview]({{ site.product_url }}/documentation/html-helpers/editors/flatcolorpicker/overview) |
+| MaskedTextBox | [MaskedTextBox Overview]({{ site.product_url }}/documentation/html-helpers/editors/maskedtextbox/overview) |
+| MultiSelect | [MultiSelect Overview]({{ site.product_url }}/documentation/html-helpers/editors/multiselect/overview) |
+| NumericTextBox | [NumericTextBox Overview]({{ site.product_url }}/documentation/html-helpers/editors/numerictextbox/overview) |
+| TextArea | [TextArea Overview]({{ site.product_url }}/documentation/html-helpers/editors/textarea/overview) |
+| TextBox | [TextBox Overview]({{ site.product_url }}/documentation/html-helpers/editors/textbox/overview) |
+| TimeDurationPicker | [TimeDurationPicker Overview]({{ site.product_url }}/documentation/html-helpers/editors/timedurationpicker/overview) |
+| TimePicker | [TimePicker Overview]({{ site.product_url }}/documentation/html-helpers/editors/timepicker/overview) |
+| Upload | [Upload Overview]({{ site.product_url }}/documentation/html-helpers/editors/upload/overview) |
 
 ## See Also
 

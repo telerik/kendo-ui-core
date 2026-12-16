@@ -98,7 +98,7 @@ These templates are available in the C# and VB language-specific nodes of the di
 
 The following additional project templates are also available:
 
-* [C# Telerik ASP.NET Core MVC application](https://docs.telerik.com/aspnet-core/introduction)
+* [C# Telerik ASP.NET Core MVC application](https://www.telerik.com/aspnet-core-ui/documentation/introduction)
 * [Kendo UI ASP.NET MVC 5 application]({% slug newprojectwizard_visualstudio_kendoui %})
 
 The ASP.NET project wizard also contains the Telerik UI for ASP.NET MVC web application.

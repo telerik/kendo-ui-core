@@ -163,9 +163,9 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Integrating the Avatar for {{ site.framework }} into a Grid (Demo)](https://demos.telerik.com/{{ site.platform }}/avatar/gridintegration)
-* [Client-Side API of the Avatar](https://docs.telerik.com/kendo-ui/api/ui/avatar)
-* [Server-Side API of the Avatar HtmlHelper](/api/avatar)
+* [Client-Side API of the Avatar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/avatar)
+* [Server-Side API of the Avatar HtmlHelper](/api/kendo.mvc.ui.fluent.avatarbuilder)
 {% if site.core %}
-* [Server-Side API of the Avatar TagHelper](/api/taghelpers/avatar)
+* [Server-Side API of the Avatar TagHelper](/api/kendo.mvc.taghelpers.avatartaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

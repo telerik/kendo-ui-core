@@ -47,7 +47,7 @@ To enable the multiple row selection, set the `Mode` option of the `Selectable` 
 ```
 {% endif %}
 
-> As of the 2022 R3 release, the [`Change`](https://docs.telerik.com/{{ site.platform }}/api/kendo.mvc.ui.fluent/treelisteventbuilder#changesystemstring) event will now be fired only when Selection/Deselection is performed.
+> As of the 2022 R3 release, the [`Change`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.treelisteventbuilder#kendo_mvc_ui_fluent_treelisteventbuilder_change_system_func_system_object_system_object_) event will now be fired only when Selection/Deselection is performed.
 
 ## Cell Selection
 
@@ -85,10 +85,10 @@ To enable checkbox selection, add a column to the `columns` collection of the Tr
 
 > The TreeList does not support the simultaneous usage of the built-in checkbox-column selection and the selection which is enabled through the `Selectable` option.
 
-To get the currently selected items, you can use the [TreeList client-side API](https://docs.telerik.com/kendo-ui/api/ui/treelist#methods). The following example demonstrates how to access and store the data items of the selected TreeList items.
+To get the currently selected items, you can use the [TreeList client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treelist#methods). The following example demonstrates how to access and store the data items of the selected TreeList items.
 
- 1. Call the [`select()` client-side API method](https://docs.telerik.com/kendo-ui/api/ui/treelist/methods/select).  The method will return an array with the elements of the selected items.
- 1. Loop through the selected items and call the [dataItem()](https://docs.telerik.com/kendo-ui/api/ui/treelist/methods/dataitem) method for each element to access the data item.
+ 1. Call the [`select()` client-side API method](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treelist/methods/select).  The method will return an array with the elements of the selected items.
+ 1. Loop through the selected items and call the [dataItem()](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treelist/methods/dataitem) method for each element to access the data item.
 
 ```JS script
     var treeListWidget = $("#treeList").data("kendoTreeList"); // Get a reference to the defined TreeList component.
@@ -174,4 +174,4 @@ In some scenarios, the specified TreeList rows must be selected by default. The 
 ## See Also
 
 * [Selection of the TreeList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treelist/checkbox-selection)
-* [Server-Side API](/api/treelist)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)

@@ -149,4 +149,4 @@ You can configure the ComboBox to get its data from a remote source by making an
 
 ## See Also
 
-* [Server-Side API](/api/combobox)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.comboboxbuilder)

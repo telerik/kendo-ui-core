@@ -189,7 +189,7 @@ public JsonResult Get_Employees([DataSourceRequest] DataSourceRequest request, i
 
 ## 5. Handle the DropDownTree Events
 
-The DropDownTree [exposes various events](/api/kendo.mvc.ui.fluent/dropdowntreeeventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `DataBound` event of the DropDownTree.
+The DropDownTree [exposes various events](/api/kendo.mvc.ui.fluent.dropdowntreeeventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `DataBound` event of the DropDownTree.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -246,7 +246,7 @@ To use the client-side API of the DropDownTree and build on top of its initial c
     </script>
     ```
 
-1. Use the [DropDownTree client-side API](https://docs.telerik.com/kendo-ui/api/ui/dropdowntree#methods) to control the behavior of the widget. In this example, you will use the `open` method to open the popup of the DropDownTree programmatically.
+1. Use the [DropDownTree client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/dropdowntree#methods) to control the behavior of the widget. In this example, you will use the `open` method to open the popup of the DropDownTree programmatically.
 
     ```JS script
     <script>
@@ -278,6 +278,6 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Using the API of the DropDownTree for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdowntree/api)
-* [Client-Side API of the DropDownTree](https://docs.telerik.com/kendo-ui/api/ui/dropdowntree)
-* [Server-Side API of the DropDownTree](/api/dropdowntree)
+* [Client-Side API of the DropDownTree](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/dropdowntree)
+* [Server-Side API of the DropDownTree](/api/kendo.mvc.ui.fluent.dropdowntreebuilder)
 * [Knowledge Base Section](/knowledge-base)

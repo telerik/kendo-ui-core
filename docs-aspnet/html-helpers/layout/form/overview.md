@@ -132,4 +132,4 @@ Similar to the [`Html.BeginForm`](https://learn.microsoft.com/en-us/dotnet/api/s
 ## See Also
 
 * [Using the API of the Form for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/form/api)
-* [Server-Side API](/api/form)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.formbuilder-1)

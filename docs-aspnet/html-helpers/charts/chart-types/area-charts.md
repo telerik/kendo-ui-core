@@ -96,7 +96,7 @@ The configuration from the previous example results in the following Area Chart.
 
 ## Configuring the Line Styles
 
-The Area Charts support the rendering of lines between points by using different styles. You can set the supported styles through the [`line.style`](https://docs.telerik.com/kendo-ui/api/dataviz/ui/chart/configuration/series.line#series.line.style) option.
+The Area Charts support the rendering of lines between points by using different styles. You can set the supported styles through the [`line.style`](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/chart/configuration/series.line#series.line.style) option.
 
 The Area Chart supports the following styles:
 
@@ -113,4 +113,4 @@ The following image displays a smooth-line Area Chart.
 ## See Also
 
 * [Basic Usage of the Area Chart for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/area-charts/index)
-* [Server-Side API](/api/chart)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)

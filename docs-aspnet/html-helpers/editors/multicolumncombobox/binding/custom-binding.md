@@ -54,8 +54,8 @@ You can use a custom DataSource and bind the MultiColumnComboBox to a `ToDataSou
                     })
                     .Schema(schema =>
                     {
-                        schema.Data("Data") // Define the [data](https://docs.telerik.com/kendo-ui/api/data/datasource#configuration-schema.data) option.
-                            .Total("Total"); // Define the [total](https://docs.telerik.com/kendo-ui/api/data/datasource#configuration-schema.total) option.
+                        schema.Data("Data") // Define the [data](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/datasource#configuration-schema.data) option.
+                            .Total("Total"); // Define the [total](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/datasource#configuration-schema.total) option.
                     });
             })
         )
@@ -186,5 +186,5 @@ The MultiColumnComboBox has a default event handler for the `Data` callback of t
 ## See Also
 
 * [Basic Usage of the MultiColumnComboBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multicolumncombobox/index)
-* [MultiColumnComboBoxBuilder Server-Side API](/api/kendo.mvc.ui.fluent/multicolumncomboboxbuilder)
-* [MultiColumnComboBox Server-Side API](/api/multicolumncombobox)
+* [MultiColumnComboBoxBuilder Server-Side API](/api/kendo.mvc.ui.fluent.multicolumncomboboxbuilder)
+* [MultiColumnComboBox Server-Side API](/api/kendo.mvc.ui.fluent.multicolumncomboboxbuilder)

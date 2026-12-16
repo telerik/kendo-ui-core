@@ -98,7 +98,7 @@ In this step, you will initialize the PivotGridV2 from the empty `<div>` element
 
 ## 3. Initialize the Configurator, Configurator Button, and Container
 
-In this step, you will initialize the [PivotConfiguratorV2](https://docs.telerik.com/kendo-ui/controls/pivotgridv2/binding/configurator) from the empty `<div>` element with id `configurator`.
+In this step, you will initialize the [PivotConfiguratorV2](https://www.telerik.com/kendo-jquery-ui/documentation/controls/pivotgridv2/binding/configurator) from the empty `<div>` element with id `configurator`.
 
 Next, you will initialize the configurator button from the empty `<div>` element with the id `pivotbutton`. The purpose of the button is to enable the user to hide and show the configurator.
 
@@ -122,7 +122,7 @@ Lastly, you will initialize the container button from the `<div>` element with i
 
 With the above steps completed, you can now start populating the components with data. In this example, we are going to use an array of objects that is loaded from [this location](https://demos.telerik.com/kendo-ui/content/shared/js/countries-revenue.js).
 
-First, configure the [`dataSource`](https://docs.telerik.com/kendo-ui/api/data/pivotdatasourcev2) in the PivotGridV2 component. 
+First, configure the [`dataSource`](https://www.telerik.com/kendo-jquery-ui/documentation/api/data/pivotdatasourcev2) in the PivotGridV2 component.
 
 ```javascript
     var data = products; // The products are fetched from the above link.

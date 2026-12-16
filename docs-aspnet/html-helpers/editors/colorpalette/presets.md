@@ -155,4 +155,4 @@ The result from the configuration is :
 ## See Also
 
 * [Palette Presets of the ColorPalette (Demo)](https://demos.telerik.com/{{ site.platform }}/colorpalette/palette-presets)
-* [JavaScript API Reference of the ColorPalette](https://docs.telerik.com/kendo-ui/api/ui/colorpalette)
+* [JavaScript API Reference of the ColorPalette](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/colorpalette)

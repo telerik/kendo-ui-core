@@ -46,4 +46,4 @@ Use the `Format Painter` option of the Editor to quickly apply the same formatti
 ## See Also
 
 * [Format Painter in the Editor HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/editor/format-painter)
-* [Server-Side API](/api/editor)
+* [Server-Side API](/api/kendo.mvc.ui.fluent.editorbuilder)

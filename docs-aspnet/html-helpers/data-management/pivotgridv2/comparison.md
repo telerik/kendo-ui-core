@@ -62,4 +62,4 @@ The following list summarizes the key benefits of the new PivotGridV2:
 ## See Also
 
 * [Basic Usage of the PivotGridV2 (Demo)](https://demos.telerik.com/{{ site.platform }}/pivotgridv2/index)
-* [PivotGridV2 JavaScript API Reference](https://docs.telerik.com/kendo-ui/api/ui/pivotgridv2)
+* [PivotGridV2 JavaScript API Reference](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pivotgridv2)

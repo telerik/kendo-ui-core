@@ -9,7 +9,7 @@ position: 6
 
 # Events
 
-The Telerik UI PanelBar for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent/panelbareventbuilder) that allow you to control and customize the behavior of the UI component.
+The Telerik UI PanelBar for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent.panelbareventbuilder) that allow you to control and customize the behavior of the UI component.
 
 For a complete example on basic PanelBar events, refer to the [demo on using the events of the PanelBar](https://demos.telerik.com/{{ site.platform }}/panelbar/events).
 
@@ -129,5 +129,5 @@ The following example demonstrates how to subscribe to events by a handler name.
 ## See Also
 
 * [Using the API of the PanelBar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/panelbar/api)
-* [PanelBar Server-Side API](/api/panelbar)
-* [PanelBar Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/panelbar)
+* [PanelBar Server-Side API](/api/kendo.mvc.ui.fluent.panelbarbuilder)
+* [PanelBar Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/panelbar)

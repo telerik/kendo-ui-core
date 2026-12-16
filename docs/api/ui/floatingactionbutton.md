@@ -172,7 +172,7 @@ How to set up background fill for a floating action button in Kendo UI? Configur
 
 Specifies the name for an existing icon in a Kendo UI theme that is rendered in the FloatingActionButton.
 
-See [`the Web Font Icons help article`](https://docs.telerik.com/kendo-ui/styles-and-layout/icons-web) for more details on Kendo UI icons.
+See [`the Web Font Icons help article`](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/icons-web) for more details on Kendo UI icons.
 
 
 Set this option to an icon descriptor such as `{ name: "gear", variant: "outline" }`. The `variant` can be `outline`, `solid`, or `duotone`; it applies to SVG rendering and is ignored for font icons.
@@ -352,7 +352,7 @@ How do I apply custom CSS classes to individual buttons in a Kendo UI Floating A
 
 Specifies the name for an existing icon in a Kendo UI theme that is rendered in the speed-dial item.
 
-See [`the Web Font Icons help article`](https://docs.telerik.com/kendo-ui/styles-and-layout/icons-web) for more details on Kendo UI icons.
+See [`the Web Font Icons help article`](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/icons-web) for more details on Kendo UI icons.
 
 
 Set this option to an icon descriptor such as `{ name: "gear", variant: "outline" }`. The `variant` can be `outline`, `solid`, or `duotone`; it applies to SVG rendering and is ignored for font icons.
