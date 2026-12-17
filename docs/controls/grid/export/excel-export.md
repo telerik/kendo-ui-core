@@ -220,9 +220,9 @@ To send the generated file to a remote service, prevent the default file saving 
 
 ## Server-Side Processing
 
-To export large datasets to Excel, use the [RadSpreadStreamProcessing library](https://docs.telerik.com/devtools/document-processing/libraries/radspreadstreamprocessing/overview) which is part of [Telerik Document Processing (TDP) by Progress](https://docs.telerik.com/devtools/document-processing/introduction).
+To export large datasets to Excel, use the [RadSpreadStreamProcessing library](https://www.telerik.com/document-processing-libraries/documentation/libraries/radspreadstreamprocessing/overview) which is part of [Telerik Document Processing (TDP) by Progress](https://www.telerik.com/document-processing-libraries/documentation/introduction).
 
-* For examples on exporting Excel files, refer to the [RadSpreadProcessing library](https://docs.telerik.com/devtools/document-processing/libraries/radspreadprocessing/overview).
+* For examples on exporting Excel files, refer to the [RadSpreadProcessing library](https://www.telerik.com/document-processing-libraries/documentation/libraries/radspreadprocessing/overview).
 * For more information on the Grid server-side processing, refer to the [Telerik UI for ASP.NET MVC Grid server-side Excel export](https://www.telerik.com/aspnet-mvc/documentation/helpers/grid/excel-export#use-server-side-processing).
 
 ## Exclude Column From Exporting
@@ -243,7 +243,7 @@ columns: [
 ## Known Limitations
 
 * The Grid and its DataSource contain only the data items from the current page during client-side export. As a result, either make the export in chunks, or disable the paging feature.
-* The maximum size of the exported file has a system-specific limit. For large data sets, use the server-side solution which is provided by the [RadSpreadStreamProcessing](https://docs.telerik.com/devtools/document-processing/libraries/radspreadstreamprocessing/overview) as part of the [Document Processing Library](https://docs.telerik.com/devtools/document-processing/introduction).
+* The maximum size of the exported file has a system-specific limit. For large data sets, use the server-side solution which is provided by the [RadSpreadStreamProcessing](https://www.telerik.com/document-processing-libraries/documentation/libraries/radspreadstreamprocessing/overview) as part of the [Document Processing Library](https://www.telerik.com/document-processing-libraries/documentation/introduction).
 * Exporting the Grid to Excel in older browsers, such as Internet Explorer 9 and Safari, requires the implementation of a server proxy. For more information, refer to [the `proxyUrl` configuration section](/api/ui/grid/configuration/excel#excelproxyurl).
 * If you use Kendo UI Q2 2014 SP2 (2014.2.1008) or earlier, the export requires a custom implementation. Use either a server-side implementation to directly export the data that is otherwise displayed by the Grid, or a client-side implementation to export the table HTML markup or the dataSource items of the Grid.
 * The Grid does not use [column templates](/api/ui/grid/configuration/columns#columnstemplate) during the Excel export&mdash;it exports only the data. The reason for this behavior is that a column template may contain arbitrary HTML which cannot be converted to Excel column values. For more information on how to use a column template that does not contain HTML, refer to [this column template example]({% slug howto_use_column_template_grid %}).

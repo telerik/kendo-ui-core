@@ -52,7 +52,7 @@ After the setup of the tool is ready, the Upgrade API Analyzer starts analyzing 
 
 ![{{ site.product_short }} The tool starts analyzing as soon as you open a solution](../vs-integration/images/images-mvc/upgrade-api-analyzer-analyzing-solution.png)
 
-The tool lists all the changes that are found between the two versions. To present the results from the comparison, the it uses the [RadGridView for WPF](https://docs.telerik.com/devtools/wpf/controls/radgridview/overview2.html), which provides options for data handling such as sorting, filtering, and resizing columns.
+The tool lists all the changes that are found between the two versions. To present the results from the comparison, the it uses the [RadGridView for WPF](https://www.telerik.com/products/wpf/documentation/controls/radgridview/overview2), which provides options for data handling such as sorting, filtering, and resizing columns.
 
 ![{{ site.product_short }} The Upgrade API Analyzer lists the found differences](../vs-integration/images/images-mvc/upgrade-api-analyzer-differences-found.png)
 

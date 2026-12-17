@@ -11,9 +11,9 @@ position: 4
 
 The native data format for the Spreadsheet component is [JSON]({% slug loadand_saveas_json_spreadsheet_widget %}).
 
-The Spreadsheet also features built-in support for [Excel export]({% slug export_toexcel_spreadsheet_widget %}) that runs in the browser. To export huge datasets to Excel, you can use the [RadSpreadStreamProcessing library](https://docs.telerik.com/devtools/document-processing/libraries/radspreadstreamprocessing/overview) which is part of [Telerik Document Processing (TDP)](https://docs.telerik.com/devtools/document-processing/introduction).  
+The Spreadsheet also features built-in support for [Excel export]({% slug export_toexcel_spreadsheet_widget %}) that runs in the browser. To export huge datasets to Excel, you can use the [RadSpreadStreamProcessing library](https://www.telerik.com/document-processing-libraries/documentation/libraries/radspreadstreamprocessing/overview) which is part of [Telerik Document Processing (TDP)](https://www.telerik.com/document-processing-libraries/documentation/introduction).  
 
-* For examples on how to export Excel files, refer to the [RadSpreadProcessing library](https://docs.telerik.com/devtools/document-processing/libraries/radspreadprocessing/overview).
+* For examples on how to export Excel files, refer to the [RadSpreadProcessing library](https://www.telerik.com/document-processing-libraries/documentation/libraries/radspreadprocessing/overview).
 * For more information on the Spreadsheet server-side processing, refer to the [Telerik UI for ASP.NET MVC Spreadsheet server-side processing](https://www.telerik.com/aspnet-mvc/documentation/helpers/spreadsheet/spreadsheet-processing).
 
 ## See Also

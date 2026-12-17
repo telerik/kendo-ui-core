@@ -36,7 +36,7 @@ The <a href="https://www.telerik.com/design-system/docs/themes/get-started/intro
 
 ### Comparing Themes and Swatches
 
-You can explore and compare the built-in theme swatches on the [live {{ site.product }} demos](https://demos.telerik.com/{{ site.platform }}/grid). Use the **Change Theme** dropdown above each component example. To test how the available swatches affect the appearance of the components, you can also check the [ThemeBuilder app](https://themebuilderapp.telerik.com). This tool provides the ability to <a href="https://docs.telerik.com/themebuilder/introduction" target="_blank">customize the existing themes and swatches</a>.
+You can explore and compare the built-in theme swatches on the [live {{ site.product }} demos](https://demos.telerik.com/{{ site.platform }}/grid). Use the **Change Theme** dropdown above each component example. To test how the available swatches affect the appearance of the components, you can also check the [ThemeBuilder app](https://themebuilderapp.telerik.com). This tool provides the ability to <a href="https://www.telerik.com/themebuilder/documentation/introduction" target="_blank">customize the existing themes and swatches</a>.
 
 ## Using a Theme
 

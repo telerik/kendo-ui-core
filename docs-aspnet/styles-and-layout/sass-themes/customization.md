@@ -22,9 +22,9 @@ You can customize the appearance of Telerik UI components using different approa
 
 ## Using ThemeBuilder
 
-[ThemeBuilder](https://docs.telerik.com/themebuilder) is a web application that enables you to create new custom themes by changing the styles of existing built-in themes. Every change that you make is visualized instantly. Once you are done styling the UI components, you can export a ZIP file with the desired styles and [add the custom theme to your app](#loading-custom-themes).
+[ThemeBuilder](https://www.telerik.com/themebuilder/documentation) is a web application that enables you to create new custom themes by changing the styles of existing built-in themes. Every change that you make is visualized instantly. Once you are done styling the UI components, you can export a ZIP file with the desired styles and [add the custom theme to your app](#loading-custom-themes).
 
-The ThemeBuilder allows [different customization capabilities, depending on the used tier](https://docs.telerik.com/themebuilder/introduction#themebuilder-tiers).
+The ThemeBuilder allows [different customization capabilities, depending on the used tier](https://www.telerik.com/themebuilder/documentation/introduction#themebuilder-tiers).
 
 ## Setting Theme Variables
 
@@ -134,4 +134,4 @@ Make sure that the application is loading only one Telerik theme at a time. If y
 ## See Also
 
 * [ThemeBuilder Online Tool](https://themebuilderapp.telerik.com)
-* [ThemeBuilder Documentation](https://docs.telerik.com/themebuilder)
+* [ThemeBuilder Documentation](https://www.telerik.com/themebuilder/documentation)

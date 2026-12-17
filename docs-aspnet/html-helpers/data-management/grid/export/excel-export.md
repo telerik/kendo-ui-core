@@ -286,7 +286,7 @@ For more information on how to export multiple Grids to a separate Excel sheet i
 
 ## Server-Side Processing
 
-To export large datasets to Excel, use the [RadSpreadStreamProcessing library](https://docs.telerik.com/devtools/document-processing/libraries/radspreadstreamprocessing/overview) which is part of [Telerik Document Processing (TDP) by Progress](https://www.telerik.com/document-processing-libraries/documentation/introduction).
+To export large datasets to Excel, use the [RadSpreadStreamProcessing library](https://www.telerik.com/document-processing-libraries/documentation/libraries/radspreadstreamprocessing/overview) which is part of [Telerik Document Processing (TDP) by Progress](https://www.telerik.com/document-processing-libraries/documentation/introduction).
 
 
 ## Excluding Columns from Exporting
@@ -347,7 +347,7 @@ The column remains hidden in the Grid and appears in the exported Excel file. `.
 
 * During export, the Grid initializes a new instance of its DataSource based on the original configuration. This triggers an additional `read` request to fetch the data, regardless of whether the [`AllPages`](#exporting-all-data) option is enabled or disabled. The behavior ensures that the export process does not alter the state of the original DataSource.
 * The Grid and its DataSource contain only the data items from the current page during client-side export. As a result, either make the export in chunks, or disable the paging feature.
-* The maximum size of the exported file has a system-specific limit. For large data sets, use the server-side solution which is provided by the [RadSpreadStreamProcessing](https://docs.telerik.com/devtools/document-processing/libraries/radspreadstreamprocessing/overview) as part of the [Document Processing Library](https://www.telerik.com/document-processing-libraries/documentation/introduction).
+* The maximum size of the exported file has a system-specific limit. For large data sets, use the server-side solution which is provided by the [RadSpreadStreamProcessing](https://www.telerik.com/document-processing-libraries/documentation/libraries/radspreadstreamprocessing/overview) as part of the [Document Processing Library](https://www.telerik.com/document-processing-libraries/documentation/introduction).
 * Exporting the Grid to Excel in older browsers, such as Internet Explorer 9 and Safari, requires the implementation of a server proxy. For more information, refer to [the `ProxyURL` configuration section](/api/kendo.mvc.ui.fluent.gridexcel{% if site.core %}settings{% endif %}builder#proxyurlsystemstring).
 * The Grid does not use the column [`ClientTemplate`](/api/kendo.mvc.ui.fluent.gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_clienttemplate_system_string_) during the Excel export&mdash;it exports only the data. The reason for this behavior is that a column template has a chance to contain arbitrary HTML which cannot be converted to Excel column values. For more information on how to use a column template that does not contain HTML, refer to [this column template example](#setting-the-column-templates).
 * The Grid does not export its [`ClientDetailTemplateId`](/api/kendo.mvc.ui.fluent.gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_clientdetailtemplateid_system_string_) for the same reason as it does not export its column templates.

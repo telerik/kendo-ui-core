@@ -199,11 +199,11 @@ To read more about the benefits of using {{ site.product }}, visit the {% if sit
    </IntroTableColumn>
    <IntroTableColumn>
       <IntroTableSection title="Document Processing">
-         <IntroTableAnchor title="PdfProcessing" href="https://docs.telerik.com/devtools/document-processing/libraries/radpdfprocessing/overview"></IntroTableAnchor>
-         <IntroTableAnchor title="SpreadProcessing" href="https://docs.telerik.com/devtools/document-processing/libraries/radspreadprocessing/overview"></IntroTableAnchor>
-         <IntroTableAnchor title="SpreadStreamProcessing" href="https://docs.telerik.com/devtools/document-processing/libraries/radspreadstreamprocessing/overview"></IntroTableAnchor>
-         <IntroTableAnchor title="WordsProcessing" href="https://docs.telerik.com/devtools/document-processing/libraries/radwordsprocessing/overview"></IntroTableAnchor>
-         <IntroTableAnchor title="ZipLibrary" href="https://docs.telerik.com/devtools/document-processing/libraries/radziplibrary/overview"></IntroTableAnchor>
+         <IntroTableAnchor title="PdfProcessing" href="https://www.telerik.com/document-processing-libraries/documentation/libraries/radpdfprocessing/overview"></IntroTableAnchor>
+         <IntroTableAnchor title="SpreadProcessing" href="https://www.telerik.com/document-processing-libraries/documentation/libraries/radspreadprocessing/overview"></IntroTableAnchor>
+         <IntroTableAnchor title="SpreadStreamProcessing" href="https://www.telerik.com/document-processing-libraries/documentation/libraries/radspreadstreamprocessing/overview"></IntroTableAnchor>
+         <IntroTableAnchor title="WordsProcessing" href="https://www.telerik.com/document-processing-libraries/documentation/libraries/radwordsprocessing/overview"></IntroTableAnchor>
+         <IntroTableAnchor title="ZipLibrary" href="https://www.telerik.com/document-processing-libraries/documentation/libraries/radziplibrary/overview"></IntroTableAnchor>
       </IntroTableSection>
    </IntroTableColumn>
  </IntroTable>

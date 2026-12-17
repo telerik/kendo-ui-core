@@ -1543,7 +1543,7 @@ export const __meta__ = {
         requireValueMapper: function(options, value) {
             var hasValue = (options.value instanceof Array ? options.value.length : options.value) || (value instanceof Array ? value.length : value);
             if (hasValue && options.virtual && typeof options.virtual.valueMapper !== "function") {
-                throw new Error("ValueMapper is not provided while the value is being set. See http://docs.telerik.com/kendo-ui/controls/editors/combobox/virtualization#the-valuemapper-function");
+                throw new Error("ValueMapper is not provided while the value is being set. See https://www.telerik.com/kendo-jquery-ui/documentation/controls/combobox/virtualization#value-mapping");
             }
         }
     });
