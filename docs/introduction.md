@@ -249,11 +249,11 @@ The Kendo UI for jQuery components are integrated with jQuery/JavaScript, provid
 
 ### RadSpreadProcessing
 
-[RadSpreadProcessing](https://www.telerik.com/products/wpf/spreadsheet-processing.aspx) is a .NET library which allows you to read, create, and write Microsoft Excel (`.xlsx`) documents. It complements the Spreadsheet component and allows you to process the data on the server, but can be used on its own as well.
+[RadSpreadProcessing](https://www.telerik.com/document-processing-libraries) is a .NET library which allows you to read, create, and write Microsoft Excel (`.xlsx`) documents. It complements the Spreadsheet component and allows you to process the data on the server, but can be used on its own as well.
 
 * [Server-Side Processing with the Telerik UI for ASP.NET MVC Spreadsheet](https://www.telerik.com/aspnet-mvc/documentation/helpers/spreadsheet/spreadsheet-processing)
 * [Server-Side Processing with the Kendo UI Spreadsheet]({% slug serverside_processing_spreadsheet_widget %})
-* [RadSpreadProcessing Overview](https://docs.telerik.com/devtools/wpf/controls/radspreadprocessing/overview)
+* [RadSpreadProcessing Overview](https://www.telerik.com/document-processing-libraries/documentation/libraries/radspreadprocessing/overview)
 
 ### Open-Source Kendo UI Distribution
 

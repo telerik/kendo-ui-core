@@ -564,6 +564,6 @@ The following example demonstrates how to use the `Selected()` configuration met
 ## See Also
 
 * [Scrollable Tabs by the TabStrip for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tabstrip/scrollable-tabs)
-* [Sortable Tabs by the TabStrip for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tabstrip/sortable-tabs)
+* [Sortable and Closable Tabs by the TabStrip for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tabstrip/sortable-closable)
 * [Tab Position in the TabStrip for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tabstrip/tab-position)
 * [Server-Side API](/api/kendo.mvc.ui.fluent.tabstripbuilder)

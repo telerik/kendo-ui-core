@@ -100,7 +100,7 @@ Make sure to also get familiar with the terms and privacy policy of your selecte
 ## Telerik Document Processing AI Coding Assistant
 
 You can also use the Telerik Document Processing AI Coding Assistant to generate high-quality code samples and speed up your development.
-Read the full guide in the dedicated [DPL AI Coding Assistant article](https://docs.telerik.com/devtools/document-processing/ai-coding-assistant/overview).
+Read the full guide in the dedicated [DPL AI Coding Assistant article](https://www.telerik.com/document-processing-libraries/documentation/ai-coding-assistant/overview).
 
 ## Next Steps
 

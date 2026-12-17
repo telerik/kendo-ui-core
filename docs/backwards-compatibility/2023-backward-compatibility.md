@@ -17,7 +17,7 @@ This article lists the breaking or important changes in the 2023 releases of Ken
 
 ### Unified Rendering
 
-As of the 2023 R1 SP1 release, to unify their support for the new [ThemeBuilder Pro](https://docs.telerik.com/themebuilder/introduction), the following components have changed their rendering:
+As of the 2023 R1 SP1 release, to unify their support for the new [ThemeBuilder Pro](https://www.telerik.com/themebuilder/documentation/introduction), the following components have changed their rendering:
 
 * [Grid]({% slug overview_kendoui_grid_widget %})
 * [FileManager]({% slug  overview_kendoui_filemanager_widget %})

@@ -26,7 +26,7 @@ Provide the list of referenced sources displayed in the citation popover, config
     $("#citation").kendoCitation({
         sources: [
             {
-                url: "https://docs.telerik.com",
+                url: "https://www.telerik.com/documentation",
                 title: "Telerik Docs",
                 description: "Official documentation."
             }

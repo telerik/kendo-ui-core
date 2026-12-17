@@ -43,7 +43,7 @@ An [invalid or missing license key results in app build warnings]({%slug trouble
 
 To download and install your Telerik license key automatically, use either of the following Telerik productivity tools:
 
-* <a href="https://docs.telerik.com/controlpanel/introduction" target="_blank">Telerik Control Panel</a>&mdash;this tool downloads and installs different Telerik products on your machine.
+* <a href="https://www.telerik.com/control-panel/documentation/introduction" target="_blank">Telerik Control Panel</a>&mdash;this tool downloads and installs different Telerik products on your machine.
 * [{{ site.product }} Visual Studio extension]({%slug overview_visualstudio_aspnetcore%})&mdash;this tool adds or upgrades {{ site.product }} in new or existing apps.
 
 The above tools download and install a license key for you and make it available for all projects that you develop on your local machine. The license key file and location is specified in the [Manual Installation](#manual-installation) section below.

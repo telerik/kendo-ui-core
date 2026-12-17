@@ -56,10 +56,10 @@ The following example initializes the ImageEditor and enables a button when the 
 </script>
 ```
 
-Editing commands require a loaded image. The `execute` event fires before a command runs and can prevent it. For details about undo history, errors, and return values, see the [jQuery commands reference](https://www.telerik.com/kendo-jquery-ui/documentation/controls/imageeditor/commands) and the [client-side `executeCommand` API](https://docs.telerik.com/kendo-ui/api/ui/imageeditor/methods/executecommand).
+Editing commands require a loaded image. The `execute` event fires before a command runs and can prevent it. For details about undo history, errors, and return values, see the [jQuery commands reference](https://www.telerik.com/kendo-jquery-ui/documentation/controls/imageeditor/commands) and the [client-side `executeCommand` API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/imageeditor/methods/executecommand).
 
 ## See Also
 
 * [ImageEditor Tools]({% slug htmlhelpers_imageeditor_tools_aspnetcore %})
 * [ImageEditor Events]({% slug events_imageeditor_aspnetcore %})
-* [ImageEditor Client-Side API](https://docs.telerik.com/kendo-ui/api/ui/imageeditor)
+* [ImageEditor Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/imageeditor)

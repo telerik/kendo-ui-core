@@ -36,7 +36,7 @@ As part of the [rendering unification](#unified-rendering) of the components:
 
 ### Unified Rendering
 
-As of the 2023 R1 SP1 release, to unify their support for the new [ThemeBuilder Pro](https://docs.telerik.com/themebuilder/introduction), the following components have changed their rendering:
+As of the 2023 R1 SP1 release, to unify their support for the new [ThemeBuilder Pro](https://www.telerik.com/themebuilder/documentation/introduction), the following components have changed their rendering:
 
 * [Grid]({% slug htmlhelpers_grid_aspnetcore_overview %})
 * [FileManager]({% slug  htmlhelpers_filemanager_aspnetcore_overview %})

@@ -9,7 +9,7 @@ position: 3
 
 # DPL Processing
 
-You can configure the PDFViewer to use the [Telerik Document Processing library](https://docs.telerik.com/devtools/document-processing/introduction) for PDF processing.
+You can configure the PDFViewer to use the [Telerik Document Processing library](https://www.telerik.com/document-processing-libraries/documentation/introduction) for PDF processing.
 
 ## Requirements
 
