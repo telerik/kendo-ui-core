@@ -103,6 +103,10 @@ describe("kendo jQuery", function() {
         assert.isOk($$() instanceof $$);
     });
 
+    it("Creates instances of kendo.jQuery from selector string", function() {
+        assert.isOk($$("body") instanceof $$);
+    });
+
     it("find returns instances of kendo.jQuery", function() {
         assert.isOk($$().find("body") instanceof $$);
     });

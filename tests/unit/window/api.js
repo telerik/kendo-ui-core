@@ -1538,6 +1538,28 @@ describe("api", function() {
         secondDialog.open();
     });
 
+    asyncTest("overlay remains visible when closing modal window and immediately opening another", function(done) {
+        let dialog = createWindow({
+            animation: { close: { duration: 100 } },
+            modal: true
+        });
+
+        let secondDialog = createWindow({
+            animation: { open: { duration: 100 } },
+            modal: true,
+            visible: false
+        });
+
+        dialog.close();
+        secondDialog.open();
+
+        setTimeout(function() {
+            done(() => {
+                assert.isOk($(".k-overlay").is(":visible"));
+            });
+        }, 250);
+    });
+
     it("setOptions allows changing of window actions", function() {
         let dialog = createWindow();
 

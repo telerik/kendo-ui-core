@@ -100,7 +100,7 @@ class KendoJQueryService {
                 context = kendoJQuery(context);
             }
             // jQuery.fn.init exists on jQuery but TypeScript types don't expose it
-            return jQuery.fn.init.call(this, selector, context, self.rootjQuery);
+            return jQuery.fn.init.call(this, selector, context || self.rootjQuery);
         };
         kendoJQuery.fn.init.prototype = kendoJQuery.fn;
         // Add Kendo-specific methods
