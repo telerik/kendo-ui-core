@@ -32,7 +32,7 @@ The following example demonstrates how to use the default tooltip of the Rating.
 
 ## Disabling the Tooltips
 
-Setting the [`Tooltip`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.ratingbuilder#kendo_mvc_ui_fluent_ratingbuilder_tooltip_system_string_) property to `false` prevents the items to display tooltips when hovered.
+Setting the [`Tooltip`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/ratingbuilder#kendo_mvc_ui_fluent_ratingbuilder_tooltip_system_string_) property to `false` prevents the items to display tooltips when hovered.
 
 ```HtmlHelper
     @(Html.Kendo().Rating()
@@ -51,4 +51,4 @@ Setting the [`Tooltip`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fl
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.ratingbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/ratingbuilder)

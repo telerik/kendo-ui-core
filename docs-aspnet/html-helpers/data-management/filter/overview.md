@@ -184,4 +184,4 @@ public class SampleData
 * [Filter in Razor Pages]({% slug razorpages_filterhelper_aspnetcore %})
 {% endif %}
 * [Filter Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/filter)
-* [Filter Server-Side API](/api/kendo.mvc.ui.fluent.filterbuilder-1)
+* [Filter Server-Side API](/api/kendo.mvc.ui.fluent/filterbuilder-1)

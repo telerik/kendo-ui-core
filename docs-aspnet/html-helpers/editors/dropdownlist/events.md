@@ -9,7 +9,7 @@ position: 8
 
 # Events
 
-The Telerik UI DropDownList for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent.dropdownlisteventbuilder) that allow you to control and customize the behavior of the component.
+The Telerik UI DropDownList for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent/dropdownlisteventbuilder) that allow you to control and customize the behavior of the component.
 
 For a complete example of the basic DropDownList events, refer to the [demo on using the events of the DropDownList](https://demos.telerik.com/{{ site.platform }}/dropdownlist/events).
 
@@ -155,5 +155,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the DropDownList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdownlist/api)
-* [Server-Side API of the DropDownList](/api/kendo.mvc.ui.fluent.dropdownlistbuilder)
+* [Server-Side API of the DropDownList](/api/kendo.mvc.ui.fluent/dropdownlistbuilder)
 * [Client-Side API of the DropDownList](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/dropdownlist)

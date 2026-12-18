@@ -61,4 +61,4 @@ The following example demonstrates how a cell in the Spreadsheet can be initiall
 {% endif %}
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.spreadsheetbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/spreadsheetbuilder)

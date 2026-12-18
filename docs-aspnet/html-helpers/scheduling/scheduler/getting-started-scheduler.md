@@ -376,5 +376,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the Scheduler for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/scheduler/api)
 * [Client-Side API of the Scheduler](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/scheduler)
-* [Server-Side API of the Scheduler](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)
+* [Server-Side API of the Scheduler](/api/kendo.mvc.ui.fluent/schedulerbuilder-1)
 * [Knowledge Base Section](/knowledge-base)

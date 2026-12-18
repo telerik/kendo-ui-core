@@ -320,5 +320,5 @@ You can continue experimenting with the code sample above by running it in the T
 {% endif %}
 * [Using the API of the DropDownList for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdownlist/api)
 * [Client-Side API of the DropDownList](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/dropdownlist)
-* [Server-Side API of the DropDownList](/api/kendo.mvc.ui.fluent.dropdownlistbuilder)
+* [Server-Side API of the DropDownList](/api/kendo.mvc.ui.fluent/dropdownlistbuilder)
 * [Knowledge Base Section](/knowledge-base)

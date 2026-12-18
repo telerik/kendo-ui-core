@@ -94,5 +94,5 @@ You can overcome this behavior by manually invoking the `refresh` method of the 
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.textboxbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/textboxbuilder-1)
 * [Using the API of the TextBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/textbox/api)

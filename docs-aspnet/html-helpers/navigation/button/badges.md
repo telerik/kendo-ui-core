@@ -11,7 +11,7 @@ position: 4
 
 The Button can accommodate a [Badge]({{ site.product_url }}/documentation/html-helpers/layout/badge/overview) to enhance the meaning of the text content.
 
-The Button provides the `Badge()` configuration method for configuring the Button's Badge. The [API](/api/kendo.mvc.ui.fluent.buttonbadgesettingsbuilder) exposes methods you can use, including `size()`, `themecolor()`, `position()`, `fill()`,`visible()` and `align()` to customize the appearance of the Badge:
+The Button provides the `Badge()` configuration method for configuring the Button's Badge. The [API](/api/kendo.mvc.ui.fluent/buttonbadgesettingsbuilder) exposes methods you can use, including `size()`, `themecolor()`, `position()`, `fill()`,`visible()` and `align()` to customize the appearance of the Badge:
 
 ```HtmlHelper
     @(Html.Kendo().Button()
@@ -79,4 +79,4 @@ The Button provides the `Badge()` configuration method for configuring the Butto
 ## See Also
 
 * [Adding Badges to the Button HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/button/badges)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.buttonbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/buttonbuilder)

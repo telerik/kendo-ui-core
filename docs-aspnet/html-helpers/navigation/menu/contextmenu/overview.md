@@ -215,5 +215,5 @@ The ContextMenu derives from the Menu component and largely shares the same func
 
 * [Using the API of the Menu for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/menu/api)
 * [Client-Side API of the ContextMenu](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/contextmenu)
-* [Server-Side API of the ContextMenu](/api/kendo.mvc.ui.fluent.contextmenubuilder)
+* [Server-Side API of the ContextMenu](/api/kendo.mvc.ui.fluent/contextmenubuilder)
 * [Knowledge Base Section](/knowledge-base)

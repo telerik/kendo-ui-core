@@ -7,9 +7,9 @@ slug: htmlhelpers_timepicker_aspnetcore_validation
 position: 4
 ---
 {% if site.core %}
-    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent.timepickerbuilder#kendo_mvc_ui_fluent_timepickerbuilder_parseformats_system_string_" %}
+    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent/timepickerbuilder#kendo_mvc_ui_fluent_timepickerbuilder_parseformats_system_string_" %}
 {% else %}
-    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent.timepickerbuilder#kendo_mvc_ui_fluent_timepickerbuilder_parseformats_system_collections_generic_ienumerable_" %}
+    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent/timepickerbuilder#kendo_mvc_ui_fluent_timepickerbuilder_parseformats_system_collections_generic_ienumerable_" %}
 {% endif %}
 
 # Validation
@@ -24,4 +24,4 @@ To validate the input value of the TimePicker on the client, use a client-valida
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.timepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/timepickerbuilder)

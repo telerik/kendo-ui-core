@@ -119,4 +119,4 @@ To receive metadata from the `save` handler:
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.uploadbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/uploadbuilder)

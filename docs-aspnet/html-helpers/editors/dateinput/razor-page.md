@@ -65,6 +65,6 @@ To bind the DateInput to a property from the `PageModel`, follow the next steps:
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the DateInput](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/dateinput)
-* [Server-Side HtmlHelper API of the DateInput](/api/kendo.mvc.ui.fluent.dateinputbuilder)
-* [Server-Side TagHelper API of the DateInput](/api/kendo.mvc.taghelpers.dateinputtaghelper)
+* [Server-Side HtmlHelper API of the DateInput](/api/kendo.mvc.ui.fluent/dateinputbuilder)
+* [Server-Side TagHelper API of the DateInput](/api/kendo.mvc.taghelpers/dateinputtaghelper)
 * [Knowledge Base Section](/knowledge-base)

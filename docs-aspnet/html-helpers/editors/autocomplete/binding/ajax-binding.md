@@ -96,4 +96,4 @@ The AutoComplete provides support for remote data binding by using a `DataSource
 ## See Also
 
 * [Local Data Binding]({% slug htmlhelpers_autocomplete_serverbinding_aspnetcore %})
-* [Server-Side API](/api/kendo.mvc.ui.fluent.dropdownlistbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/dropdownlistbuilder)

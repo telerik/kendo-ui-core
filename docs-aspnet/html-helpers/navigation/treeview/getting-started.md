@@ -318,5 +318,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the TreeView for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treeview/api)
 * [TreeView Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treeview)
-* [Server-Side API of the TreeView](/api/kendo.mvc.ui.fluent.treeviewbuilder)
+* [Server-Side API of the TreeView](/api/kendo.mvc.ui.fluent/treeviewbuilder)
 * [Knowledge Base Section](/knowledge-base)

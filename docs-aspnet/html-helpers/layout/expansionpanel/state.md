@@ -13,7 +13,7 @@ You can configure a default state of the Telerik UI ExpansionPanel for {{ site.f
 
 ## Disabled State
 
-To disable the component and prevent the user to expand or collapse the panel, set the [`Disabled`](/api/kendo.mvc.ui.fluent.expansionpanelbuilder#kendo_mvc_ui_fluent_expansionpanelbuilder_disabled_system_boolean_) property to `true`.
+To disable the component and prevent the user to expand or collapse the panel, set the [`Disabled`](/api/kendo.mvc.ui.fluent/expansionpanelbuilder#kendo_mvc_ui_fluent_expansionpanelbuilder_disabled_system_boolean_) property to `true`.
 
 ```HtmlHelper
     @(Html.Kendo().ExpansionPanel()
@@ -36,7 +36,7 @@ To disable the component and prevent the user to expand or collapse the panel, s
 
 ## Expanded State
 
-The ExpansionPanel can be rendered in an expanded state by default. To configure this state, set the [`Expanded`](/api/kendo.mvc.ui.fluent.expansionpanelbuilder#kendo_mvc_ui_fluent_expansionpanelbuilder_expanded_system_boolean_) property to `true`.
+The ExpansionPanel can be rendered in an expanded state by default. To configure this state, set the [`Expanded`](/api/kendo.mvc.ui.fluent/expansionpanelbuilder#kendo_mvc_ui_fluent_expansionpanelbuilder_expanded_system_boolean_) property to `true`.
 
 ```HtmlHelper
     @(Html.Kendo().ExpansionPanel()
@@ -59,7 +59,7 @@ The ExpansionPanel can be rendered in an expanded state by default. To configure
 
 ## Toggleable State
 
-By default, the user can expand or collapse the ExpansionPanel. To prevent this behavior, set the [`Toggleable`](/api/kendo.mvc.ui.fluent.expansionpanelbuilder#kendo_mvc_ui_fluent_expansionpanelbuilder_toggleable_system_boolean_) property to `false`.
+By default, the user can expand or collapse the ExpansionPanel. To prevent this behavior, set the [`Toggleable`](/api/kendo.mvc.ui.fluent/expansionpanelbuilder#kendo_mvc_ui_fluent_expansionpanelbuilder_toggleable_system_boolean_) property to `false`.
 
 ```HtmlHelper
     @(Html.Kendo().ExpansionPanel()
@@ -82,7 +82,7 @@ By default, the user can expand or collapse the ExpansionPanel. To prevent this 
 
 ## Animation State
 
-You can disable the ExpansionPanel visual animations that appear when the user expands or collapses the panel by setting the [`Animation`](/api/kendo.mvc.ui.fluent.expansionpanelbuilder#kendo_mvc_ui_fluent_expansionpanelbuilder_animation_system_boolean_) option to `false`.
+You can disable the ExpansionPanel visual animations that appear when the user expands or collapses the panel by setting the [`Animation`](/api/kendo.mvc.ui.fluent/expansionpanelbuilder#kendo_mvc_ui_fluent_expansionpanelbuilder_animation_system_boolean_) option to `false`.
 
 ```HtmlHelper
     @(Html.Kendo().ExpansionPanel()
@@ -105,5 +105,5 @@ You can disable the ExpansionPanel visual animations that appear when the user e
 
 ## See Also
 
-* [ExpansionPanel Server-Side API for {{ site.framework}}](/api/kendo.mvc.ui.fluent.expansionpanelbuilder)
+* [ExpansionPanel Server-Side API for {{ site.framework}}](/api/kendo.mvc.ui.fluent/expansionpanelbuilder)
 * [ExpansionPanel Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/expansionpanel)

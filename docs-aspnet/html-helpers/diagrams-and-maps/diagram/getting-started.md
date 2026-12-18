@@ -384,7 +384,7 @@ In the `DiagramData` controller, declare the CRUD actions. Use the names of the 
 
 ## 5. Handle a Diagram Event
 
-The Diagram exposes a variety of client-side events that you can explicitly handle to alter the components's built-in functionality as per your requirements. In this tutorial, you will use the [DataBound]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.diagrameventbuilder#kendo_mvc_ui_fluent_diagrameventbuilder_databound_system_func_system_object_system_object_) event to bring in the previously declared shapes within the boundaries of the component by using the [bringIntoView()](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/diagram/methods/bringintoview) client-side method.
+The Diagram exposes a variety of client-side events that you can explicitly handle to alter the components's built-in functionality as per your requirements. In this tutorial, you will use the [DataBound]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/diagrameventbuilder#kendo_mvc_ui_fluent_diagrameventbuilder_databound_system_func_system_object_system_object_) event to bring in the previously declared shapes within the boundaries of the component by using the [bringIntoView()](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/diagram/methods/bringintoview) client-side method.
 
 ```HtmlHelper
     @(Html.Kendo().Diagram<OrgChartShape, OrgChartConnection>()
@@ -575,5 +575,5 @@ Referencing existing instances allows you to build on top of their configuration
 
 * [Using the API of the Diagram for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/diagram/api)
 * [Diagram Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/diagram)
-* [Diagram Server-Side API](/api/kendo.mvc.ui.fluent.diagrambuilder-2)
+* [Diagram Server-Side API](/api/kendo.mvc.ui.fluent/diagrambuilder-2)
 * [Knowledge Base Section](/knowledge-base)

@@ -93,4 +93,4 @@ To set the desired filter mode, use the `Filterable->Mode` property. You can ena
 * [Filter Rows by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/filter-row)
 * [Filter Checkboxes by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/filter-multi-checkboxes)
 * [Customizing the Filter Menu by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/filter-menu-customization)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

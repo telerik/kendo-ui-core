@@ -9,7 +9,7 @@ position: 3
 
 # Events
 
-The CheckBox for {{ site.framework }} exposes the [`Change()` event]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.checkboxeventbuilder#kendo_mvc_ui_fluent_checkboxeventbuilder_change_system_func_system_object_system_object_) that you can use for capturing the CheckBox's value during user interaction.
+The CheckBox for {{ site.framework }} exposes the [`Change()` event]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/checkboxeventbuilder#kendo_mvc_ui_fluent_checkboxeventbuilder_change_system_func_system_object_system_object_) that you can use for capturing the CheckBox's value during user interaction.
 
 ### Handling by Handler Name
 
@@ -71,5 +71,5 @@ The following example demonstrates how to subscribe to events by a template dele
 
 ## See Also
 
-* [CheckBox Server-Side API for {{ site.framework}}](/api/kendo.mvc.ui.fluent.checkboxbuilder)
+* [CheckBox Server-Side API for {{ site.framework}}](/api/kendo.mvc.ui.fluent/checkboxbuilder)
 * [CheckBox Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/checkbox)

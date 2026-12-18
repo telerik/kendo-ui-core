@@ -79,7 +79,7 @@ When selecting a data binding approach for the PanelBar, evaluate the following 
 
 ## See Also
 
-* [Server-Side API of the PanelBar HtmlHelper](/api/kendo.mvc.ui.fluent.panelbarbuilder)
+* [Server-Side API of the PanelBar HtmlHelper](/api/kendo.mvc.ui.fluent/panelbarbuilder)
 {% if site.core %}
-* [Server-Side API of the PanelBar TagHelper](/api/kendo.mvc.taghelpers.panelbartaghelper)
+* [Server-Side API of the PanelBar TagHelper](/api/kendo.mvc.taghelpers/panelbartaghelper)
 {% endif %}

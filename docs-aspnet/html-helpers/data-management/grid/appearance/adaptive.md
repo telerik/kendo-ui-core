@@ -16,7 +16,7 @@ When users filter or edit data on mobile devices, the Grid opens a dedicated vie
 
 ## Enabling the Responsive Web Design
 
-To enable the adaptive rendering feature, set the [`Mobile`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_mobile) property to `MobileMode.Auto` or `MobileMode.Phone`:
+To enable the adaptive rendering feature, set the [`Mobile`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_mobile) property to `MobileMode.Auto` or `MobileMode.Phone`:
 
 * If set to `MobileMode.Auto`, the component uses adaptive rendering when viewed in a mobile browser.
 * If set to `MobileMode.Phone`, the component always uses adaptive rendering, regardless of browser type.
@@ -71,4 +71,4 @@ To manually destroy the Grid:
 {% endif %}
 * [Responsive Columns by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/responsive-columns)
 * [Adaptive Rendering by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/adaptive-rendering)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

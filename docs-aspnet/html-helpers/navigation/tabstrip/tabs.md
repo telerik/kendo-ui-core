@@ -13,7 +13,7 @@ The TabStrip provides advanced options for configuring its tabs.
 
 ## Tabs Positioning
 
-The TabStrip API provides the [`TabPosition`](/api/kendo.mvc.ui.fluent.tabstripbuilder#kendo_mvc_ui_fluent_tabstripbuilder_tabposition_kendo_mvc_ui_tabstriptabposition_) configuration option that allows you to set the position of the tabs. You can position the tabs to the top, left, right or bottom of the TabStrip via the [`TabStripTabPosition`](/api/kendo.mvc.ui/tabstriptabposition)
+The TabStrip API provides the [`TabPosition`](/api/kendo.mvc.ui.fluent/tabstripbuilder#kendo_mvc_ui_fluent_tabstripbuilder_tabposition_kendo_mvc_ui_tabstriptabposition_) configuration option that allows you to set the position of the tabs. You can position the tabs to the top, left, right or bottom of the TabStrip via the [`TabStripTabPosition`](/api/kendo.mvc.ui/tabstriptabposition)
 
 The following example demonstrates how to position the TabStrip tabs to the right:
 
@@ -566,4 +566,4 @@ The following example demonstrates how to use the `Selected()` configuration met
 * [Scrollable Tabs by the TabStrip for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tabstrip/scrollable-tabs)
 * [Sortable and Closable Tabs by the TabStrip for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tabstrip/sortable-closable)
 * [Tab Position in the TabStrip for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tabstrip/tab-position)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.tabstripbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/tabstripbuilder)

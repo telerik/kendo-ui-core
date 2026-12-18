@@ -197,4 +197,4 @@ You can configure the outliers separately and customize them by using:
 
 * [Basic Usage of the Box Plot Chart HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/box-plot-charts/index)
 * [Box Plot Charts on Wikipedia](https://en.wikipedia.org/wiki/Box_plot)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/chartbuilder-1)

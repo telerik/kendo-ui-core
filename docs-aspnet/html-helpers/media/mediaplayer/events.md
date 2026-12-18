@@ -9,7 +9,7 @@ position: 4
 
 # Events
 
-The MediaPlayer exposes various convenient events](/api/kendo.mvc.ui.fluent.mediaplayereventbuilder) that you can handle.
+The MediaPlayer exposes various convenient events](/api/kendo.mvc.ui.fluent/mediaplayereventbuilder) that you can handle.
 
 For a complete example on basic MediaPlayer events, refer to the [demo on using the events of the MediaPlayer](https://demos.telerik.com/{{ site.platform }}/mediaplayer/events).
 
@@ -77,5 +77,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the MediaPlayer HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/mediaplayer/api)
-* [Server-Side API of the MediaPlayer](/api/kendo.mvc.ui.fluent.mediaplayerbuilder)
+* [Server-Side API of the MediaPlayer](/api/kendo.mvc.ui.fluent/mediaplayerbuilder)
 * [Client-Side API of the MediaPlayer](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/mediaplayer)

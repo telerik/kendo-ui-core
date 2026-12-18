@@ -124,4 +124,4 @@ You can access an existing Button instance by using the [`jQuery.data()`](https:
 ## See Also
 
 * [Basic Usage of the Badge TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/badge/tag_helper)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.badgebuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/badgebuilder)

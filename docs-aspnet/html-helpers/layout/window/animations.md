@@ -9,7 +9,7 @@ position: 10
 
 # Animations
 
-The Telerik UI Window for {{ site.framework }} allows you to customize the animation effects upon display via the [`Animation()`](/api/kendo.mvc.ui.fluent.windowbuilder#kendo_mvc_ui_fluent_windowbuilder_animation_system_boolean_) configuration option.
+The Telerik UI Window for {{ site.framework }} allows you to customize the animation effects upon display via the [`Animation()`](/api/kendo.mvc.ui.fluent/windowbuilder#kendo_mvc_ui_fluent_windowbuilder_animation_system_boolean_) configuration option.
 
 The Following example demonstrates how you can configure the [Animation effects](/api/Kendo.Mvc.UI/EffectsBuilder) for the Window:
 
@@ -51,5 +51,5 @@ The Following example demonstrates how you can configure the [Animation effects]
 ## See Also
 
 * [Adding Animation Effects to the Window (Demo)](https://demos.telerik.com/{{ site.platform }}/window/animation)
-* [Server-Side API of the Telerik UI Window for {{ site.framework }}](/api/kendo.mvc.ui.fluent.windowbuilder)
+* [Server-Side API of the Telerik UI Window for {{ site.framework }}](/api/kendo.mvc.ui.fluent/windowbuilder)
 * [JavaScript API Reference of the Window](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/window)

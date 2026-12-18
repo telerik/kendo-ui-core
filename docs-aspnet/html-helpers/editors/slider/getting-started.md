@@ -115,7 +115,7 @@ The next step is to define the RangeSlider that allows you to select a range of 
 
 ## 4. Handle the Slider Events
 
-The Slider exposes [events](/api/kendo.mvc.ui.fluent.slidereventbuilder) that you can handle and implement a custom logic. In this tutorial, you will use the `Change` event and check the selected Slider value.
+The Slider exposes [events](/api/kendo.mvc.ui.fluent/slidereventbuilder) that you can handle and implement a custom logic. In this tutorial, you will use the `Change` event and check the selected Slider value.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -240,12 +240,12 @@ You can continue experimenting with the code sample above by running it in the T
 * [Using the API of the Slider for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/slider/api)
 * [Client-Side API of the Slider](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/slider)
 * [Client-Side API of the RangeSlider](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/rangeslider)
-* [Server-Side API of the Slider](/api/kendo.mvc.ui.fluent.sliderbuilder-1)
+* [Server-Side API of the Slider](/api/kendo.mvc.ui.fluent/sliderbuilder-1)
 {% if site.core %}
-* [Server-Side API of the RangeSlider](/api/kendo.mvc.ui.fluent.rangesliderbuilder-1)
-* [Server-Side API of the Slider TagHelper](/api/kendo.mvc.taghelpers.slidertaghelper)
+* [Server-Side API of the RangeSlider](/api/kendo.mvc.ui.fluent/rangesliderbuilder-1)
+* [Server-Side API of the Slider TagHelper](/api/kendo.mvc.taghelpers/slidertaghelper)
 {% endif %}
 {% if site.core %}
-* [Server-Side API of the RangeSlider TagHelper](/api/kendo.mvc.taghelpers.rangeslidertaghelper)
+* [Server-Side API of the RangeSlider TagHelper](/api/kendo.mvc.taghelpers/rangeslidertaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

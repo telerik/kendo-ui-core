@@ -129,4 +129,4 @@ Set the `Orientation` option to `horizontal`, if you want to render labels to th
 ## See Also
 
 * [Orientation Demo of the Form HtmlHelper for {{ site.framework }}](https://demos.telerik.com/{{ site.platform }}/form/orientation)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.formbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/formbuilder-1)

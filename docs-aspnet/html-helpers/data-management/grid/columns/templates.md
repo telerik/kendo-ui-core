@@ -127,4 +127,4 @@ The following CSS styles the customer name in the examples above.
 * [Bound Column Settings]({% slug htmlhelper_gridcolumns %})
 * [Template Overview]({% slug htmlhelpers_overview_template %})
 * [Implementing Template Columns in the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/column-template)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

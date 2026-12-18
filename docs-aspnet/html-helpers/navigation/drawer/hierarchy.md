@@ -106,4 +106,4 @@ To utilize the hierarchy functionality of the Telerik UI Drawer:
 ## See Also
 
 * [Hierarchy by the Drawer HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/drawer/hierarchy)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.drawerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/drawerbuilder)

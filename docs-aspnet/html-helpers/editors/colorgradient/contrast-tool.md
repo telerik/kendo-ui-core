@@ -122,5 +122,5 @@ The example below demonstrates how to enable the contrast tool in the ColorGradi
 ## See Also
 
 * [Contrast Tool of the ColorGradient (Demo)](https://demos.telerik.com/{{ site.platform }}/colorgradient/contrast-tool)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.colorgradientbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/colorgradientbuilder)
 * [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/colorgradient)

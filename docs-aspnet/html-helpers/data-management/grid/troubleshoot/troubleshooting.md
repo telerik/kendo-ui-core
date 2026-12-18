@@ -50,7 +50,7 @@ The causes of this issue are various.
 {% if site.mvc %}
 ## Client-Side Events Are Not Raised in Server-Bound Mode
 
-When configured for server-binding, the Grid for ASP.NET MVC does not fire all [client-side events](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.grideventbuilder).
+When configured for server-binding, the Grid for ASP.NET MVC does not fire all [client-side events](https://www.telerik.com/aspnet-mvc/documentation/api/kendo/mvc/ui/fluent/grideventbuilder).
 
 For more information on how to resolve this issue, refer to the [server-binding Grid documentation]({% slug serverbinding_grid_aspnetmvc %}#supported-client-side-events).
 
@@ -125,4 +125,4 @@ If the Grid does not display the numbers and dates in a format that matches the 
 {% endif %}
 * [Basic Usage of the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid)
 * [Using the API of the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/api)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

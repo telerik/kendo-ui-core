@@ -55,7 +55,7 @@ To configure the MultiSelect for local data binding, follow the next steps:
 
 * [Basic Usage of the MultiSelect for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multiselect/basic-usage)
 * [Ajax Data Binding]({% slug htmlhelpers_multiselect_ajaxbinding_aspnetcore %})
-* [Server-Side API of the MultiSelect HtmlHelper](/api/kendo.mvc.ui.fluent.multiselectbuilder)
+* [Server-Side API of the MultiSelect HtmlHelper](/api/kendo.mvc.ui.fluent/multiselectbuilder)
 {% if site.core %}
-* [Server-Side API of the MultiSelect TagHelper](/api/kendo.mvc.taghelpers.multiselecttaghelper)
+* [Server-Side API of the MultiSelect TagHelper](/api/kendo.mvc.taghelpers/multiselecttaghelper)
 {% endif %}

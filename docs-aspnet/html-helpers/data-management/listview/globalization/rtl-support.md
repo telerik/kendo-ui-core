@@ -15,4 +15,4 @@ For more information, refer to the [demo on RTL support by the ListView](https:/
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.listviewbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/listviewbuilder-1)

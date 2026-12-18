@@ -54,6 +54,6 @@ public class CalendarIndexModel : PageModel
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the Calendar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/calendar)
-* [Server-Side HtmlHelper API of the Calenadr](/api/kendo.mvc.ui.fluent.calendarbuilder)
-* [Server-Side TagHelper API of the Calendar](/api/kendo.mvc.taghelpers.calendartaghelper)
+* [Server-Side HtmlHelper API of the Calenadr](/api/kendo.mvc.ui.fluent/calendarbuilder)
+* [Server-Side TagHelper API of the Calendar](/api/kendo.mvc.taghelpers/calendartaghelper)
 * [Knowledge Base Section](/knowledge-base)

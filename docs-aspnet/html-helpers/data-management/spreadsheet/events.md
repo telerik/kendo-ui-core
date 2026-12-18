@@ -9,7 +9,7 @@ position: 4
 
 # Events
 
-The Telerik UI Spreadsheet for {{ site.framework }} [exposes a number of JavaScript events](/api/kendo.mvc.ui.fluent.spreadsheeteventbuilder) that allow you to control the behavior of the UI component.
+The Telerik UI Spreadsheet for {{ site.framework }} [exposes a number of JavaScript events](/api/kendo.mvc.ui.fluent/spreadsheeteventbuilder) that allow you to control the behavior of the UI component.
 
 For a complete example of how to handle all Spreadsheet events triggered by user interaction, refer to the [demo on using the events of the Spreadsheet ](https://demos.telerik.com/{{ site.platform }}/spreadsheet/events).
 
@@ -95,5 +95,5 @@ The following example demonstrates how to subscribe to the `Changing` and `Chang
 
 ## See Also
 
-* [Server-Side API of the Spreadsheet](/api/kendo.mvc.ui.fluent.spreadsheetbuilder)
+* [Server-Side API of the Spreadsheet](/api/kendo.mvc.ui.fluent/spreadsheetbuilder)
 * [Client-Side API of the Spreadsheet](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/spreadsheet)

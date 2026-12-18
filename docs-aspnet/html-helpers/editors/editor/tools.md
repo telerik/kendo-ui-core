@@ -445,7 +445,7 @@ To extend the Editor with a custom tool:
 
 ## Toolbar Overflow
 
-When the [`Toolbar()`](/api/kendo.mvc.ui.fluent.editorresizablesettingsbuilder#kendo_mvc_ui_fluent_editorresizablesettingsbuilder_toolbar_system_boolean_) option of the `Resizable()` configuration is enabled, the Editor will detect changes in the viewport's width and hide the overflowing controls in the tool overflow popup. Also, you can use the `Toolbar()` properties to customize the default overflow behavior and appearance.
+When the [`Toolbar()`](/api/kendo.mvc.ui.fluent/editorresizablesettingsbuilder#kendo_mvc_ui_fluent_editorresizablesettingsbuilder_toolbar_system_boolean_) option of the `Resizable()` configuration is enabled, the Editor will detect changes in the viewport's width and hide the overflowing controls in the tool overflow popup. Also, you can use the `Toolbar()` properties to customize the default overflow behavior and appearance.
 
 The following example demonstrates how to modify the default overflow settings of the toolbar through the `Toolbar()` configuration.
 
@@ -478,4 +478,4 @@ For more information on the available overflow options, refer to the [Appearance
 
 * [Default Tools by the Editor HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/editor/all-tools)
 * [Custom Tools by the Editor HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/editor/custom-tools)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.editorbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/editorbuilder)

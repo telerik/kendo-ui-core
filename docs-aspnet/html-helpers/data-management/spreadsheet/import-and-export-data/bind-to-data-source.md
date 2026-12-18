@@ -244,7 +244,7 @@ For the complete project, refer to the [Spreadsheet in Razor Pages example](http
 
 ## Unsupported Scenarios
 
-* The [`Sheet`](/api/kendo.mvc.ui.fluent.spreadsheetsheetbuilder) cannot be bound to a DataSource that does not contain any items because the header row in the sheet is generated based on the data item fields.
+* The [`Sheet`](/api/kendo.mvc.ui.fluent/spreadsheetsheetbuilder) cannot be bound to a DataSource that does not contain any items because the header row in the sheet is generated based on the data item fields.
 * The records cannot be edited after sorting the sheet ([a feature request](https://feedback.telerik.com/kendo-jquery-ui/1402815-allow-sorting-for-spreadsheet-with-datasource)).
 * The records cannot be edited after filtering the sheet ([a feature request](https://feedback.telerik.com/kendo-jquery-ui/1402817-allow-filtering-for-spreadsheet-with-datasource)).
 
@@ -255,9 +255,9 @@ For the complete project, refer to the [Spreadsheet in Razor Pages example](http
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 {% endif %}
 * [Client-Side API of the Spreadsheet](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/spreadsheet)
-* [Server-Side HtmlHelper API of the Spreadsheet](/api/kendo.mvc.ui.fluent.spreadsheetbuilder)
+* [Server-Side HtmlHelper API of the Spreadsheet](/api/kendo.mvc.ui.fluent/spreadsheetbuilder)
 {% if site.core %}
-* [Server-Side TagHelper API of the Spreadsheet](/api/kendo.mvc.taghelpers.spreadsheettaghelper)
+* [Server-Side TagHelper API of the Spreadsheet](/api/kendo.mvc.taghelpers/spreadsheettaghelper)
 {% endif %}
 
 

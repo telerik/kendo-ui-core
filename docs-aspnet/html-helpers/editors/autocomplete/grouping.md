@@ -52,4 +52,4 @@ The following example demonstrates how to group the data in the AutoComplete by 
 ## See Also
 
 * [Grouping by the AutoComplete HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/autocomplete/grouping)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.autocompletebuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/autocompletebuilder)

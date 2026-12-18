@@ -17,8 +17,8 @@ When you enable the virtual vertical grouping, a batch of resources (such as roo
 
 To enable the vertical virtualization of the Scheduler's resources:
 
-1. Add the [`Group()`](/api/kendo.mvc.ui.fluent.schedulerbuilder-1#kendo_mvc_ui_fluent_schedulerbuilder_1_group_system_action_) configuration and specify the names of the resources in the [`Resources()`](/api/kendo.mvc.ui.fluent.schedulergroupbuilder#kendo_mvc_ui_fluent_schedulergroupbuilder_resources_system_string_) option.
-1. Set the [`Orientation()`](/api/kendo.mvc.ui.fluent.schedulergroupbuilder#kendo_mvc_ui_fluent_schedulergroupbuilder_orientation_kendo_mvc_ui_schedulergrouporientation_) option to `SchedulerGroupOrientation.Vertical`. The available options of the `SchedulerGroupOrientation` setting are `Default` (horizontal), `Horizontal`, and `Vertical`. The Scheduler requests and retrieves the data as usual and renders the events based on the grouped resources.
+1. Add the [`Group()`](/api/kendo.mvc.ui.fluent/schedulerbuilder-1#kendo_mvc_ui_fluent_schedulerbuilder_1_group_system_action_) configuration and specify the names of the resources in the [`Resources()`](/api/kendo.mvc.ui.fluent/schedulergroupbuilder#kendo_mvc_ui_fluent_schedulergroupbuilder_resources_system_string_) option.
+1. Set the [`Orientation()`](/api/kendo.mvc.ui.fluent/schedulergroupbuilder#kendo_mvc_ui_fluent_schedulergroupbuilder_orientation_kendo_mvc_ui_schedulergrouporientation_) option to `SchedulerGroupOrientation.Vertical`. The available options of the `SchedulerGroupOrientation` setting are `Default` (horizontal), `Horizontal`, and `Vertical`. The Scheduler requests and retrieves the data as usual and renders the events based on the grouped resources.
 1. Include the `Virtual(true)` option to each view that must be virtualized.
 
     ```HtmlHelper
@@ -87,8 +87,8 @@ To enable the vertical virtualization of the Scheduler's resources:
 ## See Also
 
 * [Virtual Vertical Grouping by the Scheduler for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/scheduler/resources-grouping-vertical-virtual)
-* [Server-Side API of the Scheduler HtmlHelper](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)
+* [Server-Side API of the Scheduler HtmlHelper](/api/kendo.mvc.ui.fluent/schedulerbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Scheduler TagHelper](/api/kendo.mvc.taghelpers.schedulertaghelper)
+* [Server-Side API of the Scheduler TagHelper](/api/kendo.mvc.taghelpers/schedulertaghelper)
 {% endif %}
 * [Client-Side API of the Scheduler](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/scheduler)

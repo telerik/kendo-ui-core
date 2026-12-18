@@ -16,4 +16,4 @@ The globalization functionality of the TreeList is enabled through the [localiza
 ## See Also
 
 * [Globalization by {{ site.product }}]({% slug overview_globalization_core %})
-* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/treelistbuilder-1)

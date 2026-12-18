@@ -9,7 +9,7 @@ position: 3
 
 # Events
 
-The Telerik UI Slider for {{ site.framework }} exposes [`Change`](/api/kendo.mvc.ui.fluent.slidereventbuilder#kendo_mvc_ui_fluent_slidereventbuilder_change_system_func_system_object_system_object_) and [`Slide`](/api/kendo.mvc.ui.fluent.slidereventbuilder#kendo_mvc_ui_fluent_slidereventbuilder_slide_system_func_system_object_system_object_) events that allow you to control the behavior of the UI component.
+The Telerik UI Slider for {{ site.framework }} exposes [`Change`](/api/kendo.mvc.ui.fluent/slidereventbuilder#kendo_mvc_ui_fluent_slidereventbuilder_change_system_func_system_object_system_object_) and [`Slide`](/api/kendo.mvc.ui.fluent/slidereventbuilder#kendo_mvc_ui_fluent_slidereventbuilder_slide_system_func_system_object_system_object_) events that allow you to control the behavior of the UI component.
 
 For a complete example, refer to the [demo on using the Slider events](https://demos.telerik.com/{{ site.platform }}/slider/events).
 
@@ -92,9 +92,9 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Client-Side API of the Slider](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/slider)
-* [Server-Side API of the Slider HtmlHelper](/api/kendo.mvc.ui.fluent.sliderbuilder-1)
+* [Server-Side API of the Slider HtmlHelper](/api/kendo.mvc.ui.fluent/sliderbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Slider TagHelper](/api/kendo.mvc.taghelpers.slidertaghelper)
+* [Server-Side API of the Slider TagHelper](/api/kendo.mvc.taghelpers/slidertaghelper)
 {% endif %}
 
 

@@ -51,4 +51,4 @@ To disable dates by using a function, set the return value for the date that wil
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.daterangepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/daterangepickerbuilder)

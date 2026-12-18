@@ -9,7 +9,7 @@ position: 10
 
 # Events
 
-The Calendar exposes [`Change()` and `Navigate()` events](/api/kendo.mvc.ui.fluent.calendareventbuilder) that you can handle.
+The Calendar exposes [`Change()` and `Navigate()` events](/api/kendo.mvc.ui.fluent/calendareventbuilder) that you can handle.
 
 For a complete example on basic Calendar events, refer to the [demo on using the events of the Calendar](https://demos.telerik.com/{{ site.platform }}/calendar/events).
 
@@ -94,5 +94,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the Calendar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/calendar/api)
-* [Server-Side API of the Calendar](/api/kendo.mvc.ui.fluent.calendarbuilder)
+* [Server-Side API of the Calendar](/api/kendo.mvc.ui.fluent/calendarbuilder)
 * [Client-Side API of the Calendar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/calendar)

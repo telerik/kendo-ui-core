@@ -93,5 +93,5 @@ In `Stretch` mode:
 ## See Also
 
 * [SegmentedControl Overview (Demo)](https://demos.telerik.com/{{ site.platform }}/segmentedcontrol/index)
-* [SegmentedControl Server-Side API for {{ site.framework }}](/api/kendo.mvc.ui.fluent.segmentedcontrolbuilder)
+* [SegmentedControl Server-Side API for {{ site.framework }}](/api/kendo.mvc.ui.fluent/segmentedcontrolbuilder)
 * [SegmentedControl Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/segmentedcontrol)

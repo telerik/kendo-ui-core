@@ -128,7 +128,7 @@ Use the TaskBoard HtmlHelper {% if site.core %}or TagHelper{% endif %} to add th
 * Bind the TaskBoard to the designated View Models.
 * Use the `Name()` configuration method to assign a name to the instance of the helper&mdash;this is mandatory as its value is used for the `id` of the TaskBoard element.
 * Configure the `ColumnSettings` property to set up the data fields of the columns and the `Columns` property to specify a [`DataSource`]({{ site.product_url }}/documentation/html-helpers/datasource/overview) that handles the remote data binding.
-* Set up the [data field properties]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.taskboardbuilder-2#kendo_mvc_ui_fluent_taskboardbuilder_2_datacategoryfield_system_string_) of the cards.
+* Set up the [data field properties]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/taskboardbuilder-2#kendo_mvc_ui_fluent_taskboardbuilder_2_datacategoryfield_system_string_) of the cards.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI
@@ -428,5 +428,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the TaskBoard for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/taskboard/api)
 * [TaskBoard client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/taskboard)
-* [TaskBoard server-side API](/api/kendo.mvc.ui.fluent.taskboardbuilder-2)
+* [TaskBoard server-side API](/api/kendo.mvc.ui.fluent/taskboardbuilder-2)
 * [Knowledge Base Section](/knowledge-base)

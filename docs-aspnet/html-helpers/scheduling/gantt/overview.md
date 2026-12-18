@@ -23,7 +23,7 @@ The Gantt displays a set of tasks and dependencies which are used to visualize p
 * [Demo page for the Gantt TagHelper](https://demos.telerik.com/aspnet-core/gantt/tag-helper)
 {% endif %}
 
-> As of the 2022 R3 release, the `Selectable` mechanism is altered. The [`Change`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.gantteventbuilder#kendo_mvc_ui_fluent_gantteventbuilder_change_system_func_system_object_system_object_) event will now be fired only when Selection/Deselection is performed.
+> As of the 2022 R3 release, the `Selectable` mechanism is altered. The [`Change`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/gantteventbuilder#kendo_mvc_ui_fluent_gantteventbuilder_change_system_func_system_object_system_object_) event will now be fired only when Selection/Deselection is performed.
 
 ## Initializing the Gantt
 

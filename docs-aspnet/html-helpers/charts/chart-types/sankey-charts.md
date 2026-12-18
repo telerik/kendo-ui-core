@@ -8,9 +8,9 @@ position: 4
 ---
 
 {% if site.core %}
-    {% assign Position = "/api/kendo.mvc.ui.fluent.chartcategoryaxislabelssettingsbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartcategoryaxislabelssettingsbuilder{% if site.core %}_1{% endif %}_position_kendo_mvc_ui_chartaxislabelsposition_" %}
+    {% assign Position = "/api/kendo.mvc.ui.fluent/chartcategoryaxislabelssettingsbuilder-1#kendo_mvc_ui_fluent_chartcategoryaxislabelssettingsbuilder_1_position_kendo_mvc_ui_chartaxislabelsposition_" %}
 {% else %}
-    {% assign Position = "/api/kendo.mvc.ui.fluent.chartaxislabelsbuilder#kendo_mvc_ui_fluent_chartaxislabelsbuilder_position_kendo_mvc_ui_chartaxislabelsposition_" %}
+    {% assign Position = "/api/kendo.mvc.ui.fluent/chartaxislabelsbuilder#kendo_mvc_ui_fluent_chartaxislabelsbuilder_position_kendo_mvc_ui_chartaxislabelsposition_" %}
 {% endif %}
 
 # Sankey Diagram
@@ -100,4 +100,4 @@ The {{ site.product }} Sankey Diagram includes the following customizable elemen
 
 * [Using the API of the Diagram HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chart-api/index)
 * [Basic Usage of the Sankey Diagram HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/sankey-charts/index)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/chartbuilder-1)

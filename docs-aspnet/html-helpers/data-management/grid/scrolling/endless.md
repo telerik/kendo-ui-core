@@ -15,7 +15,7 @@ For a runnable example, refer to the [demo on endless scrolling of remote data i
 
 ## Getting Started
 
-To enable endless scrolling, set the [`Scrollable.Endless(true)`](/api/kendo.mvc.ui.fluent.gridscrollsettingsbuilder#kendo_mvc_ui_fluent_gridscrollsettingsbuilder_endless_system_boolean_) property to `true`.
+To enable endless scrolling, set the [`Scrollable.Endless(true)`](/api/kendo.mvc.ui.fluent/gridscrollsettingsbuilder#kendo_mvc_ui_fluent_gridscrollsettingsbuilder_endless_system_boolean_) property to `true`.
 
 > For the functionality to work as expected, provide for the following requirements:
 > - Implement a vertical scrollbar.
@@ -118,4 +118,4 @@ In such cases, you have to manually update the scroll position and [`pageSize`](
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Endless Scrolling of Remote Data by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/endless-scrolling-remote)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

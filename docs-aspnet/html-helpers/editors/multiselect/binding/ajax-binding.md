@@ -77,4 +77,4 @@ You can configure the Telerik UI MultiSelect for Ajax binding to the Northwind *
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.multiselectbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/multiselectbuilder)

@@ -119,8 +119,8 @@ The following values are available for the `Rounded` option:
 ## See Also
 
 * [Appearance of the OTPInput for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/otpinput/appearance)
-* [Server-Side API of the OTPInput HtmlHelper](/api/kendo.mvc.ui.fluent.otpinputbuilder)
+* [Server-Side API of the OTPInput HtmlHelper](/api/kendo.mvc.ui.fluent/otpinputbuilder)
 {% if site.core %}
-* [Server-Side API of the OTPInput TagHelper](/api/kendo.mvc.taghelpers.otpinputtaghelper)
+* [Server-Side API of the OTPInput TagHelper](/api/kendo.mvc.taghelpers/otpinputtaghelper)
 {% endif %}
 * [Client-Side API of the OTPInput](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/otpinput)

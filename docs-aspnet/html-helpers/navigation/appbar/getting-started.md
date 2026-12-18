@@ -172,7 +172,7 @@ The next step is to integrate the Avatar and DropDownButton components by using 
 
 ## 4. Handle the AppBar Events
 
-The AppBar exposes the [`Resize`](/api/kendo.mvc.ui.fluent.appbareventbuilder) event that you can handle and further customize the functionality of the component during its resizing. In this tutorial, you will use the `Resize` event to capture when the AppBar is resized and the viewport is less or equal to 400 pixels wide.
+The AppBar exposes the [`Resize`](/api/kendo.mvc.ui.fluent/appbareventbuilder) event that you can handle and further customize the functionality of the component during its resizing. In this tutorial, you will use the `Resize` event to capture when the AppBar is resized and the viewport is less or equal to 400 pixels wide.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -292,8 +292,8 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Client-Side API of the AppBar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/appbar)
-* [Server-Side API of the AppBar HtmlHelper](/api/kendo.mvc.ui.fluent.appbarbuilder)
+* [Server-Side API of the AppBar HtmlHelper](/api/kendo.mvc.ui.fluent/appbarbuilder)
 {% if site.core %}
-* [Server-Side API of the AppBar TagHelper](/api/kendo.mvc.taghelpers.appbartaghelper)
+* [Server-Side API of the AppBar TagHelper](/api/kendo.mvc.taghelpers/appbartaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

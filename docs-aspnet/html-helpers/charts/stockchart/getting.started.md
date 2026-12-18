@@ -239,7 +239,7 @@ In the `Home` controller, declare the `RemoteDataBindingData` action that you se
 
 ## 6. Handle the StockChart Events
 
-The StockChart {% if site.core %}[exposes various events](/api/kendo.mvc.ui.fluent.stockcharteventbuilder){% else %}[exposes various events](/api/kendo.mvc.ui.fluent.charteventbuilder){% endif %} that you can handle and further customize the functionality of the component. In this tutorial, you will use the `DataBound` event of the StockChart.
+The StockChart {% if site.core %}[exposes various events](/api/kendo.mvc.ui.fluent/stockcharteventbuilder){% else %}[exposes various events](/api/kendo.mvc.ui.fluent/charteventbuilder){% endif %} that you can handle and further customize the functionality of the component. In this tutorial, you will use the `DataBound` event of the StockChart.
 
 ```HtmlHelper
     @(Html.Kendo().StockChart<StockDataPoint>()
@@ -338,5 +338,5 @@ To use the client-side API of the StockChart and build on top of its initial con
 
 * [Basic Usage of the StockChart for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/financial)
 * [Client-Side API of the StockChart](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/stock-chart)
-* [Server-Side API of the StockChart](/api/kendo.mvc.ui.fluent.stockchartbuilder-1)
+* [Server-Side API of the StockChart](/api/kendo.mvc.ui.fluent/stockchartbuilder-1)
 * [Knowledge Base Section](/knowledge-base)

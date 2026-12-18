@@ -277,6 +277,6 @@ To bind the ListView to a property from the `PageModel`, follow the next steps:
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the ListView](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/listview)
-* [Server-Side HtmlHelper API of the ListView](/api/kendo.mvc.ui.fluent.listviewbuilder-1)
-* [Server-Side TagHelper API of the ListView](/api/kendo.mvc.taghelpers.listviewtaghelper)
+* [Server-Side HtmlHelper API of the ListView](/api/kendo.mvc.ui.fluent/listviewbuilder-1)
+* [Server-Side TagHelper API of the ListView](/api/kendo.mvc.taghelpers/listviewtaghelper)
 * [Knowledge Base Section](/knowledge-base)

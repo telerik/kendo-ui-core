@@ -57,8 +57,8 @@ The next example shows how to configure the items by passing an Action delegate.
 
 ## See Also
 
-* [Server-Side API of the OTPInput HtmlHelper](/api/kendo.mvc.ui.fluent.otpinputbuilder)
+* [Server-Side API of the OTPInput HtmlHelper](/api/kendo.mvc.ui.fluent/otpinputbuilder)
 {% if site.core %}
-* [Server-Side API of the OTPInput TagHelper](/api/kendo.mvc.taghelpers.otpinputtaghelper)
+* [Server-Side API of the OTPInput TagHelper](/api/kendo.mvc.taghelpers/otpinputtaghelper)
 {% endif %}
 * [Client-Side API of the OTPInput](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/otpinput)

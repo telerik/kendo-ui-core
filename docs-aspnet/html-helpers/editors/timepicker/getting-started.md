@@ -56,7 +56,7 @@ Use the TimePicker HtmlHelper {% if site.core %}or TagHelper{% endif %} to add t
 
 ## 3. Handle the TimePicker Events
 
-The TimePicker {% if site.core %}[exposes various events](/api/kendo.mvc.ui.fluent.timepickereventbuilder){% else %}[exposes various events](/api/kendo.mvc.ui.fluent.datepickereventbuilderbase){% endif %} that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Open`, `Close`, and `Change` events of the TimePicker to log a message in the Browser's console.
+The TimePicker {% if site.core %}[exposes various events](/api/kendo.mvc.ui.fluent/timepickereventbuilder){% else %}[exposes various events](/api/kendo.mvc.ui.fluent/datepickereventbuilderbase){% endif %} that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Open`, `Close`, and `Change` events of the TimePicker to log a message in the Browser's console.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI
@@ -158,5 +158,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the TimePicker for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/timepicker/api)
 * [Client-Side API of the TimePicker](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/timepicker)
-* [Server-Side API of the TimePicker](/api/kendo.mvc.ui.fluent.timepickerbuilder)
+* [Server-Side API of the TimePicker](/api/kendo.mvc.ui.fluent/timepickerbuilder)
 * [Knowledge Base Section](/knowledge-base)

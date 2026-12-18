@@ -20,4 +20,4 @@ To work around the default behavior of the DateTimePicker and simulate a differe
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.datetimepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/datetimepickerbuilder)

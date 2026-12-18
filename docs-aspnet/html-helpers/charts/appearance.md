@@ -252,5 +252,5 @@ You can also customize the chart's animation by taking advantage of the [Kendo M
 
 - [Using the API of the Chart HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chart-api/index)
 - [Basic Usage of the Area Chart for {{ site.framework }} (Demos)](https://demos.telerik.com/{{ site.platform }}/area-charts/index)
-- [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+- [Server-Side API](/api/kendo.mvc.ui.fluent/chartbuilder-1)
 - [Kendo Motion System](https://www.telerik.com/design-system/docs/foundation/motion/)

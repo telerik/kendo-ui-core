@@ -198,4 +198,4 @@ You can convert a `Telerik.Spreadsheet.Web.Workbook` Spreadsheet model and to a 
 ## See Also
 
 * [Basic Usage of the Spreadsheet HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/spreadsheet/index)
-* [API Reference of the Spreadsheet HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent.spreadsheetbuilder)
+* [API Reference of the Spreadsheet HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent/spreadsheetbuilder)

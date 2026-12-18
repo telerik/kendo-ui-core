@@ -249,6 +249,6 @@ For the complete project, refer to the [TreeList in Razor Pages example](https:/
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the TreeList](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treelist)
-* [Server-Side HtmlHelper API of the TreeList](/api/kendo.mvc.ui.fluent.treelistbuilder-1)
-* [Server-Side TagHelper API of the TreeList](/api/kendo.mvc.taghelpers.treelisttaghelper)
+* [Server-Side HtmlHelper API of the TreeList](/api/kendo.mvc.ui.fluent/treelistbuilder-1)
+* [Server-Side TagHelper API of the TreeList](/api/kendo.mvc.taghelpers/treelisttaghelper)
 * [Knowledge Base Section](/knowledge-base)

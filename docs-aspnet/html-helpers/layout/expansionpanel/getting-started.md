@@ -154,7 +154,7 @@ The next step is to add a [Card](https://demos.telerik.com/aspnet-core/cards) as
 
 ## 4. Handle the ExpansionPanel Events
 
-The ExpansionPanel exposes [events](/api/kendo.mvc.ui.fluent.expansionpaneleventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Expand` and `Collapse` events to alter the component's header background color when in an expanded state.
+The ExpansionPanel exposes [events](/api/kendo.mvc.ui.fluent/expansionpaneleventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Expand` and `Collapse` events to alter the component's header background color when in an expanded state.
 
 ```HtmlHelper
     @(Html.Kendo().ExpansionPanel()
@@ -258,5 +258,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the ExpansionPanel for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/expansionpanel/api)
 * [Client-Side API of the ExpansionPanel](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/expansionpanel)
-* [Server-Side API of the ExpansionPanel](/api/kendo.mvc.ui.fluent.expansionpanelbuilder)
+* [Server-Side API of the ExpansionPanel](/api/kendo.mvc.ui.fluent/expansionpanelbuilder)
 * [Knowledge Base Section](/knowledge-base)

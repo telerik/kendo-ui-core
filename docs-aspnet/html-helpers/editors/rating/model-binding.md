@@ -42,4 +42,4 @@ When using the {{ site.product }} Rating component, you can bind the value to an
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.ratingbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/ratingbuilder)

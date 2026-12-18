@@ -33,7 +33,7 @@ Use the MultiColumnComboBox HtmlHelper {% if site.core %}or TagHelper{% endif %}
 
 * The `DataValueField()` configuration method provides the value of the component.
 
-* The [`DataSource`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.multicolumncomboboxbuilder#kendo_mvc_ui_fluent_multicolumncomboboxbuilder_datasource_system_action_) of the component which is used to display a list of values. Can be a JavaScript object which represents a valid data source configuration, a JavaScript array or an existing kendo.data.DataSource instance.
+* The [`DataSource`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo/mvc/ui/fluent/multicolumncomboboxbuilder#kendo_mvc_ui_fluent_multicolumncomboboxbuilder_datasource_system_action_) of the component which is used to display a list of values. Can be a JavaScript object which represents a valid data source configuration, a JavaScript array or an existing kendo.data.DataSource instance.
 
 * The `Columns` configuration array defines the columns rendered in the table of the MultiColumnComboBox.
 
@@ -95,7 +95,7 @@ Use the MultiColumnComboBox HtmlHelper {% if site.core %}or TagHelper{% endif %}
 
 ## 3. Handle the MultiColumnComboBox Events
 
-The MultiColumnComboBox [exposes various events](/api/kendo.mvc.ui.fluent.multicolumncomboboxeventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Open`, `Close`, and `Select` events of the MultiColumnComboBox.
+The MultiColumnComboBox [exposes various events](/api/kendo.mvc.ui.fluent/multicolumncomboboxeventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Open`, `Close`, and `Select` events of the MultiColumnComboBox.
 
 ```HtmlHelper
 
@@ -251,5 +251,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the MultiColumnComboBox for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multicolumncombobox/api)
 * [Client-Side API of the MultiColumnComboBox](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/multicolumncombobox)
-* [Server-Side API of the MultiColumnComboBox](/api/kendo.mvc.ui.fluent.multicolumncomboboxbuilder)
+* [Server-Side API of the MultiColumnComboBox](/api/kendo.mvc.ui.fluent/multicolumncomboboxbuilder)
 * [Knowledge Base Section](/knowledge-base)

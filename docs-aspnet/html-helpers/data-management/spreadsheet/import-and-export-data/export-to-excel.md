@@ -40,7 +40,7 @@ Through its default configuration the {{ site.product }} Spreadsheet exports the
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.spreadsheetbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/spreadsheetbuilder)
 * [Custom Functions]({% slug htmlhelpers_spreadsheet_custom_functions_aspnetcore %})
 * [Cell Formatting]({% slug htmlhelpers_spreadsheet_formatting_aspnetcore %})
 * [Data Source Binding]({% slug htmlhelpers_spreadsheet_bind_to_datasource_aspnetcore %})

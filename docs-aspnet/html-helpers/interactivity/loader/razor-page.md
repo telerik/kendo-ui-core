@@ -64,6 +64,6 @@ For the complete project, refer to the [Loader in Razor Pages example](https://g
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the Loader](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/loader)
-* [Server-Side HtmlHelper API of the Loader](/api/kendo.mvc.ui.fluent.loaderbuilder)
-* [Server-Side TagHelper API of the Loader](/api/kendo.mvc.taghelpers.loadertaghelper)
+* [Server-Side HtmlHelper API of the Loader](/api/kendo.mvc.ui.fluent/loaderbuilder)
+* [Server-Side TagHelper API of the Loader](/api/kendo.mvc.taghelpers/loadertaghelper)
 * [Knowledge Base Section](/knowledge-base)

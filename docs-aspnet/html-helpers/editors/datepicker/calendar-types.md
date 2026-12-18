@@ -44,4 +44,4 @@ To work around the default behavior of the DatePicker and simulate a different c
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.datepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/datepickerbuilder)

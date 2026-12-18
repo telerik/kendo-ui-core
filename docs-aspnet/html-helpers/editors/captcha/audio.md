@@ -91,4 +91,4 @@ The Telerik UI Catpcha server-side provider creates an audio file based on the c
 {% if site.core %}
 * [Basic Usage of the Captcha TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/captcha/tag-helper)
 {% endif %}
-* [Server-Side API](/api/kendo.mvc.ui.fluent.captchabuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/captchabuilder)

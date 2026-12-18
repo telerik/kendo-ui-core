@@ -158,8 +158,8 @@ The InlineAIPrompt provides options for configuring its commands, system prompt,
 ## See Also
 
 * [Using the API of the InlineAIPrompt for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/inline-aiprompt/api)
-* [Server-Side API of the InlineAIPrompt HtmlHelper](/api/kendo.mvc.ui.fluent.inlineaipromptbuilder)
+* [Server-Side API of the InlineAIPrompt HtmlHelper](/api/kendo.mvc.ui.fluent/inlineaipromptbuilder)
 {% if site.core %}
-* [Server-Side API of the InlineAIPrompt TagHelper](/api/kendo.mvc.taghelpers.inlineaiprompttaghelper)
+* [Server-Side API of the InlineAIPrompt TagHelper](/api/kendo.mvc.taghelpers/inlineaiprompttaghelper)
 {% endif %}
 * [Client-Side API of the InlineAIPrompt](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/inline-aiprompt)

@@ -40,4 +40,4 @@ The template wraps the `value` in a `<div>` HTML element. The structure of the `
 ## See Also
 
 * [Customizing Templates in the Calendar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/calendar/template)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.calendarbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/calendarbuilder)

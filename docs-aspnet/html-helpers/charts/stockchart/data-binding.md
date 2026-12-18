@@ -12,7 +12,7 @@ position: 2
 
 The Telerik UI StockChart provides the [single data-source](#single-data-source-mode) and [master and navigator data-source](#master-and-navigator-data-source-mode) binding modes.
 
-In both modes, you have to set a [`DateField`](/api/kendo.mvc.ui.fluent.stockchartbuilder-1#kendo_mvc_ui_fluent_stockchartbuilder_1_datefield_system_string_) to indicate the field that contains the date of the data item.
+In both modes, you have to set a [`DateField`](/api/kendo.mvc.ui.fluent/stockchartbuilder-1#kendo_mvc_ui_fluent_stockchartbuilder_1_datefield_system_string_) to indicate the field that contains the date of the data item.
 
 > * The StockChart supports only binding to time series.
 > * Discrete categories and XY or Scatter series are not supported.
@@ -199,7 +199,7 @@ The following example demonstrates a sample filter submitted by the StockChart f
 * [StockChart in Razor Pages]({% slug htmlhelper_chart_razorpages_aspnetcore %})
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 {% endif %}
-* [Server-Side HtmlHelper API of the StockChart](/api/kendo.mvc.ui.fluent.stockchartbuilder-1)
+* [Server-Side HtmlHelper API of the StockChart](/api/kendo.mvc.ui.fluent/stockchartbuilder-1)
 {% if site.core %}
-* [Server-Side TagHelper API of the StockChart](/api/kendo.mvc.taghelpers.stockcharttaghelper)
+* [Server-Side TagHelper API of the StockChart](/api/kendo.mvc.taghelpers/stockcharttaghelper)
 {% endif %}

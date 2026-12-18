@@ -9,7 +9,7 @@ position: 6
 
 # Events
 
-You can subscribe to all Chart [events](/api/kendo.mvc.ui.fluent.charteventbuilder).
+You can subscribe to all Chart [events](/api/kendo.mvc.ui.fluent/charteventbuilder).
 
 ## Handling by Handler Name
 
@@ -75,5 +75,5 @@ The following example configures the event handlers with inline template delegat
 ## See Also
 
 * [Client-Side API of the Chart](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/chart)
-* [Server-Side API of the Chart](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+* [Server-Side API of the Chart](/api/kendo.mvc.ui.fluent/chartbuilder-1)
 * [Knowledge Base Section](/knowledge-base)

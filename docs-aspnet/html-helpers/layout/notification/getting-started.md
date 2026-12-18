@@ -263,5 +263,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the Notification for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/notification/api)
 * [Client-Side API of the Notification](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/notification)
-* [Server-Side API of the Notification](/api/kendo.mvc.ui.fluent.notificationbuilder)
+* [Server-Side API of the Notification](/api/kendo.mvc.ui.fluent/notificationbuilder)
 * [Knowledge Base Section](/knowledge-base)

@@ -101,7 +101,7 @@ You can explicitly configure the docking behavior for a desired pane by using th
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.dockmanagerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/dockmanagerbuilder)
 
 
 

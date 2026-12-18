@@ -274,5 +274,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the Button for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/button/api)
 * [Button Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/button)
-* [Server-Side API of the Button](/api/kendo.mvc.ui.fluent.buttonbuilder)
+* [Server-Side API of the Button](/api/kendo.mvc.ui.fluent/buttonbuilder)
 * [Knowledge Base Section](/knowledge-base)

@@ -32,5 +32,5 @@ You can find more information about the available formatting options in our [Dat
 ## See Also
 
 * [Using the API of the DateRangePicker HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/daterangepicker/api)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.daterangepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/daterangepickerbuilder)
 * [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/daterangepicker)

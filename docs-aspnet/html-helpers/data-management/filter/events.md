@@ -9,7 +9,7 @@ position: 6
 
 # Events
 
-You can subscribe to the `Change` [Filter event](/api/kendo.mvc.ui.fluent.filtereventbuilder) and further customize the functionality of the component.
+You can subscribe to the `Change` [Filter event](/api/kendo.mvc.ui.fluent/filtereventbuilder) and further customize the functionality of the component.
 
 ## Handling Events by Handler Name
 
@@ -114,5 +114,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the DateRangePicker for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/daterangepicker/api)
-* [DateRangePicker Server-Side API](/api/kendo.mvc.ui.fluent.filterbuilder-1)
+* [DateRangePicker Server-Side API](/api/kendo.mvc.ui.fluent/filterbuilder-1)
 * [DateRangePicker Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/filter)

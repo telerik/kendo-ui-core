@@ -11,7 +11,7 @@ position: 8
 
 The Gantt provides a built-in option for triggering column operations through a menu.
 
-To enable the Column Menu use [`.ColumnMenu()`](/api/kendo.mvc.ui.fluent.ganttbuilder-2#kendo_mvc_ui_fluent_ganttbuilder_2_columnmenu_system_boolean_) configuration method. As a result, the column headers of the Gantt's TreeList render a column menu, which allows the user to sort, filter, reorder, or change the visibility of a column. The column menu also detects when a specific column operation is disabled through the column definition and does not render the corresponding UI. For a runnable example, refer to the [demo on configuring the Columns in the Gantt](https://demos.telerik.com/{{ site.platform }}/gantt/columns).
+To enable the Column Menu use [`.ColumnMenu()`](/api/kendo.mvc.ui.fluent/ganttbuilder-2#kendo_mvc_ui_fluent_ganttbuilder_2_columnmenu_system_boolean_) configuration method. As a result, the column headers of the Gantt's TreeList render a column menu, which allows the user to sort, filter, reorder, or change the visibility of a column. The column menu also detects when a specific column operation is disabled through the column definition and does not render the corresponding UI. For a runnable example, refer to the [demo on configuring the Columns in the Gantt](https://demos.telerik.com/{{ site.platform }}/gantt/columns).
 
 ## Column Reordering
 
@@ -117,5 +117,5 @@ As of {{ site.product }} R2 SP1 2023, the Gantt TreeList's Column Menu provides 
 {% if site.core %}
 * [Basic Usage of the Gantt TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/gantt/tag-helper)
 {% endif %}
-* [Server-Side API](/api/kendo.mvc.ui.fluent.ganttbuilder-2)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/ganttbuilder-2)
 * [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/gantt)

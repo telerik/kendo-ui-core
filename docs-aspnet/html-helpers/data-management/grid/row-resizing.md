@@ -109,5 +109,5 @@ The `RowResize` event fires when the user resizes one or more rows. You can subs
 {% endif %}
 * [Row Resizing in the {{ site.product }} Grid](https://demos.telerik.com/{{ site.platform }}/grid/row-resizing)
 * [Grid events]({% slug grid_events %})
-* [Server-side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)
 * [Client-side API of the Grid](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid)

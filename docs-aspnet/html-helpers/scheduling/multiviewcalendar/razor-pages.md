@@ -51,6 +51,6 @@ public class IndexModel : PageModel
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the MultiViewCalendar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/multiviewcalendar)
-* [Server-Side HtmlHelper API of the MultiViewCalendar](/api/kendo.mvc.ui.fluent.multiviewcalendarbuilder)
-* [Server-Side TagHelper API of the MultiViewCalendar](/api/kendo.mvc.taghelpers.multiviewcalendartaghelper)
+* [Server-Side HtmlHelper API of the MultiViewCalendar](/api/kendo.mvc.ui.fluent/multiviewcalendarbuilder)
+* [Server-Side TagHelper API of the MultiViewCalendar](/api/kendo.mvc.taghelpers/multiviewcalendartaghelper)
 * [Knowledge Base Section](/knowledge-base)

@@ -71,8 +71,8 @@ The following example demonstrates how to customize the default export options o
 ## See Also
 
 * [Exporting the Chart Wizard for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chartwizard/export-options)
-* [Server-Side API of the Chart Wizard HtmlHelper](/api/kendo.mvc.ui.fluent.chartwizardbuilder-1)
+* [Server-Side API of the Chart Wizard HtmlHelper](/api/kendo.mvc.ui.fluent/chartwizardbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Chart Wizard TagHelper](/api/kendo.mvc.taghelpers.chartwizardtaghelper)
+* [Server-Side API of the Chart Wizard TagHelper](/api/kendo.mvc.taghelpers/chartwizardtaghelper)
 {% endif %}
 

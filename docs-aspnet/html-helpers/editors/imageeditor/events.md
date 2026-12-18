@@ -9,9 +9,9 @@ position: 3
 
 # Events
 
-You can subscribe to [all ImageEditor events](/api/kendo.mvc.ui.fluent.imageeditoreventbuilder) and then use them to further customize the behavior of the component.
+You can subscribe to [all ImageEditor events](/api/kendo.mvc.ui.fluent/imageeditoreventbuilder) and then use them to further customize the behavior of the component.
 
-The example below demonstrates how to use the [`Execute` event](/api/kendo.mvc.ui.fluent.imageeditoreventbuilder#kendo_mvc_ui_fluent_imageeditoreventbuilder_execute_system_func_system_object_system_object_) that the ImageEditor generates when the user executes a command.
+The example below demonstrates how to use the [`Execute` event](/api/kendo.mvc.ui.fluent/imageeditoreventbuilder#kendo_mvc_ui_fluent_imageeditoreventbuilder_execute_system_func_system_object_system_object_) that the ImageEditor generates when the user executes a command.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI
@@ -52,5 +52,5 @@ The example below demonstrates how to use the [`Execute` event](/api/kendo.mvc.u
 ## See Also
 
 * [Using the API of the ImageEditor HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/imageeditor/api)
-* [ImageEditor Server-Side API](/api/kendo.mvc.ui.fluent.imageeditorbuilder)
+* [ImageEditor Server-Side API](/api/kendo.mvc.ui.fluent/imageeditorbuilder)
 * [ImageEditor Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/imageeditor)

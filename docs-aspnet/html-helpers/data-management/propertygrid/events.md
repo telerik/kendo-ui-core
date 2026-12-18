@@ -9,7 +9,7 @@ position: 5
 
 # Events
 
-The Telerik UI PropertyGrid for {{ site.framework }} [exposes various events](/api/kendo.mvc.ui.fluent.propertygrideventbuilder) that allow you to control the behavior of the UI component.
+The Telerik UI PropertyGrid for {{ site.framework }} [exposes various events](/api/kendo.mvc.ui.fluent/propertygrideventbuilder) that allow you to control the behavior of the UI component.
 
 For a complete example on basic PropertyGrid events, refer to the [demo on using the events of the PropertyGrid](https://demos.telerik.com/{{ site.platform }}/propertygrid/events).
 
@@ -83,7 +83,7 @@ The following example demonstrates how to subscribe to events by a template dele
 
 * [Using the API of the PropertyGrid for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/propertygrid/api)
 * [Client-Side API of the PropertyGrid](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/propertygrid)
-* [Server-Side API of the PropertyGrid](/api/kendo.mvc.ui.fluent.propertygridbuilder-1)
+* [Server-Side API of the PropertyGrid](/api/kendo.mvc.ui.fluent/propertygridbuilder-1)
 {% if site.core %}
-* [Server-Side API of the PropertyGrid TagHelper](/api/kendo.mvc.taghelpers.propertygridtaghelper)
+* [Server-Side API of the PropertyGrid TagHelper](/api/kendo.mvc.taghelpers/propertygridtaghelper)
 {% endif %}

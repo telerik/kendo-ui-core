@@ -95,7 +95,7 @@ You can overcome this behavior by manually invoking the `refresh` method of the 
 
 ## See Also
 
-* [Server-Side MaskedTextBox API](/api/kendo.mvc.ui.fluent.maskedtextboxbuilder)
+* [Server-Side MaskedTextBox API](/api/kendo.mvc.ui.fluent/maskedtextboxbuilder)
 * [Using the API of the MaskedTextBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/maskedtextbox/api)
 {% if site.core %}
 * [Basic Usage of the MaskedTextBox TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/maskedtextbox/tag-helper)

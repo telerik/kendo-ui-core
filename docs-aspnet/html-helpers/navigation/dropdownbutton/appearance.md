@@ -209,8 +209,8 @@ To review the rendering of the component, refer to the HTML specifications in th
 ## See Also
 
 * [Appearance of the DropDownButton HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdownbutton/appearance)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.dropdownbuttonbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/dropdownbuttonbuilder)
 {% if site.core %}
-* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers.dropdownbuttontaghelper)
+* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers/dropdownbuttontaghelper)
 {% endif %}
 * [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/dropdownbutton)

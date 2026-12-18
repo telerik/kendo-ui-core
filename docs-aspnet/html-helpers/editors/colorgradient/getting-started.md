@@ -283,5 +283,5 @@ You can continue experimenting with the code sample above by running it in the T
 * [RGB and HEX input formats]({% slug htmlhelpers_rgb_hex_formats_colorgradient %})
 * [Using the API of the ColorGradient for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/colorgradient/api)
 * [Client-Side API of the ColorGradient](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/colorgradient)
-* [Server-Side API of the ColorGradient](/api/kendo.mvc.ui.fluent.colorgradientbuilder)
+* [Server-Side API of the ColorGradient](/api/kendo.mvc.ui.fluent/colorgradientbuilder)
 * [Knowledge Base Section](/knowledge-base)

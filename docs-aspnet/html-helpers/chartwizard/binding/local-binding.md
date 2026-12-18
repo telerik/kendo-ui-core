@@ -116,7 +116,7 @@ To configure the Chart Wizard to bind to a local data collection available on th
 
 * [Binding the Chart Wizard to Remote Data]({% slug htmlhelpers_remotebinding_chartwizard %})
 * [Binding the Chart Wizard for {{ site.framework }} to Local Data (Demo)](https://demos.telerik.com/{{ site.platform }}/chartwizard/local-data-binding)
-* [Server-Side API of the Chart Wizard HtmlHelper](/api/kendo.mvc.ui.fluent.chartwizardbuilder-1)
+* [Server-Side API of the Chart Wizard HtmlHelper](/api/kendo.mvc.ui.fluent/chartwizardbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Chart Wizard TagHelper](/api/kendo.mvc.taghelpers.chartwizardtaghelper)
+* [Server-Side API of the Chart Wizard TagHelper](/api/kendo.mvc.taghelpers/chartwizardtaghelper)
 {% endif %}

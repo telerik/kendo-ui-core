@@ -205,7 +205,7 @@ The `ValueAxis` configuration method specifies the value axis configuration opti
 
 ## 5. Handle the Bar Chart Events
 
-The Bar Chart [exposes various events](/api/kendo.mvc.ui.fluent.charteventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `SeriesHover`, `Close`, and `Zoom` events of the Bar Chart to log a message in the Browser's console.
+The Bar Chart [exposes various events](/api/kendo.mvc.ui.fluent/charteventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `SeriesHover`, `Close`, and `Zoom` events of the Bar Chart to log a message in the Browser's console.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI
@@ -356,5 +356,5 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Client-Side API of the Chart](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/chart)
-* [Server-Side API of the Chart](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+* [Server-Side API of the Chart](/api/kendo.mvc.ui.fluent/chartbuilder-1)
 * [Knowledge Base Section](/knowledge-base)

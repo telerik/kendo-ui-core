@@ -102,4 +102,4 @@ Image icons are applied by using the `ImageUrl()` method and are displayed as an
 ## See Also
 
 * [Adding Images to the ToggleButton HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/togglebutton/images)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.togglebuttonbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/togglebuttonbuilder)

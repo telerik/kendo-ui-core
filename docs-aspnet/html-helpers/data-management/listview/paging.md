@@ -301,4 +301,4 @@ Use as small page sizes as possible, because rendering too many records causes p
 * [Pager Component Demo](https://demos.telerik.com/{{ site.platform }}/pager)
 * [Pager Localization]({{ site.product_url }}/documentation/html-helpers/data-management/pager/globalization/localization)
 * [Paging by the ListView HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listview/index)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.listviewbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/listviewbuilder-1)

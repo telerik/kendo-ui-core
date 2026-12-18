@@ -31,7 +31,7 @@ To change the existing source of the MediaPlayer, use the MediaPlayer client-sid
 
 ## Seeking Forward
 
-Some applications enforce the user to watch only the currently loaded content without the option to jump forward. The MediaPlayer provides the [`ForwardSeek()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.mediaplayerbuilder#kendo_mvc_ui_fluent_mediaplayerbuilder_forwardseek_system_boolean_) configuration method, which helps you to achieve this requirement.
+Some applications enforce the user to watch only the currently loaded content without the option to jump forward. The MediaPlayer provides the [`ForwardSeek()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/mediaplayerbuilder#kendo_mvc_ui_fluent_mediaplayerbuilder_forwardseek_system_boolean_) configuration method, which helps you to achieve this requirement.
 
 ```HtmlHelper
     @(Html.Kendo().MediaPlayer()
@@ -52,4 +52,4 @@ Some applications enforce the user to watch only the currently loaded content wi
 ## See Also
 
 * [Adding Custom Playlists to the MediaPlayer HTML Helper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/mediaplayer/playlist)
-* [Server-Side API of the MediaPlayer for {{ site.framework }}](/api/kendo.mvc.ui.fluent.mediaplayerbuilder)
+* [Server-Side API of the MediaPlayer for {{ site.framework }}](/api/kendo.mvc.ui.fluent/mediaplayerbuilder)

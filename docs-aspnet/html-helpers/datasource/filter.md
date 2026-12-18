@@ -8,7 +8,7 @@ slug: htmlhelper_datasourcefilter
 
 # Filters
 
-To request filtered data on initial load, configure the filters with the [`FilterDescriptorFactory`](/api/kendo.mvc.ui.fluent.datasourcefilterdescriptorfactory-1). the `ToDataSourceResult()` extension method will return only the filtered data in the response object.
+To request filtered data on initial load, configure the filters with the [`FilterDescriptorFactory`](/api/kendo.mvc.ui.fluent/datasourcefilterdescriptorfactory-1). the `ToDataSourceResult()` extension method will return only the filtered data in the response object.
 
 * The `Filter` method sets the initial filters.
 
@@ -51,4 +51,4 @@ To request filtered data on initial load, configure the filters with the [`Filte
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.datasourcewidgetbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/datasourcewidgetbuilder-1)

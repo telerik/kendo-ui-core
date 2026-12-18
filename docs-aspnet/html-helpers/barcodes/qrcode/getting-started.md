@@ -172,8 +172,8 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the QRCode for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/qrcode/api)
 * [Client-Side API of the QRCode](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/qrcode)
-* [Server-Side API of the QRCode](/api/kendo.mvc.ui.fluent.qrcodebuilder)
+* [Server-Side API of the QRCode](/api/kendo.mvc.ui.fluent/qrcodebuilder)
 {% if site.core %}
-* [Server-Side API of the QRCode TagHelper](/api/kendo.mvc.taghelpers.qrcodetaghelper)
+* [Server-Side API of the QRCode TagHelper](/api/kendo.mvc.taghelpers/qrcodetaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

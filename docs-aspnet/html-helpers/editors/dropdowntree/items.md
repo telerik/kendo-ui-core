@@ -11,7 +11,7 @@ position: 5
 
 When you bind the DropDownTree through the `DataSource()` configuration option, each item can acquire specific properties.
 
-The following JSON example demonstrates how to pass item properties to the DropDownTree. You can configure the `text`, `value`, `imageUrl`, `spriteCssClass`, and `url` fields through the [`DataTextField`](/api/kendo.mvc.ui.fluent.dropdowntreebuilder#kendo_mvc_ui_fluent_dropdowntreebuilder_datatextfield_system_string_), [`DataValueField`](/api/kendo.mvc.ui.fluent.dropdowntreebuilder#kendo_mvc_ui_fluent_dropdowntreebuilder_datavaluefield_system_string_), [`DataImageUrlField`](/api/kendo.mvc.ui.fluent.dropdowntreebuilder#kendo_mvc_ui_fluent_dropdowntreebuilder_dataimageurlfield_system_string_), [`DataSpriteCssClassField`](/api/kendo.mvc.ui.fluent.dropdowntreebuilder#kendo_mvc_ui_fluent_dropdowntreebuilder_dataspritecssclassfield_system_string_), and [`DataUrlField`](/api/kendo.mvc.ui.fluent.dropdowntreebuilder#kendo_mvc_ui_fluent_dropdowntreebuilder_dataurlfield_system_string_) options respectively.
+The following JSON example demonstrates how to pass item properties to the DropDownTree. You can configure the `text`, `value`, `imageUrl`, `spriteCssClass`, and `url` fields through the [`DataTextField`](/api/kendo.mvc.ui.fluent/dropdowntreebuilder#kendo_mvc_ui_fluent_dropdowntreebuilder_datatextfield_system_string_), [`DataValueField`](/api/kendo.mvc.ui.fluent/dropdowntreebuilder#kendo_mvc_ui_fluent_dropdowntreebuilder_datavaluefield_system_string_), [`DataImageUrlField`](/api/kendo.mvc.ui.fluent/dropdowntreebuilder#kendo_mvc_ui_fluent_dropdowntreebuilder_dataimageurlfield_system_string_), [`DataSpriteCssClassField`](/api/kendo.mvc.ui.fluent/dropdowntreebuilder#kendo_mvc_ui_fluent_dropdowntreebuilder_dataspritecssclassfield_system_string_), and [`DataUrlField`](/api/kendo.mvc.ui.fluent/dropdowntreebuilder#kendo_mvc_ui_fluent_dropdowntreebuilder_dataurlfield_system_string_) options respectively.
 
     {
         "text":"Item text",
@@ -50,4 +50,4 @@ The following JSON example demonstrates how to pass item properties to the DropD
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.dropdowntreebuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/dropdowntreebuilder)

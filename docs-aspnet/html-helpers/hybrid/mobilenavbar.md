@@ -80,4 +80,4 @@ You can reference a hybrid NavBar instance by using the code from the following 
 
 ## See Also
 
-* [Hybrid NavBarBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.mobilenavbarbuilder)
+* [Hybrid NavBarBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo/mvc/ui/fluent/mobilenavbarbuilder)

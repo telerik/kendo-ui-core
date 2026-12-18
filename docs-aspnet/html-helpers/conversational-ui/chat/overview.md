@@ -138,8 +138,8 @@ The following example demonstrates how to define header items, predefined sugges
 ## See Also
 
 * [Using the API of the Chat (Demo)](https://demos.telerik.com/{{ site.platform }}/chat/api)
-* [Server-Side API of the Chat HtmlHelper](/api/kendo.mvc.ui.fluent.chatbuilder)
+* [Server-Side API of the Chat HtmlHelper](/api/kendo.mvc.ui.fluent/chatbuilder)
 {% if site.core %}
-* [Server-Side API of the Chat TagHelper](/api/kendo.mvc.taghelpers.chattaghelper)
+* [Server-Side API of the Chat TagHelper](/api/kendo.mvc.taghelpers/chattaghelper)
 {% endif %}
 * [Client-Side API of the Chat](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chat)

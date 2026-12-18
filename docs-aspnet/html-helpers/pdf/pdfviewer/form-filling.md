@@ -105,9 +105,9 @@ Currently, the [Telerik and Kendo UI themes]({% slug sassbasedthemes_overview %}
 ## See Also
 
 * [Using Form Filling in the PDFViewer for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pdfviewer/form-filling)
-* [Server-Side API Reference of the PDFViewer for {{ site.framework }}](/api/kendo.mvc.ui.fluent.pdfviewerbuilder)
+* [Server-Side API Reference of the PDFViewer for {{ site.framework }}](/api/kendo.mvc.ui.fluent/pdfviewerbuilder)
 {% if site.core %}
-* [Server-Side TagHelper API Reference of the PDFViewer for {{ site.framework }}](/api/kendo.mvc.taghelpers.pdfviewertaghelper)
+* [Server-Side TagHelper API Reference of the PDFViewer for {{ site.framework }}](/api/kendo.mvc.taghelpers/pdfviewertaghelper)
 {% endif %}
 * [Client-Side API Reference of the PDFViewer](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pdfviewer)
 

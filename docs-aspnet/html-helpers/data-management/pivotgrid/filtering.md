@@ -90,4 +90,4 @@ Build the filter descriptor similar to [the filter option of the `kendo.data.Dat
 {% if site.core %}
 * [Basic Usage of the PivotGrid TagHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pivotgrid/tag-helper)
 {% endif %}
-* [Server-Side API](/api/kendo.mvc.ui.fluent.pivotgridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/pivotgridbuilder-1)

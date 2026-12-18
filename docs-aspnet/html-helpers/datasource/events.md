@@ -9,7 +9,7 @@ position: 5
 
 # Events
 
-You can subscribe to the [available DataSource events](/api/kendo.mvc.ui.fluent.datasourceeventbuilder) and further customize the behavior of the DataSource.
+You can subscribe to the [available DataSource events](/api/kendo.mvc.ui.fluent/datasourceeventbuilder) and further customize the behavior of the DataSource.
 
 ## Handling by Handler Name
 
@@ -84,7 +84,7 @@ The following example demonstrates how to subscribe to events by a template dele
 
 ## See Also
 
-* [DataSource Server-Side API for {{ site.framework}}](/api/kendo.mvc.ui.fluent.datasourcewidgetbuilder-1)
+* [DataSource Server-Side API for {{ site.framework}}](/api/kendo.mvc.ui.fluent/datasourcewidgetbuilder-1)
 {% if site.core %}
 * [DataSource Server-Side TagHelper API for ASP.NET Core](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.taghelpers.datasourcetaghelper)
 {% endif %}

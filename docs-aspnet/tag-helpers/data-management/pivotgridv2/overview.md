@@ -87,4 +87,4 @@ The PivotGrid TagHelper configuration options are passed as attributes of the ta
 ## See Also
 
 * [Basic Usage of the PivotGridV2 TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/pivotgridv2/tag-helper)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.pivotgridv2builder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/pivotgridv2builder-1)

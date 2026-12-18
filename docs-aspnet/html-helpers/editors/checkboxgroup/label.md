@@ -74,4 +74,4 @@ The labels of all checkboxes in the CheckBoxGroup could be rendered before or af
 {% endif %}
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.checkboxgroupbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/checkboxgroupbuilder)

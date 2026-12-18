@@ -772,5 +772,5 @@ For more information on referencing specific helper instances, see the [Methods 
 
 * [Using the API of the Gantt for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/gantt/api)
 * [Client-Side API of the Gantt](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/gantt)
-* [Server-Side API of the Gantt](/api/kendo.mvc.ui.fluent.ganttbuilder-2)
+* [Server-Side API of the Gantt](/api/kendo.mvc.ui.fluent/ganttbuilder-2)
 * [Knowledge Base Section](/knowledge-base)

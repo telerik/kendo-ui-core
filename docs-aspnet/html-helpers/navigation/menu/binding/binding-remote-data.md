@@ -66,4 +66,4 @@ The Menu supports remote data binding as of the R2 2019 release.
 ## See Also
 
 * [Remote Data Binding by the Menu HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/menu/remote-data-binding)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.menubuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/menubuilder)

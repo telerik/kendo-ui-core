@@ -77,7 +77,7 @@ Use the Circular Gauge HtmlHelper {% if site.core %}or TagHelper{% endif %} to a
 
 ## 3. Configure the Circular Gauge
 
-Configure the [Scale]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.circulargaugebuilder#kendo_mvc_ui_fluent_circulargaugebuilder_scale_system_action_) configuration method of the Circular Gauge. It exposes the [CircularGaugeSettingsBuilder]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.circulargaugescalesettingsbuilder) which allows you to then set up the `Min`, `Max`, `MajorTicks`, `MinorTicks`, `Labels` and `Reverse` properties.
+Configure the [Scale]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/circulargaugebuilder#kendo_mvc_ui_fluent_circulargaugebuilder_scale_system_action_) configuration method of the Circular Gauge. It exposes the [CircularGaugeSettingsBuilder]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/circulargaugescalesettingsbuilder) which allows you to then set up the `Min`, `Max`, `MajorTicks`, `MinorTicks`, `Labels` and `Reverse` properties.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -161,5 +161,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the Circular Gauge for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/circular-gauge/api)
 * [Client-Side API of the Circular Gauge](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/circulargauge)
-* [Server-Side API of the Circular Gauge](/api/kendo.mvc.ui.fluent.circulargaugebuilder)
+* [Server-Side API of the Circular Gauge](/api/kendo.mvc.ui.fluent/circulargaugebuilder)
 * [Knowledge Base Section](/knowledge-base)

@@ -183,7 +183,7 @@ Next, use the `Animation()` method to configure the effects that the component r
 
 ## 4. Handle the Menu Events
 
-The Menu [exposes various events](/api/kendo.mvc.ui.fluent.menueventbuilder) that you can handle and further customize the functionality of the component. in this tutorial, you will use the `Open()`, `Close()`, and `Select()` events to log messages in the browser's console.
+The Menu [exposes various events](/api/kendo.mvc.ui.fluent/menueventbuilder) that you can handle and further customize the functionality of the component. in this tutorial, you will use the `Open()`, `Close()`, and `Select()` events to log messages in the browser's console.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -336,5 +336,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the Menu for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/menu/api)
 * [Client-Side API of the Menu](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/menu)
-* [Server-Side API of the Menu](/api/kendo.mvc.ui.fluent.menubuilder)
+* [Server-Side API of the Menu](/api/kendo.mvc.ui.fluent/menubuilder)
 * [Knowledge Base Section](/knowledge-base)

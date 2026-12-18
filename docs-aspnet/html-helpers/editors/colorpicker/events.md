@@ -9,7 +9,7 @@ position: 8
 
 # Events
 
-The ColorPicker for {{ site.framework }} exposes the [`Change()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.colorpickereventbuilder#kendo_mvc_ui_fluent_colorpickereventbuilder_change_system_func_system_object_system_object_), [`Select()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.colorpickereventbuilder#kendo_mvc_ui_fluent_colorpickereventbuilder_select_system_func_system_object_system_object_), [`Open()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.colorpickereventbuilder#kendo_mvc_ui_fluent_colorpickereventbuilder_open_system_func_system_object_system_object_), and the [`Close()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.colorpickereventbuilder#kendo_mvc_ui_fluent_colorpickereventbuilder_close_system_func_system_object_system_object_) events that you can use to further manipulate the component or other HTML elements as per your requirements.
+The ColorPicker for {{ site.framework }} exposes the [`Change()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/colorpickereventbuilder#kendo_mvc_ui_fluent_colorpickereventbuilder_change_system_func_system_object_system_object_), [`Select()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/colorpickereventbuilder#kendo_mvc_ui_fluent_colorpickereventbuilder_select_system_func_system_object_system_object_), [`Open()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/colorpickereventbuilder#kendo_mvc_ui_fluent_colorpickereventbuilder_open_system_func_system_object_system_object_), and the [`Close()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/colorpickereventbuilder#kendo_mvc_ui_fluent_colorpickereventbuilder_close_system_func_system_object_system_object_) events that you can use to further manipulate the component or other HTML elements as per your requirements.
 
 For a complete example on ColorPicker events, refer to the [demo on using the events of the ColorPicker](https://demos.telerik.com/{{ site.platform }}/colorpicker/events).
 
@@ -129,6 +129,6 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the ColorPicker for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/colorpicker/api)
-* [ColorPicker Server-Side API for {{ site.framework}}](/api/kendo.mvc.ui.fluent.colorpickerbuilder)
+* [ColorPicker Server-Side API for {{ site.framework}}](/api/kendo.mvc.ui.fluent/colorpickerbuilder)
 * [ColorPicker Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/colorpicker)
 

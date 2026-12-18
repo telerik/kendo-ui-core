@@ -9,7 +9,7 @@ position: 7
 
 # Events
 
-The Telerik UI Sortable for {{ site.framework }} [exposes multiple events](/api/kendo.mvc.ui.fluent.sortableeventbuilder) that allow you to control the behavior of the UI component.
+The Telerik UI Sortable for {{ site.framework }} [exposes multiple events](/api/kendo.mvc.ui.fluent/sortableeventbuilder) that allow you to control the behavior of the UI component.
 
 For a complete example, refer to the [demo on using the Sortable events](https://demos.telerik.com/{{ site.platform }}/sortable/events).
 
@@ -126,8 +126,8 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Client-Side API of the Sortable](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/sortable)
-* [Server-Side API of the Sortable HtmlHelper](/api/kendo.mvc.ui.fluent.sortablebuilder)
+* [Server-Side API of the Sortable HtmlHelper](/api/kendo.mvc.ui.fluent/sortablebuilder)
 {% if site.core %}
-* [Server-Side API of the Sortable TagHelper](/api/kendo.mvc.taghelpers.sortabletaghelper)
+* [Server-Side API of the Sortable TagHelper](/api/kendo.mvc.taghelpers/sortabletaghelper)
 {% endif %}
 

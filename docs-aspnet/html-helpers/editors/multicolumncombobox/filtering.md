@@ -12,7 +12,7 @@ position: 6
 
 The Telerik UI MultiColumnComboBox for {{ site.framework }} allows you to filter the available options by their text to find the respective option quickly.
 
-To enable the MultiColumnComboBox filtering, set the desired filter operator through the [`Filter()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.multicomboboxbuilder#kendo_mvc_ui_fluent_multicomboboxbuilder_filter_system_string_) method. The supported options are `contains`, `startswith`, and `endswith`. When the filtering feature is enabled, you can specify where the filter operation must be performed:
+To enable the MultiColumnComboBox filtering, set the desired filter operator through the [`Filter()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/multicomboboxbuilder#kendo_mvc_ui_fluent_multicomboboxbuilder_filter_system_string_) method. The supported options are `contains`, `startswith`, and `endswith`. When the filtering feature is enabled, you can specify where the filter operation must be performed:
 
 * [Client Filtering](#client-filtering)
 * [Server Filtering](#server-filtering)
@@ -144,4 +144,4 @@ The `FilterFields()` option accepts the names of the fields as an array of strin
 
 * [Server Filtering by the MultiColumnComboBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multicolumncombobox/serverfiltering)
 * [Client Filtering by the MultiColumnComboBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multicolumncombobox/clientfiltering)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.multicolumncomboboxbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/multicolumncomboboxbuilder)

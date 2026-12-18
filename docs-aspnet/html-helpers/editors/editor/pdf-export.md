@@ -30,7 +30,7 @@ The Telerik UI Editor for {{ site.framework }} comes with a built-in option to e
 ```
 {% endif %}
 
-Customizations such as file name, font size, export of all pages can be added to the [`Pdf`](/api/kendo.mvc.ui.fluent.editorpdfsettingsbuilder) option of the widget:
+Customizations such as file name, font size, export of all pages can be added to the [`Pdf`](/api/kendo.mvc.ui.fluent/editorpdfsettingsbuilder) option of the widget:
 
 ```HtmlHelper
     @(Html.Kendo().Editor()
@@ -63,4 +63,4 @@ Customizations such as file name, font size, export of all pages can be added to
 ## See Also
 
 * [PDF Export in the Editor HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/editor/pdf-export)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.editorbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/editorbuilder)

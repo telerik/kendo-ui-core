@@ -114,5 +114,5 @@ Your project might require you to visually differentiate each alternating item i
 ## See Also
 
 * [Templates in the ListView HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listview/index)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.listviewbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/listviewbuilder-1)
 * [Editor Template for the ListView HtmlHelper for {{ site.framework }}]({% slug htmlhelpers_listview_aspnetcore_editing %}#defining-the-editor-template)

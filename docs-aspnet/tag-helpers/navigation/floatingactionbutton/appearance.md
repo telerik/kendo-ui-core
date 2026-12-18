@@ -44,4 +44,4 @@ The `icon` configuration option specifies the name of an icon. The selected icon
 
 * [Basic Usage of the FloatingActionButton TagHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/floatingactionbutton/taghelper)
 * [Using the API of the FloatingActionButton TagHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/floatingactionbutton/api)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.floatingactionbuttonbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/floatingactionbuttonbuilder)

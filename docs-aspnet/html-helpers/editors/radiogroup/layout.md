@@ -9,7 +9,7 @@ position: 3
 
 # Layout
 
-The RadioGroup supports two types of [`Layout`](/api/kendo.mvc.ui.fluent.radiogroupbuilder#kendo_mvc_ui_fluent_radiogroupbuilder_layout_system_string_) - `horizontal` and `vertical`. By default, the radio buttons are rendered vertically.
+The RadioGroup supports two types of [`Layout`](/api/kendo.mvc.ui.fluent/radiogroupbuilder#kendo_mvc_ui_fluent_radiogroupbuilder_layout_system_string_) - `horizontal` and `vertical`. By default, the radio buttons are rendered vertically.
 
 The following example shows how to set the RadioGroup layout:
 
@@ -44,4 +44,4 @@ The following example shows how to set the RadioGroup layout:
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.radiogroupbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/radiogroupbuilder)

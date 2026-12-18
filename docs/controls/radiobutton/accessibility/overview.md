@@ -15,25 +15,30 @@ The RadioButton is accessible by screen readers and provides WAI-ARIA, Section 5
 
 Out of the box, the Kendo UI for jQuery RadioButton provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The RadioButton is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation](#keyboard-navigation) for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The RadioButton is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-This section lists the selectors, attributes, and behavior patterns supported by the component and its composite elements, if any.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
 
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-radio` | `type=radio` | Announces the radio type of the input. |
-|  | `label for` or `aria-label` or `aria-labelledby` | The input requires an accessible name that will be assigned to it. |
-|  | `aria-required=true` | The attribute is rendered only when the RadioButton is in a `form` HTML element and announces the required state of the component. |
-|  | `aria-describedby=.k-form-hint id/.k-form-error id` | Points to the hint for the input, or if the input is invalid, to the error message. This attribute should only be present when a hint is set or when the input is invalid. |
-|  | `checked=checked` | Announces the checked state of the radio button. |
-|  | `disabled=disabled` or `aria-disabled=true` | The attribute is rendered only when the radio input is disabled. |
-| `.k-invalid,.ng-invalid` | `aria-invalid=true` | The attribute is rendered only when the radio button is in a form and announces the valid state of the component. |
+### RadioButton
+
+Root element: `.k-radio`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `type="radio"` | Announces the radio type of the input. |
+| `aria-label` or `aria-labelledby` | The input requires an accessible name to which it will be assigned. |
+| `checked` | Boolean attribute that announces the checked state of the radio button. |
+| `aria-describedby` | Points to the hint or error message for the radio. |
+| `aria-disabled="true"` | Rendered only when the radio input is disabled. |
+| `aria-invalid="true"` | Rendered only when the radio button is in a form and announces the invalid state. |
 
 ## Resources
 
-[WAI-ARIA Authoring Practices: Radio Group Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/radio/)
+* [WAI-ARIA Authoring Practices: Radio Group Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/radio/)
+* [WCAG 4.1.2 Name, Role, Value — radio must have accessible name](https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html)
+* [WCAG 1.3.1 Info and Relationships — label must be programmatically associated](https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships.html)
 
 ## Section 508
 
@@ -58,6 +63,10 @@ The RadioButton has been tested with the following screen readers and browsers c
 ### Automated Testing
 
 The RadioButton has been tested with [axe-core](https://github.com/dequelabs/axe-core).
+
+### Test Example
+
+For a live test example, see the [RadioButton accessibility demo](https://demos.telerik.com/kendo-ui/accessibility/radiobutton).
 
 ## See Also
 

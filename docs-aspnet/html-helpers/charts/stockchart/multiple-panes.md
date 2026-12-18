@@ -215,4 +215,4 @@ The following example shows a complete configuration of a StockChart with **Valu
 
 * [Configuring Multiple Panes of the StockChart for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/financial/panes)
 * [Client-Side API of the StockChart](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/stock-chart)
-* [Server-Side API of the StockChart](/api/kendo.mvc.ui.fluent.stockchartbuilder-1)
+* [Server-Side API of the StockChart](/api/kendo.mvc.ui.fluent/stockchartbuilder-1)

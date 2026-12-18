@@ -80,4 +80,4 @@ The `PositionMode` configuration option specifies the CSS position of the Floati
 
 * [Alignment of the FloatingActionButton HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/floatingactionbutton/alignment)
 * [Using the API of the FloatingActionButton HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/floatingactionbutton/api)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.floatingactionbuttonbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/floatingactionbuttonbuilder)

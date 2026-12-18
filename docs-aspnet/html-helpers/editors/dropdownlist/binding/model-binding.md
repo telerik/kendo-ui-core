@@ -124,7 +124,7 @@ You can configure the DropDownList to get its data from a remote source by makin
 
 ## See Also
 
-* [Server-Side API of the DropDownList HtmlHelper](/api/kendo.mvc.ui.fluent.dropdownlistbuilder)
+* [Server-Side API of the DropDownList HtmlHelper](/api/kendo.mvc.ui.fluent/dropdownlistbuilder)
 {% if site.core %}
-* [Server-Side API of the DropDownList TagHelper](/api/kendo.mvc.taghelpers.dropdownlisttaghelper)
+* [Server-Side API of the DropDownList TagHelper](/api/kendo.mvc.taghelpers/dropdownlisttaghelper)
 {% endif %}

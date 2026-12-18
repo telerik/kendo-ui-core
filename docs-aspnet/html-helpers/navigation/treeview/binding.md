@@ -260,7 +260,7 @@ public class HierarchicalViewModel
 }
 ```
 
-By default, the TreeView sends to the remote endpoint the `id` of the expanded node. To send additional data, use the DataSource [`Data`](/api/kendo.mvc.ui.fluent.crudoperationbuilder#kendo_mvc_ui_fluent_crudoperationbuilder_data_system_string_) method and provide the name of a JavaScript function which will return a JavaScript object with the additional data.
+By default, the TreeView sends to the remote endpoint the `id` of the expanded node. To send additional data, use the DataSource [`Data`](/api/kendo.mvc.ui.fluent/crudoperationbuilder#kendo_mvc_ui_fluent_crudoperationbuilder_data_system_string_) method and provide the name of a JavaScript function which will return a JavaScript object with the additional data.
 
 ## See Also
 
@@ -269,4 +269,4 @@ By default, the TreeView sends to the remote endpoint the `id` of the expanded n
 {% if site.core %}
 * [TreeView in Razor Pages]({% slug htmlhelpers_pager_razorpage_aspnetcore %})
 {% endif %}
-* [Server-Side API](/api/kendo.mvc.ui.fluent.treeviewbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/treeviewbuilder)

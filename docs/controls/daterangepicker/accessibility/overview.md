@@ -17,40 +17,24 @@ For more information, refer to:
 
 Out of the box, the Kendo UI for jQuery DateRangePicker provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The DateRangePicker is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation](#keyboard-navigation) for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The DateRangePicker is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-This section lists the selectors, attributes, and behavior patterns supported by the component and its composite elements, if any.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
 
-### Input elements
+### DateRangePicker
 
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-input-inner` | `role=combobox` | The input element should follow the `combobox` specification. |
-|  | `label for` or `aria-label` or `aria-labelledby` | The input needs an accessible name to be assigned to it. |
-|  | `aria-required=true` | The attribute is rendered only when the DateRangePicker is in a `form` HTML element and announces the required state of the component. |
-|  | `aria-describedby=.k-form-hint id/.k-form-error id` | Points to the hint for the input, or if the input is invalid, to the error message. This attribute should only be present when a hint is set or when the input is invalid. |
-|  | `aria-haspopup=grid` | Indicates the component has a Calendar Popup that implements `role="grid"`. |
-|  | `aria-expanded=true/false` | Announces whether the Popup is visible or not. |
-|  | `aria-controls=.k-calendar-container id` | Points to the popup element. Signifies that the `combobox` element controls the Calendar `grid`. |
-| `.k-input-inner.k-focus` | `aria-activedescendant=.k-calendar-td.k-focus id` | Points to the focused item (date/month/year) in the Calendar Popup. Should only be present when the Popup is open. |
-|  | `readonly=readonly` or `aria-readonly=true` | Attribute is rendered only when the DateRangePicker is readonly. |
-|  | `tabindex=0` | The element should be focusable. |
-| `.k-invalid .k-input-inner,.ng-invalid .k-input-inner` | `aria-invalid=true` | Attribute is rendered only when the combobox is in form and announces the valid state of the component. |
-| `.k-disabled .k-input-inner` | `disabled=disabled` or `aria-disabled=true` | Attribute is rendered only when the DateRangePicker is disabled. |
+Root element: `.k-daterangepicker`
 
-### Calendars Popup
-
-The Calendars in the Popup element of the component should implement the specification for the **MultiViewCalendar** component.
-
-[MultiViewCalendar accessibility specification]({% slug jquery_multiviewcalendar_accessibility %})
+| Attribute | Usage |
+| --------- | ----- |
+| `aria-label` or `aria-labelledby` | Each date input needs an accessible name. |
 
 ## Resources
 
-[WAI ARIA specification for combobox](https://www.w3.org/TR/wai-aria-1.2/#combobox)
-
-[ARIA practices Date Picker Dialog Example](https://www.w3.org/WAI/ARIA/apg/example-index/dialog-modal/datepicker-dialog.html)
+* [WAI ARIA specification for combobox](https://www.w3.org/TR/wai-aria-1.2/#combobox)
+* [ARIA practices Date Picker Dialog Example](https://www.w3.org/WAI/ARIA/apg/example-index/dialog-modal/datepicker-dialog.html)
 
 ## Section 508
 
@@ -79,6 +63,12 @@ The DateRangePicker has been tested with [axe-core](https://github.com/dequelabs
 ### Test Example
 
 For a live test example, see the [DateRangePicker accessibility demo](https://demos.telerik.com/kendo-ui/accessibility/daterangepicker).
+
+## Nested Components
+
+The Calendars in the Popup element of the component should implement the specification for the **MultiViewCalendar** component.
+
+[MultiViewCalendar accessibility specification]({% slug jquery_multiviewcalendar_accessibility %})
 
 ## See Also
 

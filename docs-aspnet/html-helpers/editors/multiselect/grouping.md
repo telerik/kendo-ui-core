@@ -71,4 +71,4 @@ The following example demonstrates how to group the data in the MultiSelect by c
 ## See Also
 
 * [Grouping by the MultiSelect HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multiselect/grouping)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.multiselectbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/multiselectbuilder)

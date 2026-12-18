@@ -9,7 +9,7 @@ position: 2
 
 # Localization
 
-The DatePicker provides options for localizing its user interface by utilizing its [`Culture`](/api/kendo.mvc.ui.fluent.datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_culture_system_string_) property.
+The DatePicker provides options for localizing its user interface by utilizing its [`Culture`](/api/kendo.mvc.ui.fluent/datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_culture_system_string_) property.
 
 To apply the desired culture, add a reference to the script file before the DateRangePicker is initialized and include the desired culture in the settings of the helper.
 
@@ -30,4 +30,4 @@ To apply the desired culture, add a reference to the script file before the Date
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.datepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/datepickerbuilder)

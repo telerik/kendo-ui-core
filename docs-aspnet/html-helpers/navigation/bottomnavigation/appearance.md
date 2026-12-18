@@ -26,7 +26,7 @@ The BottomNavigation component provides the following styling options:
 
 ### ItemFlow
 
-To control the position of the text labels against the items, set the [`ItemFlow`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.bottomnavigationbuilder#kendo_mvc_ui_fluent_bottomnavigationbuilder_itemflow_kendo_mvc_ui_bottomnavigationitemflow_) option to `Vertical` or `Horizonatal`.
+To control the position of the text labels against the items, set the [`ItemFlow`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/bottomnavigationbuilder#kendo_mvc_ui_fluent_bottomnavigationbuilder_itemflow_kendo_mvc_ui_bottomnavigationitemflow_) option to `Vertical` or `Horizonatal`.
 
 ```HtmlHelper
     @(Html.Kendo().BottomNavigation()
@@ -60,7 +60,7 @@ To control the position of the text labels against the items, set the [`ItemFlow
 
 ### ThemeColor
 
-The [`ThemeColor`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.bottomnavigationbuilder#kendo_mvc_ui_fluent_bottomnavigationbuilder_themecolor_kendo_mvc_ui_bottomnavigationthemecolor_) configuration provides a variety of colors that can be applied to the component. The available options are:
+The [`ThemeColor`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/bottomnavigationbuilder#kendo_mvc_ui_fluent_bottomnavigationbuilder_themecolor_kendo_mvc_ui_bottomnavigationthemecolor_) configuration provides a variety of colors that can be applied to the component. The available options are:
 
 - `Base`
 - `Primary`
@@ -102,7 +102,7 @@ The default `ThemeColor` is `Primary`.
 
 ### Border
 
-You can toggle the visibility of the border around the BottomNavigation through the [`Border()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.bottomnavigationbuilder#kendo_mvc_ui_fluent_bottomnavigationbuilder_border_system_boolean_) option. By default, the border is visible.
+You can toggle the visibility of the border around the BottomNavigation through the [`Border()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/bottomnavigationbuilder#kendo_mvc_ui_fluent_bottomnavigationbuilder_border_system_boolean_) option. By default, the border is visible.
 
 ```HtmlHelper
     @(Html.Kendo().BottomNavigation()
@@ -136,7 +136,7 @@ You can toggle the visibility of the border around the BottomNavigation through 
 
 ### Fill
 
-The [`Fill()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.bottomnavigationbuilder#kendo_mvc_ui_fluent_bottomnavigationbuilder_fill_kendo_mvc_ui_bottomnavigationfill_) method specifies how the color is applied to the component. The default fill mode of the BottomNavigation is `Flat`.
+The [`Fill()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/bottomnavigationbuilder#kendo_mvc_ui_fluent_bottomnavigationbuilder_fill_kendo_mvc_ui_bottomnavigationfill_) method specifies how the color is applied to the component. The default fill mode of the BottomNavigation is `Flat`.
 
 ```HtmlHelper
     @(Html.Kendo().BottomNavigation()
@@ -170,7 +170,7 @@ The [`Fill()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.bott
 
 ### Shadow
 
-By default, the BottomNavigation does not have a [`box-shadow`](https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow) CSS property. You can add a shadow effect by using the [`Shadow()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.bottomnavigationbuilder#kendo_mvc_ui_fluent_bottomnavigationbuilder_shadow_system_boolean_) option.
+By default, the BottomNavigation does not have a [`box-shadow`](https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow) CSS property. You can add a shadow effect by using the [`Shadow()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/bottomnavigationbuilder#kendo_mvc_ui_fluent_bottomnavigationbuilder_shadow_system_boolean_) option.
 
 ```HtmlHelper
     @(Html.Kendo().BottomNavigation()
@@ -204,7 +204,7 @@ By default, the BottomNavigation does not have a [`box-shadow`](https://develope
 
 ### PositionMode
 
-The CSS position of the BottomNavigation in the document can be defined through the [`PositionMode()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.bottomnavigationbuilder#kendo_mvc_ui_fluent_bottomnavigationbuilder_positionmode_kendo_mvc_ui_bottomnavigationpositionmode_) method. The default position of the component is `Fixed`.
+The CSS position of the BottomNavigation in the document can be defined through the [`PositionMode()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/bottomnavigationbuilder#kendo_mvc_ui_fluent_bottomnavigationbuilder_positionmode_kendo_mvc_ui_bottomnavigationpositionmode_) method. The default position of the component is `Fixed`.
 
 ```HtmlHelper
     @(Html.Kendo().BottomNavigation()
@@ -245,5 +245,5 @@ The following values are available for the `PositionMode` option:
 ## See Also
 
 * [Appearance of the BottomNavigation HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/bottomnavigation/appearance)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.bottomnavigationbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/bottomnavigationbuilder)
 * [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/bottomnavigation)

@@ -39,9 +39,9 @@ The `Title` property of the Chart accepts a `string` or a Lambda expression as i
 ## Setting the Subtitle
 
 {% if site.core %}
-The {{ site.product }} Chart supports configuring an additional subtitle by setting the [`subtitle`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_subtitle_system_action_) option.
+The {{ site.product }} Chart supports configuring an additional subtitle by setting the [`subtitle`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo/mvc/ui/fluent/chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_subtitle_system_action_) option.
 {% else %}
-The {{ site.product }} Chart supports configuring an additional subtitle by using the [`subtitle`](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_subtitle_system_action_) option.
+The {{ site.product }} Chart supports configuring an additional subtitle by using the [`subtitle`](https://www.telerik.com/aspnet-mvc/documentation/api/kendo/mvc/ui/fluent/chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_subtitle_system_action_) option.
 {% endif %}
 
 The following example demonstrates how to configure a subtitle:
@@ -98,4 +98,4 @@ The Chart supports the following properties which enable you to customize the ap
 
 * [Using the API of the Chart HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chart-api/index)
 * [Basic Usage of the Area Chart for {{ site.framework }} (Demos)](https://demos.telerik.com/{{ site.platform }}/area-charts/index)
-* [Server-Side API of the Chart for {{ site.framework }}](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+* [Server-Side API of the Chart for {{ site.framework }}](/api/kendo.mvc.ui.fluent/chartbuilder-1)

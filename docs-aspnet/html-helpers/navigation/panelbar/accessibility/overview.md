@@ -11,25 +11,40 @@ position: 1
 
 Out of the box, the {{ site.product }} PanelBar provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The PanelBar is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation](#keyboard-navigation) for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The PanelBar is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-This section lists the selectors, attributes, and behavior patterns supported by the component and its composite elements, if any.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
 
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-panelbar` | `role=tree` | The root element of the PanelBar has role `tree`. |
-|  | `aria-activedescendant=.k-item id` | Points to the currently focused item in the PanelBar. |
-| `.k-panelbar-group` | `role=group` | The `ul` element that wraps child nodes. |
-| `[aria-expanded='false']>.k-panelbar-group` | `aria-hidden=true` | Hides the `group` element from assistive technologies when its parent is not expanded. |
-| `.k-item` | `role=treeitem` | The `li` element rendered for a PanelBar item. |
-|  | `aria-expanded=true/false` | Announces the expanded state of the item (if expandable). It is `true` when expanded, and `false` when collapsed. |
-|  | `aria-selected=true/false` | Announces the selected state of the item. |
+### PanelBar
+
+Root element: `.k-panelbar`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `role="tree"` | The root element of the PanelBar has role tree. |
+| `aria-activedescendant` | Points to the currently focused item |
+
+### PanelBar Group
+
+Root element: `.k-panelbar-group`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `aria-hidden="true"` | Applied when parent is collapsed; hides group from assistive technologies. |
+
+### PanelBar Item
+
+Root element: `.k-panelbar-item`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `aria-selected="true"` | when selected |
 
 ## Resources
 
-[ARIA practices Navigation Treeview Example](https://www.w3.org/WAI/ARIA/apg/example-index/treeview/treeview-navigation.html)
+* [ARIA practices Navigation Treeview Example](https://www.w3.org/WAI/ARIA/apg/example-index/treeview/treeview-navigation.html)
 
 ## Section 508
 

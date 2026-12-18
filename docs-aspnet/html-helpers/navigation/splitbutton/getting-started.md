@@ -272,5 +272,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the SplitButton for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/splitbutton/api)
 * [Client-Side API of the SplitButton](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/splitbutton)
-* [Server-Side API of the SplitButton](/api/kendo.mvc.ui.fluent.splitbuttonbuilder)
+* [Server-Side API of the SplitButton](/api/kendo.mvc.ui.fluent/splitbuttonbuilder)
 * [Knowledge Base Section](/knowledge-base)

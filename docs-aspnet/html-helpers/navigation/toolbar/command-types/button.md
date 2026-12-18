@@ -173,5 +173,5 @@ The following example demonstrates how to use icons in the ToolBar when you set 
 ## See Also
 
 * [Basic Usage of the ToolBar (Demo)](https://demos.telerik.com/{{ site.platform }}/toolbar)
-* [Server-Side API Reference of the ToolBar](/api/kendo.mvc.ui.fluent.toolbarbuilder)
+* [Server-Side API Reference of the ToolBar](/api/kendo.mvc.ui.fluent/toolbarbuilder)
 * [Client-Side API Reference of the ToolBar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/toolbar)

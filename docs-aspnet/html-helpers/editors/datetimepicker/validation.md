@@ -7,9 +7,9 @@ slug: validation_datetimepicker_aspnetcore
 position: 5
 ---
 {% if site.core %}
-    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent.datetimepickerbuilder#kendo_mvc_ui_fluent_datetimepickerbuilder_parseformats_system_string_" %}
+    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent/datetimepickerbuilder#kendo_mvc_ui_fluent_datetimepickerbuilder_parseformats_system_string_" %}
 {% else %}
-    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent.datetimepickerbuilder#kendo_mvc_ui_fluent_datetimepickerbuilder_parseformats_system_collections_generic_ienumerable_" %}
+    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent/datetimepickerbuilder#kendo_mvc_ui_fluent_datetimepickerbuilder_parseformats_system_collections_generic_ienumerable_" %}
 {% endif %}
 
 # Validation
@@ -121,4 +121,4 @@ Initialize the Kendo UI Validator on the form to validate the DateTimePicker inp
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.datetimepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/datetimepickerbuilder)

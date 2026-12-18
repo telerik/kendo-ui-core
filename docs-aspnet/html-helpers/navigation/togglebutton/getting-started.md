@@ -220,7 +220,7 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the ToggleButton for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/togglebutton/api)
 * [ToggleButton Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/togglebutton)
-* [Server-Side API of the ToggleButton](/api/kendo.mvc.ui.fluent.togglebuttonbuilder)
+* [Server-Side API of the ToggleButton](/api/kendo.mvc.ui.fluent/togglebuttonbuilder)
 {% if site.core %}
 * [TagHelper Server-Side API of the ToggleButton](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.taghelpers.togglebuttontaghelper)
 {% endif %}

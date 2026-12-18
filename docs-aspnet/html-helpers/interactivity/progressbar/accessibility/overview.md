@@ -11,25 +11,36 @@ position: 1
 
 Out of the box, the {{ site.product }} ProgressBar provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The ProgressBar is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation](#keyboard-navigation) for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The ProgressBar is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-This section lists the selectors, attributes, and behavior patterns supported by the component and its composite elements, if any.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
 
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-progressbar` | `role=progressbar` | Sets the proper role for ProgressBar. |
-|  | `aria-label` or `aria-labelledby` | The Progressbar needs an accessible name to be assigned to it. |
-|  | `aria-valuenow` | Only present and required if the value is not indeterminate. Set to a decimal value between 0, or aria-valuemin if present, and aria-valuemax indicating the current value of the progress bar. |
-|  | `aria-valuemin` | Set to a decimal value representing the minimum value, and less than aria-valuemax. If not present, the default value is 0. |
-|  | `aria-valuemax` | Set to a decimal value representing the maximum value, and greater than aria-valuemin. If not present, the default value is 100. |
+### ChunkProgressBar
+
+Root element: `.k-chunk-progressbar`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `aria-label` | accessible name for the progressbar |
+
+### ProgressBar
+
+Root element: `.k-progressbar`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `role="progressbar"` | Sets the proper role for ProgressBar. |
+| `aria-valuenow` | Required if the value is not indeterminate. Decimal value between aria-valuemin and aria-valuemax. |
+| `aria-valuemin` | Minimum value. Defaults to 0. |
+| `aria-valuemax` | Maximum value. Defaults to 100. |
+| `aria-label` | accessible name for the progressbar |
 
 ## Resources
 
-[WAI-ARIA specification for progressbar](https://www.w3.org/TR/wai-aria-1.2/#progressbar)
-
-[MDN reference for the progressbar role](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/progressbar_role#associated_wai-aria_roles_states_and_properties)
+* [WAI-ARIA specification for progressbar](https://www.w3.org/TR/wai-aria-1.2/#progressbar)
+* [MDN reference for the progressbar role](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Roles/progressbar_role#associated_wai-aria_roles_states_and_properties)
 
 ## Section 508
 

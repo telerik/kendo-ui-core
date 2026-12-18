@@ -26,7 +26,7 @@ The component is based on the [CSS Grid](https://css-tricks.com/snippets/css/com
 
 ## Initializing the TileLayout
 
-To initialize the TileLayout, specify the number of [`Columns()`](/api/kendo.mvc.ui.fluent.tilelayoutbuilder#kendo_mvc_ui_fluent_tilelayoutbuilder_columns_system_double_) at root level and use the [`RowSpan()`](/api/kendo.mvc.ui.fluent.tilelayoutcontainerbuilder#kendo_mvc_ui_fluent_tilelayoutcontainerbuilder_rowspan_system_double_) and [`ColSpan()`](/api/kendo.mvc.ui.fluent.tilelayoutcontainerbuilder#kendo_mvc_ui_fluent_tilelayoutcontainerbuilder_colspan_system_double_) of the containers to position the content in the available grid space.
+To initialize the TileLayout, specify the number of [`Columns()`](/api/kendo.mvc.ui.fluent/tilelayoutbuilder#kendo_mvc_ui_fluent_tilelayoutbuilder_columns_system_double_) at root level and use the [`RowSpan()`](/api/kendo.mvc.ui.fluent/tilelayoutcontainerbuilder#kendo_mvc_ui_fluent_tilelayoutcontainerbuilder_rowspan_system_double_) and [`ColSpan()`](/api/kendo.mvc.ui.fluent/tilelayoutcontainerbuilder#kendo_mvc_ui_fluent_tilelayoutcontainerbuilder_colspan_system_double_) of the containers to position the content in the available grid space.
 
 The example below will render a grid with two columns which can be resized both vertically and horizontally.
 
@@ -66,17 +66,17 @@ The example below will render a grid with two columns which can be resized both 
 
 ## Grid Layout Configuration 
 
-The Telerik UI TileLayout for {{ site.framework }} available grid space is defined by using the [`Columns()`](/api/kendo.mvc.ui.fluent.tilelayoutbuilder#kendo_mvc_ui_fluent_tilelayoutbuilder_columns_system_double_) method. The number of rows in which the tiles will be displayed will automatically adjust. The columns and rows have a default width of `1fr` which can be modified by using the [`ColumnsWidth()`](/api/kendo.mvc.ui.fluent.tilelayoutbuilder#kendo_mvc_ui_fluent_tilelayoutbuilder_columnswidth_system_string_) and [`RowsHeight()`](/api/kendo.mvc.ui.fluent.tilelayoutbuilder#kendo_mvc_ui_fluent_tilelayoutbuilder_rowsheight_system_string_) methods.
+The Telerik UI TileLayout for {{ site.framework }} available grid space is defined by using the [`Columns()`](/api/kendo.mvc.ui.fluent/tilelayoutbuilder#kendo_mvc_ui_fluent_tilelayoutbuilder_columns_system_double_) method. The number of rows in which the tiles will be displayed will automatically adjust. The columns and rows have a default width of `1fr` which can be modified by using the [`ColumnsWidth()`](/api/kendo.mvc.ui.fluent/tilelayoutbuilder#kendo_mvc_ui_fluent_tilelayoutbuilder_columnswidth_system_string_) and [`RowsHeight()`](/api/kendo.mvc.ui.fluent/tilelayoutbuilder#kendo_mvc_ui_fluent_tilelayoutbuilder_rowsheight_system_string_) methods.
 
 > The `RowsHeight()` and `ColumnsWidth()` methods parameter value sets the maximum height/width the rows or columns of the widget will stretch to. Dependent on resizing, content and user interactions with the layout, they may be less than the set value.
 
 ## Tile Layout Configuration
 
-Each tile can fit within multiple rows and columns. The space that the tile takes up is determined by its container's [`RowSpan()`](/api/kendo.mvc.ui.fluent.tilelayoutcontainerbuilder#kendo_mvc_ui_fluent_tilelayoutcontainerbuilder_rowspan_system_double_) and [`ColSpan()`](/api/kendo.mvc.ui.fluent.tilelayoutcontainerbuilder#kendo_mvc_ui_fluent_tilelayoutcontainerbuilder_colspan_system_double_). For more information about the containers and their configurable properties, see the [containers]({% slug htmlhelpers_aspnet_tilelayout_containers %}) article.
+Each tile can fit within multiple rows and columns. The space that the tile takes up is determined by its container's [`RowSpan()`](/api/kendo.mvc.ui.fluent/tilelayoutcontainerbuilder#kendo_mvc_ui_fluent_tilelayoutcontainerbuilder_rowspan_system_double_) and [`ColSpan()`](/api/kendo.mvc.ui.fluent/tilelayoutcontainerbuilder#kendo_mvc_ui_fluent_tilelayoutcontainerbuilder_colspan_system_double_). For more information about the containers and their configurable properties, see the [containers]({% slug htmlhelpers_aspnet_tilelayout_containers %}) article.
 
 ## Gaps
 
-The grid lines between the rows and columns can be configured by specifying the [`Gap.Columns`](/api/kendo.mvc.ui.fluent.tilelayoutgapsettingsbuilder#kendo_mvc_ui_fluent_tilelayoutgapsettingsbuilder_columns_system_double_) for the vertical space between the tiles and the [`Gap.Rows`](/api/kendo.mvc.ui.fluent.tilelayoutgapsettingsbuilder#kendo_mvc_ui_fluent_tilelayoutgapsettingsbuilder_rows_system_double_) for the horizontal spacing.
+The grid lines between the rows and columns can be configured by specifying the [`Gap.Columns`](/api/kendo.mvc.ui.fluent/tilelayoutgapsettingsbuilder#kendo_mvc_ui_fluent_tilelayoutgapsettingsbuilder_columns_system_double_) for the vertical space between the tiles and the [`Gap.Rows`](/api/kendo.mvc.ui.fluent/tilelayoutgapsettingsbuilder#kendo_mvc_ui_fluent_tilelayoutgapsettingsbuilder_rows_system_double_) for the horizontal spacing.
 
 ```HtmlHelper
     .Gap(g=>g.Columns(10).Rows(10))

@@ -190,5 +190,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the TextBox for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/textbox/api)
 * [Client-Side API of the TextBox](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/textbox)
-* [Server-Side API of the TextBox](/api/kendo.mvc.ui.fluent.textboxbuilder-1)
+* [Server-Side API of the TextBox](/api/kendo.mvc.ui.fluent/textboxbuilder-1)
 * [Knowledge Base Section](/knowledge-base)

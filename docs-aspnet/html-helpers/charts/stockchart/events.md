@@ -9,7 +9,7 @@ position: 5
 
 # Events
 
-The StockChart exposes a variety of [events](/api/kendo.mvc.ui.fluent.stockcharteventbuilder) that you can handle and further customize the behavior of the UI component.
+The StockChart exposes a variety of [events](/api/kendo.mvc.ui.fluent/stockcharteventbuilder) that you can handle and further customize the behavior of the UI component.
 
 For a complete example on basic Chart events, refer to the [demo on using the events of the Chart](https://demos.telerik.com/{{ site.platform }}/chart-api/events).
 
@@ -71,7 +71,7 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Client-Side API of the StockChart](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/stock-chart)
-* [Server-Side HtmlHelper API of the StockChart](/api/kendo.mvc.ui.fluent.stockchartbuilder-1)
+* [Server-Side HtmlHelper API of the StockChart](/api/kendo.mvc.ui.fluent/stockchartbuilder-1)
 {% if site.core %}
-* [Server-Side TagHelper API of the StockChart](/api/kendo.mvc.taghelpers.stockcharttaghelper)
+* [Server-Side TagHelper API of the StockChart](/api/kendo.mvc.taghelpers/stockcharttaghelper)
 {% endif %}

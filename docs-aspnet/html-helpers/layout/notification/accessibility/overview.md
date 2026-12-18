@@ -1,4 +1,4 @@
-﻿---
+---
 title: Overview
 page_title: Notification Documentation | Notification Accessibility
 description: "Get started with the {{ site.product }} Notification and learn about its accessibility support for WAI-ARIA, Section 508, and WCAG 2.2."
@@ -11,22 +11,27 @@ position: 1
 
 Out of the box, the {{ site.product }} Notification provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The Notification is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation](#keyboard-navigation) for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The Notification is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-This section lists the selectors, attributes, and behavior patterns supported by the component and its composite elements, if any.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
 
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-notification` | `role=status` | Notification element should be marked as a status. Uses `status` instead of `alert` to avoid interrupting screen reader workflow - `role=status` has implicit `aria-live=polite`. |
-|  | `aria-live=polite` | The aria-live value must be set to `polite`, so that it will not obscure other essential information while announced. |
-|  | `aria-describedby=.k-notification-content id` | Used so that the content of the Notification will be announced by the assistive technologies. |
-| `.k-svg-i-x,.k-i-x` | `aria-hidden=true` | The close button icon of the notification (if any) should not be present in the accessibility tree. |
+### Notification
+
+Root element: `.k-notification`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `role="status"` | Notification element should be marked as a status. Uses status instead of alert to avoid interrupting screen reader workflow. |
+| `aria-live="polite"` | The aria-live value must be polite so it will not obscure other essential information. |
+| `aria-describedby=".k-notification-content id"` | Used so that the content of the Notification will be announced by assistive technologies. |
+| `aria-hidden="true"` | The close button icon should not be present in the accessibility tree. |
 
 ## Resources
 
-[WAI-ARIA spec: Role Status](https://www.w3.org/TR/wai-aria-1.2/#status)
+* [WAI-ARIA spec: Role Alert](https://www.w3.org/TR/wai-aria-1.2/#alert)
+* [ARIA Practices: Alert](https://www.w3.org/WAI/ARIA/apg/patterns/alert/)
 
 ## Section 508
 

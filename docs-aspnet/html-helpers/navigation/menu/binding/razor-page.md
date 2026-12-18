@@ -94,7 +94,7 @@ For the complete project, refer to the [Menu in Razor Pages example](https://git
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the Menu](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/menu)
-* [Server-Side HtmlHelper API of the Menu](/api/kendo.mvc.ui.fluent.menubuilder)
-* [Server-Side TagHelper API of the Menu](/api/kendo.mvc.taghelpers.menutaghelper)
+* [Server-Side HtmlHelper API of the Menu](/api/kendo.mvc.ui.fluent/menubuilder)
+* [Server-Side TagHelper API of the Menu](/api/kendo.mvc.taghelpers/menutaghelper)
 * [Knowledge Base Section](/knowledge-base)
 

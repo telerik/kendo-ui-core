@@ -1002,6 +1002,6 @@ The following example demonstrates the basic configuration for the Spreadsheet c
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.spreadsheetbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/spreadsheetbuilder)
 * [Knowledge Base Section](/knowledge-base)
 

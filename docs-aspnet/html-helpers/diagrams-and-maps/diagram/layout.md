@@ -66,4 +66,4 @@ The Diagram supports the following predefined layout types:
 ## See Also
 
 * [Editing in the Diagram HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/diagram/layout)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.diagrambuilder-2)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/diagrambuilder-2)

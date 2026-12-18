@@ -237,7 +237,7 @@ To configure the Gantt for Ajax data binding, follow the next steps:
 ## See Also
 
 * [Gantt Basic Usage Demo](https://demos.telerik.com/{{ site.platform }}/gantt/basic-usage)
-* [Gantt Server-Side API](/api/kendo.mvc.ui.fluent.ganttbuilder-2)
+* [Gantt Server-Side API](/api/kendo.mvc.ui.fluent/ganttbuilder-2)
 {% if site.core %}
-* [Server-Side TagHelper API of the Gantt](/api/kendo.mvc.taghelpers.gantttaghelper)
+* [Server-Side TagHelper API of the Gantt](/api/kendo.mvc.taghelpers/gantttaghelper)
 {% endif %}

@@ -157,8 +157,8 @@ The SmartPasteButton can be used next to common editors and with the Telerik UI 
 * [Appearance of the SmartPasteButton]({% slug smartpastebutton_appearance %})
 * [Events of the SmartPasteButton]({% slug smartpastebutton_events %})
 * [AI Service Integration]({% slug smartpastebutton_ai_service_integration %})
-* [Server-Side API of the SmartPasteButton ](/api/kendo.mvc.ui.fluent.smartpastebuttonbuilder)
+* [Server-Side API of the SmartPasteButton ](/api/kendo.mvc.ui.fluent/smartpastebuttonbuilder)
 {% if site.core %}
-* [Server-Side API of the SmartPasteButton TagHelper](/api/kendo.mvc.taghelpers.smartpastebuttontaghelper)
+* [Server-Side API of the SmartPasteButton TagHelper](/api/kendo.mvc.taghelpers/smartpastebuttontaghelper)
 {% endif %}* 
 * [Knowledge Base Section](/knowledge-base)

@@ -60,4 +60,4 @@ For more information on the capabilities and syntax of the templates, refer to t
 
 * [Task Templates in the Gantt HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/gantt/task-template)
 * [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/gantt)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.ganttbuilder-2)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/ganttbuilder-2)

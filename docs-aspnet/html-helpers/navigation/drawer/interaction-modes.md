@@ -25,4 +25,4 @@ The Drawer provides gesture support. It also features the mini mode which makes 
 ## See Also
 
 * [Position by the Drawer HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/drawer/functionality)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.drawerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/drawerbuilder)

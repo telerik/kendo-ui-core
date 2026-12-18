@@ -75,4 +75,4 @@ For runnable sample on the QRCode defined with an Image type, refer to the follo
 
 * [Basic Usage of the QRCode component for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/qrcode/index)
 * [Using the API of the QRCode component for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/qrcode/api)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.qrcodebuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/qrcodebuilder)

@@ -9,7 +9,7 @@ position: 4
 
 # Events
 
-The Telerik UI CheckBoxGroup for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent.checkboxgroupeventbuilder) that allow you to control and customize the behavior of the component.
+The Telerik UI CheckBoxGroup for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent/checkboxgroupeventbuilder) that allow you to control and customize the behavior of the component.
 
 For a complete example of the basic CheckBoxGroup events, refer to the [demo on using the events of the CheckBoxGroup](https://demos.telerik.com/{{ site.platform }}/checkboxgroup/events).
 
@@ -133,5 +133,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the CheckBoxGroup HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/checkboxgroup/api)
-* [Server-Side API of the CheckBoxGroup](/api/kendo.mvc.ui.fluent.checkboxgroupbuilder)
+* [Server-Side API of the CheckBoxGroup](/api/kendo.mvc.ui.fluent/checkboxgroupbuilder)
 * [Client-Side API of the CheckBoxGroup](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/checkboxgroup)

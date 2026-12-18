@@ -9,7 +9,7 @@ position: 7
 
 # Events
 
-The SplitButton exposes a [`Click()` event](/api/kendo.mvc.ui.fluent.splitbuttoneventbuilder) that you can handle.
+The SplitButton exposes a [`Click()` event](/api/kendo.mvc.ui.fluent/splitbuttoneventbuilder) that you can handle.
 
 For a complete example on basic SplitButton events, refer to the [demo on using the events of the SplitButton](https://demos.telerik.com/{{ site.platform }}/splitbutton/events).
 
@@ -51,5 +51,5 @@ For a complete example on basic SplitButton events, refer to the [demo on using 
 ## See Also
 
 * [Using the API of the SplitButton HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/splitbutton/api)
-* [SplitButton Server-Side API](/api/kendo.mvc.ui.fluent.splitbuttonbuilder)
+* [SplitButton Server-Side API](/api/kendo.mvc.ui.fluent/splitbuttonbuilder)
 * [SplitButton Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/splitbutton)

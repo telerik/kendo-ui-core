@@ -92,5 +92,5 @@ The following example demonstrates the basic configuration for the CheckBoxGroup
 {% if site.core %}
 * [CheckBoxGroup in Razor Pages]({% slug htmlhelpers_checkboxgroup_aspnetcore_razor_page %})
 {% endif %}
-* [Server-Side API](/api/kendo.mvc.ui.fluent.checkboxgroupbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/checkboxgroupbuilder)
 * [Knowledge Base Section](/knowledge-base)

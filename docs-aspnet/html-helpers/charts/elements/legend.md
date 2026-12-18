@@ -11,13 +11,13 @@ slug: htmlhelpers_charts_legend_aspnetcore
 The {{ site.product }} Chart supports customization of its legend, which displays the name of the configured data series.
 
 > * Series without a specified name will not display legend items.
-> * To render a legend item for the Pie, Donut, and Funnel series, set the {% if site.core %}[`categoryField`](/api/kendo.mvc.ui.fluent.chartseriesbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartseriesbuilder{% if site.core %}_1{% endif %}_categoryfield_system_string_){% else %}[`categoryField`](/api/kendo.mvc.ui.fluent.chartserieslegenditemsettingsbuilder{% if site.core %}-1{% endif %}){% endif %} of the items.
+> * To render a legend item for the Pie, Donut, and Funnel series, set the {% if site.core %}[`categoryField`](/api/kendo.mvc.ui.fluent/chartseriesbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartseriesbuilder{% if site.core %}_1{% endif %}_categoryfield_system_string_){% else %}[`categoryField`](/api/kendo.mvc.ui.fluent/chartserieslegenditemsettingsbuilder{% if site.core %}-1{% endif %}){% endif %} of the items.
 
 ## Configuring the Legend Items
 
 The legend item types and settings are derived from the series configuration.
 
-To customize the legend, use the [`Legend`](/api/kendo.mvc.ui.fluent.chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_legend_system_action_) configuration option.
+To customize the legend, use the [`Legend`](/api/kendo.mvc.ui.fluent/chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_legend_system_action_) configuration option.
 
 The following example shows how to customize the Legend Item of a given series:
 
@@ -167,7 +167,7 @@ To exclude series from the legend, set their `VisibleInLegend` option to `false`
 
 You can configure the legend section of the Chart to render a title with customizable layout and content.
 
-To define a title, configure the [`Title`](/api/kendo.mvc.ui.fluent.chartlegendbuilder#kendo_mvc_ui_fluent_chartlegendbuilder_title_system_action_) property of the `Legend` configuration.
+To define a title, configure the [`Title`](/api/kendo.mvc.ui.fluent/chartlegendbuilder#kendo_mvc_ui_fluent_chartlegendbuilder_title_system_action_) property of the `Legend` configuration.
 
 ```HtmlHelper
     @(Html.Kendo().Chart()
@@ -193,4 +193,4 @@ To define a title, configure the [`Title`](/api/kendo.mvc.ui.fluent.chartlegendb
 
 * [Using the API of the Chart HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chart-api/index)
 * [Basic Usage of the Area Chart for {{ site.framework }} (Demos)](https://demos.telerik.com/{{ site.platform }}/area-charts/index)
-* [Server-Side API of the Chart for {{ site.framework }}](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+* [Server-Side API of the Chart for {{ site.framework }}](/api/kendo.mvc.ui.fluent/chartbuilder-1)

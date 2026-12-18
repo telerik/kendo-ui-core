@@ -194,4 +194,4 @@ If the dimensions of the Splitter do not depend directly on the browser viewport
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.splitterbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/splitterbuilder)

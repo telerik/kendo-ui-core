@@ -1,7 +1,7 @@
 ---
 title: Adding Telerik UI through NuGet
 page_title: Adding Telerik UI through NuGet
-description: "Create a sample project in Visual Studio, and configure Telerik UI for ASP.NET MVC with the Telerik NuGet."
+description: "Create a sample project in Visual Studio, and configure Telerik UI for ASP.NET MVC with NuGet."
 components: ["general"]
 slug: setupwithnuget_aspnetmvc
 position: 2
@@ -10,14 +10,14 @@ permalink: /getting-started/setup-with-nuget
 
 # Adding Telerik UI with NuGet
 
-This article demonstrates how to add Telerik UI components to an ASP.NET MVC Web Application by using the Telerik NuGet server. You will add the Telerik UI NuGet package and the required client-side resources manually, and then implement the Kendo UI Grid in your project by using the Telerik UI Grid HTML Helper.
+This article demonstrates how to add Telerik UI components to an ASP.NET MVC Web Application by using NuGet. You will add the Telerik UI NuGet package and the required client-side resources manually, and then implement the Kendo UI Grid in your project by using the Telerik UI Grid HTML Helper.
 
 To get up and running with the project:
 
 1. [Check the prerequisites](#prerequisites)
 1. [Create an ASP.NET MVC Web Application](#creating-the-application)
 1. [Install a license key](#installing-a-license-key).
-1. [Add the Telerik NuGet Feed to Visual Studio](#adding-the-telerik-nuget-feed-to-visual-studio)
+1. [Add the Telerik NuGet Feed to Visual Studio](#adding-the-telerik-nuget-feed-to-visual-studio) (required only for versions older than 2026.3.811)
 1. [Install the {{ site.product }} NuGet package](#installing-the-nuget-package)
 1. [Include the client-side resources](#including-the-client-side-resources)
 1. [Add a component](#adding-a-telerik-ui-component).
@@ -52,19 +52,19 @@ If you already have an existing project and you want to add Telerik UI for ASP.N
 
 ## Adding the Telerik NuGet Feed to Visual Studio
 
->tip If you have already configured the Telerik NuGet feed in Visual Studio, jump to [install the NuGet package](#installing-the-nuget-package).
+>tip {{ site.product }} 2026.3.811 and later versions are available on [nuget.org](https://www.nuget.org/packages/Telerik.UI.for.AspNet.Mvc5), which Visual Studio uses by default. If you install such a version, or if you have already configured the Telerik NuGet feed in Visual Studio, jump to [install the NuGet package](#installing-the-nuget-package).
 
 @[template](/_contentTemplates/get-started.md#add-nuget-feed)
 	
 ## Installing the NuGet Package
 
-Once you configure Visual Studio to access the Telerik NuGet server, you can add NuGet package with the Telerik UI components to the project:
+To add the NuGet package with the Telerik UI components to the project:
 
 1. Right-click the solution and select **Manage NuGet Packages for Solution...**.
 
 	![{{ site.product_short }} Locating and opening the NuGet package manager menu](../getting-started-mvc/images/manage-nuget.png)
 	
-1. From the **Package source** drop-down, select the Telerik NuGet source.
+1. From the **Package source** drop-down, select **nuget.org**. To install a version that is older than 2026.3.811, select the Telerik NuGet source instead.
 
 1. Click the **Browse** tab, search for `Telerik.UI.for.AspNet.Mvc5` and install it.
 

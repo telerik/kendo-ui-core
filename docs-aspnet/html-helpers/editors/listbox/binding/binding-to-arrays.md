@@ -122,4 +122,4 @@ The following example demonstrates how to initialize the ListBox and bind it to 
 ## See Also
 
 * [Remote Data Binding of the ListBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listbox/templates)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.listboxbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/listboxbuilder)

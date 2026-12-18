@@ -163,4 +163,4 @@ In the row header template, you can use the following fields:
 ## See Also
 
 * [Templates in the Telerik UI PivotGrid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pivotgrid/templates)
-* [Server-side API](/api/kendo.mvc.ui.fluent.pivotgridbuilder-1)
+* [Server-side API](/api/kendo.mvc.ui.fluent/pivotgridbuilder-1)

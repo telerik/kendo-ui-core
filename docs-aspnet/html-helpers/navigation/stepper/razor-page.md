@@ -79,7 +79,7 @@ For the complete project, refer to the [Stepper in Razor Pages example](https://
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the Stepper](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/stepper)
-* [Server-Side HtmlHelper API of the Stepper](/api/kendo.mvc.ui.fluent.stepperbuilder)
-* [Server-Side TagHelper API of the Stepper](/api/kendo.mvc.taghelpers.steppertaghelper)
+* [Server-Side HtmlHelper API of the Stepper](/api/kendo.mvc.ui.fluent/stepperbuilder)
+* [Server-Side TagHelper API of the Stepper](/api/kendo.mvc.taghelpers/steppertaghelper)
 * [Knowledge Base Section](/knowledge-base)
 

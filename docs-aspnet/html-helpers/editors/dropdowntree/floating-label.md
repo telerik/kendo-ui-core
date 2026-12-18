@@ -99,4 +99,4 @@ The following example demonstrates how to set the floating label from a function
 ## See Also
 
 * [DropDownTree Floating Label (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdowntree/floating-label)
-* [Server-Side API]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.dropdowntreebuilder)
+* [Server-Side API]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/dropdowntreebuilder)

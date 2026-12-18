@@ -54,7 +54,7 @@ The `ItemSize` option controls how big or small the rendered `chip items` looks.
 ```
 {% endif %}
 
-The [`Size`](/api/kendo.mvc.ui.fluent.chipbuilder#kendo_mvc_ui_fluent_chipbuilder_size_kendo_mvc_ui_componentsize_) option accepts the following values:
+The [`Size`](/api/kendo.mvc.ui.fluent/chipbuilder#kendo_mvc_ui_fluent_chipbuilder_size_kendo_mvc_ui_componentsize_) option accepts the following values:
 
 - `ComponentSize.Small`—Small size.
 - `ComponentSize.Medium`—Medium size.
@@ -96,7 +96,7 @@ The `FillMode` specifies the background and border styles of the Chip items in t
 ```
 {% endif %}
 
-The [`FillMode`](/api/kendo.mvc.ui.fluent.chiplistbuilder#kendo_mvc_ui_fluent_chiplistbuilder_fillmode_kendo_mvc_ui_chipfillmode_) option accepts the following values:
+The [`FillMode`](/api/kendo.mvc.ui.fluent/chiplistbuilder#kendo_mvc_ui_fluent_chiplistbuilder_fillmode_kendo_mvc_ui_chipfillmode_) option accepts the following values:
 
 - `ChipFillMode.Solid`
 - `ChipFillMode.Outline`
@@ -136,7 +136,7 @@ The `ThemeColor` option controls the color that will be applied to the rendered 
 ```
 {% endif %}
 
-The [`ThemeColor`](/api/kendo.mvc.ui.fluent.chiplistitembuilder#kendo_mvc_ui_fluent_chiplistitembuilder_themecolor_kendo_mvc_ui_chipthemecolor_) option accepts the following values:
+The [`ThemeColor`](/api/kendo.mvc.ui.fluent/chiplistitembuilder#kendo_mvc_ui_fluent_chiplistitembuilder_themecolor_kendo_mvc_ui_chipthemecolor_) option accepts the following values:
 
 - `ChipThemeColor.Base`
 - `ChipThemeColor.Info`
@@ -178,7 +178,7 @@ The `Rounded` option controls how much border radius is applied to the rendered 
 ```
 {% endif %}
 
-The [`Rounded`](/api/kendo.mvc.ui.fluent.chipbuilder#kendo_mvc_ui_fluent_chipbuilder_rounded_kendo_mvc_ui_rounded_) option accepts the following values:
+The [`Rounded`](/api/kendo.mvc.ui.fluent/chipbuilder#kendo_mvc_ui_fluent_chipbuilder_rounded_kendo_mvc_ui_rounded_) option accepts the following values:
 
 - `Rounded.Small`—Small form.
 - `Rounded.Medium`—Medium form.
@@ -196,8 +196,8 @@ To review the rendering of the component, refer to the HTML specifications in th
 ## See Also
 
 * [Appearance of the ChipList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chiplist/appearance)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.chiplistbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/chiplistbuilder)
 {% if site.core %}
-* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers.chiplisttaghelper)
+* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers/chiplisttaghelper)
 {% endif %}
 * [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chiplist)

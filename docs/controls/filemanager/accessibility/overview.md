@@ -17,52 +17,19 @@ For more information, refer to:
 
 Out of the box, the Kendo UI for jQuery FileManager provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The FileManager is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation](#keyboard-navigation) for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The FileManager is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-This section lists the selectors, attributes, and behavior patterns supported by the component and its composite elements, if any.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
 
-The FileManager component is a composite component that is used to represent file system-like structure. It contains:
+### FileManager
 
- - `ToolBar` - on top of the component
- - `Splitter` - it separates the panes in the component
- - `TreeView` - in its left pane.
- - `Breadcrumb` - in the top of its center pane
- - `ListView` or a `Grid` - in its center pane.
- - `k-filemanager-preview` element - in its right pane
+Root element: `.k-filemanager`
 
-Each component implements its own dedicated ARIA spec.
-
-The FileManager component integrates the ToolBar component and follows its WAI-ARIA spec:
-
-[ToolBar accessibility specification]({% slug jquery_toolbar_accessibility %})
-
-The component that organizes the inner structure of the FileManager is a Splitter:
-
-[Splitter accessibility specification]({% slug jquery_splitter_accessibility %})
-
-The main navigation component in the FileManager is the TreeView:
-
-[TreeView accessibility specification]({% slug jquery_treeview_accessibility %})
-
-The helper navigation component in the FileManager is the Breadcrumb:
-
-[Breadcrumb accessibility specification]({% slug jquery_breadcrumb_accessibility %})
-
-The component placed in the main pain of the FileManager can be a selectable ListView:
-
-[ListView accessibility specification]({% slug jquery_listview_accessibility %})
-
-or it can be a Grid:
-
-[Grid accessibility specification]({% slug jquery_grid_accessibility %})
-
-Apart from that the `.k-filemanager-preview` element must be focusable, so that its content would be comunicated to the users:
-
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-filemanager-preview` | `tabindex=0` | The element must be focusable, so that its content would be comunicated to the users. |
+| Attribute | Usage |
+| --------- | ----- |
+| `tabindex="0"` | The element must be focusable, so that its content would be communicated to the users. |
 
 ## Section 508
 

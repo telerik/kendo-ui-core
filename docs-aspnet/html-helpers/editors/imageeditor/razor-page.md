@@ -72,7 +72,7 @@ For the complete project, refer to the [ImageEditor in Razor Pages example](http
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the ImageEditor](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/imageeditor)
-* [Server-Side HtmlHelper API of the ImageEditor](/api/kendo.mvc.ui.fluent.imageeditorbuilder)
-* [Server-Side TagHelper API of the ImageEditor](/api/kendo.mvc.taghelpers.imageeditortaghelper)
+* [Server-Side HtmlHelper API of the ImageEditor](/api/kendo.mvc.ui.fluent/imageeditorbuilder)
+* [Server-Side TagHelper API of the ImageEditor](/api/kendo.mvc.taghelpers/imageeditortaghelper)
 * [Knowledge Base Section](/knowledge-base)
 

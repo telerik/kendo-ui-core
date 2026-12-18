@@ -225,4 +225,4 @@ The following example demonstrates the basic configuration for the ListView.
 ## See Also
 
 * [Basic Usage of the ListView HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listview/index)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.listviewbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/listviewbuilder-1)

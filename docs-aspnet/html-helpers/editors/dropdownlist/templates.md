@@ -335,4 +335,4 @@ The DropDownList displays an `OptionLabelTemplate` when the `OptionLabel` has be
 ## See Also
 
 * [Customizing Templates in the DropDownList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdownlist/template)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.dropdownlistbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/dropdownlistbuilder)

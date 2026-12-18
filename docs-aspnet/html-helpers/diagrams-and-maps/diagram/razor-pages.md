@@ -164,6 +164,6 @@ For the complete project, refer to the [Diagram in Razor Pages example](https://
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the Diagram](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/diagram)
-* [Server-Side HtmlHelper API of the Diagram](/api/kendo.mvc.ui.fluent.diagrambuilder-2)
-* [Server-Side TagHelper API of the Diagram](/api/kendo.mvc.taghelpers.diagramtaghelper)
+* [Server-Side HtmlHelper API of the Diagram](/api/kendo.mvc.ui.fluent/diagrambuilder-2)
+* [Server-Side TagHelper API of the Diagram](/api/kendo.mvc.taghelpers/diagramtaghelper)
 * [Knowledge Base Section](/knowledge-base)

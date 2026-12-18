@@ -162,4 +162,4 @@ You can reference a hybrid Application instance by using the code from the follo
 
 ## See Also
 
-* [Hybrid ApplicationBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.mobileapplicationbuilder)
+* [Hybrid ApplicationBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo/mvc/ui/fluent/mobileapplicationbuilder)

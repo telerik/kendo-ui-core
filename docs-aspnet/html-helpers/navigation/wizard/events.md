@@ -9,7 +9,7 @@ position: 5
 
 # Events
 
-The Telerik UI Wizard for {{ site.framework }} [exposes a number of events](/api/kendo.mvc.ui.fluent.wizardeventbuilder) that allow you to control the behavior of the UI component.
+The Telerik UI Wizard for {{ site.framework }} [exposes a number of events](/api/kendo.mvc.ui.fluent/wizardeventbuilder) that allow you to control the behavior of the UI component.
 
 For a complete example on basic Wizard events, refer to the [demo on using the events of the Wizard](https://demos.telerik.com/{{ site.platform }}/wizard/events).
 
@@ -78,5 +78,5 @@ The following example demonstrates how to subscribe to events by a template dele
 
 ## See Also
 
-* [Wizard Server-Side API for {{ site.framework}}](/api/kendo.mvc.ui.fluent.wizardbuilder)
+* [Wizard Server-Side API for {{ site.framework}}](/api/kendo.mvc.ui.fluent/wizardbuilder)
 * [Wizard Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/wizard)

@@ -520,7 +520,7 @@ For more information on referencing specific helper instances, see the [Methods 
 
 * [Using the API of the Chat for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chat/api)
 * [Client-Side API of the Chat](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chat)
-* [Server-Side API of the Chat](/api/kendo.mvc.ui.fluent.chatbuilder)
+* [Server-Side API of the Chat](/api/kendo.mvc.ui.fluent/chatbuilder)
 {% if site.core %}
-* [Server-Side API of the Chat TagHelper](/api/kendo.mvc.taghelpers.chattaghelper)
+* [Server-Side API of the Chat TagHelper](/api/kendo.mvc.taghelpers/chattaghelper)
 {% endif %}

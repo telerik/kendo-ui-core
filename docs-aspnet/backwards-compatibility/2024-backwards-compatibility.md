@@ -89,15 +89,15 @@ The code is moved to the demo application, where it is used for demo purposes on
 
 | Old                            | New                              |
 | -----------                    | -----------                      |
-| `Editor.Messages.Styles()`     | [`Editor.Messages.Formatting()`](/api/kendo.mvc.ui.fluent.editormessagessettingsbuilder#kendo_mvc_ui_fluent_editormessagessettingsbuilder_formatting_system_string_)   |
-| `Editor.Messages.FormatBlock()`| [`Editor.Messages.Formatting()`](/api/kendo.mvc.ui.fluent.editormessagessettingsbuilder#kendo_mvc_ui_fluent_editormessagessettingsbuilder_formatting_system_string_)   |
-| `EditorToolFactory.FontColor()`| [`EditorToolFactory.ForeColor()`](/api/kendo.mvc.ui.fluent.editortoolfactory#kendo_mvc_ui_fluent_editortoolfactory_forecolor)  |
+| `Editor.Messages.Styles()`     | [`Editor.Messages.Formatting()`](/api/kendo.mvc.ui.fluent/editormessagessettingsbuilder#kendo_mvc_ui_fluent_editormessagessettingsbuilder_formatting_system_string_)   |
+| `Editor.Messages.FormatBlock()`| [`Editor.Messages.Formatting()`](/api/kendo.mvc.ui.fluent/editormessagessettingsbuilder#kendo_mvc_ui_fluent_editormessagessettingsbuilder_formatting_system_string_)   |
+| `EditorToolFactory.FontColor()`| [`EditorToolFactory.ForeColor()`](/api/kendo.mvc.ui.fluent/editortoolfactory#kendo_mvc_ui_fluent_editortoolfactory_forecolor)  |
 
 #### TextArea APIs
 
 | Old                            | New                              |
 | -----------                    | -----------                      |
-| `Resizable(String)`            | [`Resize(TextAreaResize)`](/api/kendo.mvc.ui.fluent.textareabuilder#kendo_mvc_ui_fluent_textareabuilder_resize_kendo_mvc_ui_textarearesize_)         |
+| `Resizable(String)`            | [`Resize(TextAreaResize)`](/api/kendo.mvc.ui.fluent/textareabuilder#kendo_mvc_ui_fluent_textareabuilder_resize_kendo_mvc_ui_textarearesize_)         |
 
 ### Class Changes in Components
 
@@ -318,7 +318,7 @@ As of the Q2 2024 release, the `Kendo.Mvc.Export.dll` assembly targets .NET Fram
 
 ### Chart
 
-The default [`Theme`](/api/kendo.mvc.ui.fluent.chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_theme_system_string_) configuration for the {{ site.product }} Charts is changed to `sass`. By default, the [Chart theme]({% slug htmlhelpers_charts_appearance_aspnetcore %}#sass-themes) will now match the loaded [Sass-based theme]({% slug sassbasedthemes_overview %}).
+The default [`Theme`](/api/kendo.mvc.ui.fluent/chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_theme_system_string_) configuration for the {{ site.product }} Charts is changed to `sass`. By default, the [Chart theme]({% slug htmlhelpers_charts_appearance_aspnetcore %}#sass-themes) will now match the loaded [Sass-based theme]({% slug sassbasedthemes_overview %}).
 
 ## {{ site.product }} Q1 2024
 

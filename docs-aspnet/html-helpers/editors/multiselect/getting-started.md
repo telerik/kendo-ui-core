@@ -321,5 +321,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the MultiSelect for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multiselect/api)
 * [MultiSelect Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/multiselect)
-* [Server-Side API of the MultiSelect](/api/kendo.mvc.ui.fluent.multiselectbuilder)
+* [Server-Side API of the MultiSelect](/api/kendo.mvc.ui.fluent/multiselectbuilder)
 * [Knowledge Base Section](/knowledge-base)

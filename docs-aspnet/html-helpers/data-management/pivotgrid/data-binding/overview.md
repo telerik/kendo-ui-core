@@ -24,4 +24,4 @@ When the PivotGrid is bound to flat data, it creates a client-side cube which al
 
 * [Local Data Binding by the PivotGrid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pivotgrid/local-flat-data-binding)
 * [Remote Data Binding by the PivotGrid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pivotgrid/remote-flat-data-binding)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.pivotgridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/pivotgridbuilder-1)

@@ -199,8 +199,8 @@ The following example shows how to activate the horizontal scrollbar of the Grid
 
 In some scenarios, the scroll position of the Grid can be reset when the component rebinds. To prevent the restoration of the scroll position:
 
-1. Save the scroll position in the [`DataBinding`](/api/kendo.mvc.ui.fluent.grideventbuilder#kendo_mvc_ui_fluent_grideventbuilder_databinding_system_func_system_object_system_object_) event handler.
-1. Restore the scroll position in the [`DataBound`](/api/kendo.mvc.ui.fluent.grideventbuilder#kendo_mvc_ui_fluent_grideventbuilder_databound_system_func_system_object_system_object_) event handler.
+1. Save the scroll position in the [`DataBinding`](/api/kendo.mvc.ui.fluent/grideventbuilder#kendo_mvc_ui_fluent_grideventbuilder_databinding_system_func_system_object_system_object_) event handler.
+1. Restore the scroll position in the [`DataBound`](/api/kendo.mvc.ui.fluent/grideventbuilder#kendo_mvc_ui_fluent_grideventbuilder_databound_system_func_system_object_system_object_) event handler.
 
 The scrollable container is `div.k-grid-content`. You can retrieve it with jQuery through the `wrapper` object (the outermost object of the component) of the Grid reference. If virtual scrolling is enabled, the scrollable data container is `div.k-virtual-scrollable-wrap` and the container is scrolled only horizontally.
 
@@ -298,4 +298,4 @@ When a web page is zoomed, the browser changes the content size of all pages exc
 * [Virtual Scrolling a Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/virtualization-remote-data)
 * [Endless Scrolling a Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/endless-scrolling-remote)
 * [Scrolling the Grid HtmlHelper for {{ site.framework }} to a Specific Item (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/scroll-to-item)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

@@ -161,7 +161,7 @@ For the custom Format dropdown tool, use a template item. Add an input element i
 
 ## 4. Handle the ToolBar Events
 
-The ToolBar [exposes various events](/api/kendo.mvc.ui.fluent.toolbareventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Click` and `Toggle` events of the ToolBar, and the events of the individual tools.
+The ToolBar [exposes various events](/api/kendo.mvc.ui.fluent/toolbareventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Click` and `Toggle` events of the ToolBar, and the events of the individual tools.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -334,5 +334,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the ToolBar for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/toolbar/api)
 * [Client-Side API of the ToolBar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/toolbar)
-* [Server-Side API of the ToolBar](/api/kendo.mvc.ui.fluent.toolbarbuilder)
+* [Server-Side API of the ToolBar](/api/kendo.mvc.ui.fluent/toolbarbuilder)
 * [Knowledge Base Section](/knowledge-base)

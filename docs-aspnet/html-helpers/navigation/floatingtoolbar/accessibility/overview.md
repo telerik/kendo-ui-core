@@ -11,6 +11,45 @@ position: 1
 
 The {{ site.product }} FloatingToolBar hosts the accessible {{ site.product }} ToolBar component. The hosted ToolBar implements the WAI-ARIA `toolbar` role and the keyboard navigation between its tools. For details, refer to the [ToolBar accessibility]({% slug htmlhelpers_toolbar_accessibility %}) article.
 
+Out of the box, the {{ site.product }} FloatingToolBar provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
+
+The FloatingToolBar is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
+
+## WAI-ARIA
+
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
+
+### FloatingToolBar
+
+Root element: `.k-floating-toolbar`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `role="button"` | The drag handle is a non-semantic element exposed as a button; it is a Tab stop independent of the Toolbar's own roving-tabindex group. |
+| `aria-label="Drag to reposition"` | The drag handle is named "Drag to reposition" by default; change it with `Messages(m => m.DragHandle(...))` or the `drag-handle` attribute on the ASP.NET Core `<messages>` TagHelper. |
+| `aria-pressed="true"` or `aria-pressed="false"` | The drag handle sets `aria-pressed` to `true` while Move mode is active and to `false` otherwise. |
+| `aria-live="polite"` | A polite live region announces each position change made with the arrow keys in Move mode. |
+
+## Section 508
+
+The FloatingToolBar is fully compliant with the [Section 508 requirements](http://www.section508.gov/).
+
+## Testing
+
+The FloatingToolBar has been extensively tested automatically with [axe-core](https://github.com/dequelabs/axe-core) and manually with the most popular screen readers.
+
+> To report any accessibility issues, contact the team through the [Telerik Support System](https://www.telerik.com/account/support-center).
+
+### Screen Readers
+
+The FloatingToolBar has been tested with the following screen readers and browsers combinations:
+
+| Environment | Tool |
+| ----------- | ---- |
+| Firefox | NVDA |
+| Chrome | JAWS |
+| Microsoft Edge | JAWS |
+
 ## Accessible Name
 
 Use the `AriaLabel()` option to set an accessible name that describes the purpose of the toolbar. The value is applied as the `aria-label` attribute of the hosted ToolBar and replaces its default `Toolbar` label. Set an accessible name especially when the tools display only icons.
@@ -85,6 +124,10 @@ The toolbar also renders a polite live region that announces each keyboard movem
     </kendo-floatingtoolbar>
 ```
 {% endif %}
+
+### Test Example
+
+For a live test example, see the [FloatingToolBar accessibility demo](https://demos.telerik.com/{{ site.platform }}/accessibility/floatingtoolbar).
 
 ## Keyboard Navigation
 

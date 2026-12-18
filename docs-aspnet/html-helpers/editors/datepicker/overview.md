@@ -51,7 +51,7 @@ The following example demonstrates the basic configuration for the DatePicker.
 
 ## Model Binding
 
-The DatePicker component respects DataAnnotations when the `DatePickerFor(m=>m.Property)` method is used. Besides the `[Required]` attribute, the `[DisplayFormat]` and `[Range]` attributes are also supported. The [`Format`](/api/kendo.mvc.ui.fluent.datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_format_system_string_) configuration will be set to the provided DisplayFormat and the [`Min`](/api/kendo.mvc.ui.fluent.datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_min_system_string_) and [`Max`](/api/kendo.mvc.ui.fluent.datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_max_system_string_) configurations will be set based on the range provided.
+The DatePicker component respects DataAnnotations when the `DatePickerFor(m=>m.Property)` method is used. Besides the `[Required]` attribute, the `[DisplayFormat]` and `[Range]` attributes are also supported. The [`Format`](/api/kendo.mvc.ui.fluent/datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_format_system_string_) configuration will be set to the provided DisplayFormat and the [`Min`](/api/kendo.mvc.ui.fluent/datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_min_system_string_) and [`Max`](/api/kendo.mvc.ui.fluent/datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_max_system_string_) configurations will be set based on the range provided.
 
 ```HtmlHelper
     @(Html.Kendo().DatePickerFor(m=>m.MyDateTimeProperty))
@@ -110,5 +110,5 @@ As of the 2024 Q4 Release the {{ site.framework }} DatePicker is compatible with
 ## See Also
 
 * [Using the API of the DatePicker HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/datepicker/api)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.datepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/datepickerbuilder)
 * [Knowledge Base Section](/knowledge-base)

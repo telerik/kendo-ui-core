@@ -228,5 +228,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the Dialog for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dialog/api)
 * [Dialog Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/dialog)
-* [Server-Side API of the Dialog](/api/kendo.mvc.ui.fluent.dialogbuilder)
+* [Server-Side API of the Dialog](/api/kendo.mvc.ui.fluent/dialogbuilder)
 * [Knowledge Base Section](/knowledge-base)

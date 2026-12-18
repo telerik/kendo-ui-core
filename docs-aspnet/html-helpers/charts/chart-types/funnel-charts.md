@@ -94,4 +94,4 @@ The following example demonstrates how to base the widths of the bases for each 
 ## See Also
 
 * [Basic Usage of the Funnel Chart for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/funnel-charts/index)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/chartbuilder-1)

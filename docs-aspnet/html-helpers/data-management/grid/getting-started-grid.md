@@ -369,5 +369,5 @@ For more information on referencing specific helper instances, see the [Methods 
 {% endif %}
 * [Using the API of the Grid for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/api)
 * [Grid client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid)
-* [Grid server-side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Grid server-side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)
 * [Knowledge Base Section](/knowledge-base)

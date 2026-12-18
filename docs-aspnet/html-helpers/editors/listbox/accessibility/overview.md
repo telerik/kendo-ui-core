@@ -11,39 +11,30 @@ position: 1
 
 Out of the box, the {{ site.product }} ListBox provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The ListBox is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation](#keyboard-navigation) for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The ListBox is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-This section lists the selectors, attributes, and behavior patterns supported by the component and its composite elements, if any.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
 
-### ListBox List
+### ListBox
 
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-list-ul` | `role=listbox` | Specifies the role of the ListBox `ul` element. |
-|  | `aria-label` or `aria-labelledby` | Adds a label to the `ul` element of the ListBox. |
-|  | `aria-multiselectable=true` | Signifies that the ListBox allows multiple selection. Present only when the multiple selection of the component is enabled. |
-| `.k-list-item` | `role=option` | Specifies the role of the ListBox `item` element. |
-|  | `aria-selected=true/false` | Set to `true` if the item is selected. |
-|  | `tabindex=0` | The focused listbox item should have tabindex 0, while all others -1. |
+Root element: `.k-listbox`
 
-### ListBox Toolbar
-
-The ListBox toolbar follows the specification of the ToolBar component.
-
-[ToolBar accessibility specification]({% slug htmlhelpers_toolbar_accessibility %})
-
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-listbox-actions` | `role=toolbar` | The toolbar is a collection of command buttons. |
-|  | `aria-label` | Clarifies the purpose of the toolbar. |
-|  | `aria-controls=.k-list-ul id` | Points to the ids of the `role=listbox` elements that are being controlled by the ToolBar. |
-| `.k-listbox-actions .k-button` | `aria-label` or `title` | All buttons in the ToolBar must have lables, so that their purpose is clear. |
+| Attribute | Usage |
+| --------- | ----- |
+| `role="listbox"` | Specifies the role of the ListBox list element. |
+| `role="option"` | Specifies the role of the ListBox item element. |
+| `aria-selected="true"` or `aria-selected="false"` | Set to true if the item is selected. |
+| `tabindex` | The focused listbox item should have tabindex 0, all others -1. |
+| `role="toolbar"` | The toolbar is a collection of command buttons. |
+| `aria-controls` | Points to the id of the listbox element being controlled. |
+| `aria-multiselectable` | when multiple selection is enabled |
+| `id` | ID for the listbox element; referenced by the toolbar aria-controls. |
 
 ## Resources
 
-[WAI-ARIA Authoring Practices: ListBox Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/listbox/)
+* [WAI-ARIA Authoring Practices: ListBox Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/listbox/)
 
 ## Section 508
 

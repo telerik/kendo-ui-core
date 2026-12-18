@@ -15,7 +15,7 @@ The resizing takes advantage of the [CSS Grid](https://css-tricks.com/snippets/c
 
 ## Enabling the Resizable Feature of the TileLayout
 
-To enable the resizable feature of the TileLayout, set the [`Resizable()`](/api/kendo.mvc.ui.fluent.tilelayoutbuilder#kendo_mvc_ui_fluent_tilelayoutbuilder_resizable) method {% if site.mvc %}
+To enable the resizable feature of the TileLayout, set the [`Resizable()`](/api/kendo.mvc.ui.fluent/tilelayoutbuilder#kendo_mvc_ui_fluent_tilelayoutbuilder_resizable) method {% if site.mvc %}
 and pass `true` as a parameter{% endif %}. When resizable is enabled, the TileLayout items should have `RowSpan` and `ColSpan` defined.
 
 The example below will render a grid with two rows and two columns which can be resized both vertically and horizontally.
@@ -48,7 +48,7 @@ The example below will render a grid with two rows and two columns which can be 
 
 ## Event Handling
 
-The component triggers the [`Resize`](/api/kendo.mvc.ui.fluent.tilelayouteventbuilder#kendo_mvc_ui_fluent_tilelayouteventbuilder_resize_system_func_system_object_system_object_) event, which provides access to the resized container.
+The component triggers the [`Resize`](/api/kendo.mvc.ui.fluent/tilelayouteventbuilder#kendo_mvc_ui_fluent_tilelayouteventbuilder_resize_system_func_system_object_system_object_) event, which provides access to the resized container.
 
 ```HtmlHelper
     .Events(e=>e.Resize("onResize"))
@@ -74,6 +74,6 @@ The component triggers the [`Resize`](/api/kendo.mvc.ui.fluent.tilelayouteventbu
 ## See Also
 
 * [Overview of the TileLayout (Demo)](https://demos.telerik.com/{{ site.platform }}/tilelayout/index)
-* [API Reference of the TileLayout](/api/kendo.mvc.ui.fluent.tilelayoutbuilder)
+* [API Reference of the TileLayout](/api/kendo.mvc.ui.fluent/tilelayoutbuilder)
 * [Reordering]({% slug htmlhelpers_aspnet_tilelayout_reordering %})
 * [Containers]({% slug htmlhelpers_aspnet_tilelayout_containers %})

@@ -138,6 +138,6 @@ For the complete project, refer to the [TreeView in Razor Pages example](https:/
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the TreeView](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treeview)
-* [Server-Side HtmlHelper API of the TreeView](/api/kendo.mvc.ui.fluent.treeviewbuilder)
-* [Server-Side TagHelper API of the TreeView](/api/kendo.mvc.taghelpers.treeviewtaghelper)
+* [Server-Side HtmlHelper API of the TreeView](/api/kendo.mvc.ui.fluent/treeviewbuilder)
+* [Server-Side TagHelper API of the TreeView](/api/kendo.mvc.taghelpers/treeviewtaghelper)
 * [Knowledge Base Section](/knowledge-base)

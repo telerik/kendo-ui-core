@@ -9,7 +9,7 @@ position: 3
 
 # Positioning
 
-You can dynamically adjust the position of the Window by using its [API](/api/kendo.mvc.ui.fluent.windowbuilder).
+You can dynamically adjust the position of the Window by using its [API](/api/kendo.mvc.ui.fluent/windowbuilder).
 
 Usually, it is preferable to center the Window rather than open it near the HTML element which is used to define its content. Often, the Window is opened as a result of a user action rather than of the `load` event of the page. Basically, the widget can be initialized as non-visible and can be opened when needed.
 
@@ -59,7 +59,7 @@ The following example demonstrates how to center and open a Window component wit
 
 ## Custom Positioned Window
 
-To set a custom position of the Window, use the [`Position()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.windowbuilder#kendo_mvc_ui_fluent_windowbuilder_position_system_action_) option.
+To set a custom position of the Window, use the [`Position()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/windowbuilder#kendo_mvc_ui_fluent_windowbuilder_position_system_action_) option.
 
 ```HtmlHelper
 @(Html.Kendo().Window()
@@ -83,5 +83,5 @@ To set a custom position of the Window, use the [`Position()`]({{ site.product_u
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.windowbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/windowbuilder)
 * [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/window)

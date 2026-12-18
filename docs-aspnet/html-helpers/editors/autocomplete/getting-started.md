@@ -310,5 +310,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the AutoComplete for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/autocomplete/api)
 * [Client-Side API of the AutoComplete ](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/autocomplete)
-* [Server-Side API of the AutoComplete](/api/kendo.mvc.ui.fluent.autocompletebuilder)
+* [Server-Side API of the AutoComplete](/api/kendo.mvc.ui.fluent/autocompletebuilder)
 * [Knowledge Base Section](/knowledge-base)

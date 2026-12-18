@@ -51,4 +51,4 @@ The following example demonstrates how to set the filter of the DropDownTree.
 ## See Also
 
 * [Ajax Data Binding by the DropDownTree HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdowntree/remote-data-binding)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.dropdowntreebuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/dropdowntreebuilder)

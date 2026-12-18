@@ -50,4 +50,4 @@ To include a command column which will render a button for triggering the comman
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/treelistbuilder-1)

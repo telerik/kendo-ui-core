@@ -9,7 +9,7 @@ position: 5
 
 # Events
 
-The Button exposes a [`Click()` event](/api/kendo.mvc.ui.fluent.buttoneventbuilder) that you can handle.
+The Button exposes a [`Click()` event](/api/kendo.mvc.ui.fluent/buttoneventbuilder) that you can handle.
 
 For a complete example on basic Button events, refer to the [demo on using the events of the Button](https://demos.telerik.com/{{ site.platform }}/button/events).
 
@@ -44,5 +44,5 @@ For a complete example on basic Button events, refer to the [demo on using the e
 ## See Also
 
 * [Using the API of the Button HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/button/api)
-* [Button Server-Side API](/api/kendo.mvc.ui.fluent.buttonbuilder)
+* [Button Server-Side API](/api/kendo.mvc.ui.fluent/buttonbuilder)
 * [Button Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/button)

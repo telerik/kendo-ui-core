@@ -37,4 +37,4 @@ To add or update a badge, use the `Badge()` configuration method.
 ## See Also
 
 * [Adding Badges to the ButtonGroup HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/buttongroup/badges)
-* [Server-Side API of the ButtonGroup for {{ site.framework }}](/api/kendo.mvc.ui.fluent.badgebuilder)
+* [Server-Side API of the ButtonGroup for {{ site.framework }}](/api/kendo.mvc.ui.fluent/badgebuilder)

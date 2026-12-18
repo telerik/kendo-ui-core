@@ -176,7 +176,7 @@ public JsonResult RemoteDataBindingData([DataSourceRequest] DataSourceRequest re
 
 ## 5. Handle the OrgChart Events
 
-The OrgChart [exposes various events](/api/kendo.mvc.ui.fluent.orgcharteventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `DataBound` event of the OrgChart.
+The OrgChart [exposes various events](/api/kendo.mvc.ui.fluent/orgcharteventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `DataBound` event of the OrgChart.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -281,5 +281,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the OrgChart for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/orgchart/api)
 * [Client-Side API of the OrgChart](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/orgchart)
-* [Server-Side API of the OrgChart](/api/kendo.mvc.ui.fluent.orgchartbuilder-1)
+* [Server-Side API of the OrgChart](/api/kendo.mvc.ui.fluent/orgchartbuilder-1)
 * [Knowledge Base Section](/knowledge-base)

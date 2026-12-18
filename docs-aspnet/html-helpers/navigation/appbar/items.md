@@ -95,4 +95,4 @@ The `Spacer` item creates a `span` element to add space and separate the content
 ## See Also
 
 * [Overview of the AppBar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/appbar/index)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.appbarbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/appbarbuilder)

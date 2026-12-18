@@ -138,8 +138,8 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Loader Color Variations {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/loader/color-variations)
 * [Client-Side API of the Loader](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/loader)
-* [Server-Side API of the Loader](/api/kendo.mvc.ui.fluent.loaderbuilder)
+* [Server-Side API of the Loader](/api/kendo.mvc.ui.fluent/loaderbuilder)
 {% if site.core %}
-* [Server-Side TagHelper API of the Loader](/api/kendo.mvc.taghelpers.loadertaghelper)
+* [Server-Side TagHelper API of the Loader](/api/kendo.mvc.taghelpers/loadertaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

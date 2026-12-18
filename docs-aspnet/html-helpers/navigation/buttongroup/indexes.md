@@ -42,4 +42,4 @@ The following example demonstrates how to select a button by its index.
 
 ## See Also
 
-* [Server-Side API of the ButtonGroup for {{ site.framework }}](/api/kendo.mvc.ui.fluent.buttongroupbuilder)
+* [Server-Side API of the ButtonGroup for {{ site.framework }}](/api/kendo.mvc.ui.fluent/buttongroupbuilder)

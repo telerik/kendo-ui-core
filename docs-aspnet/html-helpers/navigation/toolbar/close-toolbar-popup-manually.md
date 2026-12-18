@@ -59,4 +59,4 @@ The ToolBar provides options for closing its popup from a button `click` event i
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.toolbarbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/toolbarbuilder)

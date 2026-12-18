@@ -22,8 +22,8 @@ The following sections provide step-by-step instructions and examples on getting
 ### Enabling Excel Export
 
 1. Configure the [Selectable]({% slug htmlhelpers_grid_aspnetcore_selection %}) property and apply the following settings:
-    * Set the [Selection Mode]({% slug htmlhelpers_grid_aspnetcore_selection %}#select-modes) to [Multiple](/api/kendo.mvc.ui.fluent.gridselectionsettingsbuilder#kendo_mvc_ui_fluent_gridselectionsettingsbuilder_mode_kendo_mvc_ui_gridselectionmode_).
-    * Set the [Selection Type]({% slug htmlhelpers_grid_aspnetcore_selection %}#select-modes) to [Cell](/api/kendo.mvc.ui.fluent.gridselectionsettingsbuilder#kendo_mvc_ui_fluent_gridselectionsettingsbuilder_type_kendo_mvc_ui_gridselectiontype_).
+    * Set the [Selection Mode]({% slug htmlhelpers_grid_aspnetcore_selection %}#select-modes) to [Multiple](/api/kendo.mvc.ui.fluent/gridselectionsettingsbuilder#kendo_mvc_ui_fluent_gridselectionsettingsbuilder_mode_kendo_mvc_ui_gridselectionmode_).
+    * Set the [Selection Type]({% slug htmlhelpers_grid_aspnetcore_selection %}#select-modes) to [Cell](/api/kendo.mvc.ui.fluent/gridselectionsettingsbuilder#kendo_mvc_ui_fluent_gridselectionsettingsbuilder_type_kendo_mvc_ui_gridselectiontype_).
 
 1. To take full advantage of the Excel export feature, download the [JSZip library](https://stuk.github.io/jszip/) and include the file before the Kendo UI JavaScript files in the `Layout.cshtml`. For more information, refer to the article with the [requirements]({% slug exportsupport_core %}#jszip-library).
 
@@ -271,4 +271,4 @@ The following selection types are supported:
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Selection Copy/Export by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/selection-export)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

@@ -15,7 +15,7 @@ The Splitter provides several options for setting the content of the panes.
 
 ## Static Content
 
-You can set the HTML for each Splitter pane via the [`Content()`](/api/kendo.mvc.ui.fluent.splitterpanebuilder#kendo_mvc_ui_fluent_splitterpanebuilder_content_system_action_) configuration option.
+You can set the HTML for each Splitter pane via the [`Content()`](/api/kendo.mvc.ui.fluent/splitterpanebuilder#kendo_mvc_ui_fluent_splitterpanebuilder_content_system_action_) configuration option.
 
 The following example demonstrates how to configure the HTML Content for the Splitter:
 
@@ -70,7 +70,7 @@ The following example demonstrates how to configure the HTML Content for the Spl
 
 ## Asynchronously loading content
 
-The Splitter provides built-in support for asynchronously loading content from URLs via the [`LoadContentFrom()`](/api/kendo.mvc.ui.fluent.splitterpanebuilder#kendo_mvc_ui_fluent_splitterpanebuilder_loadcontentfrom_system_string_) coniguration option. These URLs should return HTML fragments that will be loaded in the pane of a Splitter. To load a whole page in an `iframe`, specify the complete URL, for example, https://www.telerik.com/.
+The Splitter provides built-in support for asynchronously loading content from URLs via the [`LoadContentFrom()`](/api/kendo.mvc.ui.fluent/splitterpanebuilder#kendo_mvc_ui_fluent_splitterpanebuilder_loadcontentfrom_system_string_) coniguration option. These URLs should return HTML fragments that will be loaded in the pane of a Splitter. To load a whole page in an `iframe`, specify the complete URL, for example, https://www.telerik.com/.
 
 The following example demonstrates how to load the Splitter content asynchronously.
 
@@ -101,5 +101,5 @@ public ActionResult PaneContent()
 ## See Also
 
 * [Loading Content with AJAX in the Splitter (Demo)](https://demos.telerik.com/{{ site.platform }}/splitter/ajax)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.splitterbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/splitterbuilder)
 * [JavaScript API Reference of the Splitter](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/splitter)

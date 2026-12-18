@@ -16,4 +16,4 @@ For a complete example, refer to the [demo on keyboard navigation of the BottomN
 
 * [Custom Keyboard Navigation in the BottomNavigation for {{ site.framework }}]({% slug custom_keyboard_navigation_bottomnavigation_htmlhelper %})
 * [Keyboard Navigation by the BottomNavigation HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/bottomnavigation/keyboard-navigation)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.bottomnavigationbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/bottomnavigationbuilder)

@@ -9,7 +9,7 @@ position: 3
 
 # RGB and HEX Input Formats
 
-The FlatColorPicker supports both RGB and HEX formats as input through its [`Formats`](/api/kendo.mvc.ui.fluent.flatcolorpickerbuilder#kendo_mvc_ui_fluent_flatcolorpickerbuilder_formats_system_string_) configuration. To choose the default format, use the {% if site.core %}[`Format`](/api/kendo.mvc.ui.fluent.flatcolorpickerbuilder#kendo_mvc_ui_fluent_flatcolorpickerbuilder_format_kendo_mvc_ui_colorpickerformat_){% else %}[`Format`](/api/kendo.mvc.ui.fluent.flatcolorpickerbuilder#kendo_mvc_ui_fluent_flatcolorpickerbuilder_format_system_string_){% endif%} option:
+The FlatColorPicker supports both RGB and HEX formats as input through its [`Formats`](/api/kendo.mvc.ui.fluent/flatcolorpickerbuilder#kendo_mvc_ui_fluent_flatcolorpickerbuilder_formats_system_string_) configuration. To choose the default format, use the {% if site.core %}[`Format`](/api/kendo.mvc.ui.fluent/flatcolorpickerbuilder#kendo_mvc_ui_fluent_flatcolorpickerbuilder_format_kendo_mvc_ui_colorpickerformat_){% else %}[`Format`](/api/kendo.mvc.ui.fluent/flatcolorpickerbuilder#kendo_mvc_ui_fluent_flatcolorpickerbuilder_format_system_string_){% endif%} option:
 
 {% if site.core %}
 ```HtmlHelper

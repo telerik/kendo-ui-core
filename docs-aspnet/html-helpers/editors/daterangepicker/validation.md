@@ -17,4 +17,4 @@ To validate the input value of the DateRangePicker, use a client-validation fram
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.daterangepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/daterangepickerbuilder)

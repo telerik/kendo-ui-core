@@ -161,5 +161,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the Signature for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/signature/api)
 * [Client-Side API of the Signature](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/signature)
-* [Server-Side API of the Signature](/api/kendo.mvc.ui.fluent.signaturebuilder)
+* [Server-Side API of the Signature](/api/kendo.mvc.ui.fluent/signaturebuilder)
 * [Knowledge Base Section](/knowledge-base)

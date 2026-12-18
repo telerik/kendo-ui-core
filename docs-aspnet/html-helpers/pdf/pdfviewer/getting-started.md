@@ -174,7 +174,7 @@ To load and visualize an initial PDF document, set the `PdfjsProcessing` configu
 
 ## 5. Handle a PDFViewer Event
 
-The PDFViewer exposes various [events](/api/kendo.mvc.ui.fluent.pdfviewerbuilder) that you can handle and further customize the functionality of the component. In this example, you will use the `Open` event, which fires when a PDF is opened in the PDFViewer. As a result, the browser console will log a message when you open a PDF file.
+The PDFViewer exposes various [events](/api/kendo.mvc.ui.fluent/pdfviewerbuilder) that you can handle and further customize the functionality of the component. In this example, you will use the `Open` event, which fires when a PDF is opened in the PDFViewer. As a result, the browser console will log a message when you open a PDF file.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI
@@ -281,5 +281,5 @@ You can reference the PDFViewer instances that you have created and build on top
 
 * [Using the API of the PDFViewer for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pdfviewer/api)
 * [Client-Side API of the PDFViewer ](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pdfviewer)
-* [Server-Side API of the PDFViewer](/api/kendo.mvc.ui.fluent.pdfviewerbuilder)
+* [Server-Side API of the PDFViewer](/api/kendo.mvc.ui.fluent/pdfviewerbuilder)
 * [Knowledge Base Section](/knowledge-base)

@@ -247,8 +247,8 @@ To bind the DropDownList to a property from the `PageModel`, follow the next ste
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the DropDownList](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/dropdownlist)
-* [Server-Side HtmlHelper API of the DropDownList](/api/kendo.mvc.ui.fluent.dropdownlistbuilder)
-* [Server-Side TagHelper API of the DropDownList](/api/kendo.mvc.taghelpers.dropdownlisttaghelper)
+* [Server-Side HtmlHelper API of the DropDownList](/api/kendo.mvc.ui.fluent/dropdownlistbuilder)
+* [Server-Side TagHelper API of the DropDownList](/api/kendo.mvc.taghelpers/dropdownlisttaghelper)
 * [Knowledge Base Section](/knowledge-base)
 
 

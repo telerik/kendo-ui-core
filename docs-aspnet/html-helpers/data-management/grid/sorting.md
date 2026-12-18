@@ -13,7 +13,7 @@ By default, the sorting functionality of the Telerik UI Grid for {{ site.framewo
 
 ## Getting Started
 
-To control the sorting in the Grid, use the [`Sortable`](/api/kendo.mvc.ui.fluent.gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_sortable) option. as a result, the default [single-column sorting](#single-column-sorting) functionality will be applied.
+To control the sorting in the Grid, use the [`Sortable`](/api/kendo.mvc.ui.fluent/gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_sortable) option. as a result, the default [single-column sorting](#single-column-sorting) functionality will be applied.
 
 ```HtmlHelper
     @(Html.Kendo().Grid<Kendo.Mvc.Examples.Models.OrderViewModel>()
@@ -41,7 +41,7 @@ The Grid supports the following sort modes:
 
 ### Single-Column Sorting
 
-By default, the Grid applies single-column sorting when the `Sortable()` method is enabled. Alternatively, you can configure single-column sort mode by setting the [`SortMode`]{% if site.core %}(/api/kendo.mvc.ui.fluent.gridsortablesettingsbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_gridsortablesettingsbuilder{% if site.core %}_1{% endif %}_sortmode_kendo_mvc_ui_gridsortmode_){% else %}(/api/kendo.mvc.ui.fluent.gridsortsettingsbuilder{% if site.mvc %}-1{% endif %}#kendo_mvc_ui_fluent_gridsortsettingsbuilder{% if site.mvc %}_1{% endif %}_sortmode_kendo_mvc_ui_gridsortmode_){% endif %}.
+By default, the Grid applies single-column sorting when the `Sortable()` method is enabled. Alternatively, you can configure single-column sort mode by setting the [`SortMode`]{% if site.core %}(/api/kendo.mvc.ui.fluent/gridsortablesettingsbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_gridsortablesettingsbuilder{% if site.core %}_1{% endif %}_sortmode_kendo_mvc_ui_gridsortmode_){% else %}(/api/kendo.mvc.ui.fluent/gridsortsettingsbuilder{% if site.mvc %}-1{% endif %}#kendo_mvc_ui_fluent_gridsortsettingsbuilder{% if site.mvc %}_1{% endif %}_sortmode_kendo_mvc_ui_gridsortmode_){% endif %}.
 
 ```HtmlHelper
     @(Html.Kendo().Grid<Kendo.Mvc.Examples.Models.OrderViewModel>()
@@ -62,7 +62,7 @@ By default, the Grid applies single-column sorting when the `Sortable()` method 
 
 ### Multi-Column Sorting
 
-To allow the multi-column sorting, set the [`SortMode()`]{% if site.core %}(/api/kendo.mvc.ui.fluent.gridsortablesettingsbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_gridsortablesettingsbuilder{% if site.core %}_1{% endif %}_sortmode_kendo_mvc_ui_gridsortmode_){% else %}(/api/kendo.mvc.ui.fluent.gridsortsettingsbuilder{% if site.mvc %}-1{% endif %}#kendo_mvc_ui_fluent_gridsortsettingsbuilder{% if site.mvc %}_1{% endif %}_sortmode_kendo_mvc_ui_gridsortmode_){% endif %} method to `MultipleColumn`.
+To allow the multi-column sorting, set the [`SortMode()`]{% if site.core %}(/api/kendo.mvc.ui.fluent/gridsortablesettingsbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_gridsortablesettingsbuilder{% if site.core %}_1{% endif %}_sortmode_kendo_mvc_ui_gridsortmode_){% else %}(/api/kendo.mvc.ui.fluent/gridsortsettingsbuilder{% if site.mvc %}-1{% endif %}#kendo_mvc_ui_fluent_gridsortsettingsbuilder{% if site.mvc %}_1{% endif %}_sortmode_kendo_mvc_ui_gridsortmode_){% endif %} method to `MultipleColumn`.
 
 ```HtmlHelper
     @(Html.Kendo().Grid<Kendo.Mvc.Examples.Models.OrderViewModel>()
@@ -80,9 +80,9 @@ To allow the multi-column sorting, set the [`SortMode()`]{% if site.core %}(/api
 ```
 {% endif %} 
 
-You can also specify if the columns can be unsorted by setting the [`AllowUnsort`](/api/kendo.mvc.ui.fluent.gridboundcolumnsortablebuilder#kendo_mvc_ui_fluent_gridboundcolumnsortablebuilder_allowunsort_system_boolean_) property to `true` or `false`. for a runnable example, refer to the [demo on sorting in the grid](https://demos.telerik.com/{{ site.platform }}/grid/sorting).
+You can also specify if the columns can be unsorted by setting the [`AllowUnsort`](/api/kendo.mvc.ui.fluent/gridboundcolumnsortablebuilder#kendo_mvc_ui_fluent_gridboundcolumnsortablebuilder_allowunsort_system_boolean_) property to `true` or `false`. for a runnable example, refer to the [demo on sorting in the grid](https://demos.telerik.com/{{ site.platform }}/grid/sorting).
 
-With the multi-column sorting you can configure the Grid to display the sort indexes in the header by enabling the [`ShowIndexes`]{% if site.core %}(/api/kendo.mvc.ui.fluent.gridsortablesettingsbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_gridsortablesettingsbuilder{% if site.core %}_1{% endif %}_showindexes_system_boolean_){% else %}(/api/kendo.mvc.ui.fluent.gridsortsettingsbuilder{% if site.mvc %}-1{% endif %}#kendo_mvc_ui_fluent_gridsortsettingsbuilder{% if site.mvc %}_1{% endif %}_showindexes_system_boolean_){% endif %} property.
+With the multi-column sorting you can configure the Grid to display the sort indexes in the header by enabling the [`ShowIndexes`]{% if site.core %}(/api/kendo.mvc.ui.fluent/gridsortablesettingsbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_gridsortablesettingsbuilder{% if site.core %}_1{% endif %}_showindexes_system_boolean_){% else %}(/api/kendo.mvc.ui.fluent/gridsortsettingsbuilder{% if site.mvc %}-1{% endif %}#kendo_mvc_ui_fluent_gridsortsettingsbuilder{% if site.mvc %}_1{% endif %}_showindexes_system_boolean_){% endif %} property.
 
 ```HtmlHelper
     @(Html.Kendo().Grid<Kendo.Mvc.Examples.Models.OrderViewModel>()
@@ -106,7 +106,7 @@ With the multi-column sorting you can configure the Grid to display the sort ind
 
 The mixed sorting allows you to [single-sort](#single-column-sorting) columns by clicking their header and [multi-sort](#multi-column-sorting) columns by holding the `CTRL` key and clicking the columns header. A single-click (without holding the `CTRL` key) on any column un-sorts the currently sorted columns and applies single-sorting to the clicked column.
 
-To enable the mixed-column sorting, set the [`SortMode()`]{% if site.core %}(/api/kendo.mvc.ui.fluent.gridsortablesettingsbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_gridsortablesettingsbuilder{% if site.core %}_1{% endif %}_sortmode_kendo_mvc_ui_gridsortmode_){% else %}(/api/kendo.mvc.ui.fluent.gridsortsettingsbuilder{% if site.mvc %}-1{% endif %}#kendo_mvc_ui_fluent_gridsortsettingsbuilder{% if site.mvc %}_1{% endif %}_sortmode_kendo_mvc_ui_gridsortmode_){% endif %} option to `Mixed`.
+To enable the mixed-column sorting, set the [`SortMode()`]{% if site.core %}(/api/kendo.mvc.ui.fluent/gridsortablesettingsbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_gridsortablesettingsbuilder{% if site.core %}_1{% endif %}_sortmode_kendo_mvc_ui_gridsortmode_){% else %}(/api/kendo.mvc.ui.fluent/gridsortsettingsbuilder{% if site.mvc %}-1{% endif %}#kendo_mvc_ui_fluent_gridsortsettingsbuilder{% if site.mvc %}_1{% endif %}_sortmode_kendo_mvc_ui_gridsortmode_){% endif %} option to `Mixed`.
 
 ```HtmlHelper
     @(Html.Kendo().Grid<Kendo.Mvc.Examples.Models.OrderViewModel>()
@@ -173,4 +173,4 @@ If you want to sort a column as a different type than the original one in the da
 {% endif %}
 * [Sorting by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/sorting)
 * [Knowledge Base Section](/knowledge-base)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

@@ -110,6 +110,6 @@ The example below demonstrates how to enable the contrast tool in the ColorPicke
 ## See Also
 
 * [Contrast Tool of the ColorPicker (Demo)](https://demos.telerik.com/{{ site.platform }}/colorpicker/contrast-tool)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.colorpickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/colorpickerbuilder)
 * [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/colorpicker)
 

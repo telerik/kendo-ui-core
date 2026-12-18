@@ -79,4 +79,4 @@ You can reference a hybrid View instance by using the [`jQuery.data()`](http://a
 
 ## See Also
 
-* [Hybrid TabStripBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.mobiletabstripbuilder)
+* [Hybrid TabStripBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo/mvc/ui/fluent/mobiletabstripbuilder)

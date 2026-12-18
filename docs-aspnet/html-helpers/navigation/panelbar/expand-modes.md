@@ -59,4 +59,4 @@ The PanelBar supports a single and a multiple expand mode.
 ## See Also
 
 * [Basic Usage of the PanelBar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/panelbar)
-* [PanelBar Server-Side API](/api/kendo.mvc.ui.fluent.panelbarbuilder)
+* [PanelBar Server-Side API](/api/kendo.mvc.ui.fluent/panelbarbuilder)

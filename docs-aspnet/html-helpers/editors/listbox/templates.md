@@ -196,4 +196,4 @@ The ListBox provides templates for its items that are passed as a function or st
 ## See Also
 
 * [Templates in the Telerik UI ListBox for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listbox/templates)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.listboxbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/listboxbuilder)

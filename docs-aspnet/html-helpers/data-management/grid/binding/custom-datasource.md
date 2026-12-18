@@ -130,5 +130,5 @@ The following example demonstrates a CustomDataSourceBuilder definition.
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Custom DataSource for {{ site.framework }}]({{ site.product_url }}/documentation/html-helpers/datasource/custom-datasource)
-* [Grid Server-Side API Reference](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Grid Server-Side API Reference](/api/kendo.mvc.ui.fluent/gridbuilder-1)
 * [Custom DataSource in Grid for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/custom-datasource)

@@ -33,14 +33,14 @@ Also check the [notes below the table](#accessibility-compliance-notes).
 |Component |WCAG 2.2| Accessibility Example | Accessibility Documentation |
 |:---          |:---|:---|:---
 |ActionSheet   |AA | [Demo](https://demos.telerik.com/kendo-ui/accessibility/actionsheet)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/actionsheet/accessibility/overview)|
-|AIPrompt      |AA | n/a| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/aiprompt/accessibility/overview)|
+|AIPrompt      |AA | [Demo](https://demos.telerik.com/kendo-ui/accessibility/aiprompt) | [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/aiprompt/accessibility/overview)|
 |AppBar	       |AA | [Demo](https://demos.telerik.com/kendo-ui/accessibility/appbar)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/appbar/accessibility/overview)|
 |ArcGauge      |AA | [Demo](https://demos.telerik.com/kendo-ui/accessibility/arcgauge)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/arcgauge/accessibility/overview)|
 |AutoComplete  |AA | [Demo](https://demos.telerik.com/kendo-ui/accessibility/autocomplete)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/autocomplete/accessibility/overview)|
 |Avatar        |AA | [Demo](https://demos.telerik.com/kendo-ui/accessibility/avatar)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/avatar/accessibility/overview)|
-|Badge         |n/a| n/a| n/a|
+|Badge         |N/A| N/A| N/A|
 |BarCode	   |AAA| [Demo](https://demos.telerik.com/kendo-ui/accessibility/barcode)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/barcode/accessibility/overview)|
-|BottomNavigation |n/a |[Demo](https://demos.telerik.com/kendo-ui/accessibility/bottomnavigation)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/bottomnavigation/accessibility/overview)|
+|BottomNavigation |N/A |[Demo](https://demos.telerik.com/kendo-ui/accessibility/bottomnavigation)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/bottomnavigation/accessibility/overview)|
 |Breadcrumb	   |AA  |[Demo](https://demos.telerik.com/kendo-ui/accessibility/breadcrumb)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/breadcrumb/accessibility/overview)|
 |Button 	   |AA  |[Demo](https://demos.telerik.com/kendo-ui/accessibility/button)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/button/accessibility/overview)|
 |ButtonGroup   |AA  |[Demo](https://demos.telerik.com/kendo-ui/accessibility/buttongroup)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/buttongroup/accessibility/overview)|
@@ -49,17 +49,17 @@ Also check the [notes below the table](#accessibility-compliance-notes).
 |Chart Wizard  |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/chartwizard)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/chartwizard/accessibility/overview)|
 |Charts        |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/chart)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/charts/accessibility/overview)|
 |Chat          |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/chat)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/chat/accessibility/overview)|
-|CheckBox      |AA |n/a| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/checkbox/accessibility/overview)|
+|CheckBox      |AA | [Demo](https://demos.telerik.com/kendo-ui/accessibility/checkbox) | [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/checkbox/accessibility/overview)|
 |CheckBoxGroup |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/checkboxgroup)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/checkboxgroup/accessibility/overview)|
 |Chip          |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/chip)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/chip/accessibility/overview)|
 |ChipList      |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/chiplist)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/chiplist/accessibility/overview)|
 |CircularGauge |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/circulargauge)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/circulargauge/accessibility/overview)|
 |CircularProgressBar |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/circularprogressbar)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/circularprogressbar/accessibility/overview)|
 |ColorGradient |AA  |[Demo](https://demos.telerik.com/kendo-ui/accessibility/colorgradient)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/colorgradient/accessibility/overview)|
-|ColorPalette  |n/a  |[Demo](https://demos.telerik.com/kendo-ui/accessibility/colorpalette)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/colorpalette/accessibility/overview)|
+|ColorPalette  |N/A  |[Demo](https://demos.telerik.com/kendo-ui/accessibility/colorpalette)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/colorpalette/accessibility/overview)|
 |ColorPicker   |AA  |[Demo](https://demos.telerik.com/kendo-ui/accessibility/colorpicker)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/colorpicker/accessibility/overview)|
 |ComboBox      |AA  |[Demo](https://demos.telerik.com/kendo-ui/accessibility/combobox)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/combobox/accessibility/overview)|
-|ContextMenu   |AA  | n/a| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/menu/contextmenu/accessibility/overview)|
+|ContextMenu   |AA  | [Demo](https://demos.telerik.com/kendo-ui/accessibility/contextmenu) | [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/menu/contextmenu/accessibility/overview)|
 |DateInput	   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/dateinput)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/dateinput/accessibility/overview)|
 |DatePicker	   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/datepicker)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/datepicker/accessibility/overview)|
 |DateRangePicker |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/daterangepicker)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/daterangepicker/accessibility/overview)|
@@ -67,7 +67,7 @@ Also check the [notes below the table](#accessibility-compliance-notes).
 |Diagram	   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/diagram)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/diagram/accessibility/overview)|
 |Dialog	       |AA  |[Demo](https://demos.telerik.com/kendo-ui/accessibility/dialog)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/dialog/accessibility/overview)|
 |DockManager   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/dockmanager)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/dockmanager/accessibility/overview)|
-|Drag and Drop |n/a | n/a| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/draganddrop/accessibility/overview)|
+|Drag and Drop |N/A | N/A| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/draganddrop/accessibility/overview)|
 |Drawer	       |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/drawer)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/drawer/accessibility/overview)|
 |DropDownButton|AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/dropdownbutton)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/dropdownbutton/accessibility/overview)|
 |DropDownList  |AA  |[Demo](https://demos.telerik.com/kendo-ui/accessibility/dropdownlist)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/dropdownlist/accessibility/overview)|
@@ -78,18 +78,19 @@ Also check the [notes below the table](#accessibility-compliance-notes).
 |Filter   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/filter)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/filter/accessibility/overview)|
 |FlatColorPicker |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/flatcolorpicker)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/flatcolorpicker/accessibility/overview)|
 |FloatingActionButton |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/floatingactionbutton)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/floatingactionbutton/accessibility/overview)|
+| FloatingToolBar | AA | [Demo](https://demos.telerik.com/kendo-ui/accessibility/floatingtoolbar) | [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/floatingtoolbar/accessibility/overview) |
 |Form          |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/form)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/form/accessibility/overview)|
 |Gantt         |AA  |[Demo](https://demos.telerik.com/kendo-ui/accessibility/gantt)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/gantt/accessibility/overview)|
 |Grid          |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/grid)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/grid/accessibility/overview)|
 |ImageEditor   |AA  |[Demo](https://demos.telerik.com/kendo-ui/accessibility/imageeditor)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/imageeditor/accessibility/overview)|
-|InlineAIPrompt |AAA | n/a| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/inline-aiprompt/accessibility/overview)|
+|InlineAIPrompt |AAA | [Demo](https://demos.telerik.com/kendo-ui/accessibility/inlineaiprompt) | [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/inline-aiprompt/accessibility/overview)|
 |LinearGauge   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/lineargauge)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/lineargauge/accessibility/overview)|
 |ListBox       |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/listbox)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/listbox/accessibility/overview)|
 |ListView	   |AAA|[Demo](https://demos.telerik.com/kendo-ui/accessibility/listview)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/listview/accessibility/overview)|
 |Loader        |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/loader)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/loader/accessibility/overview)|
 |Map	       |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/map)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/map/accessibility/overview)|
 |MaskedTextbox |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/maskedtextbox)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/maskedtextbox/accessibility/overview)|
-|MediaPlayer   |n/a|[Demo](https://demos.telerik.com/kendo-ui/accessibility/mediaplayer)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/mediaplayer/accessibility/overview)|
+|MediaPlayer   |N/A|[Demo](https://demos.telerik.com/kendo-ui/accessibility/mediaplayer)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/mediaplayer/accessibility/overview)|
 |Menu          |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/menu)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/menu/accessibility/overview)|
 |MultiColumnComboBox |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/multicombobox)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/multicolumncombobox/accessibility/overview)|
 |MultiSelect   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/multiselect)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/multiselect/accessibility/overview)|
@@ -101,29 +102,29 @@ Also check the [notes below the table](#accessibility-compliance-notes).
 |Pager         |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/pager)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/pager/accessibility/overview)|
 |PanelBar	   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/panelbar)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/panelbar/accessibility/overview)|
 |PDFViewer	   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/pdfviewer)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/pdfviewer/accessibility/overview)|
-|PivotGrid	   |n/a | n/a| n/a|
-|PivotGridV2   |n/a |n/a| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/pivotgridv2/accessibility/overview)|
+|PivotGrid	   |N/A | N/A| N/A|
+|PivotGridV2   |N/A | [Demo](https://demos.telerik.com/kendo-ui/accessibility/pivotgrid) | [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/pivotgridv2/accessibility/overview)|
 |PopOver	   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/popover)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/popover/accessibility/overview)|
-|Popup         |AA | n/a| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/popup/accessibility/overview)|
+|Popup         |AA | N/A| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/popup/accessibility/overview)|
 |ProgressBar   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/progressbar)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/progressbar/accessibility/overview)|
 |PromptBox     |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/promptbox)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/promptbox/accessibility/overview)|
 |PropertyGrid  |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/propertygrid)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/propertygrid/accessibility/overview)|
 |QRCode	   	   |AAA|[Demo](https://demos.telerik.com/kendo-ui/accessibility/qrcode)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/qrcode/accessibility/overview)|
 |RadialGauge   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/radialgauge)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/radialgauge/accessibility/overview)|
-|RadioButton   |AA  |n/a| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/radiobutton/accessibility/overview)|
+|RadioButton   |AA  | [Demo](https://demos.telerik.com/kendo-ui/accessibility/radiobutton) | [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/radiobutton/accessibility/overview)|
 |RadioGroup    |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/radiogroup)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/radiogroup/accessibility/overview)|
-|RangeSlider    |AA | n/a| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/rangeslider/accessibility/overview)|
+|RangeSlider    |AA | [Demo](https://demos.telerik.com/kendo-ui/accessibility/slider) | [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/rangeslider/accessibility/overview)|
 |Rating    |AA | [Demo](https://demos.telerik.com/kendo-ui/accessibility/rating)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/rating/accessibility/overview)|
-|ResponsivePanel |AA |n/a| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/responsivepanel/accessibility/overview)|
-|Sankey Diagram |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/sankey)| n/a|
+|ResponsivePanel |AA |N/A| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/responsivepanel/accessibility/overview)|
+|Sankey Diagram |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/sankey)| N/A|
 |Scheduler	   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/scheduler)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/scheduler/accessibility/overview)|
 |ScrollView	   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/scrollview)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/scrollview/accessibility/overview)|
 |SegmentedControl	   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/segmentedcontrol)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/segmentedcontrol/accessibility/overview)|
 |Signature	   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/signature)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/signature/accessibility/overview)|
-|SkeletonContainer	   |AAA | n/a| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/skeletoncontainer/accessibility/overview)|
+|SkeletonContainer	   |AAA | N/A| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/skeletoncontainer/accessibility/overview)|
 |Slider	       |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/slider)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/slider/accessibility/overview)|
-|SmartPasteButton |AA | n/a| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/smartpastebutton/accessibility/overview)|
-|Sortable      |AA | n/a| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/sortable/accessibility/overview)|
+|SmartPasteButton |AA | [Demo](https://demos.telerik.com/kendo-ui/accessibility/smartpastebutton) | [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/smartpastebutton/accessibility/overview)|
+|Sortable      |AA | N/A| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/sortable/accessibility/overview)|
 |SpeechToTextButton |AAA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/speechtotextbutton)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/speechtotextbutton/accessibility/overview)|
 |SplitButton   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/splitbutton)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/splitbutton/accessibility/overview)|
 |Splitter      |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/splitter)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/splitter/accessibility/overview)|
@@ -136,13 +137,13 @@ Also check the [notes below the table](#accessibility-compliance-notes).
 |TextBox	   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/textbox)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/textbox/accessibility/overview)|
 |TileLayout	   |AAA|[Demo](https://demos.telerik.com/kendo-ui/accessibility/tilelayout)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/tilelayout/accessibility/overview)|
 |TimeDurationPicker	   |AA | [Demo](https://demos.telerik.com/kendo-ui/accessibility/timedurationpicker)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/timedurationpicker/accessibility/overview)|
-|TimeLine	   |AA  |[Demo](https://demos.telerik.com/kendo-ui/accessibility/timeline-vertical)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/actionsheet/accessibility/overview)|
+|TimeLine	   |AA  |[Demo](https://demos.telerik.com/kendo-ui/accessibility/timeline-vertical)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/timeline/accessibility/overview)|
 |TimePicker	   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/timepicker)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/timepicker/accessibility/overview)|
-|ToggleButton  |AAA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/timepicker)| [Documentation](https://demos.telerik.com/kendo-ui/accessibility/togglebutton)|
+|ToggleButton  |AAA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/togglebutton)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/togglebutton/accessibility/overview)|
 |ToolBar	   |AA  |[Demo](https://demos.telerik.com/kendo-ui/accessibility/toolbar)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/toolbar/accessibility/overview)|
 |Tooltip	   |AA  |[Demo](https://demos.telerik.com/kendo-ui/accessibility/tooltip)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/tooltip/accessibility/overview)|
-|TreeList	   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/treeList)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/treeList/accessibility/overview)|
-|TreeView	   |AA  |[Demo](https://demos.telerik.com/kendo-ui/accessibility/treeView)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/treeView/accessibility/overview)|
+|TreeList	   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/treelist)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/treelist/accessibility/overview)|
+|TreeView	   |AA  |[Demo](https://demos.telerik.com/kendo-ui/accessibility/treeview)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/treeview/accessibility/overview)|
 |Upload 	   |AA  |[Demo](https://demos.telerik.com/kendo-ui/accessibility/upload)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/upload/accessibility/overview)|
 |Window 	   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/window)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/window/accessibility/overview)|
 |Wizard		   |AA |[Demo](https://demos.telerik.com/kendo-ui/accessibility/wizard)| [Documentation](https://www.telerik.com/kendo-jquery-ui/documentation/controls/wizard/accessibility/overview)|

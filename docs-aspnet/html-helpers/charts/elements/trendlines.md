@@ -502,5 +502,5 @@ Trendlines are supported for the following [chart types]({% slug overview_chartt
 ## See Also
 
 * [Getting Started with the {{ site.platform }} Chart]({% slug htmlhelpers_charts_aspnetcore %})
-* [Server-side API Reference of the Chart](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+* [Server-side API Reference of the Chart](/api/kendo.mvc.ui.fluent/chartbuilder-1)
 * [Client-side API Reference of the Chart](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/chart)

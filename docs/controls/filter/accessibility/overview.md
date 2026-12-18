@@ -17,28 +17,28 @@ For more information, refer to:
 
 Out of the box, the Kendo UI for jQuery Filter provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The Filter is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation](#keyboard-navigation) for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The Filter is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-This section lists the selectors, attributes, and behavior patterns supported by the component and its composite elements, if any.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
 
-The Filter component represents visually the structure of a filter object. As the filter object can contain nested objects, that hierarchical structure must be represented in the accessibility tree by the `role=tree` assigned to the component.
+### Filter
 
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-filter-container` | `role=tree` | Describes the hierarchical structure of the Filter component. |
-|  | `aria-label` | Specifies a label for the Filter component. |
-| `.k-filter-group-main,.k-filter-item` | `role=treeitem` | Each FilterGroup and FilterExpression represent a separate `treeitem` in the Filter component structure. |
-| `.k-filter-lines` | `role=group` | Represents a group if items in the Filter component. |
-| `.k-toolbar` | `role=toolbar` | The role represents a collection of tools. |
-|  | `aria-label` | Specifies a label for the toolbar. |
+Root element: `.k-filter`
 
-Each toolbar in the Filter should follow the specification for a ToolBar component. The elements inside the FilterGroup follow the ARIA specification applicable to their specific roles.
+| Attribute | Usage |
+| --------- | ----- |
+| `role="tree"` | Describes the hierarchical structure of the Filter component. |
+| `aria-label` | Specifies a label for the Filter component. |
+| `role="treeitem"` | Each FilterGroup and FilterExpression represent a separate treeitem in the Filter component structure. |
+| `role="group"` | Represents a group of items in the Filter component. |
+| `role="toolbar"` | The role represents a collection of tools. |
+| `aria-label` | Specifies a label for the toolbar. |
 
 ## Resources
 
-[WAI-ARIA specification for toolbar](https://www.w3.org/TR/wai-aria-1.2/#toolbar)
+* [WAI-ARIA specification for toolbar](https://www.w3.org/TR/wai-aria-1.2/#toolbar)
 
 ## Section 508
 

@@ -9,7 +9,7 @@ position: 10
 
 # Events
 
-The MultiViewCalendar exposes [`Change()` and `Navigate()` events](/api/kendo.mvc.ui.fluent.multiviewcalendareventbuilder) that you can handle.
+The MultiViewCalendar exposes [`Change()` and `Navigate()` events](/api/kendo.mvc.ui.fluent/multiviewcalendareventbuilder) that you can handle.
 
 ## Handling by Handler Name
 
@@ -92,5 +92,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the MultiViewCalendar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multiviewcalendar/api)
-* [Server-Side API of the MultiViewCalendar](/api/kendo.mvc.ui.fluent.multiviewcalendarbuilder)
+* [Server-Side API of the MultiViewCalendar](/api/kendo.mvc.ui.fluent/multiviewcalendarbuilder)
 * [Client-Side API of the MultiViewCalendar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/multiviewcalendar)

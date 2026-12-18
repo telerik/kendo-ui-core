@@ -13,7 +13,7 @@ By default, the toolbar of the TaskBoard displays the `addColumn` and the `searc
 
 ## Built-In Tools
 
-You can control the number and type of the rendered tools by adding only the desired tools in the [`Items()`](/api/kendo.mvc.ui.fluent.taskboardtoolbarsettingsbuilder-2#kendo_mvc_ui_fluent_taskboardtoolbarsettingsbuilder_2_items_system_action_) configuration of the `Toolbar`.
+You can control the number and type of the rendered tools by adding only the desired tools in the [`Items()`](/api/kendo.mvc.ui.fluent/taskboardtoolbarsettingsbuilder-2#kendo_mvc_ui_fluent_taskboardtoolbarsettingsbuilder_2_items_system_action_) configuration of the `Toolbar`.
 
 The toolbar of the TaskBaord supports the following built-in tools:
 

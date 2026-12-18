@@ -82,4 +82,4 @@ The Barcode supports a set of [encoding types]({% slug encodings_aspnetcore_barc
 
 * [Basic Usage of the Barcode component for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/barcode/index)
 * [Using the API of the Barcode component for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/barcode/api)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.barcodebuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/barcodebuilder)

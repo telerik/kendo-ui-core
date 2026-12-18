@@ -18,8 +18,8 @@ For a runnable example, refer to the [demo on exporting the Scheduler to PDF](ht
 To enable PDF export:
 
 1. Include the corresponding toolbar command and set the export settings.
-    * [Toolbar configuration]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.schedulerbuilder-1#kendo_mvc_ui_fluent_schedulerbuilder_1_toolbar_system_action_)
-    * [PDF export configuration]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.schedulerbuilder-1#kendo_mvc_ui_fluent_schedulerbuilder_1_pdf_system_action_)
+    * [Toolbar configuration]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/schedulerbuilder-1#kendo_mvc_ui_fluent_schedulerbuilder_1_toolbar_system_action_)
+    * [PDF export configuration]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/schedulerbuilder-1#kendo_mvc_ui_fluent_schedulerbuilder_1_pdf_system_action_)
 1. Include the `Pako Deflate` library in the page to enable compression.
 
 The following example demonstrates how to enable the PDF export functionality of the Scheduler.
@@ -258,5 +258,5 @@ The following example demonstrates how to handle custom fonts.
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/schedulerbuilder-1)
 * [PDF Export of the Telerik UI Scheduler for {{ site.framework }} Demo](https://demos.telerik.com/{{ site.platform }}/scheduler/pdf-export)

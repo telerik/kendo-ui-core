@@ -9,7 +9,7 @@ position: 3
 
 # Events
 
-The Telerik UI ColorPalette for {{ site.framework }} exposes a {% if site.core %}[`Change`](/api/kendo.mvc.ui.fluent.colorpaletteeventbuilder){% else %}[`Change`](/api/kendo.mvc.ui.fluent.simplecolorpickereventbuilder#kendo_mvc_ui_fluent_simplecolorpickereventbuilder_change_system_func_system_object_system_object_){% endif %} event that allows you to control the behavior of the UI component.
+The Telerik UI ColorPalette for {{ site.framework }} exposes a {% if site.core %}[`Change`](/api/kendo.mvc.ui.fluent/colorpaletteeventbuilder){% else %}[`Change`](/api/kendo.mvc.ui.fluent/simplecolorpickereventbuilder#kendo_mvc_ui_fluent_simplecolorpickereventbuilder_change_system_func_system_object_system_object_){% endif %} event that allows you to control the behavior of the UI component.
 
 For a runnable example on the component `Change` event, refer to the [demo on using the events of the ColorPalette](https://demos.telerik.com/{{ site.platform }}/colorpalette/events).
 
@@ -75,5 +75,5 @@ The following example demonstrates how to handle the `Change` event by a templat
 
 ## See Also
 
-* [ColorPalette Server-Side API for {{ site.framework}}](/api/kendo.mvc.ui.fluent.colorpalettebuilder)
+* [ColorPalette Server-Side API for {{ site.framework}}](/api/kendo.mvc.ui.fluent/colorpalettebuilder)
 * [ColorPalette Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/colorpalette)

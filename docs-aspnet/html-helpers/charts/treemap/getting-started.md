@@ -344,5 +344,5 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 * [Basic Usage of the TreeMap for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treemap)
 * [Client-Side API of the TreeMap](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/treemap)
-* [Server-Side API of the TreeMap](/api/kendo.mvc.ui.fluent.mapbuilder)
+* [Server-Side API of the TreeMap](/api/kendo.mvc.ui.fluent/mapbuilder)
 * [Knowledge Base Section](/knowledge-base)

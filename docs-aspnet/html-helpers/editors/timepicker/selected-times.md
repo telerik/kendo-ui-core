@@ -35,4 +35,4 @@ The following example demonstrates how to render a TimePicker with an initially 
 ## See Also
 
 * [Selecting Time Ranges with the TimePicker HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/timepicker/rangeselection)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.timepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/timepickerbuilder)

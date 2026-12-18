@@ -279,5 +279,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the Window for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/window/api)
 * [Window Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/window)
-* [Server-Side API of the Window](/api/kendo.mvc.ui.fluent.windowbuilder)
+* [Server-Side API of the Window](/api/kendo.mvc.ui.fluent/windowbuilder)
 * [Knowledge Base Section](/knowledge-base)

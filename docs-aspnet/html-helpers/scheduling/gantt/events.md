@@ -9,9 +9,9 @@ position: 10
 
 # Events
 
-You can subscribe to [all Gantt events](/api/kendo.mvc.ui.fluent.gantteventbuilder) and then use them to further customize the behavior of the component.
+You can subscribe to [all Gantt events](/api/kendo.mvc.ui.fluent/gantteventbuilder) and then use them to further customize the behavior of the component.
 
-The example below demonstrates how to use the [`Move` event](/api/kendo.mvc.ui.fluent.gantteventbuilder#kendo_mvc_ui_fluent_gantteventbuilder_move_system_func_system_object_system_object_) that the Gantt generates when the user moves a task.
+The example below demonstrates how to use the [`Move` event](/api/kendo.mvc.ui.fluent/gantteventbuilder#kendo_mvc_ui_fluent_gantteventbuilder_move_system_func_system_object_system_object_) that the Gantt generates when the user moves a task.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI
@@ -172,5 +172,5 @@ The example below demonstrates how to use the [`Move` event](/api/kendo.mvc.ui.f
 ## See Also
 
 * [Using the API of the Gantt for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/gantt/api)
-* [Server-Side API of the Gantt](/api/kendo.mvc.ui.fluent.ganttbuilder-2)
+* [Server-Side API of the Gantt](/api/kendo.mvc.ui.fluent/ganttbuilder-2)
 * [Client-Side API of the Gantt](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/gantt)

@@ -15,7 +15,7 @@ For a runnable example, review the [Grid sticky columns demo](https://demos.tele
 
 To enable sticky columns, configure the Grid as follows:
 * Enable [scrolling]({% slug htmlhelpers_grid_aspnetcore_scrolling %}).
-* [Stick columns initially]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_sticky_system_boolean_) or [enable the stickable property]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_stickable_system_boolean_) so users can stick columns on the fly.
+* [Stick columns initially]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_sticky_system_boolean_) or [enable the stickable property]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_stickable_system_boolean_) so users can stick columns on the fly.
 * Set a Grid height.
 * Set explicit pixel widths on all columns so the Grid can calculate sticky and non-sticky column layout.
 * Make sure the Grid is not [initialized inside a hidden container]({% slug hidden_containers_aspnetcore_grid %}).
@@ -65,4 +65,4 @@ To enable sticky columns, configure the Grid as follows:
 * [Implementing Sticky Columns in the Grid (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/sticky-columns)
 * [Knowledge Base](/knowledge-base)
 * [JavaScript API Reference of the Grid](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

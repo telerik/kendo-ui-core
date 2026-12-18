@@ -9,7 +9,7 @@ position: 2
 
 # Events
 
-The SegmentedControl exposes a [`Change()` event](/api/kendo.mvc.ui.fluent.segmentedcontroleventbuilder) that you can handle.
+The SegmentedControl exposes a [`Change()` event](/api/kendo.mvc.ui.fluent/segmentedcontroleventbuilder) that you can handle.
 
 For a complete example on basic SegmentedControl events, refer to the [demo on using the events of the SegmentedControl](https://demos.telerik.com/{{ site.platform }}/segmentedcontrol/events).
 
@@ -63,5 +63,5 @@ The `Change` event fires when the user selects a different segment. The event ha
 ## See Also
 
 * [Using the API of the SegmentedControl for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/segmentedcontrol/api)
-* [SegmentedControl Server-Side API for {{ site.framework }}](/api/kendo.mvc.ui.fluent.segmentedcontrolbuilder)
+* [SegmentedControl Server-Side API for {{ site.framework }}](/api/kendo.mvc.ui.fluent/segmentedcontrolbuilder)
 * [SegmentedControl Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/segmentedcontrol)

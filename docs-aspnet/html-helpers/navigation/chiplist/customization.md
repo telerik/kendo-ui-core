@@ -107,4 +107,4 @@ The ChipList component treats the avatar as an icon. To display an avatar, pass 
 
 * [Applying the ChipList API (Demo)](https://demos.telerik.com/{{ site.platform }}/chiplist/api)
 * [JavaScript API Reference of the ChipList HtmlHelper for {{ site.framework }}](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chiplist#methods)
-* [Server-Side API of the ChipList HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent.chiplistbuilder)
+* [Server-Side API of the ChipList HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent/chiplistbuilder)

@@ -111,7 +111,7 @@ To change the [appearance]({% slug textarea_appearance %}) of the TextArea, use 
 
 ## 5. Handle the TextArea Events
 
-The TextArea exposes various [events](/api/kendo.mvc.ui.fluent.textareaeventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Change` event to display a popup message when the value of the TextArea changes through user interaction.
+The TextArea exposes various [events](/api/kendo.mvc.ui.fluent/textareaeventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Change` event to display a popup message when the value of the TextArea changes through user interaction.
 
 ```HtmlHelper
     @(Html.Kendo().TextArea()
@@ -197,6 +197,6 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the TextArea for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/textarea/api)
 * [Client-Side API of the TextArea](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/textarea)
-* [Server-Side API of the TextArea for {{ site.framework }}](/api/kendo.mvc.ui.fluent.textareabuilder)
+* [Server-Side API of the TextArea for {{ site.framework }}](/api/kendo.mvc.ui.fluent/textareabuilder)
 * [Knowledge Base Section](/knowledge-base)
 

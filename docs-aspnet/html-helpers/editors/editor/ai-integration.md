@@ -99,5 +99,5 @@ For a live example, visit the [AI Integration Demo of the Editor](https://demos.
 ## See Also
 
 * [AI Integration in Editor for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/editor/ai-integration)
-* [Server-Side API of the Editor](/api/kendo.mvc.ui.fluent.editorbuilder)
-{% if site.core %}* [Server-Side API of the Editor TagHelper](/api/kendo.mvc.taghelpers.editortaghelper){% endif %}
+* [Server-Side API of the Editor](/api/kendo.mvc.ui.fluent/editorbuilder)
+{% if site.core %}* [Server-Side API of the Editor TagHelper](/api/kendo.mvc.taghelpers/editortaghelper){% endif %}

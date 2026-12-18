@@ -15,17 +15,62 @@ For more information, refer to:
 * [Accessibility in {{ site.product }}]({% slug overview_accessibility %})
 * [Keyboard navigation by the {{ site.product_short }} PropertyGrid]({% slug keynav_aspnetcore_propertygrid %})
 
+Out of the box, the {{ site.product }} PropertyGrid provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
+
+The PropertyGrid is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
+
 ## WAI-ARIA
 
-The component follows the WAI-ARIA Authoring Practices for implementing the keyboard navigation for its component role and is tested against the popular screen readers. For more information, refer to the article on [WAI-ARIA support in {{ site.product_short }}]({% slug overview_accessibility %}#wai-aria).
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
+
+### PropertyGrid
+
+Root element: `.k-property-grid`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `role="toolbar"` | The toolbar is a collection of command buttons and inputs. |
+| `aria-label` | Clarifies the purpose of the toolbar. |
+| `aria-controls=".k-grid-aria-root id"` | Points to the id of the element with role=treegrid. |
+| `role="treegrid"` | Sets the proper role for the PropertyGrid component. |
+| `aria-colcount` | The total number of columns. |
+| `aria-rowcount` | The total number of rows in the table. |
+| `role="none"` | Negates the default semantic role of the `<table>` element. |
+| `role="rowgroup"` | Required as the owner `<table>` element has its semantic role removed. |
+| `role="row"` | Required as the owner `<table>` element has its semantic role removed. |
+| `aria-rowindex` | Row number. |
+| `role="gridcell"` | Required as the owner `<table>` element has its semantic role removed. |
+| `aria-colindex` | Col number. |
+| `aria-expanded` | Set on the currently expanded row(s). |
+| `aria-hidden="true"` | Removes the expand/collapse icon from the accessibility tree. |
+
+## Resources
+
+* [WAI-ARIA specification for tree grid](https://www.w3.org/TR/wai-aria-1.2/#treegrid)
 
 ## Section 508
 
-The PropertyGrid is compliant with the [Section 508 requirements](https://www.section508.gov/). For more information, see section [Legal and Technical Compliance]({%slug overview_accessibility%}#legal-and-technical-compliance).
+The PropertyGrid is fully compliant with the [Section 508 requirements](http://www.section508.gov/).
 
-## WCAG 2.2
+## Testing
 
-The PropertyGrid supports the standards for providing accessible web content which are set by the [Web Content Accessibility Guidelines](https://www.w3.org/WAI/standards-guidelines/wcag/). For more information, refer to the [WCAG 2.2 compliance in {{ site.product_short }} ]({% slug overview_accessibility %}#web-content-accessibility-guidelines).
+The PropertyGrid has been extensively tested automatically with [axe-core](https://github.com/dequelabs/axe-core) and manually with the most popular screen readers.
+
+> To report any accessibility issues, contact the team through the [Telerik Support System](https://www.telerik.com/account/support-center).
+
+### Screen Readers
+
+The PropertyGrid has been tested with the following screen readers and browsers combinations:
+
+| Environment | Tool |
+| ----------- | ---- |
+| Firefox | NVDA |
+| Chrome | JAWS |
+| Microsoft Edge | JAWS |
+
+### Test Example
+
+For a live test example, see the [PropertyGrid accessibility demo](https://demos.telerik.com/{{ site.platform }}/accessibility/propertygrid).
 
 ## See Also
 

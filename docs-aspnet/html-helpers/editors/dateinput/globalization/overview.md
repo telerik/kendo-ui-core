@@ -21,6 +21,6 @@ The globalization functionality of the DateInput is enabled through:
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.dateinputbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/dateinputbuilder)
 * [Globalization by the {{ site.framework }} DateInput (demo)](https://demos.telerik.com/{{ site.platform }}/dateinput/globalization)
 

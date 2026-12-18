@@ -11,7 +11,7 @@ position: 11
 
 By default, the selection functionality of the Telerik UI Grid for {{ site.framework }} is disabled.
 
-> As of the 2022 R3 release, the [`Change`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.grideventbuilder#kendo_mvc_ui_fluent_grideventbuilder_change_system_func_system_object_system_object_) event will now be fired only when the Grid performs selection or deselection.
+> As of the 2022 R3 release, the [`Change`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/grideventbuilder#kendo_mvc_ui_fluent_grideventbuilder_change_system_func_system_object_system_object_) event will now be fired only when the Grid performs selection or deselection.
 
 ## Getting Started
 
@@ -41,7 +41,7 @@ The Grid supports the following select modes:
 
 You can set the select mode of the Grid to `Multiple` or `Single`. Additionally, the component provides the `Row` and `Cell` select types which allow multiple or single selection of rows or cells.
 
-> If the [`Selectable.Mode`] configuration property is set to `GridSelectionMode.Single`, configuring the [`Select`](/api/kendo.mvc.ui.fluent.gridcolumnfactory#kendo_mvc_ui_fluent_gridcolumnfactory_select) column of the Grid overrides [`Selectable.Mode`] and sets the selection mode to `Multiple`.
+> If the [`Selectable.Mode`] configuration property is set to `GridSelectionMode.Single`, configuring the [`Select`](/api/kendo.mvc.ui.fluent/gridcolumnfactory#kendo_mvc_ui_fluent_gridcolumnfactory_select) column of the Grid overrides [`Selectable.Mode`] and sets the selection mode to `Multiple`.
 
 ```HtmlHelper
     @(Html.Kendo().Grid<Kendo.Mvc.Examples.Models.OrderViewModel>()
@@ -167,4 +167,4 @@ To clear the selected row data, use the [`clearSelectionMethod`](https://www.tel
 * [Multiple Selection by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/selection)
 * [Checkbox Selection by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/checkbox-selection)
 * [Persisting the State of the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/persist-state)
-* [Server-Side API of the Grid for {{ site.framework }}](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API of the Grid for {{ site.framework }}](/api/kendo.mvc.ui.fluent/gridbuilder-1)

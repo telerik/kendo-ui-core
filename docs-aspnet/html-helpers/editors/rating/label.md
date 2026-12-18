@@ -34,7 +34,7 @@ The following example demonstrates how to use the default label.
 
 ## Customizing the Label
 
-To customize the text of the label, use the [`Label.TemplateId`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.ratinglabelsettingsbuilder#kendo_mvc_ui_fluent_ratinglabelsettingsbuilder_templateid_system_string_) property. by default, the template automatically receives the `value` and `maxValue` in the data object which allows you to use those properties inside the template through [the Kendo UI Templates syntax](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview).
+To customize the text of the label, use the [`Label.TemplateId`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/ratinglabelsettingsbuilder#kendo_mvc_ui_fluent_ratinglabelsettingsbuilder_templateid_system_string_) property. by default, the template automatically receives the `value` and `maxValue` in the data object which allows you to use those properties inside the template through [the Kendo UI Templates syntax](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview).
 
 ```HtmlHelper
     @(Html.Kendo().Rating()
@@ -67,7 +67,7 @@ To customize the text of the label, use the [`Label.TemplateId`]({{ site.product
 
 ## Disabling the Label
 
-Setting the [`Label`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.ratingbuilder#kendo_mvc_ui_fluent_ratingbuilder_label_system_string_) property to `false` prevents the label from being displayed.
+Setting the [`Label`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/ratingbuilder#kendo_mvc_ui_fluent_ratingbuilder_label_system_string_) property to `false` prevents the label from being displayed.
 
 ```HtmlHelper
     @(Html.Kendo().Rating()
@@ -88,4 +88,4 @@ Setting the [`Label`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.flue
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.ratingbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/ratingbuilder)

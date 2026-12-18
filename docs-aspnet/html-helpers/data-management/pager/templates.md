@@ -18,7 +18,7 @@ To change the look of the non-selected page number links, use the `LinkTemplate(
 ## See Also
 
 * [Pager Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pager)
-* [Pager Server-Side API](/api/kendo.mvc.ui.fluent.pagerbuilder)
+* [Pager Server-Side API](/api/kendo.mvc.ui.fluent/pagerbuilder)
 * [Pager Settings and Types]({% slug settings_pager_aspnet %})
 * [Responsive Pager]({% slug responsive_pager_aspnet  %})
 * [Globalization and Messages]({% slug globalization_pager_aspnet %})

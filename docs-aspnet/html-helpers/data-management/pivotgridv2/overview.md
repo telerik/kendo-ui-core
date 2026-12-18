@@ -118,8 +118,8 @@ The following image demonstrates the output from the example.
 
 ## See Also
 
-* [Server-Side API of the PivotGridV2 HtmlHelper](/api/kendo.mvc.ui.fluent.pivotgridv2builder-1)
+* [Server-Side API of the PivotGridV2 HtmlHelper](/api/kendo.mvc.ui.fluent/pivotgridv2builder-1)
 {% if site.core %}
-* [Server-Side API of the PivotGridV2 TagHelper](/api/kendo.mvc.taghelpers.pivotgridv2taghelper)
+* [Server-Side API of the PivotGridV2 TagHelper](/api/kendo.mvc.taghelpers/pivotgridv2taghelper)
 {% endif %}
 * [Client-Side API of the PivotGridV2](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pivotgridv2)

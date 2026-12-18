@@ -17,15 +17,30 @@ For more information, refer to:
 
 Out of the box, the Kendo UI for jQuery MultiColumnComboBox provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The MultiColumnComboBox is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation](#keyboard-navigation) for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The MultiColumnComboBox is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-This section lists the selectors, attributes, and behavior patterns supported by the component and its composite elements, if any.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
 
-The MultiColumnComboBox implements the same ARIA specification as the **ComboBox** component.
+### MultiColumnComboBox
 
-[ComboBox accessibility specification]({% slug jquery_combobox_accessibility %})
+Root element: `.k-dropdowngrid`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `role="combobox"` | Identifies the input as a combobox. |
+| `aria-haspopup="listbox"` | Indicates the combobox has a listbox popup. |
+| `aria-expanded` | Indicates whether the popup is open. |
+| `aria-label` | Accessible name for the combobox. |
+| `aria-label` | Accessible name for the dropdown button. |
+| `tabindex="-1"` | Dropdown button is not in the tab order. |
+| `role="listbox"` | Table list has listbox role. |
+| `aria-label` or `aria-labelledby` | The popup listbox displayed as a table takes its accessible name from the component's `aria-label` or, if that is not set, from its associated label via `aria-labelledby`. |
+| `role="option"` | Each table row is an option. |
+| `id` | Referenced by aria-controls on the input. |
+| `aria-autocomplete` | Indicates autocomplete type |
+| `aria-activedescendant` | Points to focused item when popup is open |
 
 ## Section 508
 

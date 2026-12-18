@@ -9,7 +9,7 @@ position: 9
 
 # Custom Actions
 
-You can create custom actions for the Window via the [`Actions.Custom()`](/api/kendo.mvc.ui.fluent.windowactionsbuilder#kendo_mvc_ui_fluent_windowactionsbuilder_custom_system_string_) configuration option.
+You can create custom actions for the Window via the [`Actions.Custom()`](/api/kendo.mvc.ui.fluent/windowactionsbuilder#kendo_mvc_ui_fluent_windowactionsbuilder_custom_system_string_) configuration option.
 
 The Window then renders `k-icon` and `k-i-actionname` CSS classes for the action but does not automatically attach a `click` event handler to it. While the Kendo UI stylesheets provide a `"custom"` icon for custom actions, you can use an icon name of your choice. To capture and handle the `click` events, follow the standard approach:
 
@@ -61,5 +61,5 @@ The Window then renders `k-icon` and `k-i-actionname` CSS classes for the action
 ## See Also
 
 * [Implementing Custom Actions in the Window (Demo)](https://demos.telerik.com/{{ site.platform }}/window/actions)
-* [Server-Side API of the Telerik UI Window HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent.windowbuilder)
+* [Server-Side API of the Telerik UI Window HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent/windowbuilder)
 * [JavaScript API Reference of the Window](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/window)

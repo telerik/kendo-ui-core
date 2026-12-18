@@ -96,4 +96,4 @@ The following example demonstrates how to bind the Sparkline Chart to remote dat
 {% endif %}
 * [Local Data Binding by the Sparkline HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/sparklines/local-data-binding)
 * [Remote Data Binding by the Sparkline HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/sparklines/remote-data-binding)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.sparklinebuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/sparklinebuilder-1)

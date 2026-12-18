@@ -18,8 +18,8 @@ For a runnable example, refer to the [demo on exporting the Gantt to PDF](https:
 To enable PDF export:
 
 1. Include the corresponding toolbar command and set the export settings.
-    * [Toolbar configuration]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.ganttbuilder-2#kendo_mvc_ui_fluent_ganttbuilder_2_toolbar_system_action_)
-    * [PDF export configuration]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.ganttbuilder-2#kendo_mvc_ui_fluent_ganttbuilder_2_pdf_system_action_)
+    * [Toolbar configuration]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/ganttbuilder-2#kendo_mvc_ui_fluent_ganttbuilder_2_toolbar_system_action_)
+    * [PDF export configuration]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/ganttbuilder-2#kendo_mvc_ui_fluent_ganttbuilder_2_pdf_system_action_)
 1. Include the `Pako Deflate` library in the page to enable compression.
 
 The following example demonstrates how to enable the PDF export functionality of the Gantt.
@@ -173,5 +173,5 @@ The following example demonstrates how to handle custom fonts.
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.ganttbuilder-2)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/ganttbuilder-2)
 * [PDF Export of the Telerik UI Gantt for {{ site.framework }} Demo](https://demos.telerik.com/{{ site.platform }}/gantt/pdf-export)

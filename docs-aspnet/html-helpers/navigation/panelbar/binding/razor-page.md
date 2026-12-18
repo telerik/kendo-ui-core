@@ -80,8 +80,8 @@ For the complete project, refer to the [PanelBar in Razor Pages example](https:/
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the PanelBar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/panelbar)
-* [Server-Side HtmlHelper API of the PanelBar](/api/kendo.mvc.ui.fluent.panelbarbuilder)
-* [Server-Side TagHelper API of the PanelBar](/api/kendo.mvc.taghelpers.panelbartaghelper)
+* [Server-Side HtmlHelper API of the PanelBar](/api/kendo.mvc.ui.fluent/panelbarbuilder)
+* [Server-Side TagHelper API of the PanelBar](/api/kendo.mvc.taghelpers/panelbartaghelper)
 * [Knowledge Base Section](/knowledge-base)
 
 

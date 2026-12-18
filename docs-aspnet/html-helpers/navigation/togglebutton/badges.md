@@ -11,7 +11,7 @@ position: 4
 
 The ToggleButton can incorporate a [Badge]({{ site.product_url }}/documentation/html-helpers/layout/badge/overview) to enhance the meaning of the text content.
 
-The ToggleButton provides the `Badge()` configuration method for configuring the ToggleButton's Badge. The [API](/api/kendo.mvc.ui.fluent.buttonbadgesettingsbuilder) exposes several methods that you can use to customize the appearance of the Badge:
+The ToggleButton provides the `Badge()` configuration method for configuring the ToggleButton's Badge. The [API](/api/kendo.mvc.ui.fluent/buttonbadgesettingsbuilder) exposes several methods that you can use to customize the appearance of the Badge:
 
 * `Rounded()`&mdash;Specifies the border radius of the component.
 * `Size()`&mdash;Sets the proportions of the badge. The default size is `Medium`
@@ -89,4 +89,4 @@ The ToggleButton provides the `Badge()` configuration method for configuring the
 ## See Also
 
 * [Adding Badges to the ToggleButton HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/togglebutton/badges)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.togglebuttonbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/togglebuttonbuilder)

@@ -321,5 +321,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Pager for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pager)
 * [Pager client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pager)
-* [Pager server-side API](/api/kendo.mvc.ui.fluent.pagerbuilder)
+* [Pager server-side API](/api/kendo.mvc.ui.fluent/pagerbuilder)
 * [Knowledge Base Section](/knowledge-base)

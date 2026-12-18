@@ -110,4 +110,4 @@ The custom command button offers the following features:
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Knowledge Base Articles](/knowledge-base)
-* [Grid Server-Side API Reference](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Grid Server-Side API Reference](/api/kendo.mvc.ui.fluent/gridbuilder-1)

@@ -151,4 +151,4 @@ You can also use custom styles with [higher specificity](https://developer.mozil
 ## See Also
 
 * [Styles in the Editor HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/editor/styles)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.editorbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/editorbuilder)

@@ -101,4 +101,4 @@ You can reference a hybrid ButtonGroup instance by using the code from the follo
 
 ## See Also
 
-* [Hybrid ButtonGroupBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.mobilebuttongroupbuilder)
+* [Hybrid ButtonGroupBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo/mvc/ui/fluent/mobilebuttongroupbuilder)

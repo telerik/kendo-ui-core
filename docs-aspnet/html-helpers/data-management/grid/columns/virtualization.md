@@ -54,4 +54,4 @@ To enable both virtualized columns and rows:
 * [Virtual Scrolling of the {{ site.product }} Grid]({% slug virtual_scrolling_aspnetcore_grid %})
 * [Column Widths]({% slug column_widths_grid_aspnetcore %})
 * [Grid Knowledge Base Articles](/knowledge-base)
-* [Grid Server-Side API Reference](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Grid Server-Side API Reference](/api/kendo.mvc.ui.fluent/gridbuilder-1)

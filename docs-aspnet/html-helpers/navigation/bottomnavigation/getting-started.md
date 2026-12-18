@@ -118,7 +118,7 @@ Use the BottomNavigation HtmlHelper {% if site.core %}or TagHelper{% endif %} to
 
 ## 3. Configure the Appearance
 
-To alter the [appearance]({% slug htmlhelpers_appearance_bottomnavigation_aspnetcore %}) of the component, use the [ThemeColor]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.bottomnavigationbuilder#kendo_mvc_ui_fluent_bottomnavigationbuilder_themecolor_kendo_mvc_ui_bottomnavigationthemecolor_) and [fill]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.bottomnavigationbuilder#kendo_mvc_ui_fluent_bottomnavigationbuilder_fill_kendo_mvc_ui_bottomnavigationfill_) options. Additionally, you can set the desired HTML attributes.
+To alter the [appearance]({% slug htmlhelpers_appearance_bottomnavigation_aspnetcore %}) of the component, use the [ThemeColor]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/bottomnavigationbuilder#kendo_mvc_ui_fluent_bottomnavigationbuilder_themecolor_kendo_mvc_ui_bottomnavigationthemecolor_) and [fill]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/bottomnavigationbuilder#kendo_mvc_ui_fluent_bottomnavigationbuilder_fill_kendo_mvc_ui_bottomnavigationfill_) options. Additionally, you can set the desired HTML attributes.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -381,5 +381,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the BottomNavigation for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/bottomnavigation/api)
 * [BottomNavigation Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/bottomnavigation)
-* [Server-Side API of the BottomNavigation](/api/kendo.mvc.ui.fluent.bottomnavigationbuilder)
+* [Server-Side API of the BottomNavigation](/api/kendo.mvc.ui.fluent/bottomnavigationbuilder)
 * [Knowledge Base Section](/knowledge-base)

@@ -98,5 +98,5 @@ The following example demonstrates a CustomDataSourceBuilder definition.
 ## See Also
 
 * [Custom DataSource for {{ site.framework }} ({{ site.product_url }}/documentation/html-helpers/datasource/custom-datasource)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.listviewbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/listviewbuilder-1)
 * [Custom DataSource in ListView for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listview/custom-datasource)

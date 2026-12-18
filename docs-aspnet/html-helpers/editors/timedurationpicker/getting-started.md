@@ -74,7 +74,7 @@ The next step is to set the columns configuration, which:
 
 ## 3. Configure the Separator
 
-The TimeDurationPicker enables you to specify your own [`Separator`](/api/kendo.mvc.ui.fluent.timedurationpickerbuilder#kendo_mvc_ui_fluent_timedurationpickerbuilder_separator_system_string_) to divide the individual time portions, such as hours, minutes, and seconds.
+The TimeDurationPicker enables you to specify your own [`Separator`](/api/kendo.mvc.ui.fluent/timedurationpickerbuilder#kendo_mvc_ui_fluent_timedurationpickerbuilder_separator_system_string_) to divide the individual time portions, such as hours, minutes, and seconds.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -107,7 +107,7 @@ The TimeDurationPicker enables you to specify your own [`Separator`](/api/kendo.
 
 ## 4. Handle a TimeDurationPicker Event
 
-The TimeDurationPicker exposes the `Open`, `Close`, and `Change` [events](/api/kendo.mvc.ui.fluent.timedurationpickereventbuilder) that you can handle and customize the component's functions. In this tutorial, you will use the `Open` and `Close` events to log a new entry in the browser's console.
+The TimeDurationPicker exposes the `Open`, `Close`, and `Change` [events](/api/kendo.mvc.ui.fluent/timedurationpickereventbuilder) that you can handle and customize the component's functions. In this tutorial, you will use the `Open` and `Close` events to log a new entry in the browser's console.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -193,5 +193,5 @@ For more information on referencing specific helper instances, see the [Methods 
 
 * [Using the API of the TimeDurationPicker for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/timedurationpicker/api)
 * [TimeDurationPicker client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/timedurationpicker)
-* [TimeDurationPicker server-side API](/api/kendo.mvc.ui.fluent.timedurationpickerbuilder)
+* [TimeDurationPicker server-side API](/api/kendo.mvc.ui.fluent/timedurationpickerbuilder)
 * [Knowledge Base Section](/knowledge-base)

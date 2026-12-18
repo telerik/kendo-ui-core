@@ -12,7 +12,7 @@ position: 2
 
 The keyboard navigation of the MediaPlayer is disabled by default.
 
-To enable it, use the [`Navigatable(true)`](/api/kendo.mvc.ui.fluent.mediaplayerbuilder#kendo_mvc_ui_fluent_mediaplayerbuilder_navigatable_system_boolean_) configuration.
+To enable it, use the [`Navigatable(true)`](/api/kendo.mvc.ui.fluent/mediaplayerbuilder#kendo_mvc_ui_fluent_mediaplayerbuilder_navigatable_system_boolean_) configuration.
 
 ```HtmlHelper
     @(Html.Kendo().MediaPlayer()

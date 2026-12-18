@@ -223,5 +223,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the DropDownButton for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdownbutton/api)
 * [DropDownButton Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/dropdownbutton)
-* [Server-Side API of the DropDownButton](/api/kendo.mvc.ui.fluent.dropdownbuttonbuilder)
+* [Server-Side API of the DropDownButton](/api/kendo.mvc.ui.fluent/dropdownbuttonbuilder)
 * [Knowledge Base Section](/knowledge-base)

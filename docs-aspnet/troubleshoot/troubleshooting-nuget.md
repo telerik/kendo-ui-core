@@ -105,14 +105,14 @@ Add-Type -AssemblyName System.Web
 If the error occurs for the {% if site.core %}`Telerik.UI.for.AspNet.Core`{% else %}`Telerik.UI.for.AspNet.Mvc5`{% endif %} package, it may look like this:
 
 {% if site.core %}
-`error NU1101: Unable to find package Telerik.UI.for.AspNet.Core. No packages exist with this id in source(s): nuget.org`
+`error NU1101: Unable to find package Telerik.UI.for.AspNet.Core. No packages exist with this id in source(s): Microsoft Visual Studio Offline Packages`
 {% else %}
-`error NU1101: Unable to find package Telerik.UI.for.AspNet.Mvc5. No packages exist with this id in source(s): nuget.org`
+`error NU1101: Unable to find package Telerik.UI.for.AspNet.Mvc5. No packages exist with this id in source(s): Microsoft Visual Studio Offline Packages`
 {% endif %}
 
-Such an error implies that the [Telerik NuGet source]({% slug nuget_install_aspnetmvc6_aspnetmvc%}) is not added or enabled. The possible causes are:
+Such an error implies that none of the enabled package sources provides the package. Versions 2026.3.811 and later are available on nuget.org. Earlier versions are available only on the [Telerik NuGet source]({% slug nuget_install_aspnetmvc6_aspnetmvc%}). The possible causes are:
 
-* Missing Telerik NuGet source configuration in the `NuGet.Config` file.
+* The nuget.org or the Telerik NuGet source is not configured or is disabled in the `NuGet.Config` file.
 * The correct `NuGet.Config` file is not used, because it is missing or misplaced.
 
 {% if site.core %}
@@ -129,25 +129,30 @@ In urgent cases, download the NuGet packages from your <a href="https://www.tele
 
 ## Package Version Not Found
 
-You may encounter an error similar to:
+When the package version that the project references is not available in the configured package sources, NuGet displays a warning or an error, depending on how the project references the version.
+
+If the project references a minimum version, for example, `Version="2025.4.1217"`, NuGet resolves the nearest higher available version and displays a warning similar to:
 
 {% if site.core %}
-`ProjectName depends on Telerik.UI.for.AspNet.Core (>= {{ site.cdnVersion }}) but Telerik.UI.for.AspNet.Core {{ site.cdnVersion }} was not found. An approximate best match of Telerik.UI.for.AspNet.Core 2024.3.1015 was resolved.`
+`warning NU1603: ProjectName depends on Telerik.UI.for.AspNet.Core (>= 2025.4.1217) but Telerik.UI.for.AspNet.Core 2025.4.1217 was not found. Telerik.UI.for.AspNet.Core 2026.3.811 was resolved instead.`
 {% else %}
-`ProjectName depends on Telerik.UI.for.AspNet.Mvc5 (>= {{ site.cdnVersion }}) but Telerik.UI.for.AspNet.Mvc5 {{ site.cdnVersion }} was not found. An approximate best match of Telerik.UI.for.AspNet.Mvc5 2024.3.1015 was resolved.`
+`warning NU1603: ProjectName depends on Telerik.UI.for.AspNet.Mvc5 (>= 2025.4.1217) but Telerik.UI.for.AspNet.Mvc5 2025.4.1217 was not found. Telerik.UI.for.AspNet.Mvc5 2026.3.811 was resolved instead.`
 {% endif %}
 
-or
+This warning usually occurs when the project restores packages only from nuget.org and references a version that is older than 2026.3.811. Versions prior to 2026.3.811 are not available on nuget.org. To use the requested version, add the [Telerik NuGet source]({% slug nuget_install_aspnetmvc6_aspnetmvc%}#set-up-the-telerik-nuget-feed) and [configure package source mapping]({% slug nuget_install_aspnetmvc6_aspnetmvc%}#use-package-source-mapping) so that the {{ site.product }} packages are always downloaded from the intended source. Alternatively, upgrade the project to version 2026.3.811 or later.
+
+If the project references an exact version, for example, `Version="[2025.4.1217]"`, or if no higher version is available, the restore fails with an error similar to:
 
 {% if site.core %}
-`error NU1102: Unable to find package Telerik.UI.for.AspNet.Core with version (>= {{ site.cdnVersion }})`
+`error NU1102: Unable to find package Telerik.UI.for.AspNet.Core with version (= 2025.4.1217)`
 {% else %}
-`error NU1102: Unable to find package Telerik.UI.for.AspNet.Mvc5 with version (>= {{ site.cdnVersion }})`
+`error NU1102: Unable to find package Telerik.UI.for.AspNet.Mvc5 with version (= 2025.4.1217)`
 {% endif %}
 
-This error means that version `{{ site.cdnVersion }}` is outside the subscription period of your license.
+This error can occur for the following reasons:
 
-To solve the issue, use a different version or ask the license holder at your company to assign you another license that includes the desired product version.
+* The project restores packages only from nuget.org and references a version that is older than 2026.3.811. To solve the issue, add the [Telerik NuGet source]({% slug nuget_install_aspnetmvc6_aspnetmvc%}#set-up-the-telerik-nuget-feed) or upgrade the project to version 2026.3.811 or later. If you use [package source mapping]({% slug nuget_install_aspnetmvc6_aspnetmvc%}#use-package-source-mapping), also verify that the mapping allows NuGet to download the {{ site.product }} packages from the Telerik NuGet source. Otherwise, NuGet does not consider the Telerik NuGet source and the error persists even after you add it.
+* The project restores packages from the Telerik NuGet source and the requested version is outside the subscription period of your license. To solve the issue, use a different version or ask the license holder at your company to assign you another license that includes the desired product version.
 
 ## Unable to Resolve Package due to PackageSourceMapping
 

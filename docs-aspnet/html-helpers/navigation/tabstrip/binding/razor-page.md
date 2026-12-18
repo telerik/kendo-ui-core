@@ -103,5 +103,5 @@ For the complete project, refer to the [TabStrip in Razor Pages example](https:/
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the TabStrip](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/tabstrip)
-* [Server-Side HtmlHelper API of the TabStrip](/api/kendo.mvc.ui.fluent.tabstripbuilder)
-* [Server-Side TagHelper API of the TabStrip](/api/kendo.mvc.taghelpers.tabstriptaghelper)
+* [Server-Side HtmlHelper API of the TabStrip](/api/kendo.mvc.ui.fluent/tabstripbuilder)
+* [Server-Side TagHelper API of the TabStrip](/api/kendo.mvc.taghelpers/tabstriptaghelper)

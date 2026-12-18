@@ -17,4 +17,4 @@ The globalization functionality of the DatePicker is enabled through:
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.datepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/datepickerbuilder)

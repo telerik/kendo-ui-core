@@ -87,7 +87,7 @@ When selecting a data binding approach for the Menu, evaluate the following fact
 
 ## See Also
 
-* [Server-Side API of the Menu HtmlHelper](/api/kendo.mvc.ui.fluent.menubuilder)
+* [Server-Side API of the Menu HtmlHelper](/api/kendo.mvc.ui.fluent/menubuilder)
 {% if site.core %}
-* [Server-Side API of the Menu TagHelper](/api/kendo.mvc.taghelpers.menutaghelper)
+* [Server-Side API of the Menu TagHelper](/api/kendo.mvc.taghelpers/menutaghelper)
 {% endif %}

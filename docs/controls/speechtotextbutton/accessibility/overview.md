@@ -15,20 +15,25 @@ The SpeechToTextButton is accessible by screen readers and provides WAI-ARIA, Se
 
 Out of the box, the Kendo UI for jQuery SpeechToTextButton provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The SpeechToTextButton is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AAA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation](#keyboard-navigation) for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The SpeechToTextButton is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-This section lists the selectors, attributes, and behavior patterns supported by the component and its composite elements, if any.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
 
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-button.k-speech-to-text-button` | `role=button` or `nodeName=button` | If the used element is not `<button>`, explicitly set its `role` to `button`. |
-|  | `aria-pressed=true/false` | Announced the toggle behaviour of the button. |
+### SpeechToTextButton
+
+Root element: `.k-speech-to-text-button`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `role="button"` | If the used element is not `<button>`, explicitly set its role to button. |
+| `aria-pressed` | Announces the toggle behaviour of the button. |
+| `aria-label` | Accessible name for the speech-to-text button. |
 
 ## Resources
 
-[WAI-ARIA Authoring Practices: Button Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/button/)
+* [WAI-ARIA Authoring Practices: Button Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/button/)
 
 ## Section 508
 

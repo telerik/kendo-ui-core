@@ -15,17 +15,49 @@ For more information, refer to:
 * [Keyboard navigation by the Kendo UI CheckBoxGroup]({% slug keynav_checkboxgroup_jquery %})
 * [Accessibility in Kendo UI for jQuery]({% slug overview_accessibility_support_kendoui %})
 
+Out of the box, the Kendo UI for jQuery CheckBoxGroup provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
+
+The CheckBoxGroup is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
+
 ## WAI-ARIA
 
-The widget follows the WAI-ARIA Authoring Practices for implementing the keyboard navigation for its component role and is tested against the popular screen readers. For more information, refer to the article on [WAI-ARIA support in Kendo UI for jQuery]({% slug overview_accessibility_support_kendoui %}#wai-aria).
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
+
+### CheckBoxGroup
+
+Root element: `.k-checkbox-list`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `aria-invalid="true"` | Rendered only when the CheckBox is in a form and announces the invalid state. |
+
+## Resources
+
+* [WAI-ARIA Authoring Practices: CheckBox Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/)
 
 ## Section 508
 
-The CheckBoxGroup is compliant with the Section 508 requirements. For more information, refer to the article on [Accessibility Compliance in Kendo UI for jQuery]({% slug section508_wcag21_accessibility_support %}).
+The CheckBoxGroup is fully compliant with the [Section 508 requirements](http://www.section508.gov/).
 
-## WCAG 2.2
+## Testing
 
-The CheckBoxGroup supports the standards for providing accessible web content which are set by the [Web Content Accessibility Guidelines 2.1](https://www.w3.org/TR/WCAG/). For more information, refer to the article on [WCAG 2.2 compliance in Kendo UI for jQuery]({% slug section508_wcag21_accessibility_support %})
+The CheckBoxGroup has been extensively tested automatically with [axe-core](https://github.com/dequelabs/axe-core) and manually with the most popular screen readers.
+
+> To report any accessibility issues, contact the team through the [Telerik Support System](https://www.telerik.com/account/support-center).
+
+### Screen Readers
+
+The CheckBoxGroup has been tested with the following screen readers and browsers combinations:
+
+| Environment | Tool |
+| ----------- | ---- |
+| Firefox | NVDA |
+| Chrome | JAWS |
+| Microsoft Edge | JAWS |
+
+### Test Example
+
+For a live test example, see the [CheckBoxGroup accessibility demo](https://demos.telerik.com/kendo-ui/accessibility/checkboxgroup).
 
 ## See Also
 

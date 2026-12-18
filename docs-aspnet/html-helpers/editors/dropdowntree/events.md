@@ -9,7 +9,7 @@ position: 8
 
 # Events
 
-You can subscribe to [all DropDownTree events](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.dropdowntreebuilder#kendo_mvc_ui_fluent_dropdowntreebuilder_events_system_action_) and then use them to further customize the behavior of the control.
+You can subscribe to [all DropDownTree events](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo/mvc/ui/fluent/dropdowntreebuilder#kendo_mvc_ui_fluent_dropdowntreebuilder_events_system_action_) and then use them to further customize the behavior of the control.
 
 For an example on basic DropDownTree events, refer to the [demo on using the events of the DropDownTree](https://demos.telerik.com/{{ site.platform }}/dropdowntree/events).
 
@@ -77,7 +77,7 @@ For an example on basic DropDownTree events, refer to the [demo on using the eve
 
 ## Next Steps
 
-* [API for Configuring the DropDownTree Events](/api/kendo.mvc.ui.fluent.dropdowntreeeventbuilder)
+* [API for Configuring the DropDownTree Events](/api/kendo.mvc.ui.fluent/dropdowntreeeventbuilder)
 * [Using the DropDownTree Events (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdowntree/events)
 
 ## See Also

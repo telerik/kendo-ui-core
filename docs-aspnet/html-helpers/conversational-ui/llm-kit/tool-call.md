@@ -11,7 +11,7 @@ components: ["toolcall"]
 
 When agents make decisions that trigger real-world actions, such as querying databases, calling APIs, or browsing the web, users need to know what is being done on their behalf.
 
-The [ToolCall component](/api/kendo.mvc.ui.fluent.toolcallbuilder) makes these side effects visible by displaying the tool name, input parameters, and output result in a collapsible block. It also supports approval and error states so users remain in control.
+The [ToolCall component](/api/kendo.mvc.ui.fluent/toolcallbuilder) makes these side effects visible by displaying the tool name, input parameters, and output result in a collapsible block. It also supports approval and error states so users remain in control.
 
 ## Configuration
 
@@ -101,8 +101,8 @@ When [`State`](/api/toolcall/state) is `Error`, set [`ErrorText`](/api/toolcall/
 
 * [Tool Call Demo for {{ site.framework }}](https://demos.telerik.com/{{ site.platform }}/llm_kit/tool_call)
 * [LLM Kit Overview]({% slug htmlhelpers_llmkit_aspnetcore %})
-* [Server-Side API of the ToolCall HtmlHelper](/api/kendo.mvc.ui.fluent.toolcallbuilder)
+* [Server-Side API of the ToolCall HtmlHelper](/api/kendo.mvc.ui.fluent/toolcallbuilder)
 {% if site.core %}
-* [Server-Side API of the ToolCall TagHelper](/api/kendo.mvc.taghelpers.toolcalltaghelper)
+* [Server-Side API of the ToolCall TagHelper](/api/kendo.mvc.taghelpers/toolcalltaghelper)
 {% endif %}
 * [JavaScript API Reference of the ToolCall](/api/ui/toolcall)

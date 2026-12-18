@@ -80,5 +80,5 @@ As of the 2024 Q4 Release the {{ site.framework }} DateInput is compatible with 
 
 * [Using the API of the DateInput HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dateinput/api)
 * [Client-Side API of the DateInput](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/dateinput)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.dateinputbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/dateinputbuilder)
 * [Knowledge Base Section](/knowledge-base)

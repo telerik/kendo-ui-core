@@ -77,8 +77,8 @@ The example below demonstrates how you integrate a NumericTextBox for entering t
 
 ## See Also
 
-* [Server-Side API of the ToolBar HtmlHelper](/api/kendo.mvc.ui.fluent.toolbarbuilder)
+* [Server-Side API of the ToolBar HtmlHelper](/api/kendo.mvc.ui.fluent/toolbarbuilder)
 {% if site.core %}
-* [Server-Side API of the ToolBar TagHelper](/api/kendo.mvc.taghelpers.toolbartaghelper)
+* [Server-Side API of the ToolBar TagHelper](/api/kendo.mvc.taghelpers/toolbartaghelper)
 {% endif %}
 * [Client-Side API of the ToolBar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/toolbar)

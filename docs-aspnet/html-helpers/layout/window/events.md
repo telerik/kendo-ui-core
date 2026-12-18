@@ -9,7 +9,7 @@ position: 11
 
 # Events
 
-The Telerik UI Window for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent.windoweventbuilder) that allow you to control and customize the behavior of the UI component.
+The Telerik UI Window for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent/windoweventbuilder) that allow you to control and customize the behavior of the UI component.
 
 For a complete example on basic Window events, refer to the [demo on using the events of the Window](https://demos.telerik.com/{{ site.platform }}/window/events).
 
@@ -86,5 +86,5 @@ The following example demonstrates how to subscribe to events by using a templat
 ## See Also
 
 * [Using the API of the Window HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/window/api)
-* [Window Server-Side API](/api/kendo.mvc.ui.fluent.windowbuilder)
+* [Window Server-Side API](/api/kendo.mvc.ui.fluent/windowbuilder)
 * [Window Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/window)

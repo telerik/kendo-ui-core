@@ -178,5 +178,5 @@ The following example demonstrates how to add a button as a suffix of the ComboB
 ## See Also
 
 * [Using the Prefix and Suffix of the ComboBox for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/combobox/prefix-suffix)
-* [Server-Side API]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.comboboxbuilder)
+* [Server-Side API]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/comboboxbuilder)
 * [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/combobox)

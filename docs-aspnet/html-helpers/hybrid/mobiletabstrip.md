@@ -105,4 +105,4 @@ You can reference a hybrid TabStrip instance by using the [`jQuery.data()`](http
 
 ## See Also
 
-* [Hybrid TabStripBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.mobiletabstripbuilder)
+* [Hybrid TabStripBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo/mvc/ui/fluent/mobiletabstripbuilder)

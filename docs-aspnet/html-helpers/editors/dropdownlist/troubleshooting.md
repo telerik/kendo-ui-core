@@ -59,4 +59,4 @@ builder.Services
 
 * [Basic Usage of the DropDownList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdownlist)
 * [Using the API of the DropDownList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdownlist/api)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.dropdownlistbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/dropdownlistbuilder)

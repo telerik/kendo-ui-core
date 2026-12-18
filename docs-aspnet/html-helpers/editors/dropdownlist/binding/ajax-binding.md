@@ -83,4 +83,4 @@ By following this example, you will be able to populate the ASP.NET Core DropDow
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.dropdownlistbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/dropdownlistbuilder)

@@ -196,5 +196,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the MultiViewCalendar for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multiviewcalendar/api)
 * [Client-Side API of the MultiViewCalendar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/multiviewcalendar)
-* [Server-Side API of the MultiViewCalendar](/api/kendo.mvc.ui.fluent.multiviewcalendarbuilder)
+* [Server-Side API of the MultiViewCalendar](/api/kendo.mvc.ui.fluent/multiviewcalendarbuilder)
 * [Knowledge Base Section](/knowledge-base)

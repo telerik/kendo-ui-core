@@ -44,7 +44,7 @@ If your CI/CD service is not listed in this article, contact [Telerik technical 
     TELERIK_LICENSE: ${{ "{{ secrets.TELERIK_LICENSE }}" }}
 ```
 
-In a complete CI/CD workflow, you also need to set up NuGet package restoration authentication using `TELERIK_NUGET_KEY`. See [Restoring NuGet Packages in Your CI Workflow]({% slug nuget_keys %}) for details.
+If any package in the restore comes from the Telerik NuGet feed, you also need to set up NuGet package restoration authentication using `TELERIK_NUGET_KEY`. If all packages, including {{ site.product }} 2026.3.811 or later, come from nuget.org, this secret is not required. See [Restoring NuGet Packages in Your CI Workflow]({% slug nuget_keys %}) for details.
 
 ### Azure Pipelines
 

@@ -25,8 +25,8 @@ This functionality is provided by default and may be disabled by setting the `Re
 
 ## See Also
 
-* [Server-Side API of the ToolBar HtmlHelper](/api/kendo.mvc.ui.fluent.toolbarbuilder)
+* [Server-Side API of the ToolBar HtmlHelper](/api/kendo.mvc.ui.fluent/toolbarbuilder)
 {% if site.core %}
-* [Server-Side API of the ToolBar TagHelper](/api/kendo.mvc.taghelpers.toolbartaghelper)
+* [Server-Side API of the ToolBar TagHelper](/api/kendo.mvc.taghelpers/toolbartaghelper)
 {% endif %}
 * [Client-Side API of the ToolBar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/toolbar)

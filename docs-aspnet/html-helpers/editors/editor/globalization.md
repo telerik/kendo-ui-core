@@ -33,4 +33,4 @@ The globalization functionality of the Editor is enabled through:
 ## See Also
 
 * [Globalization in the Editor HtmlHelper for ASP.NET {{site.framework}} (Demo)](https://demos.telerik.com/{{ site.platform }}/editor/globalization)
-* [Editor Server-Side API](/api/kendo.mvc.ui.fluent.editorbuilder)
+* [Editor Server-Side API](/api/kendo.mvc.ui.fluent/editorbuilder)

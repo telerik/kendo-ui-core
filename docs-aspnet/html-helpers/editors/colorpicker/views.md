@@ -9,7 +9,7 @@ position: 3
 
 # Views
 
-The [`Views()`](/api/kendo.mvc.ui.fluent.colorpickerbuilder#kendo_mvc_ui_fluent_colorpickerbuilder_views_system_string_) configuration allows you to choose between the `Gradient` and `Palette` views. Also, you can specify the initially selected view through the [`View()`](/api/kendo.mvc.ui.fluent.colorpickerbuilder#kendo_mvc_ui_fluent_colorpickerbuilder_view_kendo_mvc_ui_colorpickerview_) option.
+The [`Views()`](/api/kendo.mvc.ui.fluent/colorpickerbuilder#kendo_mvc_ui_fluent_colorpickerbuilder_views_system_string_) configuration allows you to choose between the `Gradient` and `Palette` views. Also, you can specify the initially selected view through the [`View()`](/api/kendo.mvc.ui.fluent/colorpickerbuilder#kendo_mvc_ui_fluent_colorpickerbuilder_view_kendo_mvc_ui_colorpickerview_) option.
 
 > The `Views()` configuration was introduced with the R3 2021 SP1 release.
 
@@ -47,5 +47,5 @@ The following example shows how to enable the available ColorPicker views and de
 ## See Also
 
 * [Views of the {{ site.product }} ColorPicker (Demo)](https://demos.telerik.com/{{ site.platform }}/colorpicker/views)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.colorpickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/colorpickerbuilder)
 * [Client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/colorpicker)

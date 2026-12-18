@@ -52,4 +52,4 @@ The following example demonstrates how to define the interval (in minutes) betwe
 * [Basic Usage of the TimePicker TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/timepicker/tag-helper)
 {% endif %}
 * [Using the API of the TimePicker HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/timepicker/api)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.timepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/timepickerbuilder)

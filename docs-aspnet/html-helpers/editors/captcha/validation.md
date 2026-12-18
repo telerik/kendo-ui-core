@@ -349,4 +349,4 @@ The Telerik UI Captcha for {{ site.framework }} prevents automated programs from
 ## See Also
 
 * [Form Integration of the Captcha HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/captcha/index)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.captchabuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/captchabuilder)

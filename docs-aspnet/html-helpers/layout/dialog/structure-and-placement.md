@@ -66,4 +66,4 @@ The following example demonstrates how the markup of the page from the previous 
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.dialogbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/dialogbuilder)

@@ -40,7 +40,7 @@ The following example demonstrates how to configure the most appropriate on-scre
 ## See Also
 
 * [Adaptive Rendering of the Components]({% slug adaptive_rendering%})
-* [Server-Side API of the MaskedTextBox HtmlHelper](/api/kendo.mvc.ui.fluent.maskedtextboxbuilder)
+* [Server-Side API of the MaskedTextBox HtmlHelper](/api/kendo.mvc.ui.fluent/maskedtextboxbuilder)
 {% if site.core %}
-* [Server-Side API of the MaskedTextBox TagHelper](/api/kendo.mvc.taghelpers.maskedtextboxtaghelper)
+* [Server-Side API of the MaskedTextBox TagHelper](/api/kendo.mvc.taghelpers/maskedtextboxtaghelper)
 {% endif %}

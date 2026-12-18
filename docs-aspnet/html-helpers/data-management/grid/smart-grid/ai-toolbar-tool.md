@@ -496,4 +496,4 @@ You can use the `HistoryItemTemplate` option to customize the content of history
 * [AI Service Setup](slug:smart_ext_core_grid)
 * [Smart Grid Overview](slug:overview_smart_grid)
 * [Grid Configuring the ToolBar]({% slug htmlhelpers_grid_aspnetcore_toolbar %})
-* [API Reference of the Grid](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [API Reference of the Grid](/api/kendo.mvc.ui.fluent/gridbuilder-1)

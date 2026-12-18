@@ -293,5 +293,5 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 * [Using the API of the Timeline for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/timeline/api)
 * [Client-Side API of the Timeline](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/timeline)
-* [Server-Side API of the Timeline](/api/kendo.mvc.ui.fluent.timelinebuilder-1)
+* [Server-Side API of the Timeline](/api/kendo.mvc.ui.fluent/timelinebuilder-1)
 * [Knowledge Base Section](/knowledge-base)

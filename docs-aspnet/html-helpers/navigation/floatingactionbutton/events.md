@@ -9,7 +9,7 @@ position: 6
 
 # Events
 
-The FloatingActionButton for {{ site.framework }} [exposes the `Click()`, `Expand()`, and `Collapse()` events](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.floatingactionbuttoneventbuilder). For a complete example on  FloatingActionButton events, refer to the [demo on using the events of the FloatingActionButton](https://demos.telerik.com/{{ site.platform }}/floatingactionbutton/events).
+The FloatingActionButton for {{ site.framework }} [exposes the `Click()`, `Expand()`, and `Collapse()` events](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo/mvc/ui/fluent/floatingactionbuttoneventbuilder). For a complete example on  FloatingActionButton events, refer to the [demo on using the events of the FloatingActionButton](https://demos.telerik.com/{{ site.platform }}/floatingactionbutton/events).
 
 The following example demonstrates how to subscribe to the FloatingActionButton events.
 
@@ -94,5 +94,5 @@ The following example demonstrates how to subscribe to the FloatingActionButton 
 ## See Also
 
 * [Using the API of the FloatingActionButton for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/floatingactionbutton/api)
-* [FloatingActionButton Server-Side API](/api/kendo.mvc.ui.fluent.floatingactionbuttonbuilder)
+* [FloatingActionButton Server-Side API](/api/kendo.mvc.ui.fluent/floatingactionbuttonbuilder)
 * [FloatingActionButton Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/floatingactionbutton)

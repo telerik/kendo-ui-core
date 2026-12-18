@@ -50,10 +50,10 @@ The PivotGridV2 also provides an Excel configuration that allows you to set addi
 
 ## Next Steps
 
-* [Configuring the export to Excel](/api/kendo.mvc.ui.fluent.pivotgridv2builder-1)
+* [Configuring the export to Excel](/api/kendo.mvc.ui.fluent/pivotgridv2builder-1)
 * [Exporting the PivotGridV2 to Excel (demo)](https://demos.telerik.com/{{ site.platform }}/pivotgridv2/excel-export)
 
 ## See Also
 
 * [PDF Export by the PivotGridV2 HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pivotgrid/pdf-export)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.pivotgridv2builder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/pivotgridv2builder-1)

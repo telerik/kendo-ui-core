@@ -9,7 +9,7 @@ position: 3
 
 # Events
 
-The Telerik UI SpeechToTextButton for {{ site.framework }} [exposes events](/api/kendo.mvc.ui.fluent.speechtotextbuttoneventbuilder) like `Start`, `End`, `Result`, and `Error`, that allow you to control the behavior of the UI component.
+The Telerik UI SpeechToTextButton for {{ site.framework }} [exposes events](/api/kendo.mvc.ui.fluent/speechtotextbuttoneventbuilder) like `Start`, `End`, `Result`, and `Error`, that allow you to control the behavior of the UI component.
 
 For a complete example on basic SpeechToTextButton events, refer to the [demo on using the events of the SpeechToTextButton](https://demos.telerik.com/{{ site.platform }}/speechtotextbutton/events).
 
@@ -73,7 +73,7 @@ The following example demonstrates how to subscribe to events by a template dele
 
 * [Using the API of the SpeechToTextButton for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/speechtotextbutton/api)
 * [Client-Side API of the SpeechToTextButton](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/speechtotextbutton)
-* [Server-Side API of the SpeechToTextButton](/api/kendo.mvc.ui.fluent.speechtotextbuttonbuilder)
+* [Server-Side API of the SpeechToTextButton](/api/kendo.mvc.ui.fluent/speechtotextbuttonbuilder)
 {% if site.core %}
-* [Server-Side API of the SpeechToTextButton TagHelper](/api/kendo.mvc.taghelpers.speechtotextbuttontaghelper)
+* [Server-Side API of the SpeechToTextButton TagHelper](/api/kendo.mvc.taghelpers/speechtotextbuttontaghelper)
 {% endif %}

@@ -75,8 +75,8 @@ In the demos, the SmartPasteButton is configured with the Telerik demo AI servic
 * [SmartPasteButton Overview]({% slug htmlhelpers_overview_smartpastebutton %})
 * [Events of the SmartPasteButton]({% slug smartpastebutton_events %})
 * [Error Handling]({% slug smartpastebutton_error_handling %})
-* [Server-Side API of the SmartPasteButton ](/api/kendo.mvc.ui.fluent.smartpastebuttonbuilder)
+* [Server-Side API of the SmartPasteButton ](/api/kendo.mvc.ui.fluent/smartpastebuttonbuilder)
 {% if site.core %}
-* [Server-Side API of the SmartPasteButton TagHelper](/api/kendo.mvc.taghelpers.smartpastebuttontaghelper)
+* [Server-Side API of the SmartPasteButton TagHelper](/api/kendo.mvc.taghelpers/smartpastebuttontaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

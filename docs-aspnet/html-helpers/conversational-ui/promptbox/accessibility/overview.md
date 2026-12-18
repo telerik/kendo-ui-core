@@ -13,13 +13,34 @@ The PromptBox is accessible by screen readers and provides WAI-ARIA, Section 508
 
 For more information, refer to [Accessibility in Telerik UI for {{ site.framework }}]({% slug overview_accessibility %}).
 
-Out of the box, the Telerik UI for {{ site.framework }} PromptBox provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
+Out of the box, the {{ site.product }} PromptBox provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The PromptBox is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation]({% slug htmlhelpers_promptbox_keyboard_navigation_aspnetcore %}) for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The PromptBox is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-All relevant internal elements of the PromptBox component have the aria attributes and roles with their respective values, required for WCAG 2.2 compliance.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
+
+### PromptBox
+
+Root element: `.k-prompt-box`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `nodeName="input"` | Ensures the input field has the proper textbox role. |
+| `aria-label` | Provides an accessible label for the single-line input. |
+| `nodeName="textarea"` | Ensures the textarea has the proper textbox role. |
+| `aria-label` | Provides an accessible label for the textarea. |
+| `aria-multiline="true"` | Indicates the textarea supports multiple lines of text. |
+| `nodeName="textarea"` | Ensures the auto-mode textarea has the proper textbox role. |
+| `aria-label` | Provides an accessible label for the auto-mode textarea. |
+| `aria-multiline="true"` | Indicates the auto-mode textarea supports multiple lines of text. |
+| `aria-label` | The send/stop button is labelled to indicate its current action. |
+| `aria-live="polite"` | Announces the change in status of the send/stop button. |
+
+## Resources
+
+* [ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/patterns/)
 
 ## Section 508
 
@@ -40,3 +61,7 @@ The PromptBox has been tested with the following screen readers and browsers com
 | Firefox | NVDA |
 | Chrome | JAWS |
 | Microsoft Edge | JAWS |
+
+### Test Example
+
+For a live test example, see the [PromptBox accessibility demo](https://demos.telerik.com/{{ site.platform }}/accessibility/promptbox).

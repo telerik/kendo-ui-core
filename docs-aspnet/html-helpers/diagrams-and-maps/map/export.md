@@ -350,4 +350,4 @@ To export the Map to a PNG format document, use the [`exportPNG()`](https://www.
 ## See Also
 
 * [Exporting the Map HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/map/export)
-* [Server-Side API of the Map for {{ site.framework }}](/api/kendo.mvc.ui.fluent.mapbuilder)
+* [Server-Side API of the Map for {{ site.framework }}](/api/kendo.mvc.ui.fluent/mapbuilder)

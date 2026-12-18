@@ -67,5 +67,5 @@ To configure the TabStrip for local data binding using a model collection, follo
 
 * [Basic Usage of the TabStrip HtmlHelper for ASP.NET MVC (Demo)](https://demos.telerik.com/aspnet-mvc/tabstrip)
 * [Using the API of the TabStrip HtmlHelper for ASP.NET MVC (Demo)](https://demos.telerik.com/aspnet-mvc/tabstrip/api)
-* [TabStripBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.tabstripbuilder)
-* [TabStrip Server-Side API](/api/kendo.mvc.ui.fluent.tabstripbuilder)
+* [TabStripBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo/mvc/ui/fluent/tabstripbuilder)
+* [TabStrip Server-Side API](/api/kendo.mvc.ui.fluent/tabstripbuilder)

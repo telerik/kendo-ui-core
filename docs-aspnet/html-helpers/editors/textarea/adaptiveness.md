@@ -37,7 +37,7 @@ The following example demonstrates how to configure the most appropriate on-scre
 ## See Also
 
 * [Adaptive Rendering of the Components]({% slug adaptive_rendering%})
-* [Server-Side API of the TextArea HtmlHelper](/api/kendo.mvc.ui.fluent.textareabuilder)
+* [Server-Side API of the TextArea HtmlHelper](/api/kendo.mvc.ui.fluent/textareabuilder)
 {% if site.core %}
-* [Server-Side API of the TextArea TagHelper](/api/kendo.mvc.taghelpers.textareataghelper)
+* [Server-Side API of the TextArea TagHelper](/api/kendo.mvc.taghelpers/textareataghelper)
 {% endif %}

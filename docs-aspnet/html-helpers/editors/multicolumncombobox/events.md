@@ -9,7 +9,7 @@ position: 10
 
 # Events
 
-You can subscribe to the `Change`, `Select`, `Open`, `Close`, `DataBound`, and `Filtering` [MultiColumnComboBox events](/api/kendo.mvc.ui.fluent.multicolumncomboboxeventbuilder) and further customize the functionality of the component.
+You can subscribe to the `Change`, `Select`, `Open`, `Close`, `DataBound`, and `Filtering` [MultiColumnComboBox events](/api/kendo.mvc.ui.fluent/multicolumncomboboxeventbuilder) and further customize the functionality of the component.
 
 For a complete example on basic MultiColumnComboBox events, refer to the [demo on using the events of the MultiColumnComboBox](https://demos.telerik.com/{{ site.platform }}/multicolumncombobox/events).
 
@@ -147,5 +147,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the MultiColumnComboBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multicolumncombobox/api)
-* [Server-Side API of the MultiColumnComboBox](/api/kendo.mvc.ui.fluent.multicolumncomboboxbuilder)
+* [Server-Side API of the MultiColumnComboBox](/api/kendo.mvc.ui.fluent/multicolumncomboboxbuilder)
 * [Client-Side API of the MultiColumnComboBox](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/multicolumncombobox)

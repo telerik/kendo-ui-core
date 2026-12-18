@@ -9,7 +9,7 @@ position: 3
 
 # Events
 
-The Telerik UI ActionSheet for {{ site.framework }} [exposes multiple events](/api/kendo.mvc.ui.fluent.actionsheeteventbuilder) that allow you to control the behavior of the UI component.
+The Telerik UI ActionSheet for {{ site.framework }} [exposes multiple events](/api/kendo.mvc.ui.fluent/actionsheeteventbuilder) that allow you to control the behavior of the UI component.
 
 For a complete example on basic ActionSheet events, refer to the [demo on using the events of the  ActionSheet](https://demos.telerik.com/{{ site.platform }}/actionsheet/events).
 
@@ -78,8 +78,8 @@ The following example demonstrates how you can subscribe to the `Open` and `Clos
 
 * [Using the API of the ActionSheet for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/actionsheet/api)
 * [Client-Side API of the ActionSheet](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/actionsheet)
-* [Server-Side API of the ActionSheet HtmlHelper](/api/kendo.mvc.ui.fluent.actionsheetbuilder)
+* [Server-Side API of the ActionSheet HtmlHelper](/api/kendo.mvc.ui.fluent/actionsheetbuilder)
 {% if site.core %}
-* [Server-Side API of the ActionSheet TagHelper](/api/kendo.mvc.taghelpers.actionsheettaghelper)
+* [Server-Side API of the ActionSheet TagHelper](/api/kendo.mvc.taghelpers/actionsheettaghelper)
 {% endif %}
 

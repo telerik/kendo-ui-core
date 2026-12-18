@@ -296,4 +296,4 @@ For more information on the Grid layout of the Form, refer to [the official CSS 
 ## See Also
 
 * [Layout Demo of the Form HtmlHelper for {{ site.framework }}](https://demos.telerik.com/{{ site.platform }}/form/layout)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.formbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/formbuilder-1)

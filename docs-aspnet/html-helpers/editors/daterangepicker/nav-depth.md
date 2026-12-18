@@ -7,11 +7,11 @@ slug: navdepth_daterangepicker_aspnetcore
 position: 4
 ---
 {% if site.core %}
-    {% assign Start = "/api/kendo.mvc.ui.fluent.daterangepickerbuilder#kendo_mvc_ui_fluent_daterangepickerbuilder_start_kendo_mvc_ui_calendarview_" %}
-    {% assign Depth = "/api/kendo.mvc.ui.fluent.daterangepickerbuilder#kendo_mvc_ui_fluent_daterangepickerbuilder_depth_kendo_mvc_ui_calendarview_" %}
+    {% assign Start = "/api/kendo.mvc.ui.fluent/daterangepickerbuilder#kendo_mvc_ui_fluent_daterangepickerbuilder_start_kendo_mvc_ui_calendarview_" %}
+    {% assign Depth = "/api/kendo.mvc.ui.fluent/daterangepickerbuilder#kendo_mvc_ui_fluent_daterangepickerbuilder_depth_kendo_mvc_ui_calendarview_" %}
 {% else %}
-    {% assign Start = "/api/kendo.mvc.ui.fluent.daterangepickerbuilder#kendo_mvc_ui_fluent_daterangepickerbuilder_start_system_string_" %}
-    {% assign Depth = "/api/kendo.mvc.ui.fluent.daterangepickerbuilder#kendo_mvc_ui_fluent_daterangepickerbuilder_depth_system_string_" %}
+    {% assign Start = "/api/kendo.mvc.ui.fluent/daterangepickerbuilder#kendo_mvc_ui_fluent_daterangepickerbuilder_start_system_string_" %}
+    {% assign Depth = "/api/kendo.mvc.ui.fluent/daterangepickerbuilder#kendo_mvc_ui_fluent_daterangepickerbuilder_depth_system_string_" %}
 {% endif %}
 
 # Start View and Navigation Depth
@@ -64,4 +64,4 @@ The following example demonstrates how to create a DateRangePicker that sets the
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.daterangepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/daterangepickerbuilder)

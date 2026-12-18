@@ -174,4 +174,4 @@ If the ImageUrl configuration option is used to set a predefined image for the I
 {% if site.core %}
 * [Overview of the ImageEditor TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/imageeditor/tag-helper)
 {% endif %}
-* [Server-Side API](/api/kendo.mvc.ui.fluent.imageeditorbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/imageeditorbuilder)

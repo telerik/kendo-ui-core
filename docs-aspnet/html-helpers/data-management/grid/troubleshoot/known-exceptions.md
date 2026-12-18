@@ -93,7 +93,7 @@ For more information on how to resolve this issue, refer to the following resour
 * [Popup editing in the Telerik UI for ASP.NET MVC Grid HtmlHelper (demo)](https://demos.telerik.com/aspnet-mvc/grid/editing-popup)
 * [Binding to a DataTable by the Telerik UI for ASP.NET MVC Grid HtmlHelper (how-to online example)](/helpers/grid/how-to/Binding/grid-bind-to-datatable)
 * [Editor templates in the Telerik UI for ASP.NET MVC Grid HtmlHelper]({% slug htmlhelpers_grid_aspnetcore_editing_overview %})&mdash;use a separate editor template for each data field.
-* [The TemplateName setting in the Telerik UI for ASP.NET MVC Grid HtmlHelper](/api/kendo.mvc.ui.fluent.grideditingsettingsbuilder-1#kendo_mvc_ui_fluent_grideditingsettingsbuilder_1_templatename_system_string_))&mdash;use it to set a single edit form template for the whole edit form.
+* [The TemplateName setting in the Telerik UI for ASP.NET MVC Grid HtmlHelper](/api/kendo.mvc.ui.fluent/grideditingsettingsbuilder-1#kendo_mvc_ui_fluent_grideditingsettingsbuilder_1_templatename_system_string_))&mdash;use it to set a single edit form template for the whole edit form.
 {% endif %}
 
 ## Invalid Template Error When Nesting Client Templates
@@ -120,4 +120,4 @@ In the above scenario, the widget **C** will not be rendered correctly and will 
 {% endif %}
 * [Basic Usage of the Grid HtmlHelper for ASP.NET MVC (Demo)](https://demos.telerik.com/aspnet-mvc/grid)
 * [Using the API of the Grid HtmlHelper for ASP.NET MVC (Demo)](https://demos.telerik.com/aspnet-mvc/grid/api)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

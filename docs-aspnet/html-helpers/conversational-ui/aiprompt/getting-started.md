@@ -410,7 +410,7 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the AIPrompt for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/aiprompt/api)
 * [Client-Side API of the AIPrompt](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/aiprompt)
-* [Server-Side API of the AIPrompt](/api/kendo.mvc.ui.fluent.aipromptbuilder)
+* [Server-Side API of the AIPrompt](/api/kendo.mvc.ui.fluent/aipromptbuilder)
 {% if site.core %}
-* [Server-Side API of the AIPrompt TagHelper](/api/kendo.mvc.taghelpers.aiprompttaghelper)
+* [Server-Side API of the AIPrompt TagHelper](/api/kendo.mvc.taghelpers/aiprompttaghelper)
 {% endif %}

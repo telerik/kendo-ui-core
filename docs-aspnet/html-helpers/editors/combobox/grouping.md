@@ -56,4 +56,4 @@ The following example demonstrates how to group the ComboBox data by country.
 ## See Also
 
 * [Grouping by the ComboBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/combobox/grouping)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.comboboxbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/comboboxbuilder)

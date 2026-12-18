@@ -37,7 +37,7 @@ The following example demonstrates how to define the FlatColorPicker.
 
 ## Events
 
-You can subscribe to all FlatColorPicker [events](/api/kendo.mvc.ui.fluent.flatcolorpickerbuilder).
+You can subscribe to all FlatColorPicker [events](/api/kendo.mvc.ui.fluent/flatcolorpickerbuilder).
 
 ### Handling by Handler Name
 

@@ -170,5 +170,5 @@ The available `Size` values are:
 ## See Also
 
 * [Appearance of the Loader HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/loader/appearance)
-* [Loader Server-Side API](/api/kendo.mvc.ui.fluent.loaderbuilder)
+* [Loader Server-Side API](/api/kendo.mvc.ui.fluent/loaderbuilder)
 * [Loader Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/loader)

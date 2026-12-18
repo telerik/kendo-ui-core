@@ -47,6 +47,17 @@ The [`setup` command performs multiple actions]({% slug installation_cli %}#set-
 * Configure the Telerik NuGet package source.
 * Install the Telerik UI for ASP.NET Core MCP server.
 
+{{ site.product }} 2026.3.811 and later versions are available on nuget.org, so the Telerik NuGet package source is required only for older versions. If you plan to use only versions from nuget.org, you can skip the NuGet feed configuration and download just your license key.
+
+The license key requires a Telerik account with an active developer or trial license for {{ site.product }}. If you are new to {{ site.product }}, first <a href="https://www.telerik.com/try/aspnet-core-ui" target="_blank">start a free trial</a>. Then, run the following commands:
+
+````SH.skip-repl
+telerik login
+telerik license get-key
+````
+
+For more information, see the [`login`]({% slug installation_cli %}#log-in) and [`license get-key`]({% slug installation_cli %}#get-license-key) commands, and the [Setting Up Your License Key]({% slug installation_license_key_aspnetcore %}) article.
+
 ## Create New ASP.NET Core App
 
 This section assumes that you have successfully completed the Telerik-specific setup in the [previous step](#set-up-telerik-development-environment).
@@ -64,11 +75,13 @@ To create a new Telerik ASP.NET Core app, use your preferred approach:
     dotnet new mvc
     ````
 
-1. Add the {{ site.product }} NuGet package:
+1. Add the {{ site.product }} NuGet package from nuget.org:
 
     ````SH.skip-repl
-    dotnet add package Telerik.UI.for.AspNet.Core
+    dotnet add package Telerik.UI.for.AspNet.Core --source https://api.nuget.org/v3/index.json
     ````
+
+    To install a version that is older than 2026.3.811 from the Telerik NuGet feed that the `setup` command configured, omit the `--source` option and specify the version, for example, `--version 2025.4.1217`.
 
 </TabStripTab>
 <TabStripTab title="Project Template">
@@ -94,7 +107,7 @@ When you use the project template approach, the generated application is already
 
 1. Open the **NuGet Package Manager** (**Tools** > **NuGet Package Manager** > **Manage NuGet Packages for Solution**).
 
-1. Select the **TelerikNuGetV3** package source, search for `Telerik.UI.for.AspNet.Core`, and install the package.
+1. Select the **nuget.org** package source, search for `Telerik.UI.for.AspNet.Core`, and install the package. To install a version that is older than 2026.3.811, select the **TelerikNuGetV3** package source instead.
 
 </TabStripTab>
 </TabStrip>

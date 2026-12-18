@@ -97,4 +97,4 @@ You can also set sprites the Telerik UI for {{ site.framework }} PanelBar items 
 ## See Also
 
 * [Images in the PanelBar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/panelbar/images)
-* [PanelBar Server-Side API](/api/kendo.mvc.ui.fluent.panelbarbuilder)
+* [PanelBar Server-Side API](/api/kendo.mvc.ui.fluent/panelbarbuilder)

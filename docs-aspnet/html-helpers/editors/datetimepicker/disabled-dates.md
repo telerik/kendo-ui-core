@@ -69,4 +69,4 @@ To disable dates by using a function, set the return value for the date that wil
 ## See Also
 
 * [Disabling Dates in the DateTimePicker (Demo)](https://demos.telerik.com/{{ site.platform }}/datetimepicker/disable-dates)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.datetimepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/datetimepickerbuilder)

@@ -108,4 +108,4 @@ You can reference a hybrid ModalView instance by using the code from the followi
 
 ## See Also
 
-* [Hybrid ModalViewBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.mobilemodalviewbuilder)
+* [Hybrid ModalViewBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo/mvc/ui/fluent/mobilemodalviewbuilder)

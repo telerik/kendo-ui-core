@@ -55,7 +55,7 @@ The following example demonstrates how to initialize the Chip.
 
 * [Getting Started with the Chip for {{ site.framework }}]({% slug chip_getting_started %})
 * [Basic Usage of the Chip HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chip/index)
-* [Server-Side API of the Chip HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent.chipbuilder)
+* [Server-Side API of the Chip HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent/chipbuilder)
 * [JavaScript API Reference of the Chip HtmlHelper for {{ site.framework }}](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chip#methods)
 
 

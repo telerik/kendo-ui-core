@@ -113,4 +113,4 @@ The following image displays a smooth-line Area Chart.
 ## See Also
 
 * [Basic Usage of the Area Chart for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/area-charts/index)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/chartbuilder-1)

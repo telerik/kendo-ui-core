@@ -136,4 +136,4 @@ Depending on the browser, you can reset the scroll position of the content when 
 ## See Also
 
 * [Loading Content with AJAX in the TabStrip HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tabstrip/ajax)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.tabstripbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/tabstripbuilder)

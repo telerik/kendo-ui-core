@@ -281,6 +281,6 @@ To disable tooltips, set the `Tooltip` option to `false`.
 ## See Also
 
 * [Basic Usage of the Diagram for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/diagram)
-* [Server-Side API Reference of the Diagram for {{ site.framework }}](/api/kendo.mvc.ui.fluent.diagrambuilder-2)
+* [Server-Side API Reference of the Diagram for {{ site.framework }}](/api/kendo.mvc.ui.fluent/diagrambuilder-2)
 * [Diagram Shapes for {{ site.framework }}](slug:htmlhelpers_diagram_aspnetcore_shapes_connections)
 * [Diagram Editing for {{ site.framework }}](slug:htmlhelpers_diagram_aspnetcore_editing)

@@ -9,7 +9,7 @@ position: 7
 
 # Events
 
-The Captcha exposes [`Change()` and `Navigate()` events](/api/kendo.mvc.ui.fluent.captchaeventbuilder) that you can handle.
+The Captcha exposes [`Change()` and `Navigate()` events](/api/kendo.mvc.ui.fluent/captchaeventbuilder) that you can handle.
 
 For a complete example on basic Captcha events, refer to the [demo on using the events of the Captcha](https://demos.telerik.com/{{ site.platform }}/captcha/events).
 
@@ -94,5 +94,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the Captcha HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/captcha/api)
-* [Server-Side API of the Captcha](/api/kendo.mvc.ui.fluent.captchabuilder)
+* [Server-Side API of the Captcha](/api/kendo.mvc.ui.fluent/captchabuilder)
 * [Client-Side API of the Captcha](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/captcha)

@@ -113,7 +113,7 @@ The example below shows how to define custom output actions and handle their `cl
 
 * [Output Actions in the AIPrompt for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/aiprompt/output-actions)
 * [Configuring the AIPrompt Templates]({% slug htmlhelpers_templates_aiprompt %})
-* [Server-Side API of the AIPrompt HtmlHelper](/api/kendo.mvc.ui.fluent.aipromptbuilder)
+* [Server-Side API of the AIPrompt HtmlHelper](/api/kendo.mvc.ui.fluent/aipromptbuilder)
 {% if site.core %}
-* [Server-Side API of the AIPrompt TagHelper](/api/kendo.mvc.taghelpers.aiprompttaghelper)
+* [Server-Side API of the AIPrompt TagHelper](/api/kendo.mvc.taghelpers/aiprompttaghelper)
 {% endif %}

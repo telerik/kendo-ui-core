@@ -154,4 +154,4 @@ For a complete example on using resources in the Gantt, refer to the [Resources 
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/schedulerbuilder-1)

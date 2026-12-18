@@ -6,33 +6,33 @@ components: ["chart"]
 slug: htmlhelpers_charts_dateseries_aspnetcore
 ---
 {% if site.core %}
-    {% assign CategoryAxisType = "/api/kendo.mvc.ui.fluent.chartcategoryaxisbuilder-1#kendo_mvc_ui_fluent_chartcategoryaxisbuilder_1_type_kendo_mvc_ui_chartcategoryaxistype_" %}
-    {% assign CategoryField = "/api/kendo.mvc.ui.fluent.chartseriesbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartseriesbuilder{% if site.core %}_1{% endif %}_categoryfield_system_string_" %}
-    {% assign BaseUnit = "/api/kendo.mvc.ui.fluent.chartcategoryaxisbuilder-1#kendo_mvc_ui_fluent_chartcategoryaxisbuilder_1_baseunit_kendo_mvc_ui_chartaxisbaseunit_" %}
-    {% assign BaseUnitStep = "/api/kendo.mvc.ui.fluent.chartcategoryaxisbuilder-1#kendo_mvc_ui_fluent_chartcategoryaxisbuilder_1_baseunitstep_system_int32_" %}
-    {% assign MaxDateGroups = "/api/kendo.mvc.ui.fluent.chartcategoryaxisbuilder-1#kendo_mvc_ui_fluent_chartcategoryaxisbuilder_1_maxdategroups_system_double_" %}
-    {% assign AutoBaseUnitSteps = "/api/kendo.mvc.ui.fluent.chartcategoryaxisautobaseunitstepssettingsbuilder{% if site.core %}-1{% endif %}" %}
-    {% assign LabelsFormat = "/api/kendo.mvc.ui.fluent.chartcategoryaxislabelssettingsbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartcategoryaxislabelssettingsbuilder{% if site.core %}_1{% endif %}_format_system_string_" %}
-    {% assign LabelsCulture = "/api/kendo.mvc.ui.fluent.chartcategoryaxislabelssettingsbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartcategoryaxislabelssettingsbuilder{% if site.core %}_1{% endif %}_culture_system_string_" %}
-    {% assign Min = "/api/kendo.mvc.ui.fluent.chartxaxisbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartxaxisbuilder{% if site.core %}_1{% endif %}_min_system_object_" %}
-    {% assign Max = "/api/kendo.mvc.ui.fluent.chartxaxisbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartxaxisbuilder{% if site.core %}_1{% endif %}_max_system_object_" %}
-    {% assign AxisCrossingValue = "/api/kendo.mvc.ui.fluent.chartxaxisbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartxaxisbuilder{% if site.core %}_1{% endif %}_axiscrossingvalue_system_object_" %}
-    {% assign MinorUnit = "/api/kendo.mvc.ui.fluent.chartxaxisbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartxaxisbuilder{% if site.core %}_1{% endif %}_minorunit_system_double_" %}
-    {% assign MajorUnit = "/api/kendo.mvc.ui.fluent.chartxaxisbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartxaxisbuilder{% if site.core %}_1{% endif %}_majorunit_system_double_" %}
+    {% assign CategoryAxisType = "/api/kendo.mvc.ui.fluent/chartcategoryaxisbuilder-1#kendo_mvc_ui_fluent_chartcategoryaxisbuilder_1_type_kendo_mvc_ui_chartcategoryaxistype_" %}
+    {% assign CategoryField = "/api/kendo.mvc.ui.fluent/chartseriesbuilder-1#kendo_mvc_ui_fluent_chartseriesbuilder_1_categoryfield_system_string_" %}
+    {% assign BaseUnit = "/api/kendo.mvc.ui.fluent/chartcategoryaxisbuilder-1#kendo_mvc_ui_fluent_chartcategoryaxisbuilder_1_baseunit_kendo_mvc_ui_chartaxisbaseunit_" %}
+    {% assign BaseUnitStep = "/api/kendo.mvc.ui.fluent/chartcategoryaxisbuilder-1#kendo_mvc_ui_fluent_chartcategoryaxisbuilder_1_baseunitstep_system_int32_" %}
+    {% assign MaxDateGroups = "/api/kendo.mvc.ui.fluent/chartcategoryaxisbuilder-1#kendo_mvc_ui_fluent_chartcategoryaxisbuilder_1_maxdategroups_system_double_" %}
+    {% assign AutoBaseUnitSteps = "/api/kendo.mvc.ui.fluent/chartcategoryaxisautobaseunitstepssettingsbuilder-1" %}
+    {% assign LabelsFormat = "/api/kendo.mvc.ui.fluent/chartcategoryaxislabelssettingsbuilder-1#kendo_mvc_ui_fluent_chartcategoryaxislabelssettingsbuilder_1_format_system_string_" %}
+    {% assign LabelsCulture = "/api/kendo.mvc.ui.fluent/chartcategoryaxislabelssettingsbuilder-1#kendo_mvc_ui_fluent_chartcategoryaxislabelssettingsbuilder_1_culture_system_string_" %}
+    {% assign Min = "/api/kendo.mvc.ui.fluent/chartxaxisbuilder-1#kendo_mvc_ui_fluent_chartxaxisbuilder_1_min_system_object_" %}
+    {% assign Max = "/api/kendo.mvc.ui.fluent/chartxaxisbuilder-1#kendo_mvc_ui_fluent_chartxaxisbuilder_1_max_system_object_" %}
+    {% assign AxisCrossingValue = "/api/kendo.mvc.ui.fluent/chartxaxisbuilder-1#kendo_mvc_ui_fluent_chartxaxisbuilder_1_axiscrossingvalue_system_object_" %}
+    {% assign MinorUnit = "/api/kendo.mvc.ui.fluent/chartxaxisbuilder-1#kendo_mvc_ui_fluent_chartxaxisbuilder_1_minorunit_system_double_" %}
+    {% assign MajorUnit = "/api/kendo.mvc.ui.fluent/chartxaxisbuilder-1#kendo_mvc_ui_fluent_chartxaxisbuilder_1_majorunit_system_double_" %}
 {% else %}
-    {% assign CategoryAxisType = "/api/kendo.mvc.ui.fluent.chartcategoryaxisbuilder-1#kendo_mvc_ui_fluent_chartcategoryaxisbuilder_1_type_kendo_mvc_ui_chartcategoryaxistype_" %}
-    {% assign CategoryField = "/api/kendo.mvc.ui.fluent.chartpieseriesbuilder{% if site.mvc %}-1{% endif %}#kendo_mvc_ui_fluent_chartpieseriesbuilder{% if site.mvc %}_1{% endif %}_categoryfield_system_string_" %}
+    {% assign CategoryAxisType = "/api/kendo.mvc.ui.fluent/chartcategoryaxisbuilder-1#kendo_mvc_ui_fluent_chartcategoryaxisbuilder_1_type_kendo_mvc_ui_chartcategoryaxistype_" %}
+    {% assign CategoryField = "/api/kendo.mvc.ui.fluent/chartpieseriesbuilder-1#kendo_mvc_ui_fluent_chartpieseriesbuilder_1_categoryfield_system_string_" %}
     {% assign BaseUnit = "/api/Kendo.Mvc.UI/ChartCategoryAxis#baseunit" %}
     {% assign BaseUnitStep = "/api/Kendo.Mvc.UI/ChartCategoryAxis#baseunitstep" %}
     {% assign MaxDateGroups = "/api/Kendo.Mvc.UI/ChartCategoryAxis#maxdategroups" %}
     {% assign AutoBaseUnitSteps = "/api/Kendo.Mvc.UI/ChartCategoryAxis#autobaseunitsteps" %}
-    {% assign LabelsFormat = "/api/kendo.mvc.ui.fluent.chartlabelsbuilderbase#kendo_mvc_ui_fluent_chartlabelsbuilderbase_format_system_string_" %}
-    {% assign LabelsCulture = "/api/kendo.mvc.ui.fluent.chartdateaxislabelsbuilder#kendo_mvc_ui_fluent_chartdateaxislabelsbuilder_culture_system_globalization_cultureinfo_" %}
-    {% assign Min = "/api/kendo.mvc.ui.fluent.chartnumericaxisbuilder#kendo_mvc_ui_fluent_chartnumericaxisbuilder_min_system_double_" %}
-    {% assign Max = "/api/kendo.mvc.ui.fluent.chartnumericaxisbuilder#kendo_mvc_ui_fluent_chartnumericaxisbuilder_max_system_double_" %}
-    {% assign AxisCrossingValue = "/api/kendo.mvc.ui.fluent.chartnumericaxisbuilder#kendo_mvc_ui_fluent_chartnumericaxisbuilder_axiscrossingvalue_system_double_" %}
-    {% assign MinorUnit = "/api/kendo.mvc.ui.fluent.chartnumericaxisbuilder#kendo_mvc_ui_fluent_chartnumericaxisbuilder_minorunit_system_double_" %}
-    {% assign MajorUnit = "/api/kendo.mvc.ui.fluent.chartnumericaxisbuilder#kendo_mvc_ui_fluent_chartnumericaxisbuilder_majorunit_system_double_" %}
+    {% assign LabelsFormat = "/api/kendo.mvc.ui.fluent/chartlabelsbuilderbase#kendo_mvc_ui_fluent_chartlabelsbuilderbase_format_system_string_" %}
+    {% assign LabelsCulture = "/api/kendo.mvc.ui.fluent/chartdateaxislabelsbuilder#kendo_mvc_ui_fluent_chartdateaxislabelsbuilder_culture_system_globalization_cultureinfo_" %}
+    {% assign Min = "/api/kendo.mvc.ui.fluent/chartnumericaxisbuilder#kendo_mvc_ui_fluent_chartnumericaxisbuilder_min_system_double_" %}
+    {% assign Max = "/api/kendo.mvc.ui.fluent/chartnumericaxisbuilder#kendo_mvc_ui_fluent_chartnumericaxisbuilder_max_system_double_" %}
+    {% assign AxisCrossingValue = "/api/kendo.mvc.ui.fluent/chartnumericaxisbuilder#kendo_mvc_ui_fluent_chartnumericaxisbuilder_axiscrossingvalue_system_double_" %}
+    {% assign MinorUnit = "/api/kendo.mvc.ui.fluent/chartnumericaxisbuilder#kendo_mvc_ui_fluent_chartnumericaxisbuilder_minorunit_system_double_" %}
+    {% assign MajorUnit = "/api/kendo.mvc.ui.fluent/chartnumericaxisbuilder#kendo_mvc_ui_fluent_chartnumericaxisbuilder_majorunit_system_double_" %}
 {% endif %}
 
 # Date Series
@@ -574,4 +574,4 @@ The date axis provides options for specifying one format per base unit. If speci
 
 * [Using the API of the Chart HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chart-api/index)
 * [Basic Usage of the Area Chart for {{ site.framework }} (Demos)](https://demos.telerik.com/{{ site.platform }}/area-charts/index)
-* [Server-Side API of the Chart for {{ site.framework }}](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+* [Server-Side API of the Chart for {{ site.framework }}](/api/kendo.mvc.ui.fluent/chartbuilder-1)

@@ -16,4 +16,4 @@ For more information, refer to the [demo on RTL support by the TextBox](https://
 ## See Also
 
 * [RTL Support by the TextBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/textbox/right-to-left-support)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.textboxbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/textboxbuilder-1)

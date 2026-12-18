@@ -11,7 +11,7 @@ position: 9
 
 The Telerik UI Upload for {{ site.framework }} allows you to implement templates to customize the rendering of the files in the file list of the Upload component.
 
-To configure the Telerik UI Upload for {{ site.framework }} to use a template use the [`Template()`](/api/kendo.mvc.ui.fluent.uploadbuilder#kendo_mvc_ui_fluent_uploadbuilder_template_system_string_) or  [`Templateid()`](/api/kendo.mvc.ui.fluent.uploadbuilder#kendo_mvc_ui_fluent_uploadbuilder_templateid_system_string_) configuration option.
+To configure the Telerik UI Upload for {{ site.framework }} to use a template use the [`Template()`](/api/kendo.mvc.ui.fluent/uploadbuilder#kendo_mvc_ui_fluent_uploadbuilder_template_system_string_) or  [`Templateid()`](/api/kendo.mvc.ui.fluent/uploadbuilder#kendo_mvc_ui_fluent_uploadbuilder_templateid_system_string_) configuration option.
 
 When the Upload is configured to use a template, the content of the template replaces some of the HTML elements of the Telerik UI Upload for {{ site.framework }} that are rendered by default. The following example demonstrates how you can use a custom template and display a validation message conditionally:
 
@@ -90,4 +90,4 @@ When the Upload is configured to use a template, the content of the template rep
 
 ## See Also
 * [Templates for the Upload HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/upload/templates)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.uploadbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/uploadbuilder)

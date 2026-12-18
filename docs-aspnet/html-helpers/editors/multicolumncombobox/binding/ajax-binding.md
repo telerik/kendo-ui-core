@@ -98,4 +98,4 @@ The MultiColumnComboBox provides support for remote data binding by using a `Dat
 ## See Also
 
 * [Local Data Binding]({% slug htmlhelpers_multicolumncombobox_serverbinding_aspnetcore %})
-* [Server-Side API](/api/kendo.mvc.ui.fluent.multicolumncomboboxbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/multicolumncomboboxbuilder)

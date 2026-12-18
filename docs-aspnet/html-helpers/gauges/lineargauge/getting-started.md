@@ -90,7 +90,7 @@ Optionally, you can structure the document by adding the desired HTML elements l
 Use the Linear Gauge HtmlHelper {% if site.core %}or TagHelper{% endif %} to add the component to a page:
 
 * The `Name()` configuration method is mandatory as its value is used for the `id` and the `name` attributes of the Linear Gauge element.
-* Utilize the [`LinearGaugePointerBuilder`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.lineargaugepointerbuilder)'s [`Value`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.lineargaugepointerbuilder#kendo_mvc_ui_fluent_lineargaugepointerbuilder_value_system_double_) method to set an initial value for the Linear Gauge.
+* Utilize the [`LinearGaugePointerBuilder`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/lineargaugepointerbuilder)'s [`Value`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/lineargaugepointerbuilder#kendo_mvc_ui_fluent_lineargaugepointerbuilder_value_system_double_) method to set an initial value for the Linear Gauge.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -115,16 +115,16 @@ Use the Linear Gauge HtmlHelper {% if site.core %}or TagHelper{% endif %} to add
 
 ## 3. Configure the Linear Gauge
 
-Configure the [Scale]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.circulargaugebuilder#kendo_mvc_ui_fluent_circulargaugebuilder_scale_system_action_) configuration method of the Linear Gauge. It exposes the [LinearGaugeScaleSettingsBuilder]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.lineargaugescalesettingsbuilder) which allows you to set up the `Min`, `Max`, `MajorTicks`, `MinorTicks`, `Labels` and `Ranges` properties.
+Configure the [Scale]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/circulargaugebuilder#kendo_mvc_ui_fluent_circulargaugebuilder_scale_system_action_) configuration method of the Linear Gauge. It exposes the [LinearGaugeScaleSettingsBuilder]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/lineargaugescalesettingsbuilder) which allows you to set up the `Min`, `Max`, `MajorTicks`, `MinorTicks`, `Labels` and `Ranges` properties.
 
-The [`Ranges`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.lineargaugescalesettingsrangebuilder) property exposes the following configuration methods that are responsible for the graphics rendering of the component:
+The [`Ranges`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/lineargaugescalesettingsrangebuilder) property exposes the following configuration methods that are responsible for the graphics rendering of the component:
 
-* [`From`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.lineargaugescalesettingsrangebuilder#kendo_mvc_ui_fluent_lineargaugescalesettingsrangebuilder_from_system_double_) — The start position of the range in scale units.
-* [`To`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.lineargaugescalesettingsrangebuilder#kendo_mvc_ui_fluent_lineargaugescalesettingsrangebuilder_to_system_double_) — The end position of the range in scale units.
-* [`Color`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.lineargaugescalesettingsrangebuilder#kendo_mvc_ui_fluent_lineargaugescalesettingsrangebuilder_color_system_string_) — The color of the range. Any valid CSS color string will work here, including hex and rgb.
-* [`Opacity`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.lineargaugescalesettingsrangebuilder#kendo_mvc_ui_fluent_lineargaugescalesettingsrangebuilder_opacity_system_double_) — The opacity of the range.
+* [`From`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/lineargaugescalesettingsrangebuilder#kendo_mvc_ui_fluent_lineargaugescalesettingsrangebuilder_from_system_double_) — The start position of the range in scale units.
+* [`To`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/lineargaugescalesettingsrangebuilder#kendo_mvc_ui_fluent_lineargaugescalesettingsrangebuilder_to_system_double_) — The end position of the range in scale units.
+* [`Color`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/lineargaugescalesettingsrangebuilder#kendo_mvc_ui_fluent_lineargaugescalesettingsrangebuilder_color_system_string_) — The color of the range. Any valid CSS color string will work here, including hex and rgb.
+* [`Opacity`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/lineargaugescalesettingsrangebuilder#kendo_mvc_ui_fluent_lineargaugescalesettingsrangebuilder_opacity_system_double_) — The opacity of the range.
 
-Finally, fine tune the size and the position of the component with the [`GaugeAreas`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.lineargaugegaugeareasettingsbuilder)'s `Height` and `Margin` properties.
+Finally, fine tune the size and the position of the component with the [`GaugeAreas`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/lineargaugegaugeareasettingsbuilder)'s `Height` and `Margin` properties.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -218,5 +218,5 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Client-Side API of the Linear Gauge](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/lineargauge)
-* [Server-Side API of the Linear Gauge](/api/kendo.mvc.ui.fluent.lineargaugebuilder)
+* [Server-Side API of the Linear Gauge](/api/kendo.mvc.ui.fluent/lineargaugebuilder)
 * [Knowledge Base Section](/knowledge-base)

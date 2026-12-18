@@ -133,9 +133,9 @@ Supported alternatives exist only for CI and service scenarios. Environment vari
 
 You need the `Telerik.Licensing` package from NuGet.org. It is a utility package used to detect Telerik products and implement build-time and runtime license validation.
 
-## Why do the docs reference Telerik.UI.for.AspNet.Core / Telerik.UI.for.AspNet.Mvc5 packages that are not discoverable via NuGet search?
+## Are the Telerik.UI.for.AspNet.Core and Telerik.UI.for.AspNet.Mvc5 packages available on NuGet.org?
 
-These packages are not publicly available on NuGet.org. They are currently available only from the private `nuget.telerik.com` feed.
+Yes. Starting with the 2026 Q3 release (2026.3.811), the [`Telerik.UI.for.AspNet.Core`](https://www.nuget.org/packages/Telerik.UI.for.AspNet.Core), [`Telerik.UI.for.AspNet.Mvc5`](https://www.nuget.org/packages/Telerik.UI.for.AspNet.Mvc5), and [`Telerik.UI.for.AspNet.Mvc5.Lite`](https://www.nuget.org/packages/Telerik.UI.for.AspNet.Mvc5.Lite) packages are published on <a href="https://www.nuget.org/profiles/Progress" target="_blank">NuGet.org</a> by Progress. Earlier versions are available only from the private `nuget.telerik.com` feed. For more information, see [Installing with NuGet]({%slug nuget_install_aspnetmvc6_aspnetmvc%}).
 
 ## Should customers explicitly reference Telerik.Licensing, or should it always be resolved transitively?
 

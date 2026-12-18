@@ -143,7 +143,7 @@ When the corresponding Grid features are enabled, you can disable them for an in
 ```
 {% endif %}
 
-The [`Columns`](/api/kendo.mvc.ui.fluent.gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_columns_system_action_) method configures the Grid columns. If not used, the Grid creates a column for every public property of the model.
+The [`Columns`](/api/kendo.mvc.ui.fluent/gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_columns_system_action_) method configures the Grid columns. If not used, the Grid creates a column for every public property of the model.
 
 * A [Kendo UI for jQuery template](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview) that specifies how the column is displayed.
 

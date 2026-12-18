@@ -30,5 +30,5 @@ The following example demonstrates how to use the `.Checked()` configuration opt
 
 ## See Also
 
-* [RadioButton Server-Side API](/api/kendo.mvc.ui.fluent.radiobuttonbuilder)
-* [RadioButtonBuilder Server-Side API]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.radiobuttonbuilder)
+* [RadioButton Server-Side API](/api/kendo.mvc.ui.fluent/radiobuttonbuilder)
+* [RadioButtonBuilder Server-Side API]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/radiobuttonbuilder)

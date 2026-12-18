@@ -37,7 +37,7 @@ The following example demonstrates how to configure the most appropriate on-scre
 ## See Also
 
 * [Adaptive Rendering of the Components]({% slug adaptive_rendering%})
-* [Server-Side API of the DateInput HtmlHelper](/api/kendo.mvc.ui.fluent.dateinputbuilder)
+* [Server-Side API of the DateInput HtmlHelper](/api/kendo.mvc.ui.fluent/dateinputbuilder)
 {% if site.core %}
-* [Server-Side API of the DateInput TagHelper](/api/kendo.mvc.taghelpers.dateinputtaghelper)
+* [Server-Side API of the DateInput TagHelper](/api/kendo.mvc.taghelpers/dateinputtaghelper)
 {% endif %}

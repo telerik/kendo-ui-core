@@ -11,43 +11,82 @@ position: 1
 
 Out of the box, the {{ site.product }} Gantt provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The Gantt is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation](#keyboard-navigation) for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The Gantt is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-This section lists the selectors, attributes, and behavior patterns supported by the component and its composite elements, if any.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
 
-The Gantt component is a composite component that is used to represent project planning.
+### Gantt
 
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-gantt` | `role=application` | Indicates the Gantt's role as an application. |
+Root element: `.k-gantt`
 
-The Gantt component integrates the toolbar component and follows its wai-aria support.
+| Attribute | Usage |
+| --------- | ----- |
+| `role="application"` | The Gantt uses role=application to indicate a complex interactive widget. |
+| `aria-roledescription` | Provides a human-readable description of the component role. |
+| `role="toolbar"` | The toolbar is a collection of command buttons and inputs. |
+| `aria-label` | Clarifies the purpose of the toolbar. |
+| `aria-label` | Icon-only toggle button must have accessible text. |
+| `role="tree"` | The timeline content area is a tree structure. |
+| `role="treeitem"` | Each task in the timeline is a tree item. |
+| `aria-level` | Specifies the nesting level of the task. |
+| `aria-describedby` | References the tooltip providing task details (when visible). |
+| `aria-hidden="true"` | The progress indicator is decorative. |
+| `aria-hidden="true"` | Task action buttons are hidden from the accessibility tree. |
+| `aria-hidden="true"` | Dependency lines are decorative. |
 
-[ToolBar accessibility specification]({% slug htmlhelpers_toolbar_accessibility %})
+### Gantt Columns Table
 
-The main inner component in the Gantt is the TreeList.
+Root element: `.k-gantt-columns`
 
-[TreeList accessibility specification]({% slug htmlhelpers_treelist_accessibility %})
+| Attribute | Usage |
+| --------- | ----- |
+| `aria-label` | The view selector dropdown must have an accessible name. |
+| `role="presentation"` | The columns grid is presentational. |
+| `aria-hidden="true"` | The current time marker is decorative. |
+| `aria-hidden="true"` | Resize handles are decorative. |
+| `aria-label` | Drag cells must have an accessible name. |
 
-Another part of the component is the Splitter component and Wai-Aria support.
+### Gantt Line
 
-[Splitter accessibility specification]({% slug htmlhelpers_splitter_accessibility %})
+Root element: `.k-gantt-line`
 
-The following Wai-Aria support is implemented in the TimeLine of the Gantt.
+| Attribute | Usage |
+| --------- | ----- |
+| `aria-hidden="true"` | Dependency connector lines are decorative. |
 
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-gantt-timeline .k-grid-content` | `role=tree` | Associates the role of the timeline as a tree. |
-| `.k-gantt-timeline .k-gantt-rows` | `role=presentation` | Used to build the accessibility tree. |
-| `.k-gantt-timeline .k-gantt-columns` | `role=presentation` | Used to build the accessibility tree. |
-| `.k-gantt-timeline .k-gantt-tasks` | `role=presentation` | Used to build the accessibility tasks. |
-| `.k-gantt-timeline .k-task` | `role=treeitem` | Associates the role of the timeline task as a tree item. |
-|  | `aria-level` | Specifies the level of the task. |
-|  | `aria-describedby=.k-tooltip id` | Gives more details for the task through its tooltip. |
-| `.k-gantt-timeline .k-task .k-task-complete` | `aria-hidden=true` | Hides the status element from the task. |
-| `.k-gantt-timeline .k-task .k-task-actions` | `aria-hidden=true` | Hides the actions element from the task. |
+### Gantt Rows Table
+
+Root element: `.k-gantt-rows`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `role="presentation"` | The rows grid is presentational. |
+
+### Gantt Task
+
+Root element: `.k-task`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `aria-hidden="true"` | The progress drag handle is decorative. |
+
+### Gantt Task Dot
+
+Root element: `.k-task-dot`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `aria-hidden="true"` | Task connection dots are decorative. |
+
+### Gantt Tasks Table
+
+Root element: `.k-gantt-tasks`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `role="presentation"` | The tasks table is presentational. |
 
 ## Section 508
 

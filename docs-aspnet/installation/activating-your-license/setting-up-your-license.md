@@ -24,11 +24,11 @@ To install a license key, you must have a developer or trial license for:
 {% if site.core %}
 If you are new to {{ site.product }}, <a href="https://www.telerik.com/aspnet-core-ui" target="_blank">sign up for a free trial</a>.
 
-The `Telerik.UI.for.AspNet.Core` NuGet package [depends on the `Telerik.Licensing` NuGet package]({%slug nuget_install_aspnetmvc6_aspnetmvc%}#telerik-packages-available-on-the-telerik-nuget-feed). During project build, the `Telerik.Licensing` package automatically verifies the license key and activates {{ site.product }} in that project.
+The `Telerik.UI.for.AspNet.Core` NuGet package [depends on the `Telerik.Licensing` NuGet package]({%slug nuget_install_aspnetmvc6_aspnetmvc%}#list-of-provided-packages). During project build, the `Telerik.Licensing` package automatically verifies the license key and activates {{ site.product }} in that project.
 {% else %}
 If you are new to {{ site.product }}, <a href="https://www.telerik.com/aspnet-mvc" target="_blank">sign up for a free trial</a>.
 
-The `Telerik.UI.for.AspNet.Mvc5` NuGet package [depends on the `Telerik.Licensing` NuGet package]({%slug nuget_install_aspnetmvc6_aspnetmvc%}#telerik-packages-available-on-the-telerik-nuget-feed). During project build, the `Telerik.Licensing` package automatically verifies the license key and activates {{ site.product }} in that project.
+The `Telerik.UI.for.AspNet.Mvc5` NuGet package [depends on the `Telerik.Licensing` NuGet package]({%slug nuget_install_aspnetmvc6_aspnetmvc%}#list-of-provided-packages). During project build, the `Telerik.Licensing` package automatically verifies the license key and activates {{ site.product }} in that project.
 {% endif %}
 
 Follow the steps below for [automatic](#automatic-installation) or [manual](#manual-installation) license key installation in your local development environment. To build {{ site.product_short }} apps in a CI/CD environment, [set up a Telerik license key in CI/CD]({%slug deployment_license_key_aspnetcore%}).

@@ -85,7 +85,7 @@ The `ParseFormats` option is of type `string[]` and can be assigned either by a 
 
 ## Model Binding
 
-The DateTimePicker component respects DataAnnotations when the `DateTimePickerFor(m=>m.Property)` method is used. Besides the `[Required]` attribute, the `[DisplayFormat]` and `[Range]` attributes are also supported. The [`Format`](/api/kendo.mvc.ui.fluent.datetimepickerbuilder#kendo_mvc_ui_fluent_datetimepickerbuilder_format_system_string_) configuration will be set to the provided DisplayFormat and the [`Min`](/api/kendo.mvc.ui.fluent.datetimepickerbuilder#kendo_mvc_ui_fluent_datetimepickerbuilder_min_system_string_) and [`Max`](/api/kendo.mvc.ui.fluent.datetimepickerbuilder#kendo_mvc_ui_fluent_datetimepickerbuilder_max_system_string_) configurations will be set based on the range provided.
+The DateTimePicker component respects DataAnnotations when the `DateTimePickerFor(m=>m.Property)` method is used. Besides the `[Required]` attribute, the `[DisplayFormat]` and `[Range]` attributes are also supported. The [`Format`](/api/kendo.mvc.ui.fluent/datetimepickerbuilder#kendo_mvc_ui_fluent_datetimepickerbuilder_format_system_string_) configuration will be set to the provided DisplayFormat and the [`Min`](/api/kendo.mvc.ui.fluent/datetimepickerbuilder#kendo_mvc_ui_fluent_datetimepickerbuilder_min_system_string_) and [`Max`](/api/kendo.mvc.ui.fluent/datetimepickerbuilder#kendo_mvc_ui_fluent_datetimepickerbuilder_max_system_string_) configurations will be set based on the range provided.
 
 ```HtmlHelper
     @(Html.Kendo().DateTimePickerFor(m=>m.MyDateTimeProperty))

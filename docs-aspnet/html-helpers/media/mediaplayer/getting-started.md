@@ -205,5 +205,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the MediaPlayer for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/mediaplayer/api)
 * [Client-Side API of the MediaPlayer](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/mediaplayer)
-* [Server-Side API of the MediaPlayer](/api/kendo.mvc.ui.fluent.mediaplayerbuilder)
+* [Server-Side API of the MediaPlayer](/api/kendo.mvc.ui.fluent/mediaplayerbuilder)
 * [Knowledge Base Section](/knowledge-base)

@@ -97,5 +97,5 @@ The following example demonstrates how to add an icon after the TextArea element
 ## See Also
 
 * [Using the Prefix and Suffix of the TextArea for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/textarea/prefix-suffix)
-* [Server-Side API]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.textareabuilder)
+* [Server-Side API]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/textareabuilder)
 * [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/textarea)

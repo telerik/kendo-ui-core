@@ -329,4 +329,4 @@ You can implement custom editor by using the editor option as a function as foll
 ## See Also
 
 * [Items Demo of the Form HtmlHelper for {{ site.framework }}](https://demos.telerik.com/{{ site.platform }}/form/items)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.formbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/formbuilder-1)

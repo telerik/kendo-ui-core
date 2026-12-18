@@ -76,4 +76,4 @@ The Telerik UI Menu enables you to bind it to a hierarchical model.
 
 * [Model Binding by the Menu for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/menu/modelbinding)
 * [Binding to Custom Attributes by the Menu for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/menu/menu-bind-attributes)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.menubuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/menubuilder)
