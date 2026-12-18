@@ -65,7 +65,7 @@ To bind the DateTimePicker to a property from the `PageModel`, follow the next s
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the DateTimePicker](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/datetimepicker)
-* [Server-Side HtmlHelper API of the DateTimePicker](/api/kendo.mvc.ui.fluent.datetimepickerbuilder)
-* [Server-Side TagHelper API of the DateTimePicker](/api/kendo.mvc.taghelpers.datetimepickertaghelper)
+* [Server-Side HtmlHelper API of the DateTimePicker](/api/kendo.mvc.ui.fluent/datetimepickerbuilder)
+* [Server-Side TagHelper API of the DateTimePicker](/api/kendo.mvc.taghelpers/datetimepickertaghelper)
 * [Knowledge Base Section](/knowledge-base)
 

@@ -44,7 +44,7 @@ The `Size` option controls how big or small the rendered `Chip` looks.
 ```
 {% endif %}
 
-The [`Size`](/api/kendo.mvc.ui.fluent.chipbuilder#kendo_mvc_ui_fluent_chipbuilder_size_kendo_mvc_ui_componentsize_) option accepts the following values:
+The [`Size`](/api/kendo.mvc.ui.fluent/chipbuilder#kendo_mvc_ui_fluent_chipbuilder_size_kendo_mvc_ui_componentsize_) option accepts the following values:
 
 - `ComponentSize.Small`—Small size.
 - `ComponentSize.Medium`—Medium size.
@@ -76,7 +76,7 @@ The `FillMode` option controls the way the color is applied to the rendered `div
 ```
 {% endif %}
 
-The [`FillMode`](/api/kendo.mvc.ui.fluent.chipbuilder#kendo_mvc_ui_fluent_chipbuilder_fillmode_kendo_mvc_ui_chipfillmode_) option accepts the following values:
+The [`FillMode`](/api/kendo.mvc.ui.fluent/chipbuilder#kendo_mvc_ui_fluent_chipbuilder_fillmode_kendo_mvc_ui_chipfillmode_) option accepts the following values:
 
 - `ChipFillMode.Solid`
 - `ChipFillMode.Outline`
@@ -105,7 +105,7 @@ The `ThemeColor` option controls the color that will be applied to the rendered 
 ```
 {% endif %}
 
-The [`ThemeColor`](/api/kendo.mvc.ui.fluent.chipbuilder#kendo_mvc_ui_fluent_chipbuilder_themecolor_kendo_mvc_ui_chipthemecolor_) option accepts the following values:
+The [`ThemeColor`](/api/kendo.mvc.ui.fluent/chipbuilder#kendo_mvc_ui_fluent_chipbuilder_themecolor_kendo_mvc_ui_chipthemecolor_) option accepts the following values:
 
 - `ChipThemeColor.Base`
 - `ChipThemeColor.Info`
@@ -137,7 +137,7 @@ The `Rounded` option controls how much border radius is applied to the rendered 
 ```
 {% endif %}
 
-The [`Rounded`](/api/kendo.mvc.ui.fluent.chipbuilder#kendo_mvc_ui_fluent_chipbuilder_rounded_kendo_mvc_ui_rounded_) option accepts the following values:
+The [`Rounded`](/api/kendo.mvc.ui.fluent/chipbuilder#kendo_mvc_ui_fluent_chipbuilder_rounded_kendo_mvc_ui_rounded_) option accepts the following values:
 
 - `Rounded.Small`—Small form.
 - `Rounded.Medium`—Medium form.
@@ -154,8 +154,8 @@ To review the rendering of the component, refer to the HTML specifications in th
 ## See Also
 
 * [Appearance of the Chip HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chip/appearance)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.chipbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/chipbuilder)
 {% if site.core %}
-* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers.chiptaghelper)
+* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers/chiptaghelper)
 {% endif %}
 * [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chip)

@@ -227,4 +227,4 @@ The following example demonstrates how to set a Kendo UI DropDownList as a custo
 ## See Also
 
 * [Basic Usage of the Grid TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/grid/tag-helper)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

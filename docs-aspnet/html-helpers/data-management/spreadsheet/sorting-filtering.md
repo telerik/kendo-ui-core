@@ -13,7 +13,7 @@ The Spreadsheet for {{ site.framework }} allows you to set predefined sort and f
 
 ## Sorting
 
-You can set the Sorting configuration via the [`Sort()`](/api/kendo.mvc.ui.fluent.spreadsheetsheetbuilder#kendo_mvc_ui_fluent_spreadsheetsheetbuilder_sort_system_action_)  option. set the reference over which the sorting will be applied via the [`Ref()`](/api/kendo.mvc.ui.fluent.spreadsheetsheetsortsettingsbuilder) configuration and define further sorting settings via the [`Columns()`](/api/kendo.mvc.ui.fluent.spreadsheetsheetsortsettingsbuilder) configuration option.
+You can set the Sorting configuration via the [`Sort()`](/api/kendo.mvc.ui.fluent/spreadsheetsheetbuilder#kendo_mvc_ui_fluent_spreadsheetsheetbuilder_sort_system_action_)  option. set the reference over which the sorting will be applied via the [`Ref()`](/api/kendo.mvc.ui.fluent/spreadsheetsheetsortsettingsbuilder) configuration and define further sorting settings via the [`Columns()`](/api/kendo.mvc.ui.fluent/spreadsheetsheetsortsettingsbuilder) configuration option.
 
 ```HtmlHelper
     .Sheets(sheets =>
@@ -44,7 +44,7 @@ You can set the Sorting configuration via the [`Sort()`](/api/kendo.mvc.ui.fluen
 
 ## Filtering
 
-You can set the Filtering configuration via the [`Filter()`](/api/kendo.mvc.ui.fluent.spreadsheetsheetbuilder#kendo_mvc_ui_fluent_spreadsheetsheetbuilder_filter_system_action_) option. set the reference over which the filtering will be applied via the [`Ref()`](/api/kendo.mvc.ui.fluent.spreadsheetsheetfiltersettingsbuilder) configuration and define further filtering settings via the [`Columns()`](/api/kendo.mvc.ui.fluent.spreadsheetsheetfiltersettingsbuilder) configuration option. you will need to set a `Filter` and the additional parameters for each filter.
+You can set the Filtering configuration via the [`Filter()`](/api/kendo.mvc.ui.fluent/spreadsheetsheetbuilder#kendo_mvc_ui_fluent_spreadsheetsheetbuilder_filter_system_action_) option. set the reference over which the filtering will be applied via the [`Ref()`](/api/kendo.mvc.ui.fluent/spreadsheetsheetfiltersettingsbuilder) configuration and define further filtering settings via the [`Columns()`](/api/kendo.mvc.ui.fluent/spreadsheetsheetfiltersettingsbuilder) configuration option. you will need to set a `Filter` and the additional parameters for each filter.
 
 The supported filters are:
 * ValueFilter - Represents a filter applied to a column of a given range. Used to filter a column by a predefined set of values.
@@ -89,4 +89,4 @@ The supported filters are:
 
 ## See Also
 * [Sorting and Filtering of the Spreadsheet HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/spreadsheet/sorting-filtering)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.spreadsheetbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/spreadsheetbuilder)

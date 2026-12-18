@@ -128,4 +128,4 @@ The following example shows how to set up a DropDownTree to use Ajax data bindin
 
 * [Remote Data Binding by the DropDownTree for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdowntree/remote-data-binding)
 * [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/dropdowntree)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.dropdowntreebuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/dropdowntreebuilder)

@@ -188,4 +188,4 @@ To set the incell edit mode of the TreeList:
 ## See Also
 
 * [Incell Editing by the TreeList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treelist/editing-incell)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/treelistbuilder-1)

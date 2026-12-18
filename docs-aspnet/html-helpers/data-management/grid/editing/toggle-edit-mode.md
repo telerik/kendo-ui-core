@@ -118,5 +118,5 @@ The {{ site.product }} Grid allows you to programmatically alter the editable st
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Toggle Edit Mode of the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/toggle-edit-mode)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)
 * [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid)

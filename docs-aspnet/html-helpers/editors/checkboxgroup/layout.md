@@ -9,7 +9,7 @@ position: 3
 
 # Layout
 
-The CheckBoxGroup supports two types of [`Layout`](/api/kendo.mvc.ui.fluent.checkboxgroupbuilder#kendo_mvc_ui_fluent_checkboxgroupbuilder_layout_system_string_) - `horizontal` and `vertical`. By default, the checkboxes are rendered vertically.
+The CheckBoxGroup supports two types of [`Layout`](/api/kendo.mvc.ui.fluent/checkboxgroupbuilder#kendo_mvc_ui_fluent_checkboxgroupbuilder_layout_system_string_) - `horizontal` and `vertical`. By default, the checkboxes are rendered vertically.
 
 The following example shows how to set the CheckBoxGroup layout:
 
@@ -45,4 +45,4 @@ The following example shows how to set the CheckBoxGroup layout:
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.checkboxgroupbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/checkboxgroupbuilder)

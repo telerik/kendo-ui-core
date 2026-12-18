@@ -52,14 +52,14 @@ The security trimming functionality can be enabled through the `SecurityTrimming
 
 {% if site.mvc %}
 * [Basic Usage of the Menu HtmlHelper for ASP.NET MVC (Demo)](https://demos.telerik.com/aspnet-mvc/menu)
-* [MenuItemBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.menuitembuilder)
-* [MenuBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.menubuilder)
-* [Menu Server-Side API](/api/kendo.mvc.ui.fluent.menubuilder)
+* [MenuItemBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo/mvc/ui/fluent/menuitembuilder)
+* [MenuBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo/mvc/ui/fluent/menubuilder)
+* [Menu Server-Side API](/api/kendo.mvc.ui.fluent/menubuilder)
 {% endif %}
 
 {%if site.core%}
 * [Basic Usage of the Menu HtmlHelper for ASP.NET MVC (Demo)](https://demos.telerik.com/aspnet-core/menu)
-* [MenuItemBuilder Server-Side API](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.menuitembuilder)
-* [MenuBuilder Server-Side API](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.menubuilder)
-* [Menu Server-Side API](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.menubuilder)
+* [MenuItemBuilder Server-Side API](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo/mvc/ui/fluent/menuitembuilder)
+* [MenuBuilder Server-Side API](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo/mvc/ui/fluent/menubuilder)
+* [Menu Server-Side API](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo/mvc/ui/fluent/menubuilder)
 {% endif %}

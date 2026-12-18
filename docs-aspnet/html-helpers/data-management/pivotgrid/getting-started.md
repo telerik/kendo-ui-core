@@ -208,7 +208,7 @@ Declare the Read method that returns the data in the Controller. Use the name of
 
 ## 6. Handle the PivotGrid Events
 
-The PivotGrid exposes [events](/api/kendo.mvc.ui.fluent.pivotgrideventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `ExpandMember` event to hide a specified table row based on condition.
+The PivotGrid exposes [events](/api/kendo.mvc.ui.fluent/pivotgrideventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `ExpandMember` event to hide a specified table row based on condition.
 
 ```HtmlHelper
     @(Html.Kendo().PivotGrid<Kendo.Mvc.Examples.Models.CustomerViewModel>()
@@ -316,8 +316,8 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the templates of the PivotGrid for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pivotgrid/templates)
 * [Client-Side API of the PivotGrid](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pivotgrid)
-* [Server-Side API of the PivotGrid](/api/kendo.mvc.ui.fluent.pivotgridbuilder-1)
+* [Server-Side API of the PivotGrid](/api/kendo.mvc.ui.fluent/pivotgridbuilder-1)
 {% if site.core %}
-* [Server-Side API of the PivotGrid TagHelper](/api/kendo.mvc.taghelpers.pivotgridtaghelper)
+* [Server-Side API of the PivotGrid TagHelper](/api/kendo.mvc.taghelpers/pivotgridtaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

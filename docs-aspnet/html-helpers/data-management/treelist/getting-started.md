@@ -199,7 +199,7 @@ public List<EmployeeDirectoryRemoteModel> GetEmployees()
 
 ## 5. Handle the TreeList Events
 
-The TreeList [exposes various events](/api/kendo.mvc.ui.fluent.treelisteventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `DataBinding` and `DataBound` events of the TreeList.
+The TreeList [exposes various events](/api/kendo.mvc.ui.fluent/treelisteventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `DataBinding` and `DataBound` events of the TreeList.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -329,5 +329,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the TreeList for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treelist/api)
 * [Client-Side API of the TreeList](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treelist)
-* [Server-Side API of the TreeList](/api/kendo.mvc.ui.fluent.treelistbuilder-1)
+* [Server-Side API of the TreeList](/api/kendo.mvc.ui.fluent/treelistbuilder-1)
 * [Knowledge Base Section](/knowledge-base)

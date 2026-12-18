@@ -163,6 +163,6 @@ For the complete project, refer to the [PDFViewer in Razor Pages example](https:
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the PDFViewer](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pdfviewer)
-* [Server-Side HtmlHelper API of the PDFViewer](/api/kendo.mvc.ui.fluent.pdfviewerbuilder)
-* [Server-Side TagHelper API of the PDFViewer](/api/kendo.mvc.taghelpers.pdfviewertaghelper)
+* [Server-Side HtmlHelper API of the PDFViewer](/api/kendo.mvc.ui.fluent/pdfviewerbuilder)
+* [Server-Side TagHelper API of the PDFViewer](/api/kendo.mvc.taghelpers/pdfviewertaghelper)
 * [Knowledge Base Section](/knowledge-base)

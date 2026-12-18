@@ -18,4 +18,4 @@ For more information on using localization and right-to-left languages with {{ s
 ## See Also
 
 * [RTL Support by the ListView HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listview/right-to-left-support)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.listviewbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/listviewbuilder-1)

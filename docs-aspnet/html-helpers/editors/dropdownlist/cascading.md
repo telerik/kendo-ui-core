@@ -13,9 +13,9 @@ The cascading functionality is represented by a series of two or more DropDownLi
 
 ## Basic Concepts and Requirements
 {% if site.core %}
-The child DropDownList cascades from the parent one if the [`CascadeFrom`](/api/kendo.mvc.ui.fluent.dropdownlistbuilder#kendo_mvc_ui_fluent_dropdownlistbuilder_cascadefrom_system_string_) property is defined. The `CascadeFrom` property must point to the [`Name`]({% slug fundamentals_core %}#basic-configuration) of the parent DropDownList. If the `id` and `name` attributes of the parent DropDownList are different, set the value of the `id` attribute to the `CascadeFrom` option.
+The child DropDownList cascades from the parent one if the [`CascadeFrom`](/api/kendo.mvc.ui.fluent/dropdownlistbuilder#kendo_mvc_ui_fluent_dropdownlistbuilder_cascadefrom_system_string_) property is defined. The `CascadeFrom` property must point to the [`Name`]({% slug fundamentals_core %}#basic-configuration) of the parent DropDownList. If the `id` and `name` attributes of the parent DropDownList are different, set the value of the `id` attribute to the `CascadeFrom` option.
 {% else %}
-The child DropDownList cascades from the parent one if the [`CascadeFrom`](/api/kendo.mvc.ui.fluent.dropdownlistbuilder#kendo_mvc_ui_fluent_dropdownlistbuilder_cascadefrom_system_string_) property is defined. The `CascadeFrom` property must point to the [`Name`]({% slug fundamentals_aspnetmvc %}#basic-configuration) of the parent DropDownList. If the `id` and `name` attributes of the parent DropDownList are different, set the value of the `id` attribute to the `CascadeFrom` option.
+The child DropDownList cascades from the parent one if the [`CascadeFrom`](/api/kendo.mvc.ui.fluent/dropdownlistbuilder#kendo_mvc_ui_fluent_dropdownlistbuilder_cascadefrom_system_string_) property is defined. The `CascadeFrom` property must point to the [`Name`]({% slug fundamentals_aspnetmvc %}#basic-configuration) of the parent DropDownList. If the `id` and `name` attributes of the parent DropDownList are different, set the value of the `id` attribute to the `CascadeFrom` option.
 {% endif %}
 
 The following actions occur during the initialization of the child DropDownList. The component:
@@ -31,7 +31,7 @@ The following example demonstrates the parameters of the request. By default, th
         filter[filters][0][operator]: eq
         filter[filters][0][value]:
 
-To send additional data through the request, use the [`Data()`](/api/kendo.mvc.ui.fluent.crudoperationbuilder#kendo_mvc_ui_fluent_crudoperationbuilder_data_system_string_) method and provide the name of a JavaScript function that returns an object with the additional data.
+To send additional data through the request, use the [`Data()`](/api/kendo.mvc.ui.fluent/crudoperationbuilder#kendo_mvc_ui_fluent_crudoperationbuilder_data_system_string_) method and provide the name of a JavaScript function that returns an object with the additional data.
 
 > * The cascading functionality works only when you define the `CascadeFrom` property and initialize the parent DropDownList.
 > * When the cascading DropDownList binds to remote data, ensure server filtering is enabled and the filtering logic is implemented on the server.
@@ -142,7 +142,7 @@ The following example demonstrates how to configure the cascading functionality 
     }
 ```
 
-> As of the 2025 Q4 Release, the DropDownList will send an additional `cascadeFrom` parameter within the request's payload. This is applicable in scenarios where the [`Data()`](/api/kendo.mvc.ui.fluent.crudoperationbuilder#kendo_mvc_ui_fluent_crudoperationbuilder_data_system_string_) configuration method is not explicitly invoked.
+> As of the 2025 Q4 Release, the DropDownList will send an additional `cascadeFrom` parameter within the request's payload. This is applicable in scenarios where the [`Data()`](/api/kendo.mvc.ui.fluent/crudoperationbuilder#kendo_mvc_ui_fluent_crudoperationbuilder_data_system_string_) configuration method is not explicitly invoked.
 
 The following example demonstrates how to configure the cascading functionality for the {{ site.product_short }} DropDownList, by using the `cascadeFrom` request parameter:
 
@@ -243,4 +243,4 @@ The following example demonstrates how to configure the cascading functionality 
 
 * [ASP.NET Core Cascading DropDownList](https://demos.telerik.com/{{ site.platform }}/dropdownlist/cascadingdropdownlist)
 * [Grouping by the DropDownList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdownlist/grouping)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.dropdownlistbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/dropdownlistbuilder)

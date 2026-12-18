@@ -32,7 +32,7 @@ The Polar Charts can be categorized into the following types:
 * [Polar Scatter](#polar-scatter-charts)&mdash;Displays plots that represent non-connected data points.
 * [Polar Area](#polar-area-charts)&mdash;Shows the data points connected with straight line segments that enclose a filled area together with the chart pole.
 
-To customize the default [chart axes](#configuring-the-axes), explore the various options available through the {% if site.core %}[`XAxis`](/api/kendo.mvc.ui.fluent.chartxaxisbuilder{% if site.core %}-1{% endif %}){% else %}[`XAxis`](/api/kendo.mvc.ui.fluent.chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_xaxis_system_action_){% endif %} and {% if site.core %}[`YAxis`](/api/kendo.mvc.ui.fluent.chartyaxisbuilder{% if site.core %}-1{% endif %}){% else %}[`YAxis`](/api/kendo.mvc.ui.fluent.chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_yaxis_system_action_){% endif %} configurations.
+To customize the default [chart axes](#configuring-the-axes), explore the various options available through the {% if site.core %}[`XAxis`](/api/kendo.mvc.ui.fluent/chartxaxisbuilder{% if site.core %}-1{% endif %}){% else %}[`XAxis`](/api/kendo.mvc.ui.fluent/chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_xaxis_system_action_){% endif %} and {% if site.core %}[`YAxis`](/api/kendo.mvc.ui.fluent/chartyaxisbuilder{% if site.core %}-1{% endif %}){% else %}[`YAxis`](/api/kendo.mvc.ui.fluent/chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_yaxis_system_action_){% endif %} configurations.
 
 Also, you can bind the Polar Chart to inline, local, and remote data. For more information on the available data binding approaches, refer to the [Charts Data Binding Overview]({% slug htmlhelpers_charts_databinding_aspnetcore %}).
 
@@ -334,7 +334,7 @@ The configuration from the example results in the following Polar Chart.
 
 ## Configuring the Axes
 
-The Polar Chart contains X and Y-axes. You can configure both axes through the {% if site.core %}[`XAxis()`](/api/kendo.mvc.ui.fluent.chartxaxisbuilder{% if site.core %}-1{% endif %}){% else %}[`XAxis()`](/api/kendo.mvc.ui.fluent.chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_xaxis_system_action_){% endif %} and {% if site.core %}[`YAxis()`](/api/kendo.mvc.ui.fluent.chartyaxisbuilder{% if site.core %}-1{% endif %}){% else %}[`YAxis()`](/api/kendo.mvc.ui.fluent.chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_yaxis_system_action_){% endif %} configurations.
+The Polar Chart contains X and Y-axes. You can configure both axes through the {% if site.core %}[`XAxis()`](/api/kendo.mvc.ui.fluent/chartxaxisbuilder{% if site.core %}-1{% endif %}){% else %}[`XAxis()`](/api/kendo.mvc.ui.fluent/chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_xaxis_system_action_){% endif %} and {% if site.core %}[`YAxis()`](/api/kendo.mvc.ui.fluent/chartyaxisbuilder{% if site.core %}-1{% endif %}){% else %}[`YAxis()`](/api/kendo.mvc.ui.fluent/chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_yaxis_system_action_){% endif %} configurations.
 
 The following example shows how to set a specified start angle (degrees) for the X-axis and hide the labels of the Y-axis of a Polar Line Chart.
 
@@ -443,7 +443,7 @@ The following example shows how to set a specified start angle (degrees) for the
 {% endif %}
 * [Binding the Polar Chart to Remote Data (Demo)](https://demos.telerik.com/{{ site.platform }}/polar-charts/remote-data-binding)
 * [Binding the Polar Chart to Local Data (Demo)](https://demos.telerik.com/{{ site.platform }}/polar-charts/local-data-binding)
-* [Server-Side API of the Polar Chart HtmlHelper](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+* [Server-Side API of the Polar Chart HtmlHelper](/api/kendo.mvc.ui.fluent/chartbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Polar Chart TagHelper](/api/kendo.mvc.taghelpers.charttaghelper)
+* [Server-Side API of the Polar Chart TagHelper](/api/kendo.mvc.taghelpers/charttaghelper)
 {% endif %}

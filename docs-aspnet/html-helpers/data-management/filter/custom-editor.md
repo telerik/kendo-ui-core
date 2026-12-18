@@ -13,9 +13,9 @@ The Filter provides the possibility to use custom editors for scenarios requirin
 
 ## Implementing Custom Editors
 
-To implement a custom editor you need to specify the [`.EditorTemplateHandler()`](/api/kendo.mvc.ui.fluent.filterfieldbuilder-1#kendo_mvc_ui_fluent_filterfieldbuilder_1_editortemplatehandler_system_string_), [`.EditorTemplateid()`](/api/kendo.mvc.ui.fluent.filterfieldbuilder-1#kendo_mvc_ui_fluent_filterfieldbuilder_1_editortemplateid_system_string_) or [`.EditorTemplate()`](/api/kendo.mvc.ui.fluent.filterfieldbuilder-1#kendo_mvc_ui_fluent_filterfieldbuilder_1_editortemplate_system_string_) options of the Filter's Field configuration. The value of this field will point to the editor template that will be used by the {{ site.product }} Filter to render the editor.
+To implement a custom editor you need to specify the [`.EditorTemplateHandler()`](/api/kendo.mvc.ui.fluent/filterfieldbuilder-1#kendo_mvc_ui_fluent_filterfieldbuilder_1_editortemplatehandler_system_string_), [`.EditorTemplateid()`](/api/kendo.mvc.ui.fluent/filterfieldbuilder-1#kendo_mvc_ui_fluent_filterfieldbuilder_1_editortemplateid_system_string_) or [`.EditorTemplate()`](/api/kendo.mvc.ui.fluent/filterfieldbuilder-1#kendo_mvc_ui_fluent_filterfieldbuilder_1_editortemplate_system_string_) options of the Filter's Field configuration. The value of this field will point to the editor template that will be used by the {{ site.product }} Filter to render the editor.
 
-The following example demonstrates how to create a custom editor using the [`.EditorTemplateHandler()`](/api/kendo.mvc.ui.fluent.filterfieldbuilder-1#kendo_mvc_ui_fluent_filterfieldbuilder_1_editortemplatehandler_system_string_) configuration option:
+The following example demonstrates how to create a custom editor using the [`.EditorTemplateHandler()`](/api/kendo.mvc.ui.fluent/filterfieldbuilder-1#kendo_mvc_ui_fluent_filterfieldbuilder_1_editortemplatehandler_system_string_) configuration option:
 
 ```HtmlHelper
     @(Html.Kendo().Filter<Kendo.Mvc.Examples.Models.ProductViewModel>()
@@ -50,4 +50,4 @@ The following example demonstrates how to create a custom editor using the [`.Ed
 ## See Also
 
 * [Custom Editors for the Filter HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/filter/custom-editors)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.filterbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/filterbuilder-1)

@@ -259,5 +259,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the Events of the ListView for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listview/events)
 * [Client-Side API of the ListView](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/listview)
-* [Server-Side API of the ListView](/api/kendo.mvc.ui.fluent.listviewbuilder-1)
+* [Server-Side API of the ListView](/api/kendo.mvc.ui.fluent/listviewbuilder-1)
 * [Knowledge Base Section](/knowledge-base)

@@ -50,4 +50,4 @@ More examples of the available formatting options you can find below. The runnab
 ## See Also
 
 * [Using the API of the NumericTextBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/numerictextbox/api)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.numerictextboxbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/numerictextboxbuilder-1)

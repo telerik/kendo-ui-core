@@ -79,4 +79,4 @@ The Telerik UI SkeletonContainer for {{ site.framework }} accepts either a templ
 {% if site.core %}
 * [Basic Usage of the SkeletonContainer TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/skeletoncontainer/tag-helper)
 {% endif %}
-* [Server-Side API](/api/kendo.mvc.ui.fluent.skeletoncontainerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/skeletoncontainerbuilder)

@@ -541,4 +541,4 @@ For a complete example, refer to the [demo on implementing custom Ajax binding o
 * [Custom Server Binding by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/customserverbinding)
 {% endif %}
 * [Custom Ajax Binding by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/customajaxbinding)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

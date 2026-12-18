@@ -110,4 +110,4 @@ You can integrate FontAwesome or other font icons by setting the required third-
 ## See Also
 
 * [Icons in the DropDownButton (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdownbutton/icons)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.dropdownbuttonbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/dropdownbuttonbuilder)

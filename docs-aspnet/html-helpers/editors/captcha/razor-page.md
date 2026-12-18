@@ -181,6 +181,6 @@ For the complete project, refer to the [Captcha in Razor Pages example](https://
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the Captcha](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/captcha)
-* [Server-Side HtmlHelper API of the Captcha](/api/kendo.mvc.ui.fluent.captchabuilder)
-* [Server-Side TagHelper API of the Captcha](/api/kendo.mvc.taghelpers.captchataghelper)
+* [Server-Side HtmlHelper API of the Captcha](/api/kendo.mvc.ui.fluent/captchabuilder)
+* [Server-Side TagHelper API of the Captcha](/api/kendo.mvc.taghelpers/captchataghelper)
 * [Knowledge Base Section](/knowledge-base)

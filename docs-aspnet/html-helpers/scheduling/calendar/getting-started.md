@@ -194,5 +194,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the Calendar for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/calendar/api)
 * [Client-Side API of the Calendar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/calendar)
-* [Server-Side API of the Calendar](/api/kendo.mvc.ui.fluent.calendarbuilder)
+* [Server-Side API of the Calendar](/api/kendo.mvc.ui.fluent/calendarbuilder)
 * [Knowledge Base Section](/knowledge-base)

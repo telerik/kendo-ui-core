@@ -23,4 +23,4 @@ For a complete example, refer to the [demo on globalization of the NumericTextBo
 
 * [Globalization Support by the NumericTextBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/numerictextbox/globalization)
 * [RTL Support by the NumericTextBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/numerictextbox/right-to-left-support)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.numerictextboxbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/numerictextboxbuilder-1)

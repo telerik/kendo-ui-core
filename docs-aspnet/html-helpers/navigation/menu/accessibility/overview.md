@@ -11,29 +11,57 @@ position: 1
 
 Out of the box, the {{ site.product }} Menu provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The Menu is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation](#keyboard-navigation) for its `menubar` role, provides options for managing its focus and is tested against the most popular screen readers.
+The Menu is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-This section lists the selectors, attributes, and behavior patterns supported by the component and its composite elements, if any.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
 
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-menu:not(.k-context-menu)` | `role=menubar` | Announces the Menu menubar role |
-| `.k-menu.k-menu-vertical` | `aria-orientation=vertical` | Announces the Menu orientation when vertical. |
-| `.k-menu-item` | `role=menuitem` | Announces the Menu item role. |
-|  | `tabindex=0/-1` | The focused item has tabindex '0', the rest - '-1' |
-| `.k-menu-item[aria-expanded]` | `aria-haspopup=true` | Indicates that there is a popup, associated with the item. Applicable to expandable items only. |
-| `.k-menu-item[aria-haspopup]` | `aria-controls=ul.k-menu-group id` | Indicates that there is a popup, associated with the item. Applicable to expandable items only. |
-| `.k-menu-item[aria-haspopup]` | `aria-expanded=true/false` | Indicates whether the item is expanded. |
-| `.k-menu-item.k-disabled` | `aria-disabled=true` | Informs assistive technologies that a Menu item is disabled. |
-| `.k-menu-expand-arrow` | `aria-hidden=true` | The Menu item expand arrow elements are hidden from the assistive technologies. |
-| `.k-menu-popup .k-menu-group` | `role=menu` | The role of the nested (not root-level) menu displayed in a popup. |
-|  | `id` | Each nested menu has a deterministic id attribute that is linked to the aria-controls attribute to its parent. |
+### Menu
+
+Root element: `.k-menu`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `aria-orientation="vertical"` | Announces the Menu orientation when vertical. |
+| `aria-hidden="true"` | Expand arrow elements are hidden from assistive technologies. |
+| `tabindex="-1"` | Scroll buttons are removed from the tab sequence. |
+| `aria-label` | Scroll buttons have an accessible label. |
+| `role="menu"` or `role="menubar"` | The Menu root uses `role="menubar"`; the separate ContextMenu uses `role="menu"`. |
+
+### Menu Item
+
+Root element: `.k-menu-item`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `role="menuitem"` | Announces the Menu item role. |
+| `aria-haspopup="menu"` | Indicates a popup menu is associated with the item. |
+| `aria-disabled="true"` | Informs assistive technologies that a Menu item is disabled. |
+| `tabindex="0"` | The focused item has tabindex 0. |
+| `aria-controls="ul.k-menu-group id"` | Points to the ID of the submenu. Only present when the item controls a submenu element. |
+| `aria-expanded` | state for expandable items |
+
+### Menu List
+
+Root element: `.k-menu-group`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `role="menu"` | The role of the nested menu displayed in a popup. |
+| `id` | Each nested menu has a deterministic id linked to the parent aria-controls. |
+
+### Menu List Item
+
+Root element: `.k-menu-item`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `aria-expanded` | state for expandable items |
 
 ## Resources
 
-[ARIA patterns Menu](https://www.w3.org/WAI/ARIA/apg/patterns/menu/)
+* [ARIA patterns Menu](https://www.w3.org/WAI/ARIA/apg/patterns/menu/)
 
 ## Section 508
 

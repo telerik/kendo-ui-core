@@ -62,5 +62,5 @@ You can use multiple Spacers to create an equal amount of space between several 
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.toolbarbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/toolbarbuilder)
 * [Client-Side API Reference of the ToolBar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/toolbar)

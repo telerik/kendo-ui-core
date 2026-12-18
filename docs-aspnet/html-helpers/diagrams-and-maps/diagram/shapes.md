@@ -125,4 +125,4 @@ If you prefer the JavaScript approach, use the `connect()` method.
 
 * [Using the API of the Diagram HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/diagram/api)
 * [Worklfow Diagram (Demo)](https://demos.telerik.com/{{ site.platform }}/diagram/workflow-diagram)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.diagrambuilder-2)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/diagrambuilder-2)

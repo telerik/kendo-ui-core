@@ -412,5 +412,5 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 * [SkeletonContainer for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/skeletoncontainer)
 * [Client-Side API of the SkeletonContainer](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/skeletoncontainer)
-* [Server-Side API of the SkeletonContainer](/api/kendo.mvc.ui.fluent.skeletoncontainerbuilder)
+* [Server-Side API of the SkeletonContainer](/api/kendo.mvc.ui.fluent/skeletoncontainerbuilder)
 * [Knowledge Base Section](/knowledge-base)

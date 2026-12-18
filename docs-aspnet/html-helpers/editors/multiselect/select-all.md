@@ -9,11 +9,11 @@ position: 6
 
 # Select All
 
-The Telerik UI MultiSelect for {{ site.framework }} provides a built-in Select All feature that renders a sticky header at the top of the dropdown list. Clicking the header selects or deselects all items. When combined with the [`Checkboxes`](/api/kendo.mvc.ui.fluent.multiselectbuilder#kendo_mvc_ui_fluent_multiselectbuilder_checkboxes) option, the header displays a checkbox that reflects the aggregate selection state&mdash;unchecked (none selected), indeterminate (some selected), or checked (all selected).
+The Telerik UI MultiSelect for {{ site.framework }} provides a built-in Select All feature that renders a sticky header at the top of the dropdown list. Clicking the header selects or deselects all items. When combined with the [`Checkboxes`](/api/kendo.mvc.ui.fluent/multiselectbuilder#kendo_mvc_ui_fluent_multiselectbuilder_checkboxes) option, the header displays a checkbox that reflects the aggregate selection state&mdash;unchecked (none selected), indeterminate (some selected), or checked (all selected).
 
 ## Basic Configuration
 
-To enable the Select All header, call the [`SelectAll()`](/api/kendo.mvc.ui.fluent.multiselectbuilder#kendo_mvc_ui_fluent_multiselectbuilder_selectall) method. The following example also enables checkboxes and filtering:
+To enable the Select All header, call the [`SelectAll()`](/api/kendo.mvc.ui.fluent/multiselectbuilder#kendo_mvc_ui_fluent_multiselectbuilder_selectall) method. The following example also enables checkboxes and filtering:
 
 ```HtmlHelper
     @(Html.Kendo().MultiSelect()
@@ -95,7 +95,7 @@ When filtering is active, clicking the Select All header selects all items from 
 
 ## Customizing the Select All Label
 
-To change the text displayed in the sticky header, use the [`Messages.SelectAll`](/api/kendo.mvc.ui.fluent.multiselectmessagessettingsbuilder#kendo_mvc_ui_fluent_multiselectmessagessettingsbuilder_selectall_system_string_) option.
+To change the text displayed in the sticky header, use the [`Messages.SelectAll`](/api/kendo.mvc.ui.fluent/multiselectmessagessettingsbuilder#kendo_mvc_ui_fluent_multiselectmessagessettingsbuilder_selectall_system_string_) option.
 
 ```HtmlHelper
     @(Html.Kendo().MultiSelect()
@@ -193,4 +193,4 @@ The `SelectAllChange` event fires when the user clicks the Select All header. Th
 
 * [Select All in the MultiSelect (Demo)](https://demos.telerik.com/{{ site.platform }}/multiselect/select-all)
 * [Summary-Tag Mode]({% slug htmlhelpers_multiselect_tagmode_aspnetcore %})
-* [Server-Side API Reference of the MultiSelect](/api/kendo.mvc.ui.fluent.multiselectbuilder)
+* [Server-Side API Reference of the MultiSelect](/api/kendo.mvc.ui.fluent/multiselectbuilder)

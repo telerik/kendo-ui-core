@@ -128,5 +128,5 @@ For a full runnable example demonstrating the integration between the {{ site.fr
 * [AI Service Manual Integration](slug:ai_toolbar_tool_core_grid#manual-integration)
 * [Smart Extensions](slug:smart_ext_core_grid)
 * [Chat Overview](slug:htmlhelpers_chat_aspnetcore)
-* [API Index of the Grid](/api/kendo.mvc.ui.fluent.gridbuilder-1)
-* [API Reference of the Chat](/api/kendo.mvc.ui.fluent.chatbuilder)
+* [API Index of the Grid](/api/kendo.mvc.ui.fluent/gridbuilder-1)
+* [API Reference of the Chat](/api/kendo.mvc.ui.fluent/chatbuilder)

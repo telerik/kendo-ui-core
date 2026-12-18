@@ -59,4 +59,4 @@ You can also define which `dataItem` field will be populated and also set a titl
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.multicolumncomboboxbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/multicolumncomboboxbuilder)

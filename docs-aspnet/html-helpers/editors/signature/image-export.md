@@ -62,4 +62,4 @@ To achieve this functionality, retrieve the base64 value of the Signature by usi
 ## See Also
 
 * [Image Export of the Signature (Demo)](https://demos.telerik.com/{{ site.platform }}/signature/export-image)
-* [API Reference of the Signature]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.signaturebuilder)
+* [API Reference of the Signature]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/signaturebuilder)

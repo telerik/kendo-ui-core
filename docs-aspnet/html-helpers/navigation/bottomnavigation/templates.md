@@ -81,4 +81,4 @@ The `Template` and `TemplateId` configurations manage the rendering of the Botto
 ## See Also
 
 * [Templates of the BottomNavigation HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/bottomnavigation/templates)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.bottomnavigationbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/bottomnavigationbuilder)

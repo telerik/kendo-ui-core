@@ -347,7 +347,7 @@ Handle the `DataBound` event of the ListBox, which fires when the data is receiv
 
 ## 4. Handle the ListBox Events
 
-The ListBox exposes various [events](/api/kendo.mvc.ui.fluent.listboxeventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Reorder` event to track when the items are reordered.
+The ListBox exposes various [events](/api/kendo.mvc.ui.fluent/listboxeventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Reorder` event to track when the items are reordered.
 
 
 ```HtmlHelper
@@ -471,5 +471,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the ListBox for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listbox/api)
 * [Client-Side API of the ListBox](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/listbox)
-* [Server-Side API of the ListBox](/api/kendo.mvc.ui.fluent.listboxbuilder)
+* [Server-Side API of the ListBox](/api/kendo.mvc.ui.fluent/listboxbuilder)
 * [Knowledge Base Section](/knowledge-base)

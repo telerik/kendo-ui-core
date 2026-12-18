@@ -121,4 +121,4 @@ You can add a Splitter that resizes automatically along with the Kendo UI for jQ
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.splitterbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/splitterbuilder)

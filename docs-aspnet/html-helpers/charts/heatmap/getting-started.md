@@ -54,7 +54,7 @@ Use the HeatMap HtmlHelper {% if site.core %}or TagHelper{% endif %} to add the 
 
 * The [`Title`]() configuration method sets up the text that will appear over the component.
 
-* The [`Series()`](/api/kendo.mvc.ui.fluent.chartseriesfactory#kendo_mvc_ui_fluent_chartseriesfactory_heatmap_system_collections_ienumerable_) configuration method determines the configuration of the chart series. To visualize the data in a HeatMap Chart, make sure to specify the `HeatMap` property of the `Series`.
+* The [`Series()`](/api/kendo.mvc.ui.fluent/chartseriesfactory#kendo_mvc_ui_fluent_chartseriesfactory_heatmap_system_collections_ienumerable_) configuration method determines the configuration of the chart series. To visualize the data in a HeatMap Chart, make sure to specify the `HeatMap` property of the `Series`.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -122,7 +122,7 @@ Use the HeatMap HtmlHelper {% if site.core %}or TagHelper{% endif %} to add the 
 
 ## 4. Add Axes to the Chart
 
-Add [`XAxis`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.chartseriesbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartseriesbuilder{% if site.core %}_1{% endif %}_xaxis_system_string_) and [`YAxis`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.chartseriesbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartseriesbuilder{% if site.core %}_1{% endif %}_yaxis_system_string_) configurations.
+Add [`XAxis`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/chartseriesbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartseriesbuilder{% if site.core %}_1{% endif %}_xaxis_system_string_) and [`YAxis`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/chartseriesbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartseriesbuilder{% if site.core %}_1{% endif %}_yaxis_system_string_) configurations.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -303,7 +303,7 @@ The `Tooltip` configuration method specifies the behavior and the content of the
 
 ## 6. Handle the HeatMap Events
 
-The HeatMap [inherits its various events for the Chart component](/api/kendo.mvc.ui.fluent.charteventbuilder). You can handle them and further customize the functionality of the component. In this tutorial, you will use the `SeriesHover`, `Close`, and `Zoom` events of the HeatMap to log a message in the Browser's console.
+The HeatMap [inherits its various events for the Chart component](/api/kendo.mvc.ui.fluent/charteventbuilder). You can handle them and further customize the functionality of the component. In this tutorial, you will use the `SeriesHover`, `Close`, and `Zoom` events of the HeatMap to log a message in the Browser's console.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -443,5 +443,5 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Client-Side API of the Chart](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/chart)
-* [Server-Side API of the Chart](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+* [Server-Side API of the Chart](/api/kendo.mvc.ui.fluent/chartbuilder-1)
 * [Knowledge Base Section](/knowledge-base)

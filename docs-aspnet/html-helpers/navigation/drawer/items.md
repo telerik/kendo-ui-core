@@ -205,4 +205,4 @@ Pass a nested `Items()` configurator inside any item to create a multi-level nav
 * [Items of the Drawer HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/drawer/index)
 * [Templates of the Drawer HtmlHelper for {{ site.framework }}]({% slug templates_drawer_aspnetcore %})
 * [Hierarchy of the Drawer HtmlHelper for {{ site.framework }}]({% slug hierarchy_drawer_aspnetcore %})
-* [Server-Side API of the Drawer](/api/kendo.mvc.ui.fluent.drawerbuilder)
+* [Server-Side API of the Drawer](/api/kendo.mvc.ui.fluent/drawerbuilder)

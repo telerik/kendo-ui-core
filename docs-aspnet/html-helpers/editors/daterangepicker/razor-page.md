@@ -73,6 +73,6 @@ To bind the DateRangePicker to a property from the `PageModel`, follow the next 
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the DateRangePicker](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/daterangepicker)
-* [Server-Side HtmlHelper API of the DateRangePicker](/api/kendo.mvc.ui.fluent.daterangepickerbuilder)
-* [Server-Side TagHelper API of the DateRangePicker](/api/kendo.mvc.taghelpers.daterangepickertaghelper)
+* [Server-Side HtmlHelper API of the DateRangePicker](/api/kendo.mvc.ui.fluent/daterangepickerbuilder)
+* [Server-Side TagHelper API of the DateRangePicker](/api/kendo.mvc.taghelpers/daterangepickertaghelper)
 * [Knowledge Base Section](/knowledge-base)

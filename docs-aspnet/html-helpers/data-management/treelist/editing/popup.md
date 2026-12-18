@@ -147,4 +147,4 @@ To set the popup edit mode of the TreeList:
 ## See Also
 
 * [Editing Approaches by the TreeList HtmlHelper for {{ site.framework }} (Demos)](https://demos.telerik.com/{{ site.platform }}/treelist/editing)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/treelistbuilder-1)

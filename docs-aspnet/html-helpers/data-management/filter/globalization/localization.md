@@ -119,4 +119,4 @@ public class SampleData
 {% if site.core %}
 * [Basic Usage of the Filter TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/filter/tag-helper)
 {% endif %}
-* [Server-Side API](/api/kendo.mvc.ui.fluent.filterbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/filterbuilder-1)

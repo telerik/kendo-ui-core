@@ -146,4 +146,4 @@ The Telerik UI Diagram for {{ site.framework }} provides options for exporting i
 ## See Also
 
 * [Advanced Export of the Diagram HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/diagram/export)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.diagrambuilder-2)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/diagrambuilder-2)

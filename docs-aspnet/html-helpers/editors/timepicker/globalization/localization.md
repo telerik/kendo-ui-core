@@ -9,7 +9,7 @@ position: 2
 
 # Localization
 
-The TimePicker provides options for localizing its user interface by utilizing its [`Culture`](/api/kendo.mvc.ui.fluent.timepickerbuilder#kendo_mvc_ui_fluent_timepickerbuilder_culture_system_string_) property.
+The TimePicker provides options for localizing its user interface by utilizing its [`Culture`](/api/kendo.mvc.ui.fluent/timepickerbuilder#kendo_mvc_ui_fluent_timepickerbuilder_culture_system_string_) property.
 
 To enable the desired culture, add a reference to the script file before the TimePicker is initialized and include the desired culture in the settings of the helper.
 
@@ -32,4 +32,4 @@ To enable the desired culture, add a reference to the script file before the Tim
 ## See Also
 
 * [Globalization Support by the TimePicker HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/timepicker/globalization)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.timepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/timepickerbuilder)

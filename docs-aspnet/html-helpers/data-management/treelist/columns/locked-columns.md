@@ -101,4 +101,4 @@ When you implement custom code and rely on selectors or target the TreeList tabl
 ## See Also
 
 * [Implementing Locked Columns in the TreeList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treelist/frozen-columns)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/treelistbuilder-1)

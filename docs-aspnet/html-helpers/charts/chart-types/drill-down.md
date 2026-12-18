@@ -20,7 +20,7 @@ The view hierarchy is displayed in a breadcrumb for easy navigation back to prev
 
 To configure a chart series for drill-down:
 
-1. Set the [`DrilldownField()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_drilldownfield_system_string_) to a field that contains the drill-down series configuration for each point.
+1. Set the [`DrilldownField()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_drilldownfield_system_string_) to a field that contains the drill-down series configuration for each point.
 1. Add a `ChartBreadcrumb` component and link it to the Chart.
 
 
@@ -150,8 +150,8 @@ The drill-down functionality enables you to drill past arbitrary data which is b
 
 To populate the drill-down series dynamically:
 
-1. Set the [`DrilldownField()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_drilldownfield_system_string_) option to a field that contains the drill-down value field for each point.
-1. Define a [`DrilldownSeriesFactory()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_drilldownseriesfactory_system_string_) function handler that returns the series definition for each data point.
+1. Set the [`DrilldownField()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_drilldownfield_system_string_) option to a field that contains the drill-down value field for each point.
+1. Define a [`DrilldownSeriesFactory()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_drilldownseriesfactory_system_string_) function handler that returns the series definition for each data point.
 
 
 {% if site.core %}
@@ -444,8 +444,8 @@ The drill-down functionality gives you the ability to configure the drill levels
 
 To populate the drilldown series asynchronously:
 
-1. Set the [`DrilldownField()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_drilldownfield_system_string_) option to a field that contains the drill-down value field for each point.
-1. Define a [`DrilldownSeriesFactory()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_drilldownseriesfactory_system_string_) function handler that returns a `Promise` that resolves to the series definition for each data point.
+1. Set the [`DrilldownField()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_drilldownfield_system_string_) option to a field that contains the drill-down value field for each point.
+1. Define a [`DrilldownSeriesFactory()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_drilldownseriesfactory_system_string_) function handler that returns a `Promise` that resolves to the series definition for each data point.
 
 {% if site.core %}
 ```HtmlHelper
@@ -783,7 +783,7 @@ The drill-down functionality enables you to alter the default navigation and pro
 
 To implement a custom drill-down navigation:
 
-1. Handle the [`DrillDown`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.charteventbuilder#kendo_mvc_ui_fluent_charteventbuilder_databound_system_func_system_object_system_object_) event to append new drill-down levels to the navigation.
+1. Handle the [`DrillDown`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/charteventbuilder#kendo_mvc_ui_fluent_charteventbuilder_databound_system_func_system_object_system_object_) event to append new drill-down levels to the navigation.
 1. Within the handler, call the [`resetDrilldownLevel()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/chart/methods/resetdrilldownlevel) client-side method to return to a previous level.
 
 ```HtmlHelper
@@ -963,4 +963,4 @@ To implement a custom drill-down navigation:
 ## See Also
 
 * [Drilldown Chart HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/drilldown-charts/index)
-* [Server-Side API for {{ site.framework }} ](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+* [Server-Side API for {{ site.framework }} ](/api/kendo.mvc.ui.fluent/chartbuilder-1)

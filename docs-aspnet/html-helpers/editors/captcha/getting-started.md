@@ -234,5 +234,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the Captcha for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/captcha/api)
 * [Client-Side API of the Captcha](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/captcha)
-* [Server-Side API of the Captcha](/api/kendo.mvc.ui.fluent.captchabuilder)
+* [Server-Side API of the Captcha](/api/kendo.mvc.ui.fluent/captchabuilder)
 * [Knowledge Base Section](/knowledge-base)

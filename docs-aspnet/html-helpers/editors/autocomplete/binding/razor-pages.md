@@ -225,9 +225,9 @@ To bind the AutoComplete to a property from the `PageModel`, follow the next ste
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the AutoComplete](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/autocomplete)
-* [Server-Side HtmlHelper API of the AutoComplete](/api/kendo.mvc.ui.fluent.autocompletebuilder)
+* [Server-Side HtmlHelper API of the AutoComplete](/api/kendo.mvc.ui.fluent/autocompletebuilder)
 {% if site.core %}
-* [Server-Side TagHelper API of the AutoComplete](/api/kendo.mvc.taghelpers.autocompletetaghelper)
+* [Server-Side TagHelper API of the AutoComplete](/api/kendo.mvc.taghelpers/autocompletetaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)
 

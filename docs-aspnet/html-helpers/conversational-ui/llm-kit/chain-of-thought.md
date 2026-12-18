@@ -11,7 +11,7 @@ components: ["chainofthought"]
 
 When an agent takes several steps to answer a question, such as searching the web, analyzing documents, or querying a database, a single reasoning block hides the structure of the work.
 
-The [ChainOfThought component](/api/kendo.mvc.ui.fluent.chainofthoughtbuilder) presents each step as a named row beneath one collapsible header, turning an unclear wait into an understandable progress narrative. Each step is a `Thought` object, and you can provide a custom row template to control its rendering.
+The [ChainOfThought component](/api/kendo.mvc.ui.fluent/chainofthoughtbuilder) presents each step as a named row beneath one collapsible header, turning an unclear wait into an understandable progress narrative. Each step is a `Thought` object, and you can provide a custom row template to control its rendering.
 
 ## Configuration
 
@@ -63,8 +63,8 @@ If the default row layout does not meet your needs, provide a custom template fo
 * [Chain Of Thought Demo for {{ site.framework }}](https://demos.telerik.com/{{ site.platform }}/llm_kit/chain_of_thought)
 * [LLM Kit Overview]({% slug htmlhelpers_llmkit_aspnetcore %})
 * [Reasoning]({% slug htmlhelpers_reasoning_llmkit_aspnetcore %})
-* [Server-Side API of the ChainOfThought HtmlHelper](/api/kendo.mvc.ui.fluent.chainofthoughtbuilder)
+* [Server-Side API of the ChainOfThought HtmlHelper](/api/kendo.mvc.ui.fluent/chainofthoughtbuilder)
 {% if site.core %}
-* [Server-Side API of the ChainOfThought TagHelper](/api/kendo.mvc.taghelpers.chainofthoughttaghelper)
+* [Server-Side API of the ChainOfThought TagHelper](/api/kendo.mvc.taghelpers/chainofthoughttaghelper)
 {% endif %}
 * [JavaScript API Reference of the ChainOfThought](/api/ui/chainofthought)

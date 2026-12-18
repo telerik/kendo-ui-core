@@ -38,8 +38,8 @@ In left-to-right layouts, shrinking the horizontal Menu will cause the border of
 ## See Also
 
 * [Components Appearance Overview]({% slug components_rendering_overview %})
-* [Server-Side API](/api/kendo.mvc.ui.fluent.menubuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/menubuilder)
 {% if site.core %}
-* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers.menutaghelper)
+* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers/menutaghelper)
 {% endif %}
 * [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/menu)

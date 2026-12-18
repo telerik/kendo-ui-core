@@ -244,4 +244,4 @@ A Sortable with radio buttons and a hint cloned from the Sortable element will l
 {% if site.core %}
 * [Basic Usage of the Sortable TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/sortable/tag-helper)
 {% endif %}
-* [Server-Side API](/api/kendo.mvc.ui.fluent.sortablebuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/sortablebuilder)

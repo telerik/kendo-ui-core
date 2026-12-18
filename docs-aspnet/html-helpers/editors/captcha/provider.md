@@ -65,4 +65,4 @@ For more information about the usage and integration of the Captcha provider in 
 * [Basic Usage of the Captcha TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/captcha/tag-helper)
 {% endif %}
 * [Using the API of the Captcha HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/captcha/api)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.captchabuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/captchabuilder)

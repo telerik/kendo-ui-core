@@ -124,5 +124,5 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Client-Side API of the Barcode](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/barcode)
-* [Server-Side API of the Barcode](/api/kendo.mvc.ui.fluent.barcodebuilder)
+* [Server-Side API of the Barcode](/api/kendo.mvc.ui.fluent/barcodebuilder)
 * [Knowledge Base Section](/knowledge-base)

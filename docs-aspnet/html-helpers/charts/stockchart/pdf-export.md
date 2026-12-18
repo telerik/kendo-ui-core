@@ -72,4 +72,4 @@ To enable the PDF export:
 
 * [Exporting the StockChart for {{ site.framework }} to PDF (Demo)](https://demos.telerik.com/{{ site.platform }}/financial/pdf-export)
 * [Client-Side API of the StockChart](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/stock-chart)
-* [Server-Side API of the StockChart](/api/kendo.mvc.ui.fluent.stockchartbuilder-1)
+* [Server-Side API of the StockChart](/api/kendo.mvc.ui.fluent/stockchartbuilder-1)

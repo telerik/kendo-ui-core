@@ -110,4 +110,4 @@ You can integrate FontAwesome or other font icons by setting the required third-
 ## See Also
 
 * [Icons in the SplitButton (Demo)](https://demos.telerik.com/{{ site.platform }}/splitbutton/icons)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.splitbuttonbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/splitbuttonbuilder)

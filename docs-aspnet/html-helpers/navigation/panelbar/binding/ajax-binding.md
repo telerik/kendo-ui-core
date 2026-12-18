@@ -171,7 +171,7 @@ The `Messages` settings and built-in retry behavior apply to DataSource binding 
 ## See Also
 
 * [Remote Data Binding by the PanelBar for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/panelbar/remote-data-binding)
-* [Server-Side API of the PanelBar HtmlHelper](/api/kendo.mvc.ui.fluent.panelbarbuilder)
+* [Server-Side API of the PanelBar HtmlHelper](/api/kendo.mvc.ui.fluent/panelbarbuilder)
 {% if site.core %}
-* [Server-Side API of the PanelBar TagHelper](/api/kendo.mvc.taghelpers.panelbartaghelper)
+* [Server-Side API of the PanelBar TagHelper](/api/kendo.mvc.taghelpers/panelbartaghelper)
 {% endif %}

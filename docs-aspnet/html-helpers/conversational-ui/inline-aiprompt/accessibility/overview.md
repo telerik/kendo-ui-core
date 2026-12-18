@@ -23,6 +23,10 @@ The InlineAIPrompt is compliant with the Section 508 requirements. For more info
 
 The InlineAIPrompt supports the standards for providing accessible web content which are set by the [Web Content Accessibility Guidelines](https://www.w3.org/WAI/standards-guidelines/wcag/). For more information, refer to the article on [WCAG 2.2 compliance in {{ site.product_short }} ]({% slug overview_accessibility %}#web-content-accessibility-guidelines).
 
+### Test Example
+
+For a live test example, see the [InlineAIPrompt accessibility demo](https://demos.telerik.com/{{ site.platform }}/accessibility/inlineaiprompt).
+
 ## See Also
 
 * [Keyboard Navigation by the InlineAIPrompt HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/inline-aiprompt/keyboard-navigation)

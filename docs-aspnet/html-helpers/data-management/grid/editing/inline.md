@@ -35,7 +35,7 @@ Inline add, edit, and delete operations use the following [command buttons]({% s
 * **Save** (column command)&mdash;Activated when the Grid row is in edit mode.
 * **Cancel** (column command)&mdash;Activated when the Grid row is in edit mode.
 
-In Inline edit mode, the Grid commands execute row by row and the corresponding [Grid client-side events](/api/kendo.mvc.ui.fluent.grideventbuilder) also fire row by row. This is similar to [Popup editing]({% slug popupediting_grid_aspnetcore%}) and unlike [InCell editing]({% slug batchediting_grid_aspnetcore%}), where commands and events relate to cells.
+In Inline edit mode, the Grid commands execute row by row and the corresponding [Grid client-side events](/api/kendo.mvc.ui.fluent/grideventbuilder) also fire row by row. This is similar to [Popup editing]({% slug popupediting_grid_aspnetcore%}) and unlike [InCell editing]({% slug batchediting_grid_aspnetcore%}), where commands and events relate to cells.
 
 When validation is not satisfied, clicking the **Save** command has no effect, but users can still navigate through all editors in the row to complete the editing.
 
@@ -289,7 +289,7 @@ To define a custom editor for a specified column:
     }
     ```
 
-1. Specify the name of the created view (**CategoryEditor**) in the [`EditorTemplateName()`](/api/kendo.mvc.ui.fluent.gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_editortemplatename_system_string_) option of the column.
+1. Specify the name of the created view (**CategoryEditor**) in the [`EditorTemplateName()`](/api/kendo.mvc.ui.fluent/gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_editortemplatename_system_string_) option of the column.
 
     ```HtmlHelper
     @(Html.Kendo().Grid<KendoGridAjaxEditing.Models.ProductViewModel>()
@@ -334,5 +334,5 @@ For more use cases and information on the column editor templates, refer to the 
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Inline Editing by the Grid for {{ site.framework }} (Demos)](https://demos.telerik.com/{{ site.platform }}/grid/editing-inline)
-* [Server-Side HtmlHelper API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
-{% if site.core %}* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers.gridtaghelper){% endif %}
+* [Server-Side HtmlHelper API](/api/kendo.mvc.ui.fluent/gridbuilder-1)
+{% if site.core %}* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers/gridtaghelper){% endif %}

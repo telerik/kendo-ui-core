@@ -16,7 +16,7 @@ When you enable the date grouping of the Scheduler, the resources (such as rooms
 * Horizontal orientation&mdash;The dates or time slots are rendered above the resources as columns. The `Agenda` view always displays the dates vertically.
 * Vertical orientation&mdash;The dates or time slots are rendered as rows along the left side of the Scheduler.
 
-To enable the date grouping of the resources, add the [`Group()`](/api/kendo.mvc.ui.fluent.schedulerbuilder-1#kendo_mvc_ui_fluent_schedulerbuilder_1_group_system_action_) configuration, specify the names of the resources in the [`Resources()`](/api/kendo.mvc.ui.fluent.schedulergroupbuilder#kendo_mvc_ui_fluent_schedulergroupbuilder_resources_system_string_) option, and set the [`Date(true)`](/api/kendo.mvc.ui.fluent.schedulergroupbuilder#kendo_mvc_ui_fluent_schedulergroupbuilder_date_system_boolean_) option.
+To enable the date grouping of the resources, add the [`Group()`](/api/kendo.mvc.ui.fluent/schedulerbuilder-1#kendo_mvc_ui_fluent_schedulerbuilder_1_group_system_action_) configuration, specify the names of the resources in the [`Resources()`](/api/kendo.mvc.ui.fluent/schedulergroupbuilder#kendo_mvc_ui_fluent_schedulergroupbuilder_resources_system_string_) option, and set the [`Date(true)`](/api/kendo.mvc.ui.fluent/schedulergroupbuilder#kendo_mvc_ui_fluent_schedulergroupbuilder_date_system_boolean_) option.
 
 ```HtmlHelper
     @(Html.Kendo().Scheduler<MeetingViewModel>()
@@ -64,13 +64,13 @@ To enable the date grouping of the resources, add the [`Group()`](/api/kendo.mvc
 ```
 {% endif %}
 
-By default, the resources will be grouped by date horizontally. To group the resources vertically, set the [`Orientation()`](/api/kendo.mvc.ui.fluent.schedulergroupbuilder#kendo_mvc_ui_fluent_schedulergroupbuilder_orientation_kendo_mvc_ui_schedulergrouporientation_) option to `SchedulerGroupOrientation.Vertical`. The available options of the `SchedulerGroupOrientation` setting are `Default` (horizontal), `Horizontal`, and `Vertical`.
+By default, the resources will be grouped by date horizontally. To group the resources vertically, set the [`Orientation()`](/api/kendo.mvc.ui.fluent/schedulergroupbuilder#kendo_mvc_ui_fluent_schedulergroupbuilder_orientation_kendo_mvc_ui_schedulergrouporientation_) option to `SchedulerGroupOrientation.Vertical`. The available options of the `SchedulerGroupOrientation` setting are `Default` (horizontal), `Horizontal`, and `Vertical`.
 
 ## See Also
 
 * [Date Grouping by the Scheduler for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/scheduler/date-grouping)
-* [Server-Side API of the Scheduler HtmlHelper](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)
+* [Server-Side API of the Scheduler HtmlHelper](/api/kendo.mvc.ui.fluent/schedulerbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Scheduler TagHelper](/api/kendo.mvc.taghelpers.schedulertaghelper)
+* [Server-Side API of the Scheduler TagHelper](/api/kendo.mvc.taghelpers/schedulertaghelper)
 {% endif %}
 * [Client-Side API of the Scheduler](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/scheduler)

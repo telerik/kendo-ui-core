@@ -252,7 +252,7 @@ public class UserViewModel
 
 ## 4. Handle the Wizard Events
 
-The Wizard exposes various [events](/api/kendo.mvc.ui.fluent.wizardeventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Done()` event to submit the form data to the server.
+The Wizard exposes various [events](/api/kendo.mvc.ui.fluent/wizardeventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Done()` event to submit the form data to the server.
 
 
 ```HtmlHelper
@@ -445,5 +445,5 @@ You can reference the Wizard instances that you have created and build on top of
 
 * [Using the Events of the Wizard for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/wizard/events)
 * [Client-Side API of the Wizard](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/wizard)
-* [Server-Side API of the Wizard](/api/kendo.mvc.ui.fluent.wizardbuilder)
+* [Server-Side API of the Wizard](/api/kendo.mvc.ui.fluent/wizardbuilder)
 * [Knowledge Base Section](/knowledge-base)

@@ -336,4 +336,4 @@ The Scheduler supports multiple resource types. For example, you can combine sin
 ## See Also
 
 * [Grouping the Scheduler Resources]({% slug scheduler_resources_grouping_overview %})
-* [Server-Side API](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/schedulerbuilder-1)

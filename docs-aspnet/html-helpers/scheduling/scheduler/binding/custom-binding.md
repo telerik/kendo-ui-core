@@ -188,8 +188,8 @@ For a complete example on the Custom DataSource Binding, refer to the [demo on c
 ## See Also
 
 * [Custom DataSource Binding in the Scheduler (Demo)](https://demos.telerik.com/{{ site.platform }}/scheduler/custom-datasource)
-* [Server-Side API of the Scheduler HtmlHelper](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)
+* [Server-Side API of the Scheduler HtmlHelper](/api/kendo.mvc.ui.fluent/schedulerbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Scheduler TagHelper](/api/kendo.mvc.taghelpers.schedulertaghelper)
+* [Server-Side API of the Scheduler TagHelper](/api/kendo.mvc.taghelpers/schedulertaghelper)
 {% endif %}
 * [Client-Side API of the Scheduler](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/scheduler)

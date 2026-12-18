@@ -55,7 +55,7 @@ To configure the ComboBox for local data binding, follow the next steps:
 
 * [Basic Usage of the ComboBox for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/combobox/basic-usage)
 * [Ajax Data Binding]({% slug htmlhelpers_combobox_ajaxbinding_aspnetcore %})
-* [Server-Side API of the ComboBox HtmlHelper](/api/kendo.mvc.ui.fluent.comboboxbuilder)
+* [Server-Side API of the ComboBox HtmlHelper](/api/kendo.mvc.ui.fluent/comboboxbuilder)
 {% if site.core %}
-* [Server-Side API of the ComboBox TagHelper](/api/kendo.mvc.taghelpers.comboboxtaghelper)
+* [Server-Side API of the ComboBox TagHelper](/api/kendo.mvc.taghelpers/comboboxtaghelper)
 {% endif %}

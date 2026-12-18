@@ -11,26 +11,22 @@ position: 1
 
 Out of the box, the {{ site.product }} Signature provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The Signature is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation](#keyboard-navigation) for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The Signature is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-This section lists the selectors, attributes, and behavior patterns supported by the component and its composite elements, if any.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
 
-### Signature canvas
+### Signature
 
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-signature-canvas` | `role=img` | Sets canvas `role` to `img`. |
-| `.k-signature-canvas` | `aria-label` | Announces the purpose of the Signature. |
-| `.k-signature-canvas:nth-child(1)` | `tabindex=0` | Makes the Signature canvas the first focusable element. |
+Root element: `.k-signature`
 
-### Signature action buttons
-
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-signature-action` | `nodeName=button` | Renders button. |
-| `.k-signature-action` | `aria-label` | Announces the purpose of the button. |
+| Attribute | Usage |
+| --------- | ----- |
+| `role="img"` | Sets canvas role to img. |
+| `aria-label` | Announces the purpose of the Signature. |
+| `nodeName="button"` | Renders action as a button element. |
+| `aria-label` | Announces the purpose of the action button. |
 
 ## Section 508
 

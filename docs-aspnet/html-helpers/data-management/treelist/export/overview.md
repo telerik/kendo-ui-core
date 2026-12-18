@@ -44,4 +44,4 @@ To enable the PDF and Excel Export functionality, add the following ToolBar conf
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/treelistbuilder-1)

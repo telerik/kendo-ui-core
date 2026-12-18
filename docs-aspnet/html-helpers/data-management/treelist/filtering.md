@@ -57,4 +57,4 @@ To see the filter row in action, visit the [demo page](https://demos.telerik.com
 ## See Also
 
 * [Filter Rows by the TreeList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treelist/filter-row)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/treelistbuilder-1)

@@ -35,4 +35,4 @@ The {{ site.product }} MultiViewCalendar allows you to specify the formatting be
 ## See Also
 
 * [Century Cells Format Calendar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multiviewcalendar/century-cells-format)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.multiviewcalendarbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/multiviewcalendarbuilder)

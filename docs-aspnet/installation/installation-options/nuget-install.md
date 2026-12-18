@@ -1,7 +1,7 @@
 ---
 title: Installing with NuGet
 page_title: Installing with NuGet
-description: "Learn how to install {{ site.product }} by using the NuGet packages available from the Telerik NuGet source."
+description: "Learn how to install {{ site.product }} by using the NuGet packages available on nuget.org or on the Telerik NuGet source."
 components: ["general"]
 previous_url: /getting-started/nuget-install, /getting-started/installation/nuget-install, /nuget-install, /installation-mvc/nuget-install, /installation/nuget-install
 slug: nuget_install_aspnetmvc6_aspnetmvc
@@ -10,9 +10,12 @@ position: 4
 
 # Installing {{ site.product }} with NuGet
 
-This article describes how to configure your system for the Telerik NuGet source and then use it to install {{ site.product }} in your project.
+This article describes how to choose a NuGet package source and use it to install {{ site.product }} in your project.
 
-[NuGet](https://www.nuget.org) is a popular .NET package manager. Telerik maintains a private NuGet feed with official {{ site.product }} releases and service packs. In the Telerik NuGet feed, you will see packages that your account has a license for; trials (active) and commercial (active and expired).
+[NuGet](https://www.nuget.org) is a popular .NET package manager. The {{ site.product }} NuGet packages are available from the following package sources:
+
+* [nuget.org](https://www.nuget.org/profiles/Progress)&mdash;Provides {{ site.product }} 2026.3.811 (2026 Q3) and later versions. The packages are published by Progress: {% if site.core %}[`Telerik.UI.for.AspNet.Core`](https://www.nuget.org/packages/Telerik.UI.for.AspNet.Core){% else %}[`Telerik.UI.for.AspNet.Mvc5`](https://www.nuget.org/packages/Telerik.UI.for.AspNet.Mvc5) and [`Telerik.UI.for.AspNet.Mvc5.Lite`](https://www.nuget.org/packages/Telerik.UI.for.AspNet.Mvc5.Lite){% endif %}.
+* The private Telerik NuGet feed&mdash;Provides all official {{ site.product }} releases and service packs. In the Telerik NuGet feed, you will see packages that your account has a license for; trials (active) and commercial (active and expired).
 
 {% if site.core %}
 >tip Looking for a complete tutorial? Check out the [Quick Start guide]({%slug gettingstartedtelerik_aspnetcore%}) to add Telerik UI to the project.
@@ -20,13 +23,64 @@ This article describes how to configure your system for the Telerik NuGet source
 >tip Looking for a complete tutorial? Check out the [Getting Started guide that uses NuGet]({%slug setupwithnuget_aspnetmvc%}) to add Telerik UI to the project.
 {% endif %}
 
+## Choose a Package Source
+
+For {{ site.product }} 2026.3.811 and later, use nuget.org. It is the default package source in Visual Studio and the {% if site.core %}.NET CLI{% else %}NuGet CLI{% endif %}, so it requires no additional configuration or credentials. This also applies to CI/CD pipelines and build servers.
+
+Use the [Telerik NuGet feed](#set-up-the-telerik-nuget-feed) in the following scenarios:
+
+* You need a {{ site.product }} version that is older than 2026.3.811.
+* Your organization already uses the Telerik NuGet feed as a package source.
+
+The package source does not affect licensing. {{ site.product }} 2025 Q1 (2025.1.211) and later versions require a [license key]({%slug installation_license_key_aspnetcore%}). Earlier versions use a [script key]({%slug installation_legacy_licensing_aspnetcore%}).
+
+If your projects restore packages from both nuget.org and the Telerik NuGet feed, [configure package source mapping](#use-package-source-mapping) to control which source provides the {{ site.product }} packages.
+
+## Install from nuget.org
+
+To install {{ site.product }} from nuget.org by using Visual Studio:
+
+1. Right-click the project in the **Solution Explorer** window and select **Manage NuGet Packages...**
+1. Select **nuget.org** from the **Package source** drop-down list.
+1. On the **Browse** tab, search for {% if site.core %}`Telerik.UI.for.AspNet.Core`{% else %}`Telerik.UI.for.AspNet.Mvc5`{% endif %}.
+1. Select the package, pick a **Version**, and click **Install**.
+
+{% if site.core %}
+To install the package from nuget.org by using the .NET CLI, run the following command in the project folder:
+
+```SH
+dotnet add package Telerik.UI.for.AspNet.Core --source https://api.nuget.org/v3/index.json
+```
+
+The `--source` option ensures that the package is downloaded from nuget.org even if the Telerik NuGet feed is also configured on the machine. However, the option restricts the whole restore that the command performs to nuget.org, not only the {{ site.product }} package. If the project also references packages that are available only on the Telerik NuGet feed or another private feed, the command fails. In this case, [configure package source mapping](#use-package-source-mapping) so that `Telerik.UI.for.AspNet.*` is mapped to nuget.org, add the package reference without a restore, and then restore the project with all configured sources:
+
+```SH
+dotnet add package Telerik.UI.for.AspNet.Core --version <VERSION> --no-restore
+dotnet restore
+```
+{% else %}
+To install the package from nuget.org by using the Package Manager Console in Visual Studio, run the following command. The `-Source` parameter ensures that the `Telerik.UI.for.AspNet.Mvc5` package is downloaded from nuget.org regardless of the package source that is currently selected in the console.
+
+```SH
+Install-Package Telerik.UI.for.AspNet.Mvc5 -Source nuget.org
+```
+
+The `-Source` parameter determines the source of the `Telerik.UI.for.AspNet.Mvc5` package. In projects that use `packages.config`, NuGet can still resolve the package dependencies from other enabled package sources. If the solution uses both nuget.org and the Telerik NuGet feed or another private feed:
+
+1. [Configure package source mapping](#use-package-source-mapping) so that `Telerik.UI.for.AspNet.*` is mapped to nuget.org.
+1. In the **Package source** drop-down of the Package Manager Console, select **All**.
+1. Run the command without the `-Source` parameter. NuGet uses the mapping to choose the source of each package.
+{% endif %}
+
 ## Generate a NuGet API Key
+
+The Telerik NuGet feed requires authentication with a NuGet API key. If you install {{ site.product }} from nuget.org, you do not need an API key.
 
 @[template](/_contentTemplates/get-started.md#generate-nuget-api-key)
 
 ## Set Up the Telerik NuGet Feed
 
-The Telerik NuGet feed allows you instant access to various Telerik and Kendo packages that you can install in your project. You can access either the latest or older versions of the suites.
+The Telerik NuGet feed allows you instant access to various Telerik and Kendo packages that you can install in your project. You can access either the latest or older versions of the suites, including {{ site.product }} versions that are older than 2026.3.811 and are not available on nuget.org.
 
 Before you can use the Telerik NuGet feed as a **Package source**, you must configure your machine by utilizing any of the following methods:
 
@@ -180,7 +234,7 @@ You can use the <a href="https://www.telerik.com/try/control-panel" target="_bla
 
 ## Install Telerik NuGet Packages
 
-After setting up the Telerik NuGet package source, install the [packages](#list-of-provided-packages) either through the [Package Manager Dialog](https://docs.nuget.org/consume/package-manager-dialog) or the [Package Manager Console](http://docs.nuget.org/Consume/Package-Manager-Console).
+After setting up the package source, install the [packages](#list-of-provided-packages) either through the [Package Manager Dialog](https://docs.nuget.org/consume/package-manager-dialog) or the [Package Manager Console](http://docs.nuget.org/Consume/Package-Manager-Console).
 
 The NuGet packages enable you to use Telerik UI {% if site.core %}Tag Helpers and HTML Helpers{% else %} HTML Helpers {% endif %} in your application. To ensure proper component rendering, you must also include the necessary [client-side resources]({% slug copyclientresources_aspnetmvc6_aspnetmvc %}).
 
@@ -196,22 +250,87 @@ To install a particular {{ site.product }} version:
 
 >tip To check the status of the Progress Live Services, like Telerik NuGet, Kendo UI CDN, Kendo UI Dojo playground and others, visit the [Progress<sup>®</sup> Telerik<sup>®</sup> Live Services Status Page](http://status.telerik.com/).
 
-## List of Provided Packages
+## Use Package Source Mapping
 
-Some of the {{ site.product_short }} NuGet packages are provided through the Telerik NuGet feed. Others are publicly available through the default NuGet package source `nuget.org`.
-
-### Telerik Packages Available on the Telerik NuGet Feed
-
-The Telerik NuGet feed provides the following packages related to {{ site.product_short }}:
+When a project restores packages from both nuget.org and the Telerik NuGet feed, NuGet can resolve the {{ site.product }} package from either source. In addition, if a build restores packages only from nuget.org (for example, because it uses a different `NuGet.Config` file) and the project references a minimum version that is older than 2026.3.811, NuGet resolves the nearest higher version from nuget.org and displays a `NU1603` warning:
 
 {% if site.core %}
-- `Telerik.UI.for.AspNet.Core`&mdash;Telerik UI for ASP.NET Core Commercial.
+`warning NU1603: MyProject depends on Telerik.UI.for.AspNet.Core (>= 2025.4.1217) but Telerik.UI.for.AspNet.Core 2025.4.1217 was not found. Telerik.UI.for.AspNet.Core 2026.3.811 was resolved instead.`
 {% else %}
-- `Telerik.UI.for.AspNet.Mvc5.Lite`&mdash;Telerik UI for ASP.NET MVC 5 Lite. Installs only the `Kendo.Mvc.dll` assembly and the ready-to-use editor templates based on Telerik UI for ASP.NET components.
-- `Telerik.UI.for.AspNet.Mvc5`&mdash;Telerik UI for ASP.NET MVC 5 Commercial. Installs the `Kendo.Mvc.dll` assembly, the ready-to-use editor templates based on Telerik UI for ASP.NET components, the CSS files used by the themes, and the Kendo JavaScript files.
+`warning NU1603: MyProject depends on Telerik.UI.for.AspNet.Mvc5 (>= 2025.4.1217) but Telerik.UI.for.AspNet.Mvc5 2025.4.1217 was not found. Telerik.UI.for.AspNet.Mvc5 2026.3.811 was resolved instead.`
 {% endif %}
 
-### Telerik Packages Available on nuget.org
+To ensure that every package download uses the intended source, configure <a href="https://learn.microsoft.com/en-us/nuget/consume-packages/package-source-mapping" target="_blank">package source mapping</a> in the `NuGet.Config` file. When package source mapping is enabled, NuGet downloads each package only from the sources that the package is mapped to. If a package matches patterns from several sources, NuGet uses the most specific pattern.
+
+>important Package source mapping requires NuGet 6.0 or later, for example, Visual Studio 2022 (17.0) or later, the .NET 6 SDK or later, or `nuget.exe` 6.0 or later. Older NuGet clients, including Visual Studio 2019, ignore the mapping and can download the packages from any configured source.
+
+The following example restores {{ site.product }} 2026.3.811 or later from nuget.org, and keeps the Telerik NuGet feed for other packages that are available only there. Replace the `YOUR-PRIVATE-PACKAGE-ID.*` placeholder with the IDs or ID prefixes of those packages. If you do not use such packages, remove the `TelerikOnlineFeed` source and its mapping.
+
+```XML
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+    <packageSources>
+    <clear />
+    <add key="nuget.org" value="https://api.nuget.org/v3/index.json" />
+    <add key="TelerikOnlineFeed" value="https://nuget.telerik.com/v3/index.json" />
+    </packageSources>
+    <packageSourceMapping>
+    <packageSource key="nuget.org">
+        <package pattern="*" />
+        <package pattern="Telerik.UI.for.AspNet.*" />
+    </packageSource>
+    <packageSource key="TelerikOnlineFeed">
+        <package pattern="YOUR-PRIVATE-PACKAGE-ID.*" />
+    </packageSource>
+    </packageSourceMapping>
+</configuration>
+```
+
+The following example restores {{ site.product }} versions that are older than 2026.3.811 from the Telerik NuGet feed and all other packages from nuget.org.
+
+```XML
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+    <packageSources>
+    <clear />
+    <add key="nuget.org" value="https://api.nuget.org/v3/index.json" />
+    <add key="TelerikOnlineFeed" value="https://nuget.telerik.com/v3/index.json" />
+    </packageSources>
+    <packageSourceMapping>
+    <packageSource key="nuget.org">
+        <package pattern="*" />
+    </packageSource>
+    <packageSource key="TelerikOnlineFeed">
+        <package pattern="Telerik.UI.for.AspNet.*" />
+    </packageSource>
+    </packageSourceMapping>
+</configuration>
+```
+
+When the {{ site.product }} packages are mapped to `TelerikOnlineFeed`, NuGet does not download them from nuget.org, even if you select nuget.org as the package source. To switch to nuget.org later, use the first example.
+
+>warning Do not map the `Telerik.*` pattern to the Telerik NuGet feed. The `Telerik.Licensing`, `Telerik.SvgIcons`, and `Telerik.FontIcons` packages are available only on nuget.org.
+
+The example omits the credentials for the Telerik NuGet feed. Add them as shown in the [Setup with NuGet.Config](#setup-with-nugetconfig) section, or provide them through your CI/CD secrets.
+
+Package source mapping applies only when NuGet downloads a package. Packages that already exist in the NuGet caches are reused regardless of the source they were originally downloaded from. To verify that a source change takes effect, {% if site.core %}restore with an empty global packages folder, for example, after running `dotnet nuget locals global-packages --clear`.{% else %}clear the NuGet caches (**Tools** > **NuGet Package Manager** > **Package Manager Settings** > **Clear All NuGet Storage**), delete the `packages` folder of the solution, and then restore the packages.{% endif %}
+
+## List of Provided Packages
+
+Some of the {{ site.product_short }} NuGet packages are available both on nuget.org and on the Telerik NuGet feed. Others are available only on nuget.org.
+
+### Telerik Packages Available on nuget.org and the Telerik NuGet Feed
+
+The following {{ site.product_short }} packages are available on nuget.org (version 2026.3.811 and later) and on the Telerik NuGet feed (all versions):
+
+{% if site.core %}
+- [`Telerik.UI.for.AspNet.Core`](https://www.nuget.org/packages/Telerik.UI.for.AspNet.Core)&mdash;Telerik UI for ASP.NET Core Commercial.
+{% else %}
+- [`Telerik.UI.for.AspNet.Mvc5.Lite`](https://www.nuget.org/packages/Telerik.UI.for.AspNet.Mvc5.Lite)&mdash;Telerik UI for ASP.NET MVC 5 Lite. Installs only the `Kendo.Mvc.dll` assembly and the ready-to-use editor templates based on Telerik UI for ASP.NET components.
+- [`Telerik.UI.for.AspNet.Mvc5`](https://www.nuget.org/packages/Telerik.UI.for.AspNet.Mvc5)&mdash;Telerik UI for ASP.NET MVC 5 Commercial. Installs the `Kendo.Mvc.dll` assembly, the ready-to-use editor templates based on Telerik UI for ASP.NET components, the CSS files used by the themes, and the Kendo JavaScript files.
+{% endif %}
+
+### Telerik Packages Available Only on nuget.org
 
 The following three packages are not provided by the Telerik NuGet feed. They are available through the default NuGet package source `nuget.org`:
 
@@ -238,9 +357,9 @@ If you experience any issues while configuring or using the Telerik NuGet feed, 
 ## Next Steps
 
 {% if site.core %}
-Once you have the Telerik NuGet source set up, follow the instructions to [create a {{ site.product }} app]({% slug gettingstartedtelerik_aspnetcore %}).
+Once you have the package source set up, follow the instructions to [create a {{ site.product }} app]({% slug gettingstartedtelerik_aspnetcore %}).
 {% else %}
-Once you have the Telerik NuGet source set up, follow the instructions to [create a {{ site.product }} app]({% slug setupwithnuget_aspnetmvc %}).
+Once you have the package source set up, follow the instructions to [create a {{ site.product }} app]({% slug setupwithnuget_aspnetmvc %}).
 {% endif %}
 
 ## Further Reading

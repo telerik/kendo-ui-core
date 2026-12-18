@@ -6,25 +6,25 @@ components: ["chart"]
 slug: htmlhelpers_charts_errorbars_aspnetcore
 ---
 {% if site.core %}
-    {% assign ErrorLowField = "/api/kendo.mvc.ui.fluent.chartseriesbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartseriesbuilder{% if site.core %}_1{% endif %}_errorlowfield_system_string_" %}
-    {% assign ErrorHighField = "/api/kendo.mvc.ui.fluent.chartseriesbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartseriesbuilder{% if site.core %}_1{% endif %}_errorhighfield_system_string_" %}
-    {% assign XErrorLowField = "/api/kendo.mvc.ui.fluent.chartseriesbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartseriesbuilder{% if site.core %}_1{% endif %}_xerrorlowfield_system_string_" %}
-    {% assign XErrorHighField = "/api/kendo.mvc.ui.fluent.chartseriesbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartseriesbuilder{% if site.core %}_1{% endif %}_xerrorhighfield_system_string_" %}
-    {% assign YErrorLowField = "/api/kendo.mvc.ui.fluent.chartseriesbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartseriesbuilder{% if site.core %}_1{% endif %}_yerrorlowfield_system_string_" %}
-    {% assign YErrorHighField = "/api/kendo.mvc.ui.fluent.chartseriesbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartseriesbuilder{% if site.core %}_1{% endif %}_yerrorhighfield_system_string_" %}
-    {% assign ErrorBarsValue = "/api/kendo.mvc.ui.fluent.chartserieserrorbarssettingsbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartserieserrorbarssettingsbuilder{% if site.core %}_1{% endif %}_value_system_string_" %}
-    {% assign ErrorBarsXValue = "/api/kendo.mvc.ui.fluent.chartserieserrorbarssettingsbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartserieserrorbarssettingsbuilder{% if site.core %}_1{% endif %}_xvalue_system_string_" %}
-    {% assign ErrorBarsYValue = "/api/kendo.mvc.ui.fluent.chartserieserrorbarssettingsbuilder{% if site.core %}-1{% endif %}#kendo_mvc_ui_fluent_chartserieserrorbarssettingsbuilder{% if site.core %}_1{% endif %}_yvalue_system_string_" %}
+    {% assign ErrorLowField = "/api/kendo.mvc.ui.fluent/chartseriesbuilder-1#kendo_mvc_ui_fluent_chartseriesbuilder_1_errorlowfield_system_string_" %}
+    {% assign ErrorHighField = "/api/kendo.mvc.ui.fluent/chartseriesbuilder-1#kendo_mvc_ui_fluent_chartseriesbuilder_1_errorhighfield_system_string_" %}
+    {% assign XErrorLowField = "/api/kendo.mvc.ui.fluent/chartseriesbuilder-1#kendo_mvc_ui_fluent_chartseriesbuilder_1_xerrorlowfield_system_string_" %}
+    {% assign XErrorHighField = "/api/kendo.mvc.ui.fluent/chartseriesbuilder-1#kendo_mvc_ui_fluent_chartseriesbuilder_1_xerrorhighfield_system_string_" %}
+    {% assign YErrorLowField = "/api/kendo.mvc.ui.fluent/chartseriesbuilder-1#kendo_mvc_ui_fluent_chartseriesbuilder_1_yerrorlowfield_system_string_" %}
+    {% assign YErrorHighField = "/api/kendo.mvc.ui.fluent/chartseriesbuilder-1#kendo_mvc_ui_fluent_chartseriesbuilder_1_yerrorhighfield_system_string_" %}
+    {% assign ErrorBarsValue = "/api/kendo.mvc.ui.fluent/chartserieserrorbarssettingsbuilder-1#kendo_mvc_ui_fluent_chartserieserrorbarssettingsbuilder_1_value_system_string_" %}
+    {% assign ErrorBarsXValue = "/api/kendo.mvc.ui.fluent/chartserieserrorbarssettingsbuilder-1#kendo_mvc_ui_fluent_chartserieserrorbarssettingsbuilder_1_xvalue_system_string_" %}
+    {% assign ErrorBarsYValue = "/api/kendo.mvc.ui.fluent/chartserieserrorbarssettingsbuilder-1#kendo_mvc_ui_fluent_chartserieserrorbarssettingsbuilder_1_yvalue_system_string_" %}
 {% else %}
-    {% assign ErrorLowField = "/api/kendo.mvc.ui.fluent.categoricalerrorbarsbuilder#kendo_mvc_ui_fluent_categoricalerrorbarsbuilder_lowfield_system_string_" %}
-    {% assign ErrorHighField = "/api/kendo.mvc.ui.fluent.categoricalerrorbarsbuilder#kendo_mvc_ui_fluent_categoricalerrorbarsbuilder_highfield_system_string_" %}
-    {% assign XErrorLowField = "/api/kendo.mvc.ui.fluent.scattererrorbarsbuilder#kendo_mvc_ui_fluent_scattererrorbarsbuilder_xlowfield_system_string_" %}
-    {% assign XErrorHighField = "/api/kendo.mvc.ui.fluent.scattererrorbarsbuilder#kendo_mvc_ui_fluent_scattererrorbarsbuilder_xhighfield_system_string_" %}
-    {% assign YErrorLowField = "/api/kendo.mvc.ui.fluent.scattererrorbarsbuilder#kendo_mvc_ui_fluent_scattererrorbarsbuilder_ylowfield_system_string_" %}
-    {% assign YErrorHighField = "/api/kendo.mvc.ui.fluent.scattererrorbarsbuilder#kendo_mvc_ui_fluent_scattererrorbarsbuilder_yhighfield_system_string_" %}
-    {% assign ErrorBarsValue = "/api/kendo.mvc.ui.fluent.categoricalerrorbarsbuilder#kendo_mvc_ui_fluent_categoricalerrorbarsbuilder_value_system_string_" %}
-    {% assign ErrorBarsXValue = "/api/kendo.mvc.ui.fluent.scattererrorbarsbuilder#kendo_mvc_ui_fluent_scattererrorbarsbuilder_xvalue_system_string_" %}
-    {% assign ErrorBarsYValue = "/api/kendo.mvc.ui.fluent.scattererrorbarsbuilder#kendo_mvc_ui_fluent_scattererrorbarsbuilder_yvalue_system_string_" %}
+    {% assign ErrorLowField = "/api/kendo.mvc.ui.fluent/categoricalerrorbarsbuilder#kendo_mvc_ui_fluent_categoricalerrorbarsbuilder_lowfield_system_string_" %}
+    {% assign ErrorHighField = "/api/kendo.mvc.ui.fluent/categoricalerrorbarsbuilder#kendo_mvc_ui_fluent_categoricalerrorbarsbuilder_highfield_system_string_" %}
+    {% assign XErrorLowField = "/api/kendo.mvc.ui.fluent/scattererrorbarsbuilder#kendo_mvc_ui_fluent_scattererrorbarsbuilder_xlowfield_system_string_" %}
+    {% assign XErrorHighField = "/api/kendo.mvc.ui.fluent/scattererrorbarsbuilder#kendo_mvc_ui_fluent_scattererrorbarsbuilder_xhighfield_system_string_" %}
+    {% assign YErrorLowField = "/api/kendo.mvc.ui.fluent/scattererrorbarsbuilder#kendo_mvc_ui_fluent_scattererrorbarsbuilder_ylowfield_system_string_" %}
+    {% assign YErrorHighField = "/api/kendo.mvc.ui.fluent/scattererrorbarsbuilder#kendo_mvc_ui_fluent_scattererrorbarsbuilder_yhighfield_system_string_" %}
+    {% assign ErrorBarsValue = "/api/kendo.mvc.ui.fluent/categoricalerrorbarsbuilder#kendo_mvc_ui_fluent_categoricalerrorbarsbuilder_value_system_string_" %}
+    {% assign ErrorBarsXValue = "/api/kendo.mvc.ui.fluent/scattererrorbarsbuilder#kendo_mvc_ui_fluent_scattererrorbarsbuilder_xvalue_system_string_" %}
+    {% assign ErrorBarsYValue = "/api/kendo.mvc.ui.fluent/scattererrorbarsbuilder#kendo_mvc_ui_fluent_scattererrorbarsbuilder_yvalue_system_string_" %}
 {% endif %}
 
 # Error Bars
@@ -598,4 +598,4 @@ The following example demonstrates how to use different percentages for the low 
 
 * [Using the API of the Chart HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chart-api/index)
 * [Basic Usage of the Area Chart for {{ site.framework }} (Demos)](https://demos.telerik.com/{{ site.platform }}/area-charts/index)
-* [Server-Side API of the Chart for {{ site.framework }}](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+* [Server-Side API of the Chart for {{ site.framework }}](/api/kendo.mvc.ui.fluent/chartbuilder-1)

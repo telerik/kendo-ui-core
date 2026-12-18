@@ -36,8 +36,8 @@ In the demo, a custom shortcut focuses the SmartPasteButton when the user presse
 
 * [SmartPasteButton Overview]({% slug htmlhelpers_overview_smartpastebutton %})
 * [Events of the SmartPasteButton]({% slug smartpastebutton_events %})
-* [Server-Side API of the SmartPasteButton ](/api/kendo.mvc.ui.fluent.smartpastebuttonbuilder)
+* [Server-Side API of the SmartPasteButton ](/api/kendo.mvc.ui.fluent/smartpastebuttonbuilder)
 {% if site.core %}
-* [Server-Side API of the SmartPasteButton TagHelper](/api/kendo.mvc.taghelpers.smartpastebuttontaghelper)
+* [Server-Side API of the SmartPasteButton TagHelper](/api/kendo.mvc.taghelpers/smartpastebuttontaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

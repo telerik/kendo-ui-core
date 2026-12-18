@@ -15,17 +15,51 @@ For more information, refer to:
 * [Keyboard navigation by the Kendo UI Charts]({% slug keynav_kendoui_charts_widget %})
 * [Accessibility in Kendo UI for jQuery]({% slug overview_accessibility_support_kendoui %})
 
+Out of the box, the Kendo UI for jQuery Chart provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
+
+The Chart is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
+
 ## WAI-ARIA
 
-The component follows the WAI-ARIA Authoring Practices for implementing the keyboard navigation for its component role and is tested against the popular screen readers. For more information, refer to the article on [WAI-ARIA support in Kendo UI for jQuery]({% slug overview_accessibility_support_kendoui %}#wai-aria).
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
+
+### Chart
+
+Root element: `.k-chart`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `role="graphics-document document"` | Identifies the chart surface as a graphics document for assistive technology. |
+| `aria-roledescription` | Provides a human-readable description of the chart type (e.g. "Sales by year"). |
+| `tabindex="0"` | Makes the chart surface keyboard focusable. |
+
+## Resources
+
+* [WAI-ARIA Graphics Module — graphics-document role](https://www.w3.org/TR/graphics-aria-1.0/#graphics-document)
+* [Accessibility Style Guide: SVGs](https://a11y-style-guide.com/style-guide/section-media.html#kssref-media-svgs)
+* [WCAG 2.1.1 Keyboard](https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html)
 
 ## Section 508
 
-The Chart is compliant with the Section 508 requirements. For more information, refer to the article on [Accessibility Compliance in Kendo UI for jQuery]({% slug section508_wcag21_accessibility_support %}).
+The Chart is fully compliant with the [Section 508 requirements](http://www.section508.gov/).
 
-## WCAG 2.2
+## Testing
 
-The Chart supports the standards for providing accessible web content which are set by the [Web Content Accessibility Guidelines 2.1](https://www.w3.org/TR/WCAG/).
+The Chart has been extensively tested automatically with [axe-core](https://github.com/dequelabs/axe-core) and manually with the most popular screen readers.
+
+> To report any accessibility issues, contact the team through the [Telerik Support System](https://www.telerik.com/account/support-center).
+
+### Screen Readers
+
+The Chart has been tested with the following screen readers and browsers combinations:
+
+| Environment | Tool |
+| ----------- | ---- |
+| Firefox | NVDA |
+| Chrome | JAWS |
+| Microsoft Edge | JAWS |
+
+## WCAG 2.2 Customization
 
 Meeting some of the Success Criteria in WCAG 2.2 may require additional customization:
 * ***1.4.3** Contrast (Minimum)*
@@ -35,9 +69,9 @@ Meeting some of the Success Criteria in WCAG 2.2 may require additional customiz
 
   The size of [Series Markers](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/chart/configuration/series#seriesmarkers) and the font size of [Legend Items](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/chart/configuration/legend#legenditem) may need to be customized to meet the minimum size of 24x24px required by this criteria.
 
-For more information, refer to:
-* [WCAG 2.2 support by the Chart (demo)](https://demos.telerik.com/kendo-ui/charts/index)
-* [Accessibility Compliance in Kendo UI for jQuery]({% slug section508_wcag21_accessibility_support %})
+### Test Example
+
+For a live test example, see the [Chart accessibility demo](https://demos.telerik.com/kendo-ui/accessibility/chart).
 
 ## See Also
 

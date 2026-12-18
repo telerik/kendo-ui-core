@@ -48,4 +48,4 @@ The following values are available for the `Size` option:
 
 * [Components Appearance Overview]({% slug components_rendering_overview %})
 * [Appearance of the RadioButton HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/radiobutton/appearance)
-* [RadioButton Server-Side API](/api/kendo.mvc.ui.fluent.radiobuttonbuilder)
+* [RadioButton Server-Side API](/api/kendo.mvc.ui.fluent/radiobuttonbuilder)

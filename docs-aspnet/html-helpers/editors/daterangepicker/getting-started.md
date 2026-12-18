@@ -56,7 +56,7 @@ Use the DateRangePicker HtmlHelper {% if site.core %}or TagHelper{% endif %} to 
 
 ## 3. Handle the DateRangePicker Events
 
-The DateRangePicker [exposes various events](/api/kendo.mvc.ui.fluent.daterangepickereventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Open`, `Close`, and `Change` events of the DateRangePicker.
+The DateRangePicker [exposes various events](/api/kendo.mvc.ui.fluent/daterangepickereventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Open`, `Close`, and `Change` events of the DateRangePicker.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI
@@ -160,5 +160,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the DateRangePicker for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/daterangepicker/api)
 * [Client-Side API of the DateRangePicker](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/daterangepicker)
-* [Server-Side API of the DateRangePicker](/api/kendo.mvc.ui.fluent.daterangepickerbuilder)
+* [Server-Side API of the DateRangePicker](/api/kendo.mvc.ui.fluent/daterangepickerbuilder)
 * [Knowledge Base Section](/knowledge-base)

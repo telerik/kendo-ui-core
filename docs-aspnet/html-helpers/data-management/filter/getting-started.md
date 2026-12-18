@@ -280,5 +280,5 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 * [Basic Usage of the Filter for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/filter)
 * [Client-Side API of the Calendar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/filter)
-* [Server-Side API of the Calendar](/api/kendo.mvc.ui.fluent.filterbuilder-1)
+* [Server-Side API of the Calendar](/api/kendo.mvc.ui.fluent/filterbuilder-1)
 * [Knowledge Base Section](/knowledge-base)

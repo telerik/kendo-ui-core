@@ -81,8 +81,8 @@ When the image browser functionality is configured with server-side support, the
 
 To enable the above listed features in the **Insert image** tool, you need to specify the remote endpoints that will handle the file operations, such as `Read`, `Create`, `Upload`, and more, in the `ImageBrowser()` configuration:
 
-* [`Image()`](/api/kendo.mvc.ui.fluent.editorimagebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorimagebrowsersettingsbuilder_image_system_string_system_string_)&mdash;The URL or Action method responsible for serving the original image. When the user selects an image and clicks the **Insert** button, the browser initiates a `GET` request using the specified URL in the `Image()` option. The URL can point to a file system or to a service and is parameterized&mdash;the `{0}` placeholder denotes the `path` and `fileName` as received from the `Read()` action. The Editor generates the `src` attribute of the original image when the image is inserted.
-* [`Read()`](/api/kendo.mvc.ui.fluent.editorimagebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorimagebrowsersettingsbuilder_read_system_string_system_string_)&mdash;The URL or Action method that retrieves the predefined list of images and folders when the image browser dialog opens. The **Read** action triggers a `POST` request that contains the `path` parameter, which specifies the browsed file path and expects a file listing in the following format:
+* [`Image()`](/api/kendo.mvc.ui.fluent/editorimagebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorimagebrowsersettingsbuilder_image_system_string_system_string_)&mdash;The URL or Action method responsible for serving the original image. When the user selects an image and clicks the **Insert** button, the browser initiates a `GET` request using the specified URL in the `Image()` option. The URL can point to a file system or to a service and is parameterized&mdash;the `{0}` placeholder denotes the `path` and `fileName` as received from the `Read()` action. The Editor generates the `src` attribute of the original image when the image is inserted.
+* [`Read()`](/api/kendo.mvc.ui.fluent/editorimagebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorimagebrowsersettingsbuilder_read_system_string_system_string_)&mdash;The URL or Action method that retrieves the predefined list of images and folders when the image browser dialog opens. The **Read** action triggers a `POST` request that contains the `path` parameter, which specifies the browsed file path and expects a file listing in the following format:
 
     ```JSON
     [
@@ -97,7 +97,7 @@ To enable the above listed features in the **Insert image** tool, you need to sp
     * `Size` is the file size (optional).
     * `EntryType` is either an `0` for a file or a `1` for a directory.
 
-* [`Create()`](/api/kendo.mvc.ui.fluent.editorimagebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorimagebrowsersettingsbuilder_create_system_string_system_string_)&mdash;The URL or Action method that handles the directory creation. If not specified, the **Create folder** button is not displayed. The **Create** action triggers a `POST` request with the following `FormData` payload:
+* [`Create()`](/api/kendo.mvc.ui.fluent/editorimagebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorimagebrowsersettingsbuilder_create_system_string_system_string_)&mdash;The URL or Action method that handles the directory creation. If not specified, the **Create folder** button is not displayed. The **Create** action triggers a `POST` request with the following `FormData` payload:
 
     ```JSON FormData_Payload
         "Name": "New folder"
@@ -109,7 +109,7 @@ To enable the above listed features in the **Insert image** tool, you need to sp
         {"Name":"New folder","Size":0,"EntryType":1}
     ```
 
-* [`Destroy()`](/api/kendo.mvc.ui.fluent.editorimagebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorimagebrowsersettingsbuilder_destroy_system_string_system_string_)&mdash;The URL or Action method that handles the image or directory deletion. If not specified, the **Delete** button is not displayed. The **Delete** action triggers a `POST` request with the following `FormData` payload and expects an empty content result as a response:
+* [`Destroy()`](/api/kendo.mvc.ui.fluent/editorimagebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorimagebrowsersettingsbuilder_destroy_system_string_system_string_)&mdash;The URL or Action method that handles the image or directory deletion. If not specified, the **Delete** button is not displayed. The **Delete** action triggers a `POST` request with the following `FormData` payload and expects an empty content result as a response:
 
     ```JSON FormData_Payload
         "Name": "New folder"
@@ -121,7 +121,7 @@ To enable the above listed features in the **Insert image** tool, you need to sp
         []
     ```
 
-* [`Upload()`](/api/kendo.mvc.ui.fluent.editorimagebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorimagebrowsersettingsbuilder_upload_system_string_system_string_)&mdash;The URL or Action method that handles the uploading of new images. If not specified, the **Upload** button is not displayed. The **Upload** action triggers a `POST` request that includes `FormData` with the upload path and the uploaded file (binary). The expected response is a `file` object:
+* [`Upload()`](/api/kendo.mvc.ui.fluent/editorimagebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorimagebrowsersettingsbuilder_upload_system_string_system_string_)&mdash;The URL or Action method that handles the uploading of new images. If not specified, the **Upload** button is not displayed. The **Upload** action triggers a `POST` request that includes `FormData` with the upload path and the uploaded file (binary). The expected response is a `file` object:
 
     ```JSON FormData_Payload
         "path":
@@ -136,7 +136,7 @@ To enable the above listed features in the **Insert image** tool, you need to sp
         }
     ```
 
-* [`Thumbnail()`](/api/kendo.mvc.ui.fluent.editorimagebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorimagebrowsersettingsbuilder_thumbnail_system_string_system_string_)&mdash;The URL or Action method that retrieves the thumbnail version of the image. If not specified, a default image icon is displayed. The action makes a `GET` request for each individual image to display its thumbnail in the image browser dialog. The single request parameter is the `path` to the image. The service is expected to respond with the actual image file for the thumbnail.
+* [`Thumbnail()`](/api/kendo.mvc.ui.fluent/editorimagebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorimagebrowsersettingsbuilder_thumbnail_system_string_system_string_)&mdash;The URL or Action method that retrieves the thumbnail version of the image. If not specified, a default image icon is displayed. The action makes a `GET` request for each individual image to display its thumbnail in the image browser dialog. The single request parameter is the `path` to the image. The service is expected to respond with the actual image file for the thumbnail.
 
 The following example shows the Editor configuration with image browser with enabled CRUD operations and thumbnail generation.
 
@@ -760,11 +760,11 @@ The file browser tool supports the same file management interface as the [image 
 
 To enable the above listed features in the **Insert file** tool, you need to specify the remote endpoints that will handle the file operations, such as `Read`, `Create`, `Upload`, and more, in the `FileBrowser()` configuration. The file browser supports the same CRUD operations as described in the [Advanced Image Browser](#advanced-image-browser) section except the `Thumbnail()` option since general files do not require image previews:
 
-* [`File()`](/api/kendo.mvc.ui.fluent.editorfilebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorfilebrowsersettingsbuilder_file_system_string_system_string_)&mdash;The URL or Action method responsible for serving the original file. The URL can point to a file system or to a service and is parameterized&mdash;the `{0}` placeholder denotes the `path` and `fileName` as received from the `Read()` action. The Editor generates the `href` attribute of the original file when the file is inserted.
-* [`Read()`](/api/kendo.mvc.ui.fluent.editorfilebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorfilebrowsersettingsbuilder_read_system_string_system_string_)&mdash;The URL or Action method that retrieves the predefined list of files and folders when the file browser dialog opens.
-* [`Create()`](/api/kendo.mvc.ui.fluent.editorfilebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorfilebrowsersettingsbuilder_create_system_string_system_string_)&mdash;The URL or Action method that handles the directory creation. If not specified, the **Create folder** button is not displayed.
-* [`Destroy()`](/api/kendo.mvc.ui.fluent.editorfilebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorfilebrowsersettingsbuilder_destroy_system_string_system_string_)&mdash;The URL or Action method that handles the file or directory deletion. If not specified, the **Delete** button is not displayed.
-* [`Upload()`](/api/kendo.mvc.ui.fluent.editorfilebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorfilebrowsersettingsbuilder_upload_system_string_system_string_)&mdash;The URL or Action method that handles the uploading of new files. If not specified, the **Upload** button is not displayed.
+* [`File()`](/api/kendo.mvc.ui.fluent/editorfilebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorfilebrowsersettingsbuilder_file_system_string_system_string_)&mdash;The URL or Action method responsible for serving the original file. The URL can point to a file system or to a service and is parameterized&mdash;the `{0}` placeholder denotes the `path` and `fileName` as received from the `Read()` action. The Editor generates the `href` attribute of the original file when the file is inserted.
+* [`Read()`](/api/kendo.mvc.ui.fluent/editorfilebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorfilebrowsersettingsbuilder_read_system_string_system_string_)&mdash;The URL or Action method that retrieves the predefined list of files and folders when the file browser dialog opens.
+* [`Create()`](/api/kendo.mvc.ui.fluent/editorfilebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorfilebrowsersettingsbuilder_create_system_string_system_string_)&mdash;The URL or Action method that handles the directory creation. If not specified, the **Create folder** button is not displayed.
+* [`Destroy()`](/api/kendo.mvc.ui.fluent/editorfilebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorfilebrowsersettingsbuilder_destroy_system_string_system_string_)&mdash;The URL or Action method that handles the file or directory deletion. If not specified, the **Delete** button is not displayed.
+* [`Upload()`](/api/kendo.mvc.ui.fluent/editorfilebrowsersettingsbuilder#kendo_mvc_ui_fluent_editorfilebrowsersettingsbuilder_upload_system_string_system_string_)&mdash;The URL or Action method that handles the uploading of new files. If not specified, the **Upload** button is not displayed.
 
 For more information on the request and response formats of each CRUD operation, refer to the [Advanced Image Browser](#advanced-image-browser) section.
 
@@ -1385,4 +1385,4 @@ For the complete implementation, refer to the [Editor in Razor Pages example](ht
 ## See Also
 
 * [File and Image Browser by the Editor for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/editor/imagebrowser)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.editorbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/editorbuilder)

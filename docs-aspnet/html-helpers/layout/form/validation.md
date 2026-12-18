@@ -271,4 +271,4 @@ The Form component supports DataAnnotation attributes and will configure the edi
 ## See Also
 
 * [Validation Demo of the Form HtmlHelper for {{ site.framework }}](https://demos.telerik.com/{{ site.platform }}/form/validation)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.formbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/formbuilder-1)

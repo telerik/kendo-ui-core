@@ -89,7 +89,7 @@ private WeatherViewModel GetWeatherData(string city)
 ## See Also
 
 * [Loading Content with AJAX in the TabStrip for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tabstrip/ajax)
-* [Server-Side API of the TabStrip HtmlHelper](/api/kendo.mvc.ui.fluent.tabstripbuilder)
+* [Server-Side API of the TabStrip HtmlHelper](/api/kendo.mvc.ui.fluent/tabstripbuilder)
 {% if site.core %}
-* [Server-Side API of the TabStrip TagHelper](/api/kendo.mvc.taghelpers.tabstriptaghelper)
+* [Server-Side API of the TabStrip TagHelper](/api/kendo.mvc.taghelpers/tabstriptaghelper)
 {% endif %}

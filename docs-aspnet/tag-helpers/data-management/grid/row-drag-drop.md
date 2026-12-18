@@ -157,5 +157,5 @@ The example below demonstrates how to drag and drop the Grid rows by using the k
 ## See Also
 
 * [Basic Usage of the Grid TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/grid/tag-helper)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)
 * [Grid Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid)

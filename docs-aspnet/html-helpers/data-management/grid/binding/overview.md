@@ -117,9 +117,9 @@ See the `Skeleton` loading type in action in the live demo:
 
 ## See Also
 
-* [Server-Side API of the Grid HtmlHelper](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API of the Grid HtmlHelper](/api/kendo.mvc.ui.fluent/gridbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Grid TagHelper](/api/kendo.mvc.taghelpers.gridtaghelper)
+* [Server-Side API of the Grid TagHelper](/api/kendo.mvc.taghelpers/gridtaghelper)
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Local Data Binding by the Grid for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/local-data-binding)

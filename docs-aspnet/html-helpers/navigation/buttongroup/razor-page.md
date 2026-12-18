@@ -75,6 +75,6 @@ public class ButtonGroupIndexModel : PageModel
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the ButtonGroup](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/buttongroup)
-* [Server-Side HtmlHelper API of the ButtonGroup](/api/kendo.mvc.ui.fluent.buttongroupbuilder)
-* [Server-Side TagHelper API of the ButtonGroup](/api/kendo.mvc.taghelpers.buttongrouptaghelper)
+* [Server-Side HtmlHelper API of the ButtonGroup](/api/kendo.mvc.ui.fluent/buttongroupbuilder)
+* [Server-Side TagHelper API of the ButtonGroup](/api/kendo.mvc.taghelpers/buttongrouptaghelper)
 * [Knowledge Base Section](/knowledge-base)

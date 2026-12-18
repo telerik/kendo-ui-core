@@ -294,7 +294,7 @@ For the complete example, visit the [Overview Demo of the AIPrompt component](ht
 
 * [Integration with Microsoft.Extensions.AI]({% slug integration_microsoft_extensions_ai %})
 * [Client-Side API of the AIPrompt](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/aiprompt)
-* [Server-Side API of the AIPrompt HtmlHelper](/api/kendo.mvc.ui.fluent.aipromptbuilder)
+* [Server-Side API of the AIPrompt HtmlHelper](/api/kendo.mvc.ui.fluent/aipromptbuilder)
 {% if site.core %}
-* [Server-Side API of the AIPrompt TagHelper](/api/kendo.mvc.taghelpers.aiprompttaghelper)
+* [Server-Side API of the AIPrompt TagHelper](/api/kendo.mvc.taghelpers/aiprompttaghelper)
 {% endif %}

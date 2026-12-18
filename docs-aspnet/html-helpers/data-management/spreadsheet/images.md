@@ -134,4 +134,4 @@ The Spreadsheet Sheet API exposes a method that allows you to programmatically a
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.spreadsheetbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/spreadsheetbuilder)

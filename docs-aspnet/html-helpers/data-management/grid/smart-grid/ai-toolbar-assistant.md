@@ -14,7 +14,7 @@ The AI Assistant interprets user requests and automatically applies the correspo
 
 ## AI Assistant Tool Basic Setup
 
-> The desired data operations ([`Filterable`](https://www.telerik.com/{{ site.platform }}/documentation/api/kendo.mvc.ui.fluent.gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_filterable), [`Sortable`](https://www.telerik.com/{{ site.platform }}/documentation/api/kendo.mvc.ui.fluent.gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_sortable), [`Groupable`](https://www.telerik.com/{{ site.platform }}/documentation/api/kendo.mvc.ui.fluent.gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_groupable)) must be enabled for the Grid, so that the AI Assistant can perform them on the Grid data.
+> The desired data operations ([`Filterable`](https://www.telerik.com/{{ site.platform }}/documentation/api/kendo/mvc/ui/fluent/gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_filterable), [`Sortable`](https://www.telerik.com/{{ site.platform }}/documentation/api/kendo/mvc/ui/fluent/gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_sortable), [`Groupable`](https://www.telerik.com/{{ site.platform }}/documentation/api/kendo/mvc/ui/fluent/gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_groupable)) must be enabled for the Grid, so that the AI Assistant can perform them on the Grid data.
 
 To configure the Grid's AI Assistant toolbar tool:
 

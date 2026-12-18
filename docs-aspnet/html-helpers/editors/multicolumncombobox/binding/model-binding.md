@@ -167,7 +167,7 @@ You can configure the MultiColumnComboBox to get its data from a remote source b
 ## See Also
 
 * [Basic Usage of the MultiColumnComboBox for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multicolumncombobox/basic-usage)
-* [Server-Side API of the MultiColumnComboBox HtmlHelper](/api/kendo.mvc.ui.fluent.multicolumncomboboxbuilder)
+* [Server-Side API of the MultiColumnComboBox HtmlHelper](/api/kendo.mvc.ui.fluent/multicolumncomboboxbuilder)
 {% if site.core %}
-* [Server-Side API of the MultiColumnComboBox TagHelper](/api/kendo.mvc.taghelpers.multicolumncomboboxtaghelper)
+* [Server-Side API of the MultiColumnComboBox TagHelper](/api/kendo.mvc.taghelpers/multicolumncomboboxtaghelper)
 {% endif %}

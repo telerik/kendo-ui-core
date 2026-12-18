@@ -31,6 +31,10 @@ The Chart Wizard is compliant with the [Section 508 requirements](https://www.se
 
 The Chart Wizard supports the standards for providing accessible web content which are set by the [Web Content Accessibility Guidelines](https://www.w3.org/WAI/standards-guidelines/wcag/). For more information, refer to the [WCAG 2.2 compliance in {{ site.product_short }} ]({% slug overview_accessibility %}#web-content-accessibility-guidelines).
 
+### Test Example
+
+For a live test example, see the [Chart Wizard accessibility demo](https://demos.telerik.com/{{ site.platform }}/accessibility/chartwizard).
+
 ## See Also
 
 * [Keyboard Navigation by the Chart Wizard for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chartwizard/keyboard-navigation)

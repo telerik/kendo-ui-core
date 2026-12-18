@@ -78,4 +78,4 @@ You can configure the Telerik UI ComboBox for Ajax binding to the Northwind **Pr
 {% endif %}    
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.comboboxbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/comboboxbuilder)

@@ -141,8 +141,8 @@ Right-click on a specified table cell of the PropertyGrid to open the context me
 
 ## See Also
 
-* [Server-Side API of the PropertyGrid HtmlHelper](/api/kendo.mvc.ui.fluent.propertygridbuilder-1)
+* [Server-Side API of the PropertyGrid HtmlHelper](/api/kendo.mvc.ui.fluent/propertygridbuilder-1)
 {% if site.core %}
-* [Server-Side API of the PropertyGrid TagHelper](/api/kendo.mvc.taghelpers.propertygridtaghelper)
+* [Server-Side API of the PropertyGrid TagHelper](/api/kendo.mvc.taghelpers/propertygridtaghelper)
 {% endif %}
 * [Client-Side API of the PropertyGrid](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/propertygrid)

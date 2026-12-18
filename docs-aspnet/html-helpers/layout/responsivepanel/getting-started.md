@@ -163,7 +163,7 @@ Also, hide the toggle button with CSS and define a media query to show it when t
 
 ## 4. Handle the Responsive Panel Events
 
-The Responsive Panel exposes [events](/api/kendo.mvc.ui.fluent.responsivepaneleventbuilder) that you can handle and implement a custom logic. In this tutorial, you will use the `Open` event that triggers before the Responsive Panel is opened, get a reference to the nested Menu, and disable the second Menu item.
+The Responsive Panel exposes [events](/api/kendo.mvc.ui.fluent/responsivepaneleventbuilder) that you can handle and implement a custom logic. In this tutorial, you will use the `Open` event that triggers before the Responsive Panel is opened, get a reference to the nested Menu, and disable the second Menu item.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -269,8 +269,8 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Client-Side API of the Responsive Panel](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/responsivepanel)
-* [Server-Side API of the Responsive Panel HtmlHelper](/api/kendo.mvc.ui.fluent.responsivepanelbuilder)
+* [Server-Side API of the Responsive Panel HtmlHelper](/api/kendo.mvc.ui.fluent/responsivepanelbuilder)
 {% if site.core %}
-* [Server-Side API of the Responsive Panel TagHelper](/api/kendo.mvc.taghelpers.responsivepaneltaghelper)
+* [Server-Side API of the Responsive Panel TagHelper](/api/kendo.mvc.taghelpers/responsivepaneltaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

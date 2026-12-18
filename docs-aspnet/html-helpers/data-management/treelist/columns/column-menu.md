@@ -58,4 +58,4 @@ As of {{site.product}} UI R2 SP1 2023, the TreeList's Column Menu provides an op
 ## See Also
 
 * [Column Menu by the TreeList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treelist/column-menu)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/treelistbuilder-1)

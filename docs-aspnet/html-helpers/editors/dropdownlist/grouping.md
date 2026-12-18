@@ -54,4 +54,4 @@ The following example demonstrates how to group the data in the DropDownList by 
 ## See Also
 
 * [Grouping by the DropDownList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdownlist/grouping)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.dropdownlistbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/dropdownlistbuilder)

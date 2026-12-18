@@ -12,7 +12,7 @@ position: 4
 
 The Telerik UI MultiViewCalendar allows the user to select multiple dates by using the multiple-view MultiViewCalendar selection mode.
 
-> As of the 2022 R3 release, the [`Change`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.multiviewcalendareventbuilder#kendo_mvc_ui_fluent_multiviewcalendareventbuilder_change_system_func_system_object_system_object_) event will now be fired only when Selection/Deselection is performed.
+> As of the 2022 R3 release, the [`Change`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/multiviewcalendareventbuilder#kendo_mvc_ui_fluent_multiviewcalendareventbuilder_change_system_func_system_object_system_object_) event will now be fired only when Selection/Deselection is performed.
 
 ```HtmlHelper
     @(Html.Kendo().MultiViewCalendar()
@@ -30,4 +30,4 @@ The Telerik UI MultiViewCalendar allows the user to select multiple dates by usi
 ## See Also
 
 * [Selection in the MultiViewCalendar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multiviewcalendar/selection)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.multiviewcalendarbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/multiviewcalendarbuilder)

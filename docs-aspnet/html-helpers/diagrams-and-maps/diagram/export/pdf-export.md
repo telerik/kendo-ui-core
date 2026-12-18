@@ -148,4 +148,4 @@ To enable PDF export in the Diagram through code, call the [`saveAsPdf`](https:/
 ## See Also
 
 * [PDF Export of the Diagram HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/diagram/pdf-export)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.diagrambuilder-2)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/diagrambuilder-2)

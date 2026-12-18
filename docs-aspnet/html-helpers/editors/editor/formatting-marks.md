@@ -47,7 +47,7 @@ The Space mark `∙` is represented by a small raised dot. This ensures the user
 
 ## Formatting Marks Refresh Delay
 
-The Editor exposes a [`FormattingMarksRefreshDelay`](/api/kendo.mvc.ui.fluent.editorbuilder#kendo_mvc_ui_fluent_editorbuilder_formattingmarksrefreshdelay_system_double_) configuration option allowing you to specify the delay for refreshing the formatting marks. This functionality prevents refreshing the Formatting marks on every key press and improves the Editor performance. The visual effect from this configuration is that the marks will briefly disappear while the user is typing.
+The Editor exposes a [`FormattingMarksRefreshDelay`](/api/kendo.mvc.ui.fluent/editorbuilder#kendo_mvc_ui_fluent_editorbuilder_formattingmarksrefreshdelay_system_double_) configuration option allowing you to specify the delay for refreshing the formatting marks. This functionality prevents refreshing the Formatting marks on every key press and improves the Editor performance. The visual effect from this configuration is that the marks will briefly disappear while the user is typing.
 
 The `FormattingMarksRefreshDelay` accepts a `boolean` value for enabling or disabling the functionality or a `number` value for a specific delay in milliseconds before the formatting marks are refreshed. You can set the value to `false` to fully turn off this behavior.
 
@@ -57,4 +57,4 @@ This feature is useful for performance optimization as the formatting marks are 
 
 * [All Tools of the Editor HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/editor/all-tools)
 * [Custom Tools by the Editor HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/editor/custom-tools)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.editorbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/editorbuilder)

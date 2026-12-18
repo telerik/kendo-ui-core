@@ -185,8 +185,8 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the PopOver for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/popover/api)
 * [Client-Side API of the PopOver](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/popover)
-* [Server-Side API of the PopOver HtmlHelper](/api/kendo.mvc.ui.fluent.popoverbuilder)
+* [Server-Side API of the PopOver HtmlHelper](/api/kendo.mvc.ui.fluent/popoverbuilder)
 {% if site.core %}
-* [Server-Side API of the PopOver TagHelper](/api/kendo.mvc.taghelpers.popovertaghelper)
+* [Server-Side API of the PopOver TagHelper](/api/kendo.mvc.taghelpers/popovertaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

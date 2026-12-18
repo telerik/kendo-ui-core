@@ -149,7 +149,7 @@ The following values are available for the `Rounded` option:
 ## See Also
 
 * [Appearance of the ToggleButton HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/togglebutton/appearance)
-* [ToggleButton Server-Side API](/api/kendo.mvc.ui.fluent.togglebuttonbuilder)
+* [ToggleButton Server-Side API](/api/kendo.mvc.ui.fluent/togglebuttonbuilder)
 * [ToggleButton Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/togglebutton)
 
 

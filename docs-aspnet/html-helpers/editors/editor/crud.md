@@ -458,4 +458,4 @@ Use the same form pattern for `Edit.cshtml`, replacing the submit text with `Sav
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.editorbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/editorbuilder)

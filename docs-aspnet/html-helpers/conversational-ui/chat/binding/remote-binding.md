@@ -329,7 +329,7 @@ Also, you can use a Custom DataSource for more advanced scenarios with schema ma
 
 * [Binding the Chat to Local Data]({% slug htmlhelpers_localbinding_chat %})
 * [Binding the Chat for {{ site.framework }} to Remote Data (Demo)](https://demos.telerik.com/{{ site.platform }}/chat/data-binding)
-* [Server-Side API of the Chat HtmlHelper](/api/kendo.mvc.ui.fluent.chatbuilder)
+* [Server-Side API of the Chat HtmlHelper](/api/kendo.mvc.ui.fluent/chatbuilder)
 {% if site.core %}
-* [Server-Side API of the Chat TagHelper](/api/kendo.mvc.taghelpers.chattaghelper)
+* [Server-Side API of the Chat TagHelper](/api/kendo.mvc.taghelpers/chattaghelper)
 {% endif %}

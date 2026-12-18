@@ -33,4 +33,4 @@ As a result, the appearance of the widget is alternated.
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.datepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/datepickerbuilder)

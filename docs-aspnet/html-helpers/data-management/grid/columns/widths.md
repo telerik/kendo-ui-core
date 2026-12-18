@@ -52,4 +52,4 @@ To remove the misalignment of the columns and headers when the Grid is resized, 
 {% if site.core %}
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
-* [Grid Server-Side API Reference](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Grid Server-Side API Reference](/api/kendo.mvc.ui.fluent/gridbuilder-1)

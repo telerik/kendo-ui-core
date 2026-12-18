@@ -38,4 +38,4 @@ You can access the selected start and end range using the .range() method as dem
 ## See Also
 
 * [Selecting Date Ranges by Using the DateRangePicker (Demo)](https://demos.telerik.com/{{ site.platform }}/daterangepicker/date-range)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.daterangepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/daterangepickerbuilder)

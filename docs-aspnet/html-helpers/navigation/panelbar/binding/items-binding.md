@@ -34,12 +34,12 @@ The following example demonstrates how to configure the PanelBar items using the
 ```
 {% endif %}
 
-> When the `Items` configuration is used, the component generates internally the required [HTML markup used for its initialization](https://www.telerik.com/kendo-jquery-ui/documentation/controls/panelbar/overview#from-html). In this scenario the [`DataBound`](/api/kendo.mvc.ui.fluent.panelbareventbuilder#kendo_mvc_ui_fluent_panelbareventbuilder_databound_system_func_system_object_system_object_) event does not fire.
+> When the `Items` configuration is used, the component generates internally the required [HTML markup used for its initialization](https://www.telerik.com/kendo-jquery-ui/documentation/controls/panelbar/overview#from-html). In this scenario the [`DataBound`](/api/kendo.mvc.ui.fluent/panelbareventbuilder#kendo_mvc_ui_fluent_panelbareventbuilder_databound_system_func_system_object_system_object_) event does not fire.
 
 ## See Also
 
 * [Basic Usage of the PanelBar for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/panelbar)
-* [Server-Side API of the PanelBar HtmlHelper](/api/kendo.mvc.ui.fluent.panelbarbuilder)
+* [Server-Side API of the PanelBar HtmlHelper](/api/kendo.mvc.ui.fluent/panelbarbuilder)
 {% if site.core %}
-* [Server-Side API of the PanelBar TagHelper](/api/kendo.mvc.taghelpers.panelbartaghelper)
+* [Server-Side API of the PanelBar TagHelper](/api/kendo.mvc.taghelpers/panelbartaghelper)
 {% endif %}

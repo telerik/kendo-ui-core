@@ -69,7 +69,7 @@ Use the Stepper HtmlHelper {% if site.core %}or TagHelper{% endif %} to add the 
 
 ## 4. Handle the Stepper Events
 
-The Stepper [exposes various events](/api/kendo.mvc.ui.fluent.steppereventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Activate` and `Select` events of the Stepper.
+The Stepper [exposes various events](/api/kendo.mvc.ui.fluent/steppereventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Activate` and `Select` events of the Stepper.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -172,5 +172,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the Stepper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/stepper/api)
 * [Client-Side API of the Stepper](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/stepper)
-* [Server-Side API of the Stepper](/api/kendo.mvc.ui.fluent.stepperbuilder)
+* [Server-Side API of the Stepper](/api/kendo.mvc.ui.fluent/stepperbuilder)
 * [Knowledge Base Section](/knowledge-base)

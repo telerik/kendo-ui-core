@@ -9,7 +9,7 @@ position: 5
 
 # PivotConfiguratorV2
 
-The [Telerik UI PivotConfiguratorV2 HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent.pivotconfiguratorbuilder) represents an OLAP cube structure.
+The [Telerik UI PivotConfiguratorV2 HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent/pivotconfiguratorbuilder) represents an OLAP cube structure.
 
 The PivotConfiguratorV2 can be used for configuring the column and row dimensions, and the measure fields of the [PivotGridV2](https://demos.telerik.com/{{ site.platform }}/pivotgrid/index). It is a supplementary component which is strongly related to the Telerik UI PivotDataSourceV2 component.
 

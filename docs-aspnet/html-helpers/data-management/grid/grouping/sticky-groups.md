@@ -82,4 +82,4 @@ The sticky groups functionality works with:
 * [Sticky Groups by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/sticky-groups)
 * [Grouping Overview]({% slug htmlhelpers_grid_aspnetcore_grouping %})
 * [Grouping with Aggregates by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/aggregates)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

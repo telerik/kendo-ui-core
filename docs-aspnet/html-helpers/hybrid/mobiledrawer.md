@@ -110,4 +110,4 @@ You can reference a hybrid Drawer instance by using the code from the following 
 
 ## See Also
 
-* [Hybrid DrawerBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.mobiledrawerbuilder)
+* [Hybrid DrawerBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo/mvc/ui/fluent/mobiledrawerbuilder)

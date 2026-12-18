@@ -84,5 +84,5 @@ You can display informative labels for the ProgressBar using one of these option
 ## See Also
 
 * [Custom Label of the ProgressBar for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/progressbar/customlabel)
-* [Server-Side API of the ProgressBar](/api/kendo.mvc.ui.fluent.progressbarbuilder)
+* [Server-Side API of the ProgressBar](/api/kendo.mvc.ui.fluent/progressbarbuilder)
 * [Client-Side API of the ProgressBar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/progressbar)

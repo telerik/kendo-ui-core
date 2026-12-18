@@ -32,4 +32,4 @@ The `PositionMode` option defines the position of the component relative to its 
 ## See Also
 
 * [Positioning of the AppBar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/appbar/position)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.appbarbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/appbarbuilder)

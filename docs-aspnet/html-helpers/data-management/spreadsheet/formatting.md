@@ -1013,4 +1013,4 @@ The Spreadsheet does not support the following options that are otherwise availa
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.spreadsheetbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/spreadsheetbuilder)

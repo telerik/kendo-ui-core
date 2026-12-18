@@ -67,7 +67,7 @@ When selecting a data binding approach for the DropDownTree, evaluate the follow
 
 * [Local Data Binding by the DropDownTree for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdowntree/local-data-binding)
 * [Ajax Data Binding by the DropDownTree for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dropdowntree/remote-data-binding)
-* [Server-Side API of the DropDownTree HtmlHelper](/api/kendo.mvc.ui.fluent.dropdowntreebuilder)
+* [Server-Side API of the DropDownTree HtmlHelper](/api/kendo.mvc.ui.fluent/dropdowntreebuilder)
 {% if site.core %}
-* [Server-Side API of the DropDownTree TagHelper](/api/kendo.mvc.taghelpers.dropdowntreetaghelper)
+* [Server-Side API of the DropDownTree TagHelper](/api/kendo.mvc.taghelpers/dropdowntreetaghelper)
 {% endif %}

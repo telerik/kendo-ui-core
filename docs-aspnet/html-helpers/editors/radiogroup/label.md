@@ -118,4 +118,4 @@ The labels of all radio buttons in the RadioGroup could be rendered before or af
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.radiogroupbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/radiogroupbuilder)

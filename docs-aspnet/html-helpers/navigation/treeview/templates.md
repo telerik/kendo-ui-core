@@ -86,5 +86,5 @@ The following example demonstrates how to display a custom checkbox for each of 
 ## See Also
 
 * [Templates of the {{ site.product }} TreeView (Demo)](https://demos.telerik.com/{{ site.platform }}/treeview/templates)
-* [Server-Side API Reference of the TreeView for {{ site.product }}](/api/kendo.mvc.ui.fluent.treeviewbuilder)
+* [Server-Side API Reference of the TreeView for {{ site.product }}](/api/kendo.mvc.ui.fluent/treeviewbuilder)
 * [Client-Side API Reference of the TreeView for {{ site.product }}](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treeview)

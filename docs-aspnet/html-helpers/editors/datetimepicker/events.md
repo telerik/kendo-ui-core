@@ -9,7 +9,7 @@ position: 16
 
 # Events
 
-You can subscribe to the `Open`, `Close`, and `Change` {% if site.core %}[DateTimePicker events](/api/kendo.mvc.ui.fluent.datetimepickereventbuilder){% else %}[DateTimePicker events](/api/kendo.mvc.ui.fluent.datepickereventbuilderbase){% endif %} and further customize the functionality of the component.
+You can subscribe to the `Open`, `Close`, and `Change` {% if site.core %}[DateTimePicker events](/api/kendo.mvc.ui.fluent/datetimepickereventbuilder){% else %}[DateTimePicker events](/api/kendo.mvc.ui.fluent/datepickereventbuilderbase){% endif %} and further customize the functionality of the component.
 
 For a complete example on basic DateTimePicker events, refer to the [demo on using the events of the DateRangePicker](https://demos.telerik.com/{{ site.platform }}/datetimepicker/events).
 
@@ -92,5 +92,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the DateTimePicker HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/datetimepicker/api)
-* [DateTimePicker Server-Side API](/api/kendo.mvc.ui.fluent.datetimepickerbuilder)
+* [DateTimePicker Server-Side API](/api/kendo.mvc.ui.fluent/datetimepickerbuilder)
 * [DateTimePicker Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/datetimepicker)

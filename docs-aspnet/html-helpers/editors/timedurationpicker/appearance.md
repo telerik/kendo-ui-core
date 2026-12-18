@@ -25,7 +25,7 @@ The Telerik UI TimeDurationPicker for {{ site.framework }} supports the followin
 
 The `Size` option controls how big or small the rendered `input` looks. The structure of the class is `k-input-{size}`.
 
-The following values are available for the [`Size`](/api/kendo.mvc.ui.fluent.timedurationpickerbuilder#kendo_mvc_ui_fluent_timedurationpickerbuilder_size_kendo_mvc_ui_componentsize_) option:
+The following values are available for the [`Size`](/api/kendo.mvc.ui.fluent/timedurationpickerbuilder#kendo_mvc_ui_fluent_timedurationpickerbuilder_size_kendo_mvc_ui_componentsize_) option:
 
 - `Small`
 - `Medium`
@@ -39,7 +39,7 @@ The following values are available for the [`Size`](/api/kendo.mvc.ui.fluent.tim
 
 The `Rounded` option controls the border radius of the rendered `input`. The structure of the class is `k-rounded-{size}`.
 
-The following values are available for the [`Rouned`](/api/kendo.mvc.ui.fluent.timedurationpickerbuilder#kendo_mvc_ui_fluent_timedurationpickerbuilder_rounded_kendo_mvc_ui_rounded_) option:
+The following values are available for the [`Rouned`](/api/kendo.mvc.ui.fluent/timedurationpickerbuilder#kendo_mvc_ui_fluent_timedurationpickerbuilder_rounded_kendo_mvc_ui_rounded_) option:
 
 - `Small` — Small border radius.
 - `Medium` — Medium border radius.
@@ -54,7 +54,7 @@ The following values are available for the [`Rouned`](/api/kendo.mvc.ui.fluent.t
 
 The `FillMode` option controls the way the color is applied to the rendered `input`. The structure of the class is `k-input-{fillMode}`
 
-The following values are available for the [`FillMode`](/api/kendo.mvc.ui.fluent.timedurationpickerbuilder#kendo_mvc_ui_fluent_timedurationpickerbuilder_fillmode_kendo_mvc_ui_fillmode_) option:
+The following values are available for the [`FillMode`](/api/kendo.mvc.ui.fluent/timedurationpickerbuilder#kendo_mvc_ui_fluent_timedurationpickerbuilder_fillmode_kendo_mvc_ui_fillmode_) option:
 
 - `Solid`
 - `Flat`
@@ -71,4 +71,4 @@ To review the rendering of the component, refer to the HTML specifications in th
 ## See Also
 
 * [Using the API of the TimeDurationPicker for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/timedurationpicker/api)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.timedurationpickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/timedurationpickerbuilder)

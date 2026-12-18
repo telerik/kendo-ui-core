@@ -67,7 +67,7 @@ To configure the AutoComplete for local data binding, follow the next steps:
 
 * [Basic Usage of the AutoComplete for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/autocomplete/basic-usage)
 * [Ajax Data Binding]({% slug htmlhelpers_autocomplete_ajaxbinding_aspnetcore %})
-* [Server-Side API of the AutoComplete HtmlHelper](/api/kendo.mvc.ui.fluent.autocompletebuilder)
+* [Server-Side API of the AutoComplete HtmlHelper](/api/kendo.mvc.ui.fluent/autocompletebuilder)
 {% if site.core %}
-* [Server-Side API of the AutoComplete TagHelper](/api/kendo.mvc.taghelpers.autocompletetaghelper)
+* [Server-Side API of the AutoComplete TagHelper](/api/kendo.mvc.taghelpers/autocompletetaghelper)
 {% endif %}

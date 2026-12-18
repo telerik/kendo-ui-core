@@ -214,7 +214,7 @@ To map to a ViewModel on the fly, pass a mapping lambda as a second parameter to
 ## See Also
 
 * [Knowledge Base Section](/knowledge-base)
-* [Server-Side HtmlHelper API](/api/kendo.mvc.ui.fluent.datasourcewidgetbuilder-1)
+* [Server-Side HtmlHelper API](/api/kendo.mvc.ui.fluent/datasourcewidgetbuilder-1)
 {% if site.core %}
-* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers.datasourcetaghelper)
+* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers/datasourcetaghelper)
 {% endif %}

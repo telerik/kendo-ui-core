@@ -9,7 +9,7 @@ position: 4
 
 # Animations
 
-The ActionSheet in [adaptive mode](/api/kendo.mvc.ui.fluent.actionsheetbuilder#kendo_mvc_ui_fluent_actionsheetbuilder_adaptive_system_boolean_) supports opening and closing animations.
+The ActionSheet in [adaptive mode](/api/kendo.mvc.ui.fluent/actionsheetbuilder#kendo_mvc_ui_fluent_actionsheetbuilder_adaptive_system_boolean_) supports opening and closing animations.
 
 By default, the ActionSheet animations are disabled, and the component opens and closes instantly.
 
@@ -63,8 +63,8 @@ The following example demonstrates how to specify animation effects with duratio
 ## See Also
 
 * [Using Animations in the ActionSheet for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/actionsheet/animation)
-* [Server-Side API of the ActionSheet HtmlHelper](/api/kendo.mvc.ui.fluent.actionsheetbuilder)
+* [Server-Side API of the ActionSheet HtmlHelper](/api/kendo.mvc.ui.fluent/actionsheetbuilder)
 {% if site.core %}
-* [Server-Side API of the ActionSheet TagHelper](/api/kendo.mvc.taghelpers.actionsheettaghelper)
+* [Server-Side API of the ActionSheet TagHelper](/api/kendo.mvc.taghelpers/actionsheettaghelper)
 {% endif %}
 * [Client-Side API of the ActionSheet](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/actionsheet)

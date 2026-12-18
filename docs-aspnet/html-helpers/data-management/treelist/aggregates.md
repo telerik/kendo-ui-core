@@ -74,4 +74,4 @@ For a runnable example, refer to the [demo on using aggregate functions in the T
 ## See Also
 
 * [Aggregates by the TreeList HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treelist/aggregates)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/treelistbuilder-1)

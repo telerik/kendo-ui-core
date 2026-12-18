@@ -66,7 +66,7 @@ For the complete project, refer to the [ColorPicker in Razor Pages example](http
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the ColorPicker](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/colorpicker)
-* [Server-Side HtmlHelper API of the ColorPicker](/api/kendo.mvc.ui.fluent.colorpickerbuilder)
-* [Server-Side TagHelper API of the ColorPicker](/api/kendo.mvc.taghelpers.colorpickertaghelper)
+* [Server-Side HtmlHelper API of the ColorPicker](/api/kendo.mvc.ui.fluent/colorpickerbuilder)
+* [Server-Side TagHelper API of the ColorPicker](/api/kendo.mvc.taghelpers/colorpickertaghelper)
 * [Knowledge Base Section](/knowledge-base)
 

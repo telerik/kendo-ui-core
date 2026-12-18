@@ -51,5 +51,5 @@ The following example illustrates how to enable the group functionality
 ## See Also
 
 * [ToggleButton API HtmlHelper (Demo)](https://demos.telerik.com/{{ site.platform }}/togglebutton/api)
-* [Server-Side API of the ToggleButton HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent.togglebuttonbuilder)
+* [Server-Side API of the ToggleButton HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent/togglebuttonbuilder)
 * [JavaScript API Reference of the ToggleButton HtmlHelper for {{ site.framework }}](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/togglebutton)

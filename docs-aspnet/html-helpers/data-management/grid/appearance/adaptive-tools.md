@@ -11,7 +11,7 @@ position: 6
 
 The Telerik UI Grid for {{ site.framework }} supports rendering selected toolbar tools in adaptive mode, starting with version Q2 2025. This feature improves usability on small screens by displaying sorting, filtering, grouping, and editing UI elements in a mobile-friendly ActionSheet.
 
-To enable adaptive mode for the Grid, set the [`AdaptiveMode()`](/api/kendo.mvc.ui.fluent.gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_adaptivemode) configuration option.
+To enable adaptive mode for the Grid, set the [`AdaptiveMode()`](/api/kendo.mvc.ui.fluent/gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_adaptivemode) configuration option.
 
 The tools appear in the ActionSheet automatically on small and medium screen sizes. To ensure that sorting, filtering, and grouping tools work as expected, configure the respective options&mdash;`Sortable()`, `Filterable()`, and `Groupable()`. If the Grid is configured for `Popup` editing, an ActionSheet is displayed for editing or creating records.
 
@@ -459,4 +459,4 @@ To delete a specified record, the user must first select the row, then click the
 {% endif %}
 * [Adaptive Tools Demo](https://demos.telerik.com/{{ site.platform }}/grid/toolbar-tools)
 * [Adaptive Tools Editing Demo](https://demos.telerik.com/{{ site.platform }}/grid/toolbar-editing)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

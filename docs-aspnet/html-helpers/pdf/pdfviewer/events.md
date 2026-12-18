@@ -9,7 +9,7 @@ position: 6
 
 # Events
 
-The Telerik UI PDFViewer for {{ site.framework }} exposes [events](/api/kendo.mvc.ui.fluent.pdfviewerbuilder) that allow you to control and customize the behavior of the UI component.
+The Telerik UI PDFViewer for {{ site.framework }} exposes [events](/api/kendo.mvc.ui.fluent/pdfviewerbuilder) that allow you to control and customize the behavior of the UI component.
 
 For a complete example on basic PDFViewer events, refer to the [demo on using the events of the PDFViewer](https://demos.telerik.com/{{ site.platform }}/pdfviewer/events).
 
@@ -126,5 +126,5 @@ The following example demonstrates how to subscribe to events by a handler name.
 ## See Also
 
 * [Using the API of the PDFViewer HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pdfviewer/api)
-* [PDFViewer Server-Side API](/api/kendo.mvc.ui.fluent.pdfviewerbuilder)
+* [PDFViewer Server-Side API](/api/kendo.mvc.ui.fluent/pdfviewerbuilder)
 * [PDFViewer Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pdfviewer)

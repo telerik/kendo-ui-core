@@ -97,4 +97,4 @@ Another option is to use the `TemplateHandler()` option that returns the desired
 {% if site.core %}
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
-* [Server-Side API](/api/kendo.mvc.ui.fluent.datasourcewidgetbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/datasourcewidgetbuilder-1)

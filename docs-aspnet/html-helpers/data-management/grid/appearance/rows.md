@@ -15,7 +15,7 @@ Control the appearance of Grid rows by [getting rows by model ID](#getting-rows-
 
 To get a table row in the Grid by the ID of the data item:
 
-1. Make sure the [Id field is defined in the model configuration]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.datasourcemodeldescriptorfactory) of the data source of the Grid.
+1. Make sure the [Id field is defined in the model configuration]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/datasourcemodeldescriptorfactory) of the data source of the Grid.
 2. Retrieve the data item, read its UID, and then select the corresponding table row.
 
 ```JS script
@@ -28,7 +28,7 @@ To get a table row in the Grid by the ID of the data item:
 
 You can manually add a table row with a user-friendly message when the DataSource returns no data, for example, after filtering. For more information, see [Row Templates in the Grid HtmlHelper for {{ site.framework }}]({% slug row_templates_aspnetcore_grid %}).
 
-The following example demonstrates how to add a table row in the [`DataBound()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.grideventbuilder#kendo_mvc_ui_fluent_grideventbuilder_databound_system_func_system_object_system_object_) event handler of the Grid.
+The following example demonstrates how to add a table row in the [`DataBound()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/grideventbuilder#kendo_mvc_ui_fluent_grideventbuilder_databound_system_func_system_object_system_object_) event handler of the Grid.
 
 ```HtmlHelper
     @(Html.Kendo().Grid<AspNetCoreGrid.Models.OrderViewModel>()
@@ -95,4 +95,4 @@ Hover is a UI state that improves row visibility, especially across long rows an
 {% endif %}
 * [Using Row Templates in the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/rowtemplate)
 * [Row Templates in the Grid HtmlHelper for {{ site.framework }}]({% slug row_templates_aspnetcore_grid %})
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

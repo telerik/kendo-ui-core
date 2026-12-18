@@ -85,4 +85,4 @@ Deserialization is the process of parsing the HTML string input from the `value(
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.editorbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/editorbuilder)

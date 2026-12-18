@@ -79,4 +79,4 @@ You can also customize the drag-and-drop appearance of the ListBox by using its 
 ## See Also
 
 * [Dragging and Dropping by the ListBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listbox/drag-and-drop)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.listboxbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/listboxbuilder)

@@ -7,9 +7,9 @@ slug: htmlhelpers_datepicker_aspnetcore_validation
 position: 5
 ---
 {% if site.core %}
-    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent.datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_parseformats_system_string_" %}
+    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent/datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_parseformats_system_string_" %}
 {% else %}
-    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent.datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_parseformats_system_collections_generic_ienumerable_" %}
+    {% assign ParseFormats = "/api/kendo.mvc.ui.fluent/datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_parseformats_system_collections_generic_ienumerable_" %}
 {% endif %}
 
 # Validation
@@ -28,4 +28,4 @@ If a non-empty invalid value is replaced with another date, verify the component
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.datepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/datepickerbuilder)

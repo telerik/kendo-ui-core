@@ -88,7 +88,7 @@ The next step is to explicitly declare the Views configuration. The following ex
 
 ## 4. Handle the FlatColorPicker Events
 
-The FlatColorPicker component exposes the Change [event]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.colorpickerbuilder#kendo_mvc_ui_fluent_colorpickerbuilder_events_system_action_) that you can handle and further customize the functionality of the component or other proprietary HTML elements. In this tutorial, you will change the color of another container.
+The FlatColorPicker component exposes the Change [event]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/colorpickerbuilder#kendo_mvc_ui_fluent_colorpickerbuilder_events_system_action_) that you can handle and further customize the functionality of the component or other proprietary HTML elements. In this tutorial, you will change the color of another container.
 
 ```HtmlHelper
     @(Html.Kendo().FlatColorPicker()
@@ -171,5 +171,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the FlatColorPicker for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/flatcolorpicker/api)
 * [Client-Side API of the FlatColorPicker](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/flatcolorpicker)
-* [Server-Side API of the FlatColorPicker for {{ site.framework }}](/api/kendo.mvc.ui.fluent.flatcolorpickerbuilder)
+* [Server-Side API of the FlatColorPicker for {{ site.framework }}](/api/kendo.mvc.ui.fluent/flatcolorpickerbuilder)
 * [Knowledge Base Section](/knowledge-base)

@@ -53,4 +53,4 @@ The {{ site.product }} DateRangePicker allows render an additional button within
 ## See Also
 
 * [Show Other Month Days MultiViewCalendar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/daterangepicker/buttons)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.daterangepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/daterangepickerbuilder)

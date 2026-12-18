@@ -16,7 +16,7 @@ By default, PDF export is enabled when `kendo.all.min.js`, `kendo.web.min.js`, o
 To initiate PDF export by using code, call the [`saveAsPDF`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pivotgrid/methods/saveaspdf) method.
 
 For more information, refer to the following resources:
-* [Configuring the export to PDF](/api/kendo.mvc.ui.fluent.pivotgridbuilder-1)
+* [Configuring the export to PDF](/api/kendo.mvc.ui.fluent/pivotgridbuilder-1)
 * [Exporting the PivotGrid to PDF (demo)](https://demos.telerik.com/{{ site.platform }}/pivotgrid/pdf-export)
 
 To customize the appearance of the exported PDF file, refer to the articles on the [PDF output by the Kendo UI Drawing library](https://www.telerik.com/kendo-jquery-ui/documentation/framework/drawing/pdf-output/overview).
@@ -24,4 +24,4 @@ To customize the appearance of the exported PDF file, refer to the articles on t
 ## See Also
 
 * [PDF Export by the PivotGrid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pivotgrid/pdf-export)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.pivotgridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/pivotgridbuilder-1)

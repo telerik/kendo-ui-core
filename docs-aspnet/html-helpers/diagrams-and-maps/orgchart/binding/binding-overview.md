@@ -59,9 +59,9 @@ When selecting a data binding approach for the OrgChart, evaluate the following 
 
 ## See Also
 
-* [Server-Side API of the OrgChart HtmlHelper](/api/kendo.mvc.ui.fluent.orgchartbuilder-1)
+* [Server-Side API of the OrgChart HtmlHelper](/api/kendo.mvc.ui.fluent/orgchartbuilder-1)
 {% if site.core %}
-* [Server-Side API of the OrgChart TagHelper](/api/kendo.mvc.taghelpers.orgcharttaghelper)
+* [Server-Side API of the OrgChart TagHelper](/api/kendo.mvc.taghelpers/orgcharttaghelper)
 {% endif %}
 * [Remote Data Binding by the OrgChart for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/orgchart/remote-data-binding)
 * [Loading Data on Demand by the OrgChart for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/orgchart/load-on-demand)

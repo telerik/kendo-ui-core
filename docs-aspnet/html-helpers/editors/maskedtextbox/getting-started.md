@@ -190,5 +190,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the MaskedTextBox for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/maskedtextbox/api)
 * [Client-Side API of the MaskedTextBox](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/maskedtextbox)
-* [Server-Side API of the MaskedTextBox](/api/kendo.mvc.ui.fluent.maskedtextboxbuilder)
+* [Server-Side API of the MaskedTextBox](/api/kendo.mvc.ui.fluent/maskedtextboxbuilder)
 * [Knowledge Base Section](/knowledge-base)

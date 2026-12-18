@@ -11,7 +11,7 @@ position: 7
 
 The DatePicker provides options for rendering a column which displays the number of the weeks within the current **Month** view.
 
-To render the week number column, enable the [`WeekNumber`](/api/kendo.mvc.ui.fluent.datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_weeknumber_system_boolean_) property.
+To render the week number column, enable the [`WeekNumber`](/api/kendo.mvc.ui.fluent/datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_weeknumber_system_boolean_) property.
 
 ```HtmlHelper
     @(Html.Kendo().DatePicker()
@@ -31,4 +31,4 @@ To render the week number column, enable the [`WeekNumber`](/api/kendo.mvc.ui.fl
 ## See Also
 
 * [Showing the Week Column in the DatePicker HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/datepicker/week-column)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.datepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/datepickerbuilder)

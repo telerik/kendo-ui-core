@@ -12,7 +12,9 @@ position: 3
 
 This article describes how to use token-based authentication for the Telerik NuGet feed. You will learn how to create and use NuGet API keys to restore Telerik NuGet packages in your Continuous Integration (CI) workflow.
 
-When you need to restore the [Telerik NuGet packages]({% slug nuget_install_aspnetmvc6_aspnetmvc %}#list-of-provided-packages) as part of your CI, using API Keys provides a secure way to authenticate. This method does not require you to provide your Telerik credentials anywhere in the CI workflow. An API key has a limited scope and can be used only with the Telerik NuGet server. If any of your API Keys is compromised, you can quickly delete it and create a new one.
+When you need to restore the [Telerik NuGet packages]({% slug nuget_install_aspnetmvc6_aspnetmvc %}#list-of-provided-packages) from the Telerik NuGet feed as part of your CI, using API Keys provides a secure way to authenticate. This method does not require you to provide your Telerik credentials anywhere in the CI workflow. An API key has a limited scope and can be used only with the Telerik NuGet server. If any of your API Keys is compromised, you can quickly delete it and create a new one.
+
+>tip {{ site.product }} 2026.3.811 and later versions are also available on nuget.org, which does not require NuGet API keys. For more information, see [Choose a Package Source]({% slug nuget_install_aspnetmvc6_aspnetmvc %}#choose-a-package-source).
 
 ## Generating API Keys
 
@@ -101,12 +103,12 @@ To use a [stored API key](#storing-api-keys) with the Telerik NuGet server in yo
 
 ## Complete CI/CD Setup
 
-In a complete CI/CD workflow for {{ site.product }} apps, you typically need to set up two types of authentication:
+In a complete CI/CD workflow for {{ site.product }} apps, you typically need to set up the following types of authentication:
 
-* **NuGet Package Restoration** (covered in this article)&mdash;Use `TELERIK_NUGET_KEY` to authenticate with the Telerik NuGet server and restore packages.
+* **NuGet Package Restoration** (covered in this article)&mdash;Use `TELERIK_NUGET_KEY` to authenticate with the Telerik NuGet server and restore packages. This secret is required if any package in the restore comes from the Telerik NuGet feed. You can omit it only if the whole restore uses other sources, for example, when {{ site.product }} 2026.3.811 or later and all other packages come from nuget.org.
 * **License Activation**&mdash;Use `TELERIK_LICENSE` or `TELERIK_LICENSE_PATH` to activate your Telerik license during build. See [Telerik License Key in CI/CD Environment]({% slug deployment_license_key_aspnetcore %}) for details.
 
-Both secrets are required for a successful CI/CD build.
+The license activation is required for a successful CI/CD build regardless of the package source.
 
 ## See Also
 

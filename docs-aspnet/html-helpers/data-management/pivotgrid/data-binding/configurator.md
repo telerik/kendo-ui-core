@@ -9,7 +9,7 @@ position: 4
 
 # PivotConfigurator Overview
 
-The [Telerik UI PivotConfigurator component for {{ site.framework }}](/api/kendo.mvc.ui.fluent.pivotconfiguratorbuilder) represents an OLAP cube structure.
+The [Telerik UI PivotConfigurator component for {{ site.framework }}](/api/kendo.mvc.ui.fluent/pivotconfiguratorbuilder) represents an OLAP cube structure.
 
 The PivotConfigurator can be used for configuring the column and row dimensions, and the measure fields of the [PivotGrid](https://demos.telerik.com/{{ site.platform }}/pivotgrid/index). It is a supplementary component which is strongly related to the Telerik UI PivotDataSource.
 

@@ -186,5 +186,5 @@ When using DPL Processing in the PdfViewer, the following limitations may be obs
 ## See Also
 
 * [DPL Processing by the PDFViewer HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pdfviewer/dpl-processing)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.pdfviewerbuilder)
-{% if site.core %}* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers.pdfviewertaghelper){% endif %}
+* [Server-Side API](/api/kendo.mvc.ui.fluent/pdfviewerbuilder)
+{% if site.core %}* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers/pdfviewertaghelper){% endif %}

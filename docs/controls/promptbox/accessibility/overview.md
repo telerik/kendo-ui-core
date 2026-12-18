@@ -15,50 +15,32 @@ For more information, refer to [Accessibility in Kendo UI for jQuery]({% slug ov
 
 Out of the box, the Kendo UI for jQuery PromptBox provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The PromptBox is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation]({% slug keyboard_navigation_kendoui_promptbox %}) for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The PromptBox is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-This section lists the selectors, attributes, and behavior patterns supported by the component and its composite elements, if any.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
 
-The PromptBox is an input component designed for AI-assisted interactions. It supports single-line and multi-line text input modes, and integrates with the Speech-to-Text Button component.
+### PromptBox
 
-### Single-line Input
+Root element: `.k-prompt-box`
 
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-prompt-box-singleline .k-prompt-box-input` | `nodeName=input` | Ensures the input field has the proper textbox role. |
-|  | `aria-label` or `aria-labelledby` | Provides an accessible label for the input. Use `aria-label` or associate with a visible label via `aria-labelledby`. |
-|  | `placeholder` | Provides a short hint to the user about the expected input. Should not replace proper labeling. |
+| Attribute | Usage |
+| --------- | ----- |
+| `nodeName="input"` | Ensures the input field has the proper textbox role. |
+| `aria-label` | Provides an accessible label for the single-line input. |
+| `nodeName="textarea"` | Ensures the textarea has the proper textbox role. |
+| `aria-label` | Provides an accessible label for the textarea. |
+| `aria-multiline="true"` | Indicates the textarea supports multiple lines of text. |
+| `nodeName="textarea"` | Ensures the auto-mode textarea has the proper textbox role. |
+| `aria-label` | Provides an accessible label for the auto-mode textarea. |
+| `aria-multiline="true"` | Indicates the auto-mode textarea supports multiple lines of text. |
+| `aria-label` | The send/stop button is labelled to indicate its current action. |
+| `aria-live="polite"` | Announces the change in status of the send/stop button. |
 
-### Multi-line Input
+## Resources
 
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-prompt-box-multiline .k-prompt-box-textarea` | `nodeName=textarea` | Ensures the textarea has the proper textbox role. |
-|  | `aria-label` or `aria-labelledby` | Provides an accessible label for the textarea. Use `aria-label` or associate with a visible label via `aria-labelledby`. |
-|  | `placeholder` | Provides a short hint to the user about the expected input. Should not replace proper labeling. |
-|  | `aria-multiline=true` | Indicates the textarea supports multiple lines of text. |
-
-### Affix Buttons
-
-The PromptBox can have prefix and suffix elements containing buttons and icons.
-
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-prompt-box-affix .k-button` | `role=button` or `nodeName=button` | Buttons in affixes must have appropriate role. |
-|  | `aria-label` | Affix buttons must be properly labelled to describe their function. |
-
-### Send/Stop Button
-
-The primary action button for submitting the prompt or stopping generation.
-
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-prompt-box-affix .k-button:has(.k-svg-i-arrow-up), .k-prompt-box-affix .k-button:has(.k-svg-i-stop)` | `aria-live=polite` | The send button renders the aria-live attribute to announce the change in status. |
-|  | `aria-label` | The send button is labelled to indicate its current action (e.g., 'Send prompt' or 'Stop generating'). |
-
-[SpeechToTextButton accessibility specification]({% slug jquery_speechtotextbutton_accessibility %})
+* [ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/patterns/)
 
 ## Section 508
 
@@ -87,6 +69,12 @@ The PromptBox has been tested with [axe-core](https://github.com/dequelabs/axe-c
 ### Test Example
 
 For a live test example, see the [PromptBox accessibility demo](https://demos.telerik.com/kendo-ui/accessibility/promptbox).
+
+## Nested Components
+
+The PromptBox is an input component designed for AI-assisted interactions. It supports single-line and multi-line text input modes, and integrates with the Speech-to-Text Button component.
+
+[SpeechToTextButton accessibility specification]({% slug jquery_speechtotextbutton_accessibility %})
 
 ## See Also
 

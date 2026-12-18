@@ -9,7 +9,7 @@ position: 6
 
 # Node Click-Move-Click
 
-As of {{site.product}} UI R2 SP1 2023, users can reorder the TreeView's nodes by using the click-move-click functionality. To enable the feature use the [`.DragAndDrop(dd=>dd.ClickMoveClick(true))`](/api/kendo.mvc.ui.fluent.treeviewdraganddropsettingsbuilder#kendo_mvc_ui_fluent_treeviewdraganddropsettingsbuilder_clickmoveclick_system_boolean_) configuration option. To start moving the node, users can click on it, and then click again to place the node in its new position.
+As of {{site.product}} UI R2 SP1 2023, users can reorder the TreeView's nodes by using the click-move-click functionality. To enable the feature use the [`.DragAndDrop(dd=>dd.ClickMoveClick(true))`](/api/kendo.mvc.ui.fluent/treeviewdraganddropsettingsbuilder#kendo_mvc_ui_fluent_treeviewdraganddropsettingsbuilder_clickmoveclick_system_boolean_) configuration option. To start moving the node, users can click on it, and then click again to place the node in its new position.
 
 ```HtmlHelper
     @(Html.Kendo().TreeView()
@@ -78,4 +78,4 @@ The following example demonstrates how to enable the drag-and-drop functionality
 ## See Also
 
 * [Dragging and Dropping in the TreeView HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treeview/dragdrop)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.treeviewbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/treeviewbuilder)

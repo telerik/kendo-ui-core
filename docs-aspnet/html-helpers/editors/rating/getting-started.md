@@ -59,7 +59,7 @@ Use the Rating HtmlHelper {% if site.core %}or TagHelper{% endif %} to configure
 
 ## 3. Handle the Rating Events
 
-The Rating exposes a [`Change` event](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.ratingeventbuilder#kendo_mvc_ui_fluent_ratingeventbuilder_change_system_func_system_object_system_object_) that you can handle and assign specific functions to the component. In this tutorial, you will use the `Change` event to log a message in the browser's console when value of the Rating changes.
+The Rating exposes a [`Change` event](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo/mvc/ui/fluent/ratingeventbuilder#kendo_mvc_ui_fluent_ratingeventbuilder_change_system_func_system_object_system_object_) that you can handle and assign specific functions to the component. In this tutorial, you will use the `Change` event to log a message in the browser's console when value of the Rating changes.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -135,5 +135,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the Rating for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/rating/api)
 * [Client-Side API of the Rating](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/rating)
-* [Server-Side API of the Rating](/api/kendo.mvc.ui.fluent.ratingbuilder)
+* [Server-Side API of the Rating](/api/kendo.mvc.ui.fluent/ratingbuilder)
 * [Knowledge Base Section](/knowledge-base)

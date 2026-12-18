@@ -316,5 +316,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the ComboBox for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/combobox/api)
 * [Client-Side API of the ComboBox](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/combobox)
-* [Server-Side API of the ComboBox](/api/kendo.mvc.ui.fluent.comboboxbuilder)
+* [Server-Side API of the ComboBox](/api/kendo.mvc.ui.fluent/comboboxbuilder)
 * [Knowledge Base Section](/knowledge-base)

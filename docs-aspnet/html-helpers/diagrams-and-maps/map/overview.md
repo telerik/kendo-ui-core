@@ -192,4 +192,4 @@ The following example demonstrates the basic configuration for the Map component
 {% if site.core %}
 * [Basic Usage of the Map TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/map/tag-helper)
 {% endif %}
-* [Server-Side API of the Map for {{ site.framework }}](/api/kendo.mvc.ui.fluent.mapbuilder)
+* [Server-Side API of the Map for {{ site.framework }}](/api/kendo.mvc.ui.fluent/mapbuilder)

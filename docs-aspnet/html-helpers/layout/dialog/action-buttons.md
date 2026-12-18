@@ -411,4 +411,4 @@ The following example demonstrates how to set three action buttons in a Dialog w
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.dialogbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/dialogbuilder)

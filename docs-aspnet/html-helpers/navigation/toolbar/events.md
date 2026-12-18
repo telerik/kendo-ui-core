@@ -9,9 +9,9 @@ position: 7
 
 # Events
 
-You can subscribe to [all ToolBar events](/api/kendo.mvc.ui.fluent.toolbareventbuilder) and then use them to further customize the behavior of the ToolBar.
+You can subscribe to [all ToolBar events](/api/kendo.mvc.ui.fluent/toolbareventbuilder) and then use them to further customize the behavior of the ToolBar.
 
-The example below demonstrates how to use the [`Click` event](/api/kendo.mvc.ui.fluent.toolbareventbuilder#kendo_mvc_ui_fluent_toolbareventbuilder_click_system_func_system_object_system_object_) that the ToolBar triggers when the user clicks on a tool.
+The example below demonstrates how to use the [`Click` event](/api/kendo.mvc.ui.fluent/toolbareventbuilder#kendo_mvc_ui_fluent_toolbareventbuilder_click_system_func_system_object_system_object_) that the ToolBar triggers when the user clicks on a tool.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -71,7 +71,7 @@ The example below demonstrates how to use the [`Click` event](/api/kendo.mvc.ui.
 
 ## Next Steps
 
-* [API for Configuring the ToolBar Events](/api/kendo.mvc.ui.fluent.toolbareventbuilder)
+* [API for Configuring the ToolBar Events](/api/kendo.mvc.ui.fluent/toolbareventbuilder)
 * [Using the ToolBar Events (Demo)](https://demos.telerik.com/{{ site.platform }}/toolbar/events)
 
 ## See Also

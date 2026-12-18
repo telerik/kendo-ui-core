@@ -33,8 +33,8 @@ With regard to its PDF export, the Grid enables you to:
 To enable PDF export:
 
 1. Include the corresponding toolbar command and set the export settings.
-    * [Toolbar configuration](/api/kendo.mvc.ui.fluent.gridtoolbarcommandfactorybase-1#kendo_mvc_ui_fluent_gridtoolbarcommandfactorybase_1_pdf)
-    * [PDF export configuration]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.{{ pdfbuilder }})
+    * [Toolbar configuration](/api/kendo.mvc.ui.fluent/gridtoolbarcommandfactorybase-1#kendo_mvc_ui_fluent_gridtoolbarcommandfactorybase_1_pdf)
+    * [PDF export configuration]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/{{ pdfbuilder }})
 1. Include the Pako Deflate library in the page to enable compression.
 
 > Starting with v2023.3.1115 the Pako library is no longer distributed with the rest of the Kendo UI for jQuery scripts. You must use one of the official distribution channels such as `unpkg` instead.
@@ -82,7 +82,7 @@ The following example demonstrates how to enable the PDF export functionality of
 
 ## Exporting All Pages
 
-By default, the Grid exports only the current page of data. To export all pages, use the [`AllPages()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.{{ pdfbuilder }}#kendo_mvc_ui_fluent_{{ pdfbuilder_anchor }}_allpages_system_boolean_) method.
+By default, the Grid exports only the current page of data. To export all pages, use the [`AllPages()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/{{ pdfbuilder }}#kendo_mvc_ui_fluent_{{ pdfbuilder_anchor }}_allpages_system_boolean_) method.
 
 > When the `AllPages()` method is used with and server paging (Ajax binding default), the Grid will make a `"read"` request for all data. If the data items are too many, the browser may become unresponsive. In such cases, use server-side export.
 
@@ -162,7 +162,7 @@ You can specify a paper size that will be applied to the whole document. The con
 
 ## Specifying Page Templates
 
-The Grid allows you to specify a page [`TemplateId`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.{{ pdfbuilder }}#kendo_mvc_ui_fluent_{{ pdfbuilder_anchor }}_templateid_system_string_) and use the template to position the content, add headers, footers, and other elements. The styling of the exported document is done by using CSS. During the PDF export, the template is positioned in a container with the specified paper size.
+The Grid allows you to specify a page [`TemplateId`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/{{ pdfbuilder }}#kendo_mvc_ui_fluent_{{ pdfbuilder_anchor }}_templateid_system_string_) and use the template to position the content, add headers, footers, and other elements. The styling of the exported document is done by using CSS. During the PDF export, the template is positioned in a container with the specified paper size.
 
 > To use a page template, you have to set the paper size.
 
@@ -257,7 +257,7 @@ The following page template uses the `pageNum` and `totalPages` variables to ren
 
 ## Using Server Proxy
 
-Internet Explorer 9 and Safari do not support the option for saving a file and require the implementation of a [server proxy](https://www.telerik.com/kendo-jquery-ui/documentation/framework/saving-files). To specify the server proxy URL, use the [`ProxyURL()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.{{ pdfbuilder }}#kendo_mvc_ui_fluent_{{ pdfbuilder_anchor }}_proxyurl_system_string_) method.
+Internet Explorer 9 and Safari do not support the option for saving a file and require the implementation of a [server proxy](https://www.telerik.com/kendo-jquery-ui/documentation/framework/saving-files). To specify the server proxy URL, use the [`ProxyURL()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/{{ pdfbuilder }}#kendo_mvc_ui_fluent_{{ pdfbuilder_anchor }}_proxyurl_system_string_) method.
 
 ```HtmlHelper
     @(Html.Kendo().Grid<.ProductViewModel>()
@@ -476,6 +476,6 @@ It is also important to understand the difference between .Hidden() and .Visible
 {% if site.core %}
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)
 * [Rendering and Dimensions of the Grid component for {{ site.framework }}]({% slug width_grid_aspnetcore %})
 * [Adaptive Rendering of the Grid component for {{ site.framework }}]({% slug adaptive_rendering_gridhelper_aspnetcore %})

@@ -80,7 +80,7 @@ In some scenarios, it is required to configure the Window to load dynamic conten
     ```
     {% endif %}
 
-    You can also use another [`.LoadContentFrom()`](/api/kendo.mvc.ui.fluent.windowbuilder#kendo_mvc_ui_fluent_windowbuilder_loadcontentfrom_microsoft_aspnetcore_routing_routevaluedictionary_) overload to pass additional details to the action method returning the Window's content:
+    You can also use another [`.LoadContentFrom()`](/api/kendo.mvc.ui.fluent/windowbuilder#kendo_mvc_ui_fluent_windowbuilder_loadcontentfrom_microsoft_aspnetcore_routing_routevaluedictionary_) overload to pass additional details to the action method returning the Window's content:
 
     ```HtmlHelper
     @(Html.Kendo().Window()
@@ -108,4 +108,4 @@ In some scenarios, it is required to configure the Window to load dynamic conten
 To refresh or change the Window's content on the client, once the Window has been initialized, you can use the [Client-side API of the Window](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/window) and the [refresh method](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/window/methods/refresh).
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.windowbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/windowbuilder)

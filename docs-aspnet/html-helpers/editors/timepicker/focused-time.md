@@ -30,4 +30,4 @@ The following example demonstrates how apply the FocusedTime setting. By default
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.timepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/timepickerbuilder)

@@ -242,7 +242,7 @@ public ActionResult Index()
 ## See Also
 
 * [Local Data Binding by the Gantt for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/gantt/serverbinding)
-* [Server-Side API of the Gantt HtmlHelper](/api/kendo.mvc.ui.fluent.ganttbuilder-2)
+* [Server-Side API of the Gantt HtmlHelper](/api/kendo.mvc.ui.fluent/ganttbuilder-2)
 {% if site.core %}
-* [Server-Side API of the Gantt TagHelper](/api/kendo.mvc.taghelpers.gantttaghelper)
+* [Server-Side API of the Gantt TagHelper](/api/kendo.mvc.taghelpers/gantttaghelper)
 {% endif %}

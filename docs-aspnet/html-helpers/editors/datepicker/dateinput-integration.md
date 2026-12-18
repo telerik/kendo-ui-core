@@ -11,7 +11,7 @@ position: 8
 
 The DatePicker provides integration options with the [{{ site.product }} DateInput]({% slug htmlhelpers_dateinput_aspnetcore %}) for the input element it renders.
 
-To use the DateInput in a DatePicker, enable the [`DateInput`](/api/kendo.mvc.ui.fluent.datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_dateinput_system_boolean_) property of the DatePicker.
+To use the DateInput in a DatePicker, enable the [`DateInput`](/api/kendo.mvc.ui.fluent/datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_dateinput_system_boolean_) property of the DatePicker.
 
 ```HtmlHelper
     @(Html.Kendo().DatePicker()
@@ -31,11 +31,11 @@ To use the DateInput in a DatePicker, enable the [`DateInput`](/api/kendo.mvc.ui
 ```
 {% endif %}
 
-To customize the placeholders of the DateInput use the [`Messages`](/api/kendo.mvc.ui.fluent.datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_messages_system_action_) configuration and set the desired DateInput message. The component also provides the `Format()` option that you can leverage to set the date format, which will be used to parse and format the machine date. Defaults to `CultureInfo.DateTimeFormat.ShortDatePattern`.
+To customize the placeholders of the DateInput use the [`Messages`](/api/kendo.mvc.ui.fluent/datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_messages_system_action_) configuration and set the desired DateInput message. The component also provides the `Format()` option that you can leverage to set the date format, which will be used to parse and format the machine date. Defaults to `CultureInfo.DateTimeFormat.ShortDatePattern`.
 
 ## AutoFill Functionality
 
-With the DateInput integration enabled, you can set the [`AutoFill()`](/api/kendo.mvc.ui.fluent.datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_autofill) option.
+With the DateInput integration enabled, you can set the [`AutoFill()`](/api/kendo.mvc.ui.fluent/datepickerbuilder#kendo_mvc_ui_fluent_datepickerbuilder_autofill) option.
 
 When the `AutoFill` functionality is enabled, you can complete any of the date segments in the DateInput, and when the DatePicker loses focus, the rest of the date will be filled automatically with the corresponding segment of the current date. For example, if the current date is **06 Jul 2023** and you enter only the day portion as **15** and click on another input element, the date will be autofilled to **15 Jul 2023**.
 
@@ -63,4 +63,4 @@ When the `AutoFill` functionality is enabled, you can complete any of the date s
 {% if site.core %}
 * [Basic Usage of the DatePicker TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/datepicker/tag-helper)
 {% endif %}
-* [Server-Side API](/api/kendo.mvc.ui.fluent.datepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/datepickerbuilder)

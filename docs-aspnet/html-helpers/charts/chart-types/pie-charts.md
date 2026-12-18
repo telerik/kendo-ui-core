@@ -176,4 +176,4 @@ The Pie Chart supports the following `ChartSeriesGradient` options:
 {% if site.core %}
 * [Basic Usage of the Pie Chart TagHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pie-charts/tag-helper)
 {% endif %}
-* [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/chartbuilder-1)

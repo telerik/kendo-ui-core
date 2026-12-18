@@ -423,4 +423,4 @@ The following example demonstrates how to consume an OData service.
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.datasourcewidgetbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/datasourcewidgetbuilder-1)

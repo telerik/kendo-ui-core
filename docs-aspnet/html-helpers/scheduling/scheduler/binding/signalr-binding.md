@@ -484,4 +484,4 @@ function onPush(e) {
 
 * [SignalR Binding by the Scheduler HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/scheduler/signalr)
 * [Official Microsoft Documentation on Getting Started with {{ site.framework }} SignalR](https://learn.microsoft.com/en-us/aspnet/signalr/overview/getting-started/)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/schedulerbuilder-1)

@@ -61,4 +61,4 @@ The following example demonstrates how to use the `Headers` option to set a requ
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.datasourcewidgetbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/datasourcewidgetbuilder-1)

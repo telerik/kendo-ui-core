@@ -34,7 +34,7 @@ The [Editor]({% slug htmlhelpers_editor_aspnetcore %}) provides configuration op
 
 ### Grid
 
-The Columns [`.Encoded()`](/api/kendo.mvc.ui.fluent.gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_encoded_system_boolean_) configuration option of the [Grid]({% slug htmlhelpers_grid_aspnetcore_overview %}) helper provides the possibility to display non-encoded HTML value, if set to `false`. {% if site.core %} for the [Grid TagHelper]({% slug htmlhelpers_grid_aspnetcore_overview %}), use the column `encoded` attribute.{% endif %} In such scenarios, it is important to sanitize the values on the server, to ensure only safe HTML is rendered.
+The Columns [`.Encoded()`](/api/kendo.mvc.ui.fluent/gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_encoded_system_boolean_) configuration option of the [Grid]({% slug htmlhelpers_grid_aspnetcore_overview %}) helper provides the possibility to display non-encoded HTML value, if set to `false`. {% if site.core %} for the [Grid TagHelper]({% slug htmlhelpers_grid_aspnetcore_overview %}), use the column `encoded` attribute.{% endif %} In such scenarios, it is important to sanitize the values on the server, to ensure only safe HTML is rendered.
 
 ```HtmlHelper
     @(Html.Kendo().Grid<Kendo.Mvc.Examples.Models.ProductViewModel>()
@@ -63,7 +63,7 @@ The Columns [`.Encoded()`](/api/kendo.mvc.ui.fluent.gridboundcolumnbuilder-1#ken
 
 ### Spreadsheet
 
-When the [`Html()`](/api/kendo.mvc.ui.fluent.spreadsheetsheetrowcellbuilder#kendo_mvc_ui_fluent_spreadsheetsheetrowcellbuilder_html_system_boolean_) configuration option of the [spreadsheet]({% slug htmlhelpers_spreadsheet_aspnetcore %}) is set to `true`, or the client-side [`html` method](https://www.telerik.com/kendo-jquery-ui/documentation/api/spreadsheet/range/methods/html) is used, the user is allowed to input HTML. {% if site.core %} When using the TagHelper implementaion of the component, enable the cell `html` attribute.{% endif %} In such scenarios, it is important to sanitize cell values on the server to ensure only safe html is passed.
+When the [`Html()`](/api/kendo.mvc.ui.fluent/spreadsheetsheetrowcellbuilder#kendo_mvc_ui_fluent_spreadsheetsheetrowcellbuilder_html_system_boolean_) configuration option of the [spreadsheet]({% slug htmlhelpers_spreadsheet_aspnetcore %}) is set to `true`, or the client-side [`html` method](https://www.telerik.com/kendo-jquery-ui/documentation/api/spreadsheet/range/methods/html) is used, the user is allowed to input HTML. {% if site.core %} When using the TagHelper implementaion of the component, enable the cell `html` attribute.{% endif %} In such scenarios, it is important to sanitize cell values on the server to ensure only safe html is passed.
 
 ```HtmlHelper
     @(Html.Kendo().Spreadsheet()
@@ -121,7 +121,7 @@ When the [`Html()`](/api/kendo.mvc.ui.fluent.spreadsheetsheetrowcellbuilder#kend
 
 ### PanelBar
 
-The [PanelBar]({% slug htmlhelpers_panelbar_aspnetcore %}) [`Items`](/api/kendo.mvc.ui.fluent.panelbarbuilder#kendo_mvc_ui_fluent_panelbarbuilder_items_system_action_) configuration option allows the developer to disable the encoding for a particular item. {% if site.core %} for the [panelbar taghelper]({% slug htmlhelpers_panelbar_aspnetcore %}), disable the `encoded` attribute in the `panelbar-item` tag.{% endif %}
+The [PanelBar]({% slug htmlhelpers_panelbar_aspnetcore %}) [`Items`](/api/kendo.mvc.ui.fluent/panelbarbuilder#kendo_mvc_ui_fluent_panelbarbuilder_items_system_action_) configuration option allows the developer to disable the encoding for a particular item. {% if site.core %} for the [panelbar taghelper]({% slug htmlhelpers_panelbar_aspnetcore %}), disable the `encoded` attribute in the `panelbar-item` tag.{% endif %}
 
 ```HtmlHelper
     @(Html.Kendo().PanelBar()
@@ -150,7 +150,7 @@ In such scenarios, the use of HTML for the item text is allowed. The developer s
 
 ### Menu
 
-The [Menu]({% slug htmlhelpers_menu_aspnetcore %}) [`Items`](/api/kendo.mvc.ui.fluent.menubuilder#kendo_mvc_ui_fluent_menubuilder_itemaction_system_action_) configuration option {% if site.core %}or the  `menu-item` tag {% endif %} allows the developer to disable the encoding for a menu item.
+The [Menu]({% slug htmlhelpers_menu_aspnetcore %}) [`Items`](/api/kendo.mvc.ui.fluent/menubuilder#kendo_mvc_ui_fluent_menubuilder_itemaction_system_action_) configuration option {% if site.core %}or the  `menu-item` tag {% endif %} allows the developer to disable the encoding for a menu item.
 
 ```HtmlHelper
     @(Html.Kendo().Menu()

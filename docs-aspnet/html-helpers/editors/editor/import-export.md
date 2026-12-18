@@ -111,12 +111,12 @@ To start using the import and export functionality:
 
     > To send a file to the server, the `Import` tool integrates the [Telerik UI Upload HtmlHelper]({%slug htmlhelpers_upload_aspnetcore %}). You can configure it through the following exposed helper methods:
     >
-    > * [`AllowedExtensions()`](/api/kendo.mvc.ui.fluent.uploadvalidationsettingsbuilder#kendo_mvc_ui_fluent_uploadvalidationsettingsbuilder_allowedextensions_system_string_)
-    > * [`MaxFileSize()`](/api/kendo.mvc.ui.fluent.uploadvalidationsettingsbuilder#kendo_mvc_ui_fluent_uploadvalidationsettingsbuilder_maxfilesize_system_nullable_)
-    > * [`Complete()`](/api/kendo.mvc.ui.fluent.uploadeventbuilder#kendo_mvc_ui_fluent_uploadeventbuilder_complete_system_func_system_object_system_object_)
-    > * [`Progress()`](/api/kendo.mvc.ui.fluent.uploadeventbuilder#kendo_mvc_ui_fluent_uploadeventbuilder_progress_system_func_system_object_system_object_)
-    > * [`Select()`](/api/kendo.mvc.ui.fluent.uploadeventbuilder#kendo_mvc_ui_fluent_uploadeventbuilder_select_system_func_system_object_system_object_)
-    > * [`Success()`](/api/kendo.mvc.ui.fluent.uploadeventbuilder#kendo_mvc_ui_fluent_uploadeventbuilder_success_system_func_system_object_system_object_)
+    > * [`AllowedExtensions()`](/api/kendo.mvc.ui.fluent/uploadvalidationsettingsbuilder#kendo_mvc_ui_fluent_uploadvalidationsettingsbuilder_allowedextensions_system_string_)
+    > * [`MaxFileSize()`](/api/kendo.mvc.ui.fluent/uploadvalidationsettingsbuilder#kendo_mvc_ui_fluent_uploadvalidationsettingsbuilder_maxfilesize_system_nullable_)
+    > * [`Complete()`](/api/kendo.mvc.ui.fluent/uploadeventbuilder#kendo_mvc_ui_fluent_uploadeventbuilder_complete_system_func_system_object_system_object_)
+    > * [`Progress()`](/api/kendo.mvc.ui.fluent/uploadeventbuilder#kendo_mvc_ui_fluent_uploadeventbuilder_progress_system_func_system_object_system_object_)
+    > * [`Select()`](/api/kendo.mvc.ui.fluent/uploadeventbuilder#kendo_mvc_ui_fluent_uploadeventbuilder_select_system_func_system_object_system_object_)
+    > * [`Success()`](/api/kendo.mvc.ui.fluent/uploadeventbuilder#kendo_mvc_ui_fluent_uploadeventbuilder_success_system_func_system_object_system_object_)
 
     ```HtmlHelper
     @(Html.Kendo().Editor()
@@ -261,5 +261,5 @@ using Telerik.Windows.Documents.Flow.FormatProviders.Html;
 ## See Also
 
 * [Document Import and Export by the Editor HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/editor/import-export)
-* [EditorBuilder Server-Side API](/api/kendo.mvc.ui.fluent.editorbuilder)
-* [Editor Server-Side API](/api/kendo.mvc.ui.fluent.editorbuilder)
+* [EditorBuilder Server-Side API](/api/kendo.mvc.ui.fluent/editorbuilder)
+* [Editor Server-Side API](/api/kendo.mvc.ui.fluent/editorbuilder)

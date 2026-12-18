@@ -112,7 +112,7 @@ Use the PanelBar HtmlHelper {% if site.core %}or TagHelper{% endif %} to add the
 
 ## 3. Handle a PanelBar Event
 
-The PanelBar exposes various [events](/api/kendo.mvc.ui.fluent.panelbareventbuilder) that you can handle and further customize the functionality of the component. In this example, you will use the `Select` event, which provides information about the selected item.
+The PanelBar exposes various [events](/api/kendo.mvc.ui.fluent/panelbareventbuilder) that you can handle and further customize the functionality of the component. In this example, you will use the `Select` event, which provides information about the selected item.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI
@@ -232,5 +232,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the PanelBar for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/panelbar/api)
 * [Client-Side API of the PanelBar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/panelbar)
-* [Server-Side API of the PanelBar](/api/kendo.mvc.ui.fluent.panelbarbuilder)
+* [Server-Side API of the PanelBar](/api/kendo.mvc.ui.fluent/panelbarbuilder)
 * [Knowledge Base Section](/knowledge-base)

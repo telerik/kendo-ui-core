@@ -246,6 +246,6 @@ To bind the ComboBox to a property from the `PageModel`, follow the next steps:
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the ComboBox](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/combobox)
-* [Server-Side HtmlHelper API of the ComboBox](/api/kendo.mvc.ui.fluent.comboboxbuilder)
-* [Server-Side TagHelper API of the ComboBox](/api/kendo.mvc.taghelpers.comboboxtaghelper)
+* [Server-Side HtmlHelper API of the ComboBox](/api/kendo.mvc.ui.fluent/comboboxbuilder)
+* [Server-Side TagHelper API of the ComboBox](/api/kendo.mvc.taghelpers/comboboxtaghelper)
 * [Knowledge Base Section](/knowledge-base)

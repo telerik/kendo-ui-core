@@ -57,7 +57,7 @@ Use the DateTimePicker HtmlHelper {% if site.core %}or TagHelper{% endif %} to a
 
 ## 3. Handle the DateTimePicker Events
 
-The DateTimePicker {% if site.core %}[exposes various events](/api/kendo.mvc.ui.fluent.datetimepickereventbuilder){% else %}[exposes various events](/api/kendo.mvc.ui.fluent.datepickereventbuilderbase){% endif %} that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Open`, `Close`, and `Change` events of the DateTimePicker.
+The DateTimePicker {% if site.core %}[exposes various events](/api/kendo.mvc.ui.fluent/datetimepickereventbuilder){% else %}[exposes various events](/api/kendo.mvc.ui.fluent/datepickereventbuilderbase){% endif %} that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Open`, `Close`, and `Change` events of the DateTimePicker.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI
@@ -160,5 +160,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the DateTimePicker for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/datetimepicker/api)
 * [Client-Side API of the DateTimePicker](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/datetimepicker)
-* [Server-Side API of the DateTimePicker](/api/kendo.mvc.ui.fluent.datetimepickerbuilder)
+* [Server-Side API of the DateTimePicker](/api/kendo.mvc.ui.fluent/datetimepickerbuilder)
 * [Knowledge Base Section](/knowledge-base)

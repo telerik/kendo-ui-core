@@ -219,4 +219,4 @@ Use JavaScript helper functions to send GraphQL queries and map response data:
 {% endif %}
 * [GraphQL Binding by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/graphql)
 * [GraphQL Introduction](https://graphql.org/learn/)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

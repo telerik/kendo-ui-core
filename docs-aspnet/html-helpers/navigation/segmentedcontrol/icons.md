@@ -137,5 +137,5 @@ Use `IconClass()` to append one or more CSS class names to the icon element. Thi
 ## See Also
 
 * [SegmentedControl Overview (Demo)](https://demos.telerik.com/{{ site.platform }}/segmentedcontrol/index)
-* [SegmentedControl Server-Side API for {{ site.framework }}](/api/kendo.mvc.ui.fluent.segmentedcontrolbuilder)
+* [SegmentedControl Server-Side API for {{ site.framework }}](/api/kendo.mvc.ui.fluent/segmentedcontrolbuilder)
 * [SegmentedControl Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/segmentedcontrol)

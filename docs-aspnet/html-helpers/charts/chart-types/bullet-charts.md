@@ -146,4 +146,4 @@ The following example demonstrates how to use all three options to customize the
 ## See Also
 
 * [Basic Usage of the Bullet Chart for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/bullet-charts/index)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/chartbuilder-1)

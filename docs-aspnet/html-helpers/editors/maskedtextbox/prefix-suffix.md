@@ -84,5 +84,5 @@ The following example demonstrates how to add a button as a suffix of the Masked
 ## See Also
 
 * [Using the Prefix and Suffix of the MaskedTextBox for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/maskedtextbox/prefix-suffix)
-* [Server-Side API]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.maskedtextboxbuilder)
+* [Server-Side API]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/maskedtextboxbuilder)
 * [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/maskedtextbox)

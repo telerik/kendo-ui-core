@@ -15,7 +15,7 @@ When you enable the horizontal grouping of the Scheduler, the resources (such as
 
 > The `Agenda` view always displays the grouped resources vertically.
 
-To enable the horizontal resources grouping, add the [`Group()`](/api/kendo.mvc.ui.fluent.schedulerbuilder-1#kendo_mvc_ui_fluent_schedulerbuilder_1_group_system_action_) configuration and specify the names of the resources in the [`Resources()`](/api/kendo.mvc.ui.fluent.schedulergroupbuilder#kendo_mvc_ui_fluent_schedulergroupbuilder_resources_system_string_) option. The Scheduler requests and retrieves the data as usual and renders the events based on the grouped resources.
+To enable the horizontal resources grouping, add the [`Group()`](/api/kendo.mvc.ui.fluent/schedulerbuilder-1#kendo_mvc_ui_fluent_schedulerbuilder_1_group_system_action_) configuration and specify the names of the resources in the [`Resources()`](/api/kendo.mvc.ui.fluent/schedulergroupbuilder#kendo_mvc_ui_fluent_schedulergroupbuilder_resources_system_string_) option. The Scheduler requests and retrieves the data as usual and renders the events based on the grouped resources.
 
 ```HtmlHelper
     @(Html.Kendo().Scheduler<MeetingViewModel>()
@@ -70,8 +70,8 @@ To enable the horizontal resources grouping, add the [`Group()`](/api/kendo.mvc.
 ## See Also
 
 * [Horizontal Grouping by the Scheduler for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/scheduler/resources-grouping-horizontal)
-* [Server-Side API of the Scheduler HtmlHelper](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)
+* [Server-Side API of the Scheduler HtmlHelper](/api/kendo.mvc.ui.fluent/schedulerbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Scheduler TagHelper](/api/kendo.mvc.taghelpers.schedulertaghelper)
+* [Server-Side API of the Scheduler TagHelper](/api/kendo.mvc.taghelpers/schedulertaghelper)
 {% endif %}
 * [Client-Side API of the Scheduler](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/scheduler)

@@ -132,9 +132,9 @@ The supported values include:
 
 ## See Also
 
-* [Server-Side API of the PromptBox HtmlHelper](/api/kendo.mvc.ui.fluent.promptboxbuilder)
+* [Server-Side API of the PromptBox HtmlHelper](/api/kendo.mvc.ui.fluent/promptboxbuilder)
 {% if site.core %}
-* [Server-Side API of the PromptBox TagHelper](/api/kendo.mvc.taghelpers.promptboxtaghelper)
+* [Server-Side API of the PromptBox TagHelper](/api/kendo.mvc.taghelpers/promptboxtaghelper)
 {% endif %}
 * [JavaScript API Reference of the PromptBox](/api/ui/promptbox)
 * [PromptBox Adornments]({% slug htmlhelpers_promptbox_adornments_aspnetcore %})

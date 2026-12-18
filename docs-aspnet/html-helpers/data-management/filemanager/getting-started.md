@@ -377,5 +377,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the FileManager for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/filemanager/api)
 * [FileManager Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/filemanager)
-* [FileManager Server-Side API](/api/kendo.mvc.ui.fluent.filemanagerbuilder)
+* [FileManager Server-Side API](/api/kendo.mvc.ui.fluent/filemanagerbuilder)
 * [Knowledge Base Section](/knowledge-base)

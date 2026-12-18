@@ -19,7 +19,7 @@ This article describes how to seamlessly integrate and configure the Telerik UI 
 
 To configure the CRUD operations of the TaskBoard DataSource within a Razor Pages application, follow the next steps:
 
-1. Specify the `Read`, `Create`, `Update`, and `Destroy` options of the `DataSource` and [`Columns`](/api/kendo.mvc.ui.fluent.taskboardbuilder-2#kendo_mvc_ui_fluent_taskboardbuilder_2_columns_system_action_) configurations for the tasks and columns. The URL in each of these options must refer to the method name in the `PageModel`.
+1. Specify the `Read`, `Create`, `Update`, and `Destroy` options of the `DataSource` and [`Columns`](/api/kendo.mvc.ui.fluent/taskboardbuilder-2#kendo_mvc_ui_fluent_taskboardbuilder_2_columns_system_action_) configurations for the tasks and columns. The URL in each of these options must refer to the method name in the `PageModel`.
 
     ```HtmlHelper
         @page
@@ -303,6 +303,6 @@ To configure the CRUD operations of the TaskBoard DataSource within a Razor Page
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the TaskBoard](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/taskboard)
-* [Server-Side HtmlHelper API of the TaskBoard](/api/kendo.mvc.ui.fluent.taskboardbuilder-2)
-* [Server-Side TagHelper API of the TaskBoard](/api/kendo.mvc.taghelpers.taskboardtaghelper)
+* [Server-Side HtmlHelper API of the TaskBoard](/api/kendo.mvc.ui.fluent/taskboardbuilder-2)
+* [Server-Side TagHelper API of the TaskBoard](/api/kendo.mvc.taghelpers/taskboardtaghelper)
 * [Knowledge Base Section](/knowledge-base)

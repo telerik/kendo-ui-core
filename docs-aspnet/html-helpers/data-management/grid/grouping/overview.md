@@ -13,7 +13,7 @@ By default, the grouping functionality of the Telerik UI Grid for {{ site.framew
 
 For a runnable example, refer to the [demo on using aggregates in the Grid](https://demos.telerik.com/{{ site.platform }}/grid/aggregates).
 
-To control grouping in the Grid, use the [`Groupable()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_groupable) method.
+To control grouping in the Grid, use the [`Groupable()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_groupable) method.
 
 ```HtmlHelper
     @(Html.Kendo().Grid<Kendo.Mvc.Examples.Models.CustomerViewModel>()
@@ -62,4 +62,4 @@ You can also render groups by setting group expressions in the DataSource of the
 {% endif %}
 * [Sticky Groups]({% slug htmlhelpers_grid_aspnetcore_sticky_groups %})
 * [Grouping with Aggregates by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/aggregates)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

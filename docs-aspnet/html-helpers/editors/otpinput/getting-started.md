@@ -222,9 +222,9 @@ You can reference the OTPInput instances that you have created and build on top 
 ## See Also
 
 * [Using the API of the OTPInput for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/otpinput/api)
-* [Server-Side API of the OTPInput HtmlHelper](/api/kendo.mvc.ui.fluent.otpinputbuilder)
+* [Server-Side API of the OTPInput HtmlHelper](/api/kendo.mvc.ui.fluent/otpinputbuilder)
 {% if site.core %}
-* [Server-Side API of the OTPInput TagHelper](/api/kendo.mvc.taghelpers.otpinputtaghelper)
+* [Server-Side API of the OTPInput TagHelper](/api/kendo.mvc.taghelpers/otpinputtaghelper)
 {% endif %}
 * [Client-Side API of the OTPInput](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/otpinput)
 * [Knowledge Base Section](/knowledge-base)

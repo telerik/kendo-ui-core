@@ -68,5 +68,5 @@ The following example demonstrates how to specify which fields to include in the
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)
 * [Knowledge Base Section](/knowledge-base)

@@ -382,5 +382,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [DataSource for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/datasource)
 * [DataSource client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/datasource)
-* [DataSource server-side API](/api/kendo.mvc.ui.fluent.datasourcewidgetbuilder-1)
+* [DataSource server-side API](/api/kendo.mvc.ui.fluent/datasourcewidgetbuilder-1)
 * [Knowledge Base Section](/knowledge-base)

@@ -187,4 +187,4 @@ Implementing custom views is demonstrated in the [Implementing Custom Views]({% 
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/schedulerbuilder-1)

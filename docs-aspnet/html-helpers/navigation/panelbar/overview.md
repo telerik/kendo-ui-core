@@ -140,7 +140,7 @@ The following example demonstrates the basic configuration of the PanelBar.
 
 * [Using the API of the PanelBar HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/panelbar/api)
 * [PanelBar Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/panelbar)
-* [PanelBarBuilder Server-Side API]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.panelbarbuilder)
-* [PanelBar Server-Side API](/api/kendo.mvc.ui.fluent.panelbarbuilder)
+* [PanelBarBuilder Server-Side API]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/panelbarbuilder)
+* [PanelBar Server-Side API](/api/kendo.mvc.ui.fluent/panelbarbuilder)
 * [Knowledge Base Section](/knowledge-base)
 

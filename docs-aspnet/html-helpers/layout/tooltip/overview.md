@@ -114,4 +114,4 @@ To reference an existing Tooltip instance, use the [`jQuery.data()`](https://api
 {% endif %}
 * [Using the API of the Tooltip HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tooltip/api)
 * [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/tooltip)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.tooltipbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/tooltipbuilder)

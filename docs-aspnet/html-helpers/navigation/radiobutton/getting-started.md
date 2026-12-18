@@ -191,5 +191,5 @@ You can continue experimenting with the code sample above by running it in the T
 * [Basic Usage of the RadioButton for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/radiobutton)
 * [Changing the Appearance of the RadioButton for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/radiobutton/appearance)
 * [Client-Side API of the RadioButton](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/radiobutton)
-* [Server-Side API of the RadioButton](/api/kendo.mvc.ui.fluent.radiobuttonbuilder)
+* [Server-Side API of the RadioButton](/api/kendo.mvc.ui.fluent/radiobuttonbuilder)
 * [Knowledge Base Section](/knowledge-base)

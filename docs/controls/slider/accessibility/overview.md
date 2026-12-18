@@ -17,40 +17,39 @@ The Slider is accessible by screen readers and provides WAI-ARIA, Section 508, W
 
 Out of the box, the Kendo UI for jQuery Slider provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The Slider is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation](#keyboard-navigation) for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The Slider is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-This section lists the selectors, attributes, and behavior patterns supported by the component and its composite elements, if any.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
 
-### Slider Drag Handle
+### Slider
 
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-draghandle` | `role=slider` | Sets the proper role for Slider. |
-|  | `aria-label` or `aria-labelledby` or `title` | The Slider needs an accessible name to be assigned to it. |
-|  | `aria-valuetext` | Specifies the text that would be announced based on the currently selected value in the Slider. |
-|  | `aria-readonly=true` | Attribute is rendered only when the Slider is readonly. |
-|  | `aria-invalid=true` | Attribute is rendered only when the Slider is in form and announces the valid state of the component. |
-|  | `tabindex=0` | The element must be focusable. |
-| `.k-draghandle:not(.k-hsv-draghandle)` | `aria-valuenow` | Specifies the currently selected value in the Slider. |
-|  | `aria-valuemin` | Specifies the minimum available value in the Slider. |
-|  | `aria-valuemax` | Specifies the maximum available value in the Slider. |
-| `.k-slider-vertical .k-draghandle` | `aria-orientation=vertical` | Present only when slider is vertical. |
-| `.k-disabled .k-draghandle` | `aria-disabled=true` | Attribute is rendered only when the Slider is disabled. |
+Root element: `.k-slider`
 
-> Note that using an `<a>` element for `role="slider"` is not allowed.
-
-### Slider Buttons
-
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-slider .k-button-decrease, .k-slider .k-button-increase` | `aria-hidden=true` | Hides the decrease/increase button elements and all their children from assistive technologies. |
-|  | `tabindex=-1` | Excludes the decorative decrease/increase buttons from the natural tab order of the page. |
+| Attribute | Usage |
+| --------- | ----- |
+| `role="slider"` | Sets the proper role for Slider. |
+| `aria-label` or `aria-labelledby` or `title` | The Slider needs an accessible name to be assigned to it. |
+| `aria-invalid="true"` | Rendered only when the Slider is in a form and announces the invalid state. |
+| `aria-valuenow` | Specifies the currently selected value in the Slider. |
+| `aria-valuemin` | Specifies the minimum available value in the Slider. |
+| `aria-valuemax` | Specifies the maximum available value in the Slider. |
+| `aria-valuetext` | Specifies a human-readable text alternative to the numeric value. Provided by consuming applications. |
+| `tabindex="0"` | The element must be focusable. Disabled sliders are removed from tab order. |
+| `aria-orientation="vertical"` | Present only when slider is vertical. |
+| `aria-disabled="true"` | Rendered only when the Slider is disabled. |
+| `aria-readonly="true"` | Rendered only when the Slider is readonly. Readonly sliders remain focusable but their value cannot be changed. |
+| `tabindex="-1"` | Excludes the buttons from the natural tab order. Keyboard users use arrow keys on the drag handle. |
+| `title` | Provides a tooltip describing the button action (e.g., "Decrease" or "Increase"). |
+| `aria-hidden="true"` | Hides the tick list from assistive technologies. Tick values are redundant with the drag handle value attributes. |
+| `role="presentation"` | Removes semantic meaning from individual tick elements. Ticks are visual-only markers. |
+| `title` | Represents the value associated with the respective tick. |
 
 ## Resources
 
-[WAI-ARIA specification for slider](https://www.w3.org/TR/wai-aria-1.2/#slider)
+* [WAI-ARIA specification for slider](https://www.w3.org/TR/wai-aria-1.2/#slider)
+* [WCAG 4.1.2 Name, Role, Value — slider must have accessible name and value](https://www.w3.org/WAI/WCAG22/Understanding/name-role-value.html)
 
 ## Section 508
 

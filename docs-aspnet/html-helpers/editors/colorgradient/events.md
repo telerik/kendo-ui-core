@@ -9,7 +9,7 @@ position: 4
 
 # Events
 
-The Telerik UI ColorGradient for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent.colorgradienteventbuilder) that allow you to control and customize the behavior of the component.
+The Telerik UI ColorGradient for {{ site.framework }} exposes multiple [events](/api/kendo.mvc.ui.fluent/colorgradienteventbuilder) that allow you to control and customize the behavior of the component.
 
 For a complete example of the basic ColorGradient events, refer to the [demo on using the events of the ColorGradient](https://demos.telerik.com/{{ site.platform }}/colorgradient/events).
 
@@ -95,5 +95,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the ColorGradient HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/colorgradient/api)
-* [Server-Side API of the ColorGradient](/api/kendo.mvc.ui.fluent.colorgradientbuilder)
+* [Server-Side API of the ColorGradient](/api/kendo.mvc.ui.fluent/colorgradientbuilder)
 * [Client-Side API of the ColorGradient](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/colorgradient)

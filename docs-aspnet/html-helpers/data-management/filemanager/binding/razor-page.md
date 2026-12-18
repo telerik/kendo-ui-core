@@ -186,7 +186,7 @@ For the complete project, refer to the [FileManager in Razor Pages example](http
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the FileManager](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/filemanager)
-* [Server-Side HtmlHelper API of the FileManager](/api/kendo.mvc.ui.fluent.filemanagerbuilder)
-* [Server-Side TagHelper API of the FileManager](/api/kendo.mvc.taghelpers.filemanagertaghelper)
+* [Server-Side HtmlHelper API of the FileManager](/api/kendo.mvc.ui.fluent/filemanagerbuilder)
+* [Server-Side TagHelper API of the FileManager](/api/kendo.mvc.taghelpers/filemanagertaghelper)
 * [Knowledge Base Section](/knowledge-base)
 

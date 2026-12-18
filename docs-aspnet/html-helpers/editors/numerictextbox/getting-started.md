@@ -104,7 +104,7 @@ Use the NumericTextBox HtmlHelper {% if site.core %}or TagHelper{% endif %} to a
 
 ## 3. Configure the Displayed Values
 
-The NumericTextBox provides a [variety of methods](/api/kendo.mvc.ui.fluent.numerictextboxbuilder-1) that allow you to configure its values. In this tutorial, you will perform the following configuration:
+The NumericTextBox provides a [variety of methods](/api/kendo.mvc.ui.fluent/numerictextboxbuilder-1) that allow you to configure its values. In this tutorial, you will perform the following configuration:
 
 * To specify the number format for the control when it isn't focused, use the `Format()` method.
 * To define what is the accepted minimal value, use the `Min()` method.
@@ -284,5 +284,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the NumericTextBox for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/numerictextbox/api)
 * [NumericTextBox client-side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/numerictextbox)
-* [NumericTextBox server-side API](/api/kendo.mvc.ui.fluent.numerictextboxbuilder-1)
+* [NumericTextBox server-side API](/api/kendo.mvc.ui.fluent/numerictextboxbuilder-1)
 * [Knowledge Base Section](/knowledge-base)

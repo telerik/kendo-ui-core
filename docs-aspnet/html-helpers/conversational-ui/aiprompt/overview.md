@@ -160,8 +160,8 @@ The AIPrompt provides options for configuring its views, toolbar items, and appe
 ## See Also
 
 * [Using the API of the AIPrompt for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/aiprompt/api)
-* [Server-Side API of the AIPrompt HtmlHelper](/api/kendo.mvc.ui.fluent.aipromptbuilder)
+* [Server-Side API of the AIPrompt HtmlHelper](/api/kendo.mvc.ui.fluent/aipromptbuilder)
 {% if site.core %}
-* [Server-Side API of the AIPrompt TagHelper](/api/kendo.mvc.taghelpers.aiprompttaghelper)
+* [Server-Side API of the AIPrompt TagHelper](/api/kendo.mvc.taghelpers/aiprompttaghelper)
 {% endif %}
 * [Client-Side API of the AIPrompt](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/aiprompt)

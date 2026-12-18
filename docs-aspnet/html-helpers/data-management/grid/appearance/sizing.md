@@ -11,7 +11,7 @@ position: 7
 
 Use the sizing feature to make the Telerik UI for {{ site.framework }} Data Grid more compact. Smaller paddings and element sizes let the Grid render more data in the same space.
 
-To increase or decrease the size of the Grid, utilize its [`Size`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_size_kendo_mvc_ui_componentsize_) configuration.
+To increase or decrease the size of the Grid, utilize its [`Size`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_size_kendo_mvc_ui_componentsize_) configuration.
 
 >note Changing the `Size` property affects Grid building blocks such as tables, buttons, inputs, and dropdowns.
 

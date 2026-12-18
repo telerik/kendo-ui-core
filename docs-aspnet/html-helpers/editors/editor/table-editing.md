@@ -163,4 +163,4 @@ The **Accessibility** tab provides the following options:
 ## See Also
 
 * [Table Editing of the Editor HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/editor/table-editing)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.editorbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/editorbuilder)

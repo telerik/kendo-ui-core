@@ -135,5 +135,5 @@ You can implement a custom layout for the Switch by using the available [Sass va
 
 * [Components Appearance Overview]({% slug components_rendering_overview %})
 * [Appearance of the Switch HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/switch/appearance)
-* [Switch Server-Side API](/api/kendo.mvc.ui.fluent.switchbuilder)
+* [Switch Server-Side API](/api/kendo.mvc.ui.fluent/switchbuilder)
 * [Switch Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/switch)

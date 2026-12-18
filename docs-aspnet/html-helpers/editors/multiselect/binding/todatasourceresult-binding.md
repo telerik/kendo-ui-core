@@ -70,4 +70,4 @@ You can configure the Telerik UI MultiSelect to use a custom DataSource and, in 
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.multiselectbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/multiselectbuilder)

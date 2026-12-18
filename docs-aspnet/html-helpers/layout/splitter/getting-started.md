@@ -221,5 +221,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the Splitter for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/splitter/api)
 * [Client-Side API of the Splitter](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/splitter)
-* [Server-Side API of the Splitter](/api/kendo.mvc.ui.fluent.splitterbuilder)
+* [Server-Side API of the Splitter](/api/kendo.mvc.ui.fluent/splitterbuilder)
 * [Knowledge Base Section](/knowledge-base)

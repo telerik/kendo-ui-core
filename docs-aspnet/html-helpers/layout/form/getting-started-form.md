@@ -206,7 +206,7 @@ public ActionResult Index(){
 
 * Adapt the Form to the scenario at hand by configuring a `Hint` to inform the user of the expected input or mark optional fields with the `Optional` property of the `Label` configuration.
 * Set the `EditorTemplateHandler` to add a [Custom Editor]({{ site.product_url }}/documentation/html-helpers/layout/form/items#custom-editor) to a field on the client-side.
-* Subscribe to the [`Events`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.formeventbuilder) of the Component.
+* Subscribe to the [`Events`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/formeventbuilder) of the Component.
 * Use JavaScript to handle the Editor template and the `Events`.  
 
 ```HtmlHelper
@@ -349,5 +349,5 @@ Referencing existing component instances allows you to build on top of their con
 
 * [Using the API of the Form for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/form/api)
 * [Client-Side API of the Form](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/form)
-* [Server-Side API of the Form](/api/kendo.mvc.ui.fluent.formbuilder-1)
+* [Server-Side API of the Form](/api/kendo.mvc.ui.fluent/formbuilder-1)
 * [Knowledge Base Section](/knowledge-base)

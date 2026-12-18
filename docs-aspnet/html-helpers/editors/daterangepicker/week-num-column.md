@@ -11,7 +11,7 @@ position: 8
 
 The DateRangePicker provides options for rendering a column which displays the number of the weeks within the current **Month** view.
 
-To render the week number column, set the [`WeekNumber`](/api/kendo.mvc.ui.fluent.daterangepickerbuilder#kendo_mvc_ui_fluent_daterangepickerbuilder_weeknumber_system_boolean_) property to `true`.
+To render the week number column, set the [`WeekNumber`](/api/kendo.mvc.ui.fluent/daterangepickerbuilder#kendo_mvc_ui_fluent_daterangepickerbuilder_weeknumber_system_boolean_) property to `true`.
 
 ```HtmlHelper
     @(Html.Kendo().DateRangePicker()
@@ -31,4 +31,4 @@ To render the week number column, set the [`WeekNumber`](/api/kendo.mvc.ui.fluen
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.daterangepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/daterangepickerbuilder)

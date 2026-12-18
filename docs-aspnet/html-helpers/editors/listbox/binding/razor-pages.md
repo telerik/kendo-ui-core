@@ -240,6 +240,6 @@ To bind the ListBox to a property from the `PageModel`, follow the next steps:
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the ListBox](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/listbox)
-* [Server-Side HtmlHelper API of the ListBox](/api/kendo.mvc.ui.fluent.listboxbuilder)
-* [Server-Side TagHelper API of the ListBox](/api/kendo.mvc.taghelpers.listboxtaghelper)
+* [Server-Side HtmlHelper API of the ListBox](/api/kendo.mvc.ui.fluent/listboxbuilder)
+* [Server-Side TagHelper API of the ListBox](/api/kendo.mvc.taghelpers/listboxtaghelper)
 * [Knowledge Base Section](/knowledge-base)

@@ -434,4 +434,4 @@ public ActionResult Orders_Destroy([DataSourceRequest] DataSourceRequest request
 ## See Also
 
 * [Editing by the ListView HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listview/editing)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.listviewbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/listviewbuilder-1)

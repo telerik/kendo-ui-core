@@ -56,9 +56,9 @@ The [Chat component has been completely redesigned](slug:htmlhelpers_chat_aspnet
 
 | Old                            | New                              |
 | -----------                    | -----------                      |
-| `ActionClick`    | [`SuggestionClick`](/api/kendo.mvc.ui.fluent.chateventbuilder#kendo_mvc_ui_fluent_chateventbuilder_suggestionclick_system_func_system_object_system_object_) and [`FileMenuAction`](/api/kendo.mvc.ui.fluent.chateventbuilder#kendo_mvc_ui_fluent_chateventbuilder_filemenuaction_system_func_system_object_system_object_) |
-| `Post` | [`SendMessage`](/api/kendo.mvc.ui.fluent.chateventbuilder#kendo_mvc_ui_fluent_chateventbuilder_sendmessage_system_func_system_object_system_object_) |
-| `TypingStart` and `TypingEnd` | [`Input`](/api/kendo.mvc.ui.fluent.chateventbuilder#kendo_mvc_ui_fluent_chateventbuilder_input_system_func_system_object_system_object_) |
+| `ActionClick`    | [`SuggestionClick`](/api/kendo.mvc.ui.fluent/chateventbuilder#kendo_mvc_ui_fluent_chateventbuilder_suggestionclick_system_func_system_object_system_object_) and [`FileMenuAction`](/api/kendo.mvc.ui.fluent/chateventbuilder#kendo_mvc_ui_fluent_chateventbuilder_filemenuaction_system_func_system_object_system_object_) |
+| `Post` | [`SendMessage`](/api/kendo.mvc.ui.fluent/chateventbuilder#kendo_mvc_ui_fluent_chateventbuilder_sendmessage_system_func_system_object_system_object_) |
+| `TypingStart` and `TypingEnd` | [`Input`](/api/kendo.mvc.ui.fluent/chateventbuilder#kendo_mvc_ui_fluent_chateventbuilder_input_system_func_system_object_system_object_) |
 | `ToolClick` | No longer available. |
 
 {% if site.core %}
@@ -87,7 +87,7 @@ The ActionSheet's action buttons now accept enums for the `FillMode`, `Rounded`,
 
 ### AIPrompt
 
-* The `ShowOutputRating()` option of the AIPrompt HtmlHelper {% if site.core %} and `show-output-rating` attribute of AIPrompt TagHelper{% endif %} is deprecated. Use [`OutputActions()`](/api/kendo.mvc.ui.fluent.aipromptbuilder#kendo_mvc_ui_fluent_aipromptbuilder_outputactionsactionaipromptoutputactionfactory) configuration option that is more flexible.
+* The `ShowOutputRating()` option of the AIPrompt HtmlHelper {% if site.core %} and `show-output-rating` attribute of AIPrompt TagHelper{% endif %} is deprecated. Use [`OutputActions()`](/api/kendo.mvc.ui.fluent/aipromptbuilder#kendo_mvc_ui_fluent_aipromptbuilder_outputactionsactionaipromptoutputactionfactory) configuration option that is more flexible.
 * The `OutputRatingChange` event is deprecated. Use `OutputAction` instead.
 * The `OutputCopy` event is deprecated. Use `OutputAction` event instead.
 * The `k-prompt-suggestion` class on the `role='listitem'` element has been replaced with the `k-suggestion` class.
@@ -135,7 +135,7 @@ With the Q2 2025 release, {{ site.product }} support for .NET 6 has been dropped
 
 ### PopOver
 
-The [`IconClass()`](/api/kendo.mvc.ui.fluent.popoveractionbuilder#kendo_mvc_ui_fluent_popoveractionbuilder_iconclass_system_string_) option of the PopOver HtmlHelper and the [`icon-class`](/api/kendo.mvc.taghelpers/popoveractiontaghelper#attributes) attribute of the PopOver TagHelper now expect a `string` instead of a JavaScript handler or a template delegate (`System.Func<Object,Object>`).
+The [`IconClass()`](/api/kendo.mvc.ui.fluent/popoveractionbuilder#kendo_mvc_ui_fluent_popoveractionbuilder_iconclass_system_string_) option of the PopOver HtmlHelper and the [`icon-class`](/api/kendo.mvc.taghelpers/popoveractiontaghelper#attributes) attribute of the PopOver TagHelper now expect a `string` instead of a JavaScript handler or a template delegate (`System.Func<Object,Object>`).
 
 ```HtmlHelper
     <span id="target">Hover</span>
@@ -210,9 +210,9 @@ The `Telerik.Zip` library will continue to be shipped as a standalone library.
 The [responsive behavior]({% slug responsive_pager_aspnet%}) of the Pager has been enhanced, which introduces the following changes:
 
 * The Pager's sizing is no longer based on breakpoints. Instead, the optimized responsive behavior renders as many elements as possible within the available space.
-* `Input` Type&mdash;When the [`Input()`](/api/kendo.mvc.ui.fluent.pagerbuilder#kendo_mvc_ui_fluent_pagerbuilder_input_system_boolean_) option of the Pager is enabled, the TextBox next to the navigation arrows is replaced with a NumericTextBox, and the numeric page number buttons are no longer rendered.
+* `Input` Type&mdash;When the [`Input()`](/api/kendo.mvc.ui.fluent/pagerbuilder#kendo_mvc_ui_fluent_pagerbuilder_input_system_boolean_) option of the Pager is enabled, the TextBox next to the navigation arrows is replaced with a NumericTextBox, and the numeric page number buttons are no longer rendered.
 * Page Selection&mdash;The page selection drop-down has been replaced with a NumericTextBox for improved user interaction.
-* `NumbersSelectLabel()` Property&mdash;The [`NumbersSelectLabel()`](/api/kendo.mvc.ui.fluent.pagermessagessettingsbuilder#kendo_mvc_ui_fluent_pagermessagessettingsbuilder_numbersselectlabel_system_string_) option in the `Messages()` configuration has been removed as it is no longer needed with the replacement of the page selection drop-down.
+* `NumbersSelectLabel()` Property&mdash;The [`NumbersSelectLabel()`](/api/kendo.mvc.ui.fluent/pagermessagessettingsbuilder#kendo_mvc_ui_fluent_pagermessagessettingsbuilder_numbersselectlabel_system_string_) option in the `Messages()` configuration has been removed as it is no longer needed with the replacement of the page selection drop-down.
 
 > These changes to the Pager affect all components that use a built-in pager, including the Grid, PDFViewer, and other data management components.
 

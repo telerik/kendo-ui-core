@@ -238,4 +238,4 @@ You can implement model binding both with [local](#items-method) and [remote dat
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.checkboxgroupbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/checkboxgroupbuilder)

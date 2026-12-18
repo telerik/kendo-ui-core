@@ -89,4 +89,4 @@ You can define the `Checkboxes` configuration option by:
 ## See Also
 
 * [Checkboxes in the TreeView HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treeview/checkboxes)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.treeviewbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/treeviewbuilder)

@@ -11,25 +11,24 @@ position: 1
 
 Out of the box, the {{ site.product }} Window provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The Window is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation](#keyboard-navigation) for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The Window is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-This section lists the selectors, attributes, and behavior patterns supported by the component and its composite elements, if any.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
 
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-window:not(.k-dialog)` | `role=dialog` | Announces the dialog role of the component. |
-|  | `aria-labelledby=.k-window-title id` | Associate the title of the dialog. |
-| `.k-overlay + .k-window` | `aria-modal=true` | Announces that the dialog is modal. Attribute is added only when the dialog is modal. |
+### Window
 
-Action buttons follow the **Button** specification.
+Root element: `.k-window`
 
-[Button accessibility specification]({% slug htmlhelpers_button_accessibility %})
+| Attribute | Usage |
+| --------- | ----- |
+| `role="dialog"` | Announces the dialog role of the component. |
+| `aria-labelledby` | Associate the title of the dialog. |
 
 ## Resources
 
-[ARIA practices Modal Dialog Example](https://www.w3.org/WAI/ARIA/apg/example-index/dialog-modal/dialog)
+* [ARIA practices Modal Dialog Example](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/examples/dialog/)
 
 ## Section 508
 

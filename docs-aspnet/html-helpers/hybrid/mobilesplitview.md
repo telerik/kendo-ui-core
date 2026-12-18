@@ -117,4 +117,4 @@ You can reference a hybrid SplitView instance by using the [`jQuery.data()`](htt
 
 ## See Also
 
-* [Hybrid SplitViewBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.mobilesplitviewbuilder)
+* [Hybrid SplitViewBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo/mvc/ui/fluent/mobilesplitviewbuilder)

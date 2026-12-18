@@ -287,7 +287,7 @@ The following example demonstrates how to customize the default appearance of th
 ## See Also
 
 * [Customizing the Chat by using Templates]({% slug htmlhelpers_templates_chat %})
-* [Server-Side API of the Chat HtmlHelper](/api/kendo.mvc.ui.fluent.chatbuilder)
+* [Server-Side API of the Chat HtmlHelper](/api/kendo.mvc.ui.fluent/chatbuilder)
 {% if site.core %}
-* [Server-Side API of the Chat TagHelper](/api/kendo.mvc.taghelpers.chattaghelper)
+* [Server-Side API of the Chat TagHelper](/api/kendo.mvc.taghelpers/chattaghelper)
 {% endif %}

@@ -332,6 +332,6 @@ For the complete project, refer to the [Gantt in Razor Pages example](https://gi
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the Gantt](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/gantt)
-* [Server-Side HtmlHelper API of the Gantt](/api/kendo.mvc.ui.fluent.ganttbuilder-2)
-* [Server-Side TagHelper API of the Gantt](/api/kendo.mvc.taghelpers.gantttaghelper)
+* [Server-Side HtmlHelper API of the Gantt](/api/kendo.mvc.ui.fluent/ganttbuilder-2)
+* [Server-Side TagHelper API of the Gantt](/api/kendo.mvc.taghelpers/gantttaghelper)
 * [Knowledge Base Section](/knowledge-base)

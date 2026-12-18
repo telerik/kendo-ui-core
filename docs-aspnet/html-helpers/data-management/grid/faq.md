@@ -14,7 +14,7 @@ This article lists some of the most frequently asked questions when working with
 
 ## How can I display HTML in Grid columns?
 
-By default, the Telerik UI Grid for {{ site.framework }} encodes the HTML entities that are included in its data. To prevent this, call the [`Encoded`](/api/kendo.mvc.ui.fluent.gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_format_system_string_) method and pass `false` as its argument.
+By default, the Telerik UI Grid for {{ site.framework }} encodes the HTML entities that are included in its data. To prevent this, call the [`Encoded`](/api/kendo.mvc.ui.fluent/gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_format_system_string_) method and pass `false` as its argument.
 
 ```HtmlHelper
     columns.Bound(o => o.Description).Encoded(false);
@@ -50,7 +50,7 @@ By default, the Telerik UI Grid for {{ site.framework }} encodes the HTML entiti
           )
     ```
 
-Here is another example that shows how to set the server-side detail template of the Grid through the [DetailTemplate()](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_detailtemplate_system_func_system_object_system_object_) option:
+Here is another example that shows how to set the server-side detail template of the Grid through the [DetailTemplate()](https://www.telerik.com/aspnet-mvc/documentation/api/kendo/mvc/ui/fluent/gridbuilder-1#kendo_mvc_ui_fluent_gridbuilder_1_detailtemplate_system_func_system_object_system_object_) option:
 
 ```HtmlHelper
     @model IEnumerable<Product>
@@ -344,7 +344,7 @@ The following example demonstrates how to add a Kendo UI Menu inside a Grid colu
 
 ## How can I change the format of bound columns?
 
-Use the [`Format`](/api/kendo.mvc.ui.fluent.gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_format_system_string_) method. the value should be a valid [`number`](https://www.telerik.com/kendo-jquery-ui/documentation/api/kendo#standard-number-formats) or [`date`](https://www.telerik.com/kendo-jquery-ui/documentation/api/kendo#standard-date-formats) format.
+Use the [`Format`](/api/kendo.mvc.ui.fluent/gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_format_system_string_) method. the value should be a valid [`number`](https://www.telerik.com/kendo-jquery-ui/documentation/api/kendo#standard-number-formats) or [`date`](https://www.telerik.com/kendo-jquery-ui/documentation/api/kendo#standard-date-formats) format.
 
 The following example demonstrates how to specify the format of a bound column.
 
@@ -917,4 +917,4 @@ function onEdit(args) {
 * [Basic Usage of the Grid TagHelper for ASP.NET Core (Demo)](https://demos.telerik.com/aspnet-core/grid/tag-helper)
 {% endif %}
 * [Using the API of the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/api)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

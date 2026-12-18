@@ -121,6 +121,6 @@ For the complete project, refer to the [Chart in Razor Pages example](https://gi
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the Chart](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/chart)
-* [Server-Side HtmlHelper API of the Chart](/api/kendo.mvc.ui.fluent.chartbuilder-1)
-* [Server-Side TagHelper API of the Chart](/api/kendo.mvc.taghelpers.charttaghelper)
+* [Server-Side HtmlHelper API of the Chart](/api/kendo.mvc.ui.fluent/chartbuilder-1)
+* [Server-Side TagHelper API of the Chart](/api/kendo.mvc.taghelpers/charttaghelper)
 * [Knowledge Base Section](/knowledge-base)

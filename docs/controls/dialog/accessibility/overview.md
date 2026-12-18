@@ -15,30 +15,26 @@ The Dialog is accessible by screen readers and provides WAI-ARIA, Section 508, W
 
 Out of the box, the Kendo UI for jQuery Dialog provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The Dialog is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation](#keyboard-navigation) for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The Dialog is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-This section lists the selectors, attributes, and behavior patterns supported by the component and its composite elements, if any.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
 
-### Dialog component
+### Dialog
 
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-dialog` | `role=dialog` | Announces the dialog role of the component. |
-|  | `aria-labelledby=.k-dialog-titlebar id` | Associate the title of the dialog. |
-|  | `aria-describedby=.k-dialog-content id` | Associate the dialog content to the wrap element. |
-| `.k-overlay + .k-dialog` | `aria-modal=true` | Announces that the dialog is modal. Attribute is added only when the dialog is modal. |
+Root element: `.k-dialog`
 
-### Predefined dialogs
-
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-dialog.k-prompt,.k-dialog.k-alert,.k-dialog.k-confirm` | `role=alertdialog` | Announces the dialog role of the component. |
+| Attribute | Usage |
+| --------- | ----- |
+| `role="dialog"` or `role="alertdialog"` | Announces the dialog or alertdialog role of the component. |
+| `aria-labelledby` | Associate the title of the dialog. |
+| `aria-describedby` | Associate the dialog content to the wrap element. |
+| `aria-modal="true"` | Announces that the dialog is modal. Attribute is added only when the dialog is modal. |
 
 ## Resources
 
-[ARIA practices Modal Dialog Example](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/examples/dialog/)
+* [ARIA practices Modal Dialog Example](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/examples/dialog/)
 
 ## Section 508
 

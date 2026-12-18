@@ -57,7 +57,7 @@ Use the Chip HtmlHelper {% if site.core %}or TagHelper{% endif %} to add the com
 
 ## 3. Add an Icon
 
-You can display an icon in the Chip by configuring the [`Icon`](/api/kendo.mvc.ui.fluent.chipbuilder#kendo_mvc_ui_fluent_chipbuilder_icon_system_string_) option. for more information about the variety of the icons supported by the chip, refer to the article on [customizing the chip]({% slug htmlhelpers_chip_aspnetcore_customization %}).
+You can display an icon in the Chip by configuring the [`Icon`](/api/kendo.mvc.ui.fluent/chipbuilder#kendo_mvc_ui_fluent_chipbuilder_icon_system_string_) option. for more information about the variety of the icons supported by the chip, refer to the article on [customizing the chip]({% slug htmlhelpers_chip_aspnetcore_customization %}).
 
 ```HtmlHelper
      @(Html.Kendo().Chip()
@@ -77,7 +77,7 @@ You can display an icon in the Chip by configuring the [`Icon`](/api/kendo.mvc.u
 
 ## 4. Add a Label  
 
-To display a label on the Chip, use the [`Label`](/api/kendo.mvc.ui.fluent.chipbuilder#kendo_mvc_ui_fluent_chipbuilder_label_system_string_) option.
+To display a label on the Chip, use the [`Label`](/api/kendo.mvc.ui.fluent/chipbuilder#kendo_mvc_ui_fluent_chipbuilder_label_system_string_) option.
 
 ```HtmlHelper
      @(Html.Kendo().Chip()
@@ -106,5 +106,5 @@ To display a label on the Chip, use the [`Label`](/api/kendo.mvc.ui.fluent.chipb
 
 * [Using the API of the Chip for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chip/api)
 * [Client-Side API of the Chip HtmlHelper for {{ site.framework }}](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chip)
-* [Server-Side API of the Chip HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent.chipbuilder)
+* [Server-Side API of the Chip HtmlHelper for {{ site.framework }}](/api/kendo.mvc.ui.fluent/chipbuilder)
 * [Knowledge Base Section](/knowledge-base)

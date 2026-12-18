@@ -79,7 +79,7 @@ The following example demonstrates how to change the TreeView animations.
 ## See Also
 
 * [Animation Effects TreeView (Demo)](https://demos.telerik.com/{{ site.platform }}/treeview/animation)
-* [Server-Side API Reference of the TreeView for {{ site.product }}](/api/kendo.mvc.ui.fluent.treeviewbuilder)
+* [Server-Side API Reference of the TreeView for {{ site.product }}](/api/kendo.mvc.ui.fluent/treeviewbuilder)
 * [Client-Side API Reference of the TreeView](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treeview)
 
 

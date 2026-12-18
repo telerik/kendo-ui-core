@@ -11,19 +11,27 @@ position: 1
 
 Out of the box, the {{ site.product }} ToggleButton provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The ToggleButton is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation](#keyboard-navigation) for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The ToggleButton is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-This section lists the selectors, attributes, and behavior patterns supported by the component and its composite elements, if any.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
 
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-button` | `aria-pressed=true/false` | Announced the toggle behaviour of the button. |
+### ToggleButton
+
+Root element: `.k-button`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `role="button"` | The button role is implicit from the native `<button>` element. |
+| `aria-label` | Required for icon-only buttons that have no visible text. |
+| `disabled` | Rendered when the button is disabled. |
+| `aria-pressed="true"` or `aria-pressed="false"` | Indicates the pressed state; "true" when selected, "false" otherwise. |
+| `aria-disabled="true"` | Announces as disabled to AT while keeping it in the tab sequence. |
 
 ## Resources
 
-[ARIA practices Button pattern](https://www.w3.org/WAI/ARIA/apg/patterns/button/)
+* [WAI-ARIA Authoring Practices: Button Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/button/)
 
 ## Section 508
 

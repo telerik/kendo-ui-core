@@ -89,4 +89,4 @@ You can reference a hybrid Switch instance by using the [`jQuery.data()`](http:/
 
 ## See Also
 
-* [Hybrid SwitchBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.mobileswitchbuilder)
+* [Hybrid SwitchBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo/mvc/ui/fluent/mobileswitchbuilder)

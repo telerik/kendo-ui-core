@@ -22,4 +22,4 @@ For more information on using localization and right-to-left languages with {{ s
 * [RTL Support by the MaskedTextBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/maskedtextbox/right-to-left-support)
 * [Globalization by the MaskedTextBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/maskedtextbox/globalization)
 * [Globalization in {{ site.product }}]({% slug overview_globalization_core %})
-* [Server-Side API](/api/kendo.mvc.ui.fluent.maskedtextboxbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/maskedtextboxbuilder)

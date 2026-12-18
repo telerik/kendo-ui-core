@@ -43,6 +43,6 @@ Hierarchical Grids are fast when the records for the child Grids in the `DetailT
 {% if site.core %}
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)
 * [Rendering and Dimensions of the Grid component for {{ site.framework }}]({{ site.product_url }}/documentation/html-helpers/data-management/grid/appearance/width)
 * [Adaptive Rendering of the Grid component for {{ site.framework }}]({{ site.product_url }}/documentation/html-helpers/data-management/grid/appearance/adaptive)

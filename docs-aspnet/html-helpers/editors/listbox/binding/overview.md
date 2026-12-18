@@ -67,7 +67,7 @@ When selecting a data binding approach for the ListBox, evaluate the following f
 
 ## See Also
 
-* [Server-Side API of the ListBox HtmlHelper](/api/kendo.mvc.ui.fluent.listboxbuilder)
+* [Server-Side API of the ListBox HtmlHelper](/api/kendo.mvc.ui.fluent/listboxbuilder)
 {% if site.core %}
-* [Server-Side API of the ListBox TagHelper](/api/kendo.mvc.taghelpers.listboxtaghelper)
+* [Server-Side API of the ListBox TagHelper](/api/kendo.mvc.taghelpers/listboxtaghelper)
 {% endif %}

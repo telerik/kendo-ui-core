@@ -880,4 +880,4 @@ To enable batch editing in an ASP.NET MVC environment:
 {% else %}
 * [Official Microsoft Documentation on Getting Started with {{ site.framework }} OData-v4](https://learn.microsoft.com/en-us/aspnet/web-api/overview/odata-support-in-aspnet-web-api/odata-v4/create-an-odata-v4-endpoint)
 {% endif %}
-* [Grid Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Grid Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

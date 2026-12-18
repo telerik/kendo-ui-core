@@ -17,43 +17,47 @@ The OrgChart is accessible by screen readers and provides WAI-ARIA, Section 508,
 
 Out of the box, the Kendo UI for jQuery OrgChart provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The OrgChart is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the [keyboard navigation](#keyboard-navigation) for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The OrgChart is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
-This section lists the selectors, attributes, and behavior patterns supported by the component and its composite elements, if any.
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
 
-The `OrgChart` component represents a tree structure and allows editing of its items.
+### OrgChart
 
-| Selector | Attribute | Usage |
-| -------- | --------- | ----- |
-| `.k-orgchart-level-1` | `role=tree` | The root `div` element of the OrgChart. Contains all its top level items. |
-|  | `aria-orientation=horizontal` | Specifies the orientation of the OrgChart tree. |
-| `.k-orgchart-group:not(.k-orgchart-level-1)` | `role=group` | The element that wraps child nodes. |
-| `.k-orgchart-card` | `role=treeitem` | The card (node) representing the treeitem in the hierarchical structure. |
-|  | `aria-level` | Announces the level of the tree node item. The value of level is number-based(>=1). |
-|  | `aria-keyshortcuts=Enter` | Announces the that the edit menu of the OrgChart can be activated via the Enter key. |
-| `.k-orgchart-card[aria-owns]` | `aria-expanded=true/false` | Present when a node has subitems. Announces the expanded state of the node. It is true when expanded, and false when collapsed. |
-| `.k-orgchart-card[aria-expanded]` | `aria-owns` | Present when a node has subitems. The value of the attribute is the id of the group element containing the current node children |
-| `.k-orgchart-card.k-focus` | `aria-selected=true` | Announces the selected (focused) item in the OrgChart. |
-| `.k-orgchart-card:not(.k-focus)` | `aria-selected=false` | Announces the not selected (focused) items in the OrgChart. |
-| `.k-avatar-image img` | `alt` | Describes the avatar image of an item. Normally contains the name of the person/function represented by the item. |
-| `.k-orgchart-card-menu` | `role=button` | Specifies the menu icon of the item is a button. |
-|  | `aria-label=Edit menu` | Provides an accessible name for the edit button, as it does not contain text. |
-|  | `tabindex=-1` | The Edit menu button must not be part of the page tab sequence. |
-| `.k-orgchart-button` | `role=button` or `nodeName=button` | Specifies the expand/collapse element of the OrgChart as a button. |
-|  | `aria-label` | Provides an accessible name for the expand/collapse button, as it does not contain text. |
-|  | `tabindex=-1` | The expand/collapse button must not be part of the page tab sequence. |
+Root element: `.k-orgchart`
 
-The edit popup of the OrgChart should implement the specification of the Window component with a Form component in it.
+| Attribute | Usage |
+| --------- | ----- |
+| `role="tree"` | The root div element of the OrgChart. Contains all its top level items. |
+| `aria-orientation="horizontal"` | Specifies the orientation of the OrgChart tree. |
+| `role="group"` | The element that groups nodes visually with a title and expand/collapse button. |
+| `role="presentation"` | The node container must not break the tree-treeitem relationship. |
+| `role="treeitem"` | The node wrapper representing the treeitem in the hierarchical structure. |
+| `aria-level` | Announces the level of the tree node item. The value of level is number-based (>=1). |
+| `aria-keyshortcuts="Enter"` | Announces that the edit menu of the OrgChart can be activated via the Enter key. |
+| `aria-expanded="true"` or `aria-expanded="false"` | Present when a node has subitems. Announces the expanded state of the node. |
+| `aria-owns` | Present when a node has subitems. The value is the id of the group containing child nodes. |
+| `aria-selected="true"` | Announces the selected (focused) item in the OrgChart. |
+| `aria-selected="false"` | Announces the not selected (focused) items in the OrgChart. |
+| `role="button"` | Specifies the menu icon of the item is a button. |
+| `aria-label="Edit menu"` | Provides an accessible name for the edit button. |
+| `tabindex="-1"` | The Edit menu button must not be part of the page tab sequence. |
+| `role="presentation"` | The expand/collapse button is decorative. |
+| `aria-hidden="true"` | Hides the button from assistive technology. |
+| `tabindex="-1"` | The expand/collapse button must not be part of the page tab sequence. |
 
-[Window accessibility specification]({% slug jquery_window_accessibility %})
+### OrgChart Group
 
-[Form accessibility specification]({% slug jquery_form_accessibility %})
+Root element: `.k-orgchart-group`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `role="tree"` | Applied when level=1. |
 
 ## Resources
 
-[ARIA practices File Directory Treeview Example](https://www.w3.org/WAI/ARIA/apg/example-index/treeview/treeview-1/treeview-1a.html)
+* [ARIA practices File Directory Treeview Example](https://www.w3.org/WAI/ARIA/apg/example-index/treeview/treeview-1/treeview-1a.html)
 
 ## Section 508
 

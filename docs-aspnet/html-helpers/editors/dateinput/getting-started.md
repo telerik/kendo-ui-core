@@ -123,6 +123,6 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the DateInput for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/dateinput/api)
 * [Client-Side API of the DateInput](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/dateinput)
-* [Server-Side API of the DateInput](/api/kendo.mvc.ui.fluent.dateinputbuilder)
+* [Server-Side API of the DateInput](/api/kendo.mvc.ui.fluent/dateinputbuilder)
 * [Knowledge Base Section](/knowledge-base)
 

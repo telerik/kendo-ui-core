@@ -176,9 +176,9 @@ The following example demonstrates how to initialize the TaskBoard.
 
 * [Using the API of the TaskBoard for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/taskboard/api)
 * [Client-side API of the TaskBoard](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/taskboard)
-* [Server-Side HtmlHelper API of the TaskBoard](/api/kendo.mvc.ui.fluent.taskboardbuilder-2)
+* [Server-Side HtmlHelper API of the TaskBoard](/api/kendo.mvc.ui.fluent/taskboardbuilder-2)
 {% if site.core %}
-* [Server-Side TagHelper API of the TaskBoard](/api/kendo.mvc.taghelpers.taskboardtaghelper)
+* [Server-Side TagHelper API of the TaskBoard](/api/kendo.mvc.taghelpers/taskboardtaghelper)
 * [Forum Discussions](https://www.telerik.com/forums/aspnet-core-ui?tagId=1735)
 {% else %}
 * [Forum Discussions](https://www.telerik.com/forums/aspnet-mvc?tagId=1736)

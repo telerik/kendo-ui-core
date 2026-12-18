@@ -15,7 +15,7 @@ As the Telerik NuGet server requires authentication, the first step is to obtain
 
 #add-nuget-feed
 
-In this tutorial, you will use the [Telerik NuGet feed]({% slug nuget_install_aspnetmvc6_aspnetmvc%}) to download the {{ site.product_short }} components. This NuGet feed is private and requires you to authenticate with a NuGet API key.
+To install a {{ site.product_short }} version that is older than 2026.3.811, use the [Telerik NuGet feed]({% slug nuget_install_aspnetmvc6_aspnetmvc%}). This NuGet feed is private and requires you to authenticate with a NuGet API key.
 
 To generate your NuGet API key:
 

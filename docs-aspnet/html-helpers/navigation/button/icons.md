@@ -100,4 +100,4 @@ Image icons are applied by using the `ImageUrl()` method and are displayed as an
 ## See Also
 
 * [Adding Images to the Button HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/button/images)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.buttonbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/buttonbuilder)

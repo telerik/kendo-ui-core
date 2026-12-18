@@ -292,6 +292,6 @@ To bind the Grid to a property from the `PageModel`, follow these steps:
 {% endif %}
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the Grid](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid)
-* [Server-Side HtmlHelper API of the Grid](/api/kendo.mvc.ui.fluent.gridbuilder-1)
-* [Server-Side TagHelper API of the Grid](/api/kendo.mvc.taghelpers.gridtaghelper)
+* [Server-Side HtmlHelper API of the Grid](/api/kendo.mvc.ui.fluent/gridbuilder-1)
+* [Server-Side TagHelper API of the Grid](/api/kendo.mvc.taghelpers/gridtaghelper)
 * [Knowledge Base Section](/knowledge-base)

@@ -256,4 +256,4 @@ To download a Visual Studio project, refer to the [Grid Ajax binding sample repo
 * [Grid FAQs]({% slug freqaskedquestions_gridhelper_aspnetmvc %})
 * [Custom Ajax Binding by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/customajaxbinding)
 * [Knowledge Base Articles](/knowledge-base)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

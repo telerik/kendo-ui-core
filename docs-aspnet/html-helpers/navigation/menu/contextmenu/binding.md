@@ -108,4 +108,4 @@ The Telerik UI ContextMenu enables you to bind it to a hierarchical model.
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.menubuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/menubuilder)

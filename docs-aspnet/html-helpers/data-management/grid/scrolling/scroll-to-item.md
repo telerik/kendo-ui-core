@@ -271,7 +271,7 @@ The following example shows how to scroll to an item that is not loaded yet when
 {% endif %}
 * [Scrolling to Specific Item by the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/scroll-to-item)
 * [Client-Side Grid API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/grid)
-* [Server-Side Grid HtmlHelper API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side Grid HtmlHelper API](/api/kendo.mvc.ui.fluent/gridbuilder-1)
 {% if site.core %}
-* [Server-Side Grid TagHelper API](/api/kendo.mvc.taghelpers.gridtaghelper)
+* [Server-Side Grid TagHelper API](/api/kendo.mvc.taghelpers/gridtaghelper)
 {% endif %}

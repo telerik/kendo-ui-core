@@ -284,7 +284,7 @@ public virtual JsonResult Data_Source_Products_Read([DataSourceRequest] DataSour
 
 ## 5. Handle Spreadsheet Events
 
-The Spreadsheet exposes numerous client-side events that you can handle to customize behavior of the component. In this tutorial, you will subscribe to the [`DataBinding`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.spreadsheeteventbuilder#kendo_mvc_ui_fluent_spreadsheeteventbuilder_databinding_system_func_system_object_system_object_) and [`DataBound`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.spreadsheeteventbuilder#kendo_mvc_ui_fluent_spreadsheeteventbuilder_databound_system_func_system_object_system_object_) events.
+The Spreadsheet exposes numerous client-side events that you can handle to customize behavior of the component. In this tutorial, you will subscribe to the [`DataBinding`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo/mvc/ui/fluent/spreadsheeteventbuilder#kendo_mvc_ui_fluent_spreadsheeteventbuilder_databinding_system_func_system_object_system_object_) and [`DataBound`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo/mvc/ui/fluent/spreadsheeteventbuilder#kendo_mvc_ui_fluent_spreadsheeteventbuilder_databound_system_func_system_object_system_object_) events.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI
@@ -484,5 +484,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Basic Usage of the Spreadsheet for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/spreadsheet)
 * [Client-Side API of the Spreadsheet](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/spreadsheet)
-* [Server-Side API of the Spreadsheet](/api/kendo.mvc.ui.fluent.spreadsheetbuilder)
+* [Server-Side API of the Spreadsheet](/api/kendo.mvc.ui.fluent/spreadsheetbuilder)
 * [Knowledge Base Section](/knowledge-base)

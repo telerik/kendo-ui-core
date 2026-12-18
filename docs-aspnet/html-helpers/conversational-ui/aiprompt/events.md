@@ -9,7 +9,7 @@ position: 6
 
 # Events
 
-The Telerik UI AIPrompt for {{ site.framework }} [exposes multiple events](/api/kendo.mvc.ui.fluent.aiprompteventbuilder) like `CommandExecute`, `PromptRequest`, and more, that allow you to control the behavior of the UI component.
+The Telerik UI AIPrompt for {{ site.framework }} [exposes multiple events](/api/kendo.mvc.ui.fluent/aiprompteventbuilder) like `CommandExecute`, `PromptRequest`, and more, that allow you to control the behavior of the UI component.
 
 For a complete example on basic AIPrompt events, refer to the [demo on using the events of the AIPrompt](https://demos.telerik.com/{{ site.platform }}/aiprompt/events).
 
@@ -77,7 +77,7 @@ The following example demonstrates how to subscribe to events by a template dele
 
 * [Using the API of the AIPrompt for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/aiprompt/api)
 * [Client-Side API of the AIPrompt](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/aiprompt)
-* [Server-Side API of the AIPrompt](/api/kendo.mvc.ui.fluent.aipromptbuilder)
+* [Server-Side API of the AIPrompt](/api/kendo.mvc.ui.fluent/aipromptbuilder)
 {% if site.core %}
-* [Server-Side API of the AIPrompt TagHelper](/api/kendo.mvc.taghelpers.aiprompttaghelper)
+* [Server-Side API of the AIPrompt TagHelper](/api/kendo.mvc.taghelpers/aiprompttaghelper)
 {% endif %}

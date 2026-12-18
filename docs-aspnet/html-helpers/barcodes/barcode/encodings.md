@@ -171,4 +171,4 @@ The following table lists the available symbologies and their specifications sup
 ## See Also
 
 * [Basic Usage of the Barcode component for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/barcode/index)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.barcodebuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/barcodebuilder)

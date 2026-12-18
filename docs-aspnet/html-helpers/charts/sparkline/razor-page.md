@@ -122,6 +122,6 @@ The most flexible form of data binding is to use the [DataSource]({% slug htmlhe
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the Sparkline](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/sparkline)
-* [Server-Side HtmlHelper API of the Sparkline](/api/kendo.mvc.ui.fluent.sparklinebuilder-1)
-* [Server-Side TagHelper API of the Sparkline](/api/kendo.mvc.taghelpers.sparklinetaghelper)
+* [Server-Side HtmlHelper API of the Sparkline](/api/kendo.mvc.ui.fluent/sparklinebuilder-1)
+* [Server-Side TagHelper API of the Sparkline](/api/kendo.mvc.taghelpers/sparklinetaghelper)
 * [Knowledge Base Section](/knowledge-base)

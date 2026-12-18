@@ -74,4 +74,4 @@ The PivotGrid does not use `dataCellTemplate`, `columnHeaderTemplate`, and `rowH
 ## See Also
 
 * [Excel Export by the PivotGrid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pivotgrid/excel-export)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.pivotgridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/pivotgridbuilder-1)

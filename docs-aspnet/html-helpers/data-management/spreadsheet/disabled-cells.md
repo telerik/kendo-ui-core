@@ -13,7 +13,7 @@ The Telerik UI Spreadsheet for {{ site.framework }} allows you to control the en
 
 ## Set Cell State at Initialization
 
-You can set the state of a cell during the initialization of the Spreadsheet for {{ site.framework }} by using the [`.Enable()`](/api/kendo.mvc.ui.fluent.spreadsheetsheetrowcellbuilder#kendo_mvc_ui_fluent_spreadsheetsheetrowcellbuilder_enable_system_boolean_) configuration option:
+You can set the state of a cell during the initialization of the Spreadsheet for {{ site.framework }} by using the [`.Enable()`](/api/kendo.mvc.ui.fluent/spreadsheetsheetrowcellbuilder#kendo_mvc_ui_fluent_spreadsheetsheetrowcellbuilder_enable_system_boolean_) configuration option:
 
 ```HtmlHelper
     @(Html.Kendo().Spreadsheet()
@@ -81,7 +81,7 @@ $("#myButton").click(function () {
 
 ## See Also
 * [Disabled Cells of the Spreadsheet HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/spreadsheet/disabled-cells)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.spreadsheetbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/spreadsheetbuilder)
 * [Spreadsheet Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/spreadsheet)
 * [kendo.spreadsheet.Sheet Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/spreadsheet/sheet)
 * [kendo.spreadsheet.Range Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/spreadsheet/range)

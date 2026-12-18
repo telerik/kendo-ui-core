@@ -101,4 +101,4 @@ You can reference a hybrid PopOver instance by using the code from the following
 
 ## See Also
 
-* [Hybrid PopOverBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.mobilepopoverbuilder)
+* [Hybrid PopOverBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo/mvc/ui/fluent/mobilepopoverbuilder)

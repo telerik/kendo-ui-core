@@ -75,4 +75,4 @@ The following example demonstrates how to create a modal Window and constrain it
 ## See Also
 
 * [Constraining the Movement of the Window HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/window/constrain-movement)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.windowbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/windowbuilder)

@@ -252,7 +252,7 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the SpeechToTextButton for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/speechtotextbutton/api)
 * [Client-Side API of the SpeechToTextButton](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/speechtotextbutton)
-* [Server-Side API of the SpeechToTextButton](/api/kendo.mvc.ui.fluent.speechtotextbuttonbuilder)
+* [Server-Side API of the SpeechToTextButton](/api/kendo.mvc.ui.fluent/speechtotextbuttonbuilder)
 {% if site.core %}
-* [Server-Side API of the SpeechToTextButton TagHelper](/api/kendo.mvc.taghelpers.speechtotextbuttontaghelper)
+* [Server-Side API of the SpeechToTextButton TagHelper](/api/kendo.mvc.taghelpers/speechtotextbuttontaghelper)
 {% endif %}

@@ -94,5 +94,5 @@ You can overcome this behavior by manually invoking the `refresh` method of the 
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.textareabuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/textareabuilder)
 * [Using the API of the TextArea HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/textarea/api)

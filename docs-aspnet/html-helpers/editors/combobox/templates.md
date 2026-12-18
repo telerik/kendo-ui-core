@@ -250,4 +250,4 @@ The ComboBox displays `noDataTemplate` in the popup when the data source is empt
 ## See Also
 
 * [Customizing Templates in the ComboBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/combobox/template)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.comboboxbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/comboboxbuilder)

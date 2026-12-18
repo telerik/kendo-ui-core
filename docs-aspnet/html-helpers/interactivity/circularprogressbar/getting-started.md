@@ -153,7 +153,7 @@ The next step is to create a basic [Form]({% slug htmlhelpers_form_aspnetcore_ov
 
 Now, you can implement the client-side logic that will validate the Form and display the Circular ProgressBar if all fields are completed successfully.
 
-* Prevent the default action of the Form [`Submit`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.formeventbuilder#kendo_mvc_ui_fluent_formeventbuilder_submit_system_func_system_object_system_object_) event and call the [`validate()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/form/methods/validate) method to validate the fields when the Form is submitted. If method returns `true` (the Form is valid), add the following logic:
+* Prevent the default action of the Form [`Submit`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo/mvc/ui/fluent/formeventbuilder#kendo_mvc_ui_fluent_formeventbuilder_submit_system_func_system_object_system_object_) event and call the [`validate()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/form/methods/validate) method to validate the fields when the Form is submitted. If method returns `true` (the Form is valid), add the following logic:
     1. Use the jQuery [`show()`](http://api.jquery.com/show/) method to show the hidden container that holds the Circular ProgressBar.
     1. Get a reference to the Circular ProgressBar and trigger its [`redraw()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/circularprogressbar/methods/redraw) method to redraw it when it is displayed.
     1. Set the Circular ProgressBar value to `100` through its [`value()`](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/circularprogressbar/methods/value) method. As a result, the component will indicate the task completion.
@@ -176,7 +176,7 @@ Now, you can implement the client-side logic that will validate the Form and dis
             }
         </script>
     ```
-* In the Form [`ValidateField`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo.mvc.ui.fluent.formeventbuilder#kendo_mvc_ui_fluent_formeventbuilder_validatefield_system_func_system_object_system_object_) event handler, check the validation state of the field and use the jQuery [`hide()`](http://api.jquery.com/hide/) method to hide the `div` container that holds the Circular ProgressBar if it is `false`. This way, the  Circular ProgressBar will be hidden when any Form field is invalid.
+* In the Form [`ValidateField`](https://www.telerik.com/aspnet-core-ui/documentation/api/kendo/mvc/ui/fluent/formeventbuilder#kendo_mvc_ui_fluent_formeventbuilder_validatefield_system_func_system_object_system_object_) event handler, check the validation state of the field and use the jQuery [`hide()`](http://api.jquery.com/hide/) method to hide the `div` container that holds the Circular ProgressBar if it is `false`. This way, the  Circular ProgressBar will be hidden when any Form field is invalid.
 
     ```JS scripts
         <script>
@@ -319,5 +319,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the Circular ProgressBar for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/circularprogressbar/api)
 * [Client-Side API of the Circular ProgressBar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/circularprogressbar)
-* [Server-Side API of the Circular ProgressBar](/api/kendo.mvc.ui.fluent.circularprogressbarbuilder)
+* [Server-Side API of the Circular ProgressBar](/api/kendo.mvc.ui.fluent/circularprogressbarbuilder)
 * [Knowledge Base Section](/knowledge-base)

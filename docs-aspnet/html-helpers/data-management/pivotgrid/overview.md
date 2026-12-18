@@ -131,9 +131,9 @@ To configure the PivotGrid for Ajax binding to an [Adventure Works](https://lear
 
 ## See Also
 
-* [Server-Side API of the PivotGrid HtmlHelper](/api/kendo.mvc.ui.fluent.pivotgridbuilder-1)
+* [Server-Side API of the PivotGrid HtmlHelper](/api/kendo.mvc.ui.fluent/pivotgridbuilder-1)
 {% if site.core %}
-* [Server-Side API of the PivotGrid TagHelper](/api/kendo.mvc.taghelpers.pivotgridtaghelper)
+* [Server-Side API of the PivotGrid TagHelper](/api/kendo.mvc.taghelpers/pivotgridtaghelper)
 {% endif %}
 * [Client-Side API of the PivotGrid](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/pivotgrid)
 {% if site.core %}

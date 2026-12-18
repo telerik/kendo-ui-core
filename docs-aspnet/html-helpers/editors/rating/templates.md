@@ -12,7 +12,7 @@ position: 6
 
 By default, each Rating item is rendered with a star icon from [the Kendo Web SVG Icons](https://www.telerik.com/kendo-jquery-ui/documentation/styles-and-layout/sass-themes/svg-icons).
 
-To modify the default icon, use the [`ItemTemplate`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.ratingbuilder#kendo_mvc_ui_fluent_ratingbuilder_itemtemplate_system_string_), [`SelectedTemplate`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.ratingbuilder#kendo_mvc_ui_fluent_ratingbuilder_selectedtemplate_system_string_), and [`HoveredTemplate`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.ratingbuilder#kendo_mvc_ui_fluent_ratingbuilder_hoveredtemplate_system_string_) properties.
+To modify the default icon, use the [`ItemTemplate`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/ratingbuilder#kendo_mvc_ui_fluent_ratingbuilder_itemtemplate_system_string_), [`SelectedTemplate`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/ratingbuilder#kendo_mvc_ui_fluent_ratingbuilder_selectedtemplate_system_string_), and [`HoveredTemplate`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/ratingbuilder#kendo_mvc_ui_fluent_ratingbuilder_hoveredtemplate_system_string_) properties.
 
 ## Item Template
 
@@ -116,4 +116,4 @@ The hovered template specifies the template which is used for rendering the hove
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.ratingbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/ratingbuilder)

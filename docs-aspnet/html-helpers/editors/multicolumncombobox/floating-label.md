@@ -126,4 +126,4 @@ The following example demonstrates how to set the floating label from a function
 ## See Also
 
 * [MultiColumnComboBox Floating Label (Demo)](https://demos.telerik.com/{{ site.platform }}/multicolumncombobox/floating-label)
-* [Server-Side API]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.multicolumncomboboxbuilder)
+* [Server-Side API]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/multicolumncomboboxbuilder)

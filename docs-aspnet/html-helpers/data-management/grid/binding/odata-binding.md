@@ -106,4 +106,4 @@ After the web service is available, configure the Grid DataSource to point to th
 * [Official Microsoft Documentation on Getting Started with {{ site.framework }} OData](https://learn.microsoft.com/en-us/aspnet/web-api/overview/odata-support-in-aspnet-web-api/odata-v4/create-an-odata-v4-endpoint)
 {% endif %}
 * [OData-v4 Binding by the Grid HtmlHelper for {{ site.framework }}]({{ site.product_url }}/documentation/html-helpers/data-management/grid/binding/odatav4-binding)
-* [Grid Server-Side API Reference](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Grid Server-Side API Reference](/api/kendo.mvc.ui.fluent/gridbuilder-1)

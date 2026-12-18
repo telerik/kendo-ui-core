@@ -462,7 +462,7 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the PropertyGrid for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/propertygrid/api)
 * [Client-Side API of the PropertyGrid](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/propertygrid)
-* [Server-Side API of the PropertyGrid](/api/kendo.mvc.ui.fluent.propertygridbuilder-1)
+* [Server-Side API of the PropertyGrid](/api/kendo.mvc.ui.fluent/propertygridbuilder-1)
 {% if site.core %}
-* [Server-Side API of the PropertyGrid TagHelper](/api/kendo.mvc.taghelpers.propertygridtaghelper)
+* [Server-Side API of the PropertyGrid TagHelper](/api/kendo.mvc.taghelpers/propertygridtaghelper)
 {% endif %}

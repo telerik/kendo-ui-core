@@ -497,8 +497,8 @@ The following example demonstrates how to use the `TimestampTemplateHandler()` o
 
 * [Export Chat History using the Chat for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chat/export)
 * [Subscribing to Chat Events]({% slug events_chat_aspnetcore %})
-* [Server-Side API of the Chat HtmlHelper](/api/kendo.mvc.ui.fluent.chatbuilder)
+* [Server-Side API of the Chat HtmlHelper](/api/kendo.mvc.ui.fluent/chatbuilder)
 {% if site.core %}
-* [Server-Side API of the Chat TagHelper](/api/kendo.mvc.taghelpers.chattaghelper)
+* [Server-Side API of the Chat TagHelper](/api/kendo.mvc.taghelpers/chattaghelper)
 {% endif %}
 * [Client-Side API of the Chat](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chat)

@@ -163,6 +163,6 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the DatePicker for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/datepicker/api)
 * [Client-Side API of the DatePicker](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/datepicker)
-* [Server-Side API of the DatePicker](/api/kendo.mvc.ui.fluent.datepickerbuilder)
+* [Server-Side API of the DatePicker](/api/kendo.mvc.ui.fluent/datepickerbuilder)
 * [Knowledge Base Section](/knowledge-base)
 

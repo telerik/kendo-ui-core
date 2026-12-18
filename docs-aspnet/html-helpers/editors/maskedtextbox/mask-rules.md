@@ -65,4 +65,4 @@ The following example demonstrates how to define a custom rule for the `-` (minu
 ## See Also
 
 * [Validation by the MaskedTextBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/maskedtextbox/validation)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.maskedtextboxbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/maskedtextboxbuilder)

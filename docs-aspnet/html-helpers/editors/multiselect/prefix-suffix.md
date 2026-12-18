@@ -156,5 +156,5 @@ The following example demonstrates how to add a button as a suffix of the MultiS
 ## See Also
 
 * [Using the Prefix and Suffix of the MultiSelect for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multiselect/prefix-suffix)
-* [Server-Side API]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.multiselectbuilder)
+* [Server-Side API]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/multiselectbuilder)
 * [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/multiselect)

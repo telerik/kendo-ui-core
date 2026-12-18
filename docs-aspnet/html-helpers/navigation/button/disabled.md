@@ -12,7 +12,7 @@ position: 2
 
 The business logic of an application often requires a certain button to be temporarily disabled or enabled.
 
-You can initially configure the Button as disabled through its [`.Enable()`](/api/kendo.mvc.ui.fluent.buttonbuilder#kendo_mvc_ui_fluent_buttonbuilder_enable_system_boolean_) setting. additionally, you can enable or disable the button at any time with javascript by using its [`enable()` method](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/button/methods/enable) with a Boolean argument.
+You can initially configure the Button as disabled through its [`.Enable()`](/api/kendo.mvc.ui.fluent/buttonbuilder#kendo_mvc_ui_fluent_buttonbuilder_enable_system_boolean_) setting. additionally, you can enable or disable the button at any time with javascript by using its [`enable()` method](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/button/methods/enable) with a Boolean argument.
 
 The following example demonstrates how to enable and disable the Button through the `enable` attribute.
 
@@ -81,5 +81,5 @@ To reference an existing Button instance, use the [`jQuery.data()`](http://api.j
 
 * [Basic Usage of the Button HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/button)
 * [Using the API of the Button HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/button/api)
-* [ButtonBuilder Server-Side API](/api/kendo.mvc.ui.fluent.buttonbuilder)
-* [Button Server-Side API](/api/kendo.mvc.ui.fluent.buttonbuilder)
+* [ButtonBuilder Server-Side API](/api/kendo.mvc.ui.fluent/buttonbuilder)
+* [Button Server-Side API](/api/kendo.mvc.ui.fluent/buttonbuilder)

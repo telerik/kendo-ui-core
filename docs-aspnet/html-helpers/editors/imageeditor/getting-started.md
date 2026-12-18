@@ -98,7 +98,7 @@ The following example shows how to prevent the `open` and `crop` tools from appe
 {% endif %}
 
 ## 3. Handle the ImageEditor Events
-The ImageEditor exposes various [events](/api/kendo.mvc.ui.fluent.imageeditoreventbuilder) that you can handle and further customize the functionality of the component. In this example, you will use the `Error` event. This event helps you detect a failed attempt to load an image in the ImageEditor.
+The ImageEditor exposes various [events](/api/kendo.mvc.ui.fluent/imageeditoreventbuilder) that you can handle and further customize the functionality of the component. In this example, you will use the `Error` event. This event helps you detect a failed attempt to load an image in the ImageEditor.
 
 ```HtmlHelper
 @using Kendo.Mvc.UI
@@ -177,5 +177,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the ImageEditor for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/imageeditor/api)
 * [ImageEditor Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/imageeditor)
-* [Server-Side API of the ImageEditor](/api/kendo.mvc.ui.fluent.imageeditorbuilder)
+* [Server-Side API of the ImageEditor](/api/kendo.mvc.ui.fluent/imageeditorbuilder)
 * [Knowledge Base Section](/knowledge-base)

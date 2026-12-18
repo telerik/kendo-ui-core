@@ -9,7 +9,7 @@ position: 6
 
 # Events
 
-The Telerik UI ListBox for {{ site.framework }} [exposes a number of events](/api/kendo.mvc.ui.fluent.listboxeventbuilder) that allow you to control the behavior of the UI component.
+The Telerik UI ListBox for {{ site.framework }} [exposes a number of events](/api/kendo.mvc.ui.fluent/listboxeventbuilder) that allow you to control the behavior of the UI component.
 
 For a complete example on basic ListBox events, refer to the [demo on using the events of the ListBox](https://demos.telerik.com/{{ site.platform }}/listbox/events).
 
@@ -79,5 +79,5 @@ The following example demonstrates how to subscribe to events by a template dele
 ## See Also
 
 * [Using the API of the ListBox for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listbox/api)
-* [ListBox Server-Side API](/api/kendo.mvc.ui.fluent.listboxbuilder)
+* [ListBox Server-Side API](/api/kendo.mvc.ui.fluent/listboxbuilder)
 * [ListBox Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/listbox)

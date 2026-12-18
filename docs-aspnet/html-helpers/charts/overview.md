@@ -285,7 +285,7 @@ The Chart enables you to configure each axis to display bands with different col
 
 ### Global Settings
 
-You may also need to apply global settings that affect all axes. In such cases, use [`AxisDefaults`](/api/kendo.mvc.ui.fluent.chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_axisdefaults_system_action_).
+You may also need to apply global settings that affect all axes. In such cases, use [`AxisDefaults`](/api/kendo.mvc.ui.fluent/chartbuilder-1#kendo_mvc_ui_fluent_chartbuilder_1_axisdefaults_system_action_).
 
 ```HtmlHelper
     .AxisDefaults(a=> a

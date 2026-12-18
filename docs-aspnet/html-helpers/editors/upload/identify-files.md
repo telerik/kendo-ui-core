@@ -75,4 +75,4 @@ The generated `uid` is added as a property of the `e.files` collection to all of
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.uploadbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/uploadbuilder)

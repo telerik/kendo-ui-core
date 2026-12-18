@@ -220,7 +220,7 @@ When implementing column spanning in the forms, consider the following recommend
 ## See Also
 
 * [Creating Responsive Form for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/form/responsive-form)
-* [Server-Side API of the Form](/api/kendo.mvc.ui.fluent.formbuilder-1)
+* [Server-Side API of the Form](/api/kendo.mvc.ui.fluent/formbuilder-1)
 {% if site.core %}
-* [Server-Side TagHelper API of the Form](/api/kendo.mvc.taghelpers.formtaghelper)
+* [Server-Side TagHelper API of the Form](/api/kendo.mvc.taghelpers/formtaghelper)
 {% endif %}

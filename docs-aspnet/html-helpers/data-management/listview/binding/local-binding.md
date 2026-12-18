@@ -135,4 +135,4 @@ To configure the ListView for {{ site.framework }} to do local binding:
 ## See Also
 
 * [Knowledge Base Section](/knowledge-base)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.listviewbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/listviewbuilder-1)

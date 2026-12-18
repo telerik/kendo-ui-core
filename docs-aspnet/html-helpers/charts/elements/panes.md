@@ -180,4 +180,4 @@ To disable clipping, set the `Panes.Clip` setting to `false`:
 
 * [Using the API of the Chart HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chart-api/index)
 * [Basic Usage of the Area Chart for {{ site.framework }} (Demos)](https://demos.telerik.com/{{ site.platform }}/area-charts/index)
-* [Server-Side API of the Chart for {{ site.framework }}](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+* [Server-Side API of the Chart for {{ site.framework }}](/api/kendo.mvc.ui.fluent/chartbuilder-1)

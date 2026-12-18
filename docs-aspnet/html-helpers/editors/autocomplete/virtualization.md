@@ -190,4 +190,4 @@ You can configure an AutoComplete to use virtualization.
 ## See Also
 
 * [Virtualization by the AutoComplete HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/autocomplete/virtualization)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.autocompletebuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/autocompletebuilder)

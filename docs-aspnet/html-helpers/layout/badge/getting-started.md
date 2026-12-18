@@ -380,5 +380,5 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Client-Side API of the Badge](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/badge)
-* [Server-Side API of the Badge](/api/kendo.mvc.ui.fluent.badgebuilder)
+* [Server-Side API of the Badge](/api/kendo.mvc.ui.fluent/badgebuilder)
 * [Knowledge Base Section](/knowledge-base)

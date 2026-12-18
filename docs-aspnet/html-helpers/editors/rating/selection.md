@@ -12,14 +12,14 @@ position: 2
 
 The Rating allows you to control the selection of its items.
 
-To configure the [`Selection`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.ratingbuilder#kendo_mvc_ui_fluent_ratingbuilder_selection_system_string_) property, use either of the following settings:
+To configure the [`Selection`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/ratingbuilder#kendo_mvc_ui_fluent_ratingbuilder_selection_system_string_) property, use either of the following settings:
 
 * `continuous`&mdash;Allows the selection of all items from the start to the end.
 * `single`&mdash;Allows the selection of a single item.
 
 ## Continuous Selection
 
-The continuous selection is the default selection mode of the Rating. If not configured, the Rating will automatically set the [`Selection`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.ratingbuilder#kendo_mvc_ui_fluent_ratingbuilder_selection_system_string_) property to `"continuous"`.
+The continuous selection is the default selection mode of the Rating. If not configured, the Rating will automatically set the [`Selection`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/ratingbuilder#kendo_mvc_ui_fluent_ratingbuilder_selection_system_string_) property to `"continuous"`.
 
 ```HtmlHelper
     @(Html.Kendo().Rating()
@@ -35,7 +35,7 @@ The continuous selection is the default selection mode of the Rating. If not con
 
 ## Single Selection
 
-To configure the single selection mode, set the [`Selection`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.ratingbuilder#kendo_mvc_ui_fluent_ratingbuilder_selection_system_string_) property to `"single"`.
+To configure the single selection mode, set the [`Selection`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/ratingbuilder#kendo_mvc_ui_fluent_ratingbuilder_selection_system_string_) property to `"single"`.
 
 ```HtmlHelper
     @(Html.Kendo().Rating()
@@ -60,4 +60,4 @@ To configure the single selection mode, set the [`Selection`]({{ site.product_ur
 ## See Also
 
 * [Selection by the Rating HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/rating/selection)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.ratingbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/ratingbuilder)

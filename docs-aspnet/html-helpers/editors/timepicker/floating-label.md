@@ -68,4 +68,4 @@ The following example demonstrates how to set the floating label from a function
 ## See Also
 
 * [TimePicker Floating Label (Demo)](https://demos.telerik.com/{{ site.platform }}/timepicker/floating-label)
-* [Server-Side API]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.timepickerbuilder)
+* [Server-Side API]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/timepickerbuilder)

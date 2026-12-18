@@ -11,7 +11,7 @@ position: 1
 
 Out of the box, the {{ site.product }} RadialGauge provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
 
-The RadialGauge is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation for its `component` role, provides options for managing its focus and is tested against the most popular screen readers.
+The RadialGauge is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
 
 ## WAI-ARIA
 
@@ -43,6 +43,10 @@ The RadialGauge has been tested with the following screen readers and browsers c
 | Firefox | NVDA |
 | Chrome | JAWS |
 | Microsoft Edge | JAWS |
+
+### Test Example
+
+For a live test example, see the [RadialGauge accessibility demo](https://demos.telerik.com/{{ site.platform }}/accessibility/radialgauge).
 
 ## See Also
 

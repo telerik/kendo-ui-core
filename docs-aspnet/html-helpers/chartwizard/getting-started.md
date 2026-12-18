@@ -301,7 +301,7 @@ For more information on referencing specific helper instances, see the [Methods 
 
 * [Using the API of the Chart Wizard for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/chartwizard/api)
 * [Client-Side API of the Chart Wizard](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/chartwizard)
-* [Server-Side API of the Chart Wizard](/api/kendo.mvc.ui.fluent.chartwizardbuilder-1)
+* [Server-Side API of the Chart Wizard](/api/kendo.mvc.ui.fluent/chartwizardbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Chart Wizard TagHelper](/api/kendo.mvc.taghelpers.chartwizardtaghelper)
+* [Server-Side API of the Chart Wizard TagHelper](/api/kendo.mvc.taghelpers/chartwizardtaghelper)
 {% endif %}

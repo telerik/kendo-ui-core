@@ -47,8 +47,8 @@ The following example demonstrates how to define a PromptBox.
 
 ## See Also
 
-* [Server-Side API of the PromptBox HtmlHelper](/api/kendo.mvc.ui.fluent.promptboxbuilder)
+* [Server-Side API of the PromptBox HtmlHelper](/api/kendo.mvc.ui.fluent/promptboxbuilder)
 {% if site.core %}
-* [Server-Side API of the PromptBox TagHelper](/api/kendo.mvc.taghelpers.promptboxtaghelper)
+* [Server-Side API of the PromptBox TagHelper](/api/kendo.mvc.taghelpers/promptboxtaghelper)
 {% endif %}
 * [JavaScript API Reference of the PromptBox](/api/ui/promptbox)

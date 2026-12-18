@@ -188,7 +188,7 @@ This approach deals with creating a data table to serve as an alternative or a s
         </script>
     ```
 
-1. Subscribe to the [`Change`](/api/kendo.mvc.ui.fluent.datasourceeventbuilder#kendo_mvc_ui_fluent_datasourceeventbuilder_change_system_func_system_object_system_object_) event of the DataSource and provide a handler. Inside the handler, pass the template script into a [Kendo UI template](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview), render it with the DataSource, and add the table to the page.
+1. Subscribe to the [`Change`](/api/kendo.mvc.ui.fluent/datasourceeventbuilder#kendo_mvc_ui_fluent_datasourceeventbuilder_change_system_func_system_object_system_object_) event of the DataSource and provide a handler. Inside the handler, pass the template script into a [Kendo UI template](https://www.telerik.com/kendo-jquery-ui/documentation/framework/templates/overview), render it with the DataSource, and add the table to the page.
 
     ```JS
         <script>

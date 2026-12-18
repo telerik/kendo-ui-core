@@ -189,7 +189,7 @@ The next step is to specify the mode of operation for the Upload. In this tutori
 
 ## 4. Handle the Upload Events
 
-The Upload exposes various [events](/api/kendo.mvc.ui.fluent.uploadeventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Upload` event to capture one or more files and the `Success` event to verify whether the upload operation has been completed successfully.
+The Upload exposes various [events](/api/kendo.mvc.ui.fluent/uploadeventbuilder) that you can handle and further customize the functionality of the component. In this tutorial, you will use the `Upload` event to capture one or more files and the `Success` event to verify whether the upload operation has been completed successfully.
 
 ```HtmlHelper
     @(Html.Kendo().Upload()
@@ -286,5 +286,5 @@ You can reference the Upload instances that you have created and build on top of
 
 * [Using the API of the Upload for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/upload/api)
 * [Client-Side API of the Upload](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/upload)
-* [Server-Side API of the Upload](/api/kendo.mvc.ui.fluent.uploadbuilder)
+* [Server-Side API of the Upload](/api/kendo.mvc.ui.fluent/uploadbuilder)
 * [Knowledge Base Section](/knowledge-base)

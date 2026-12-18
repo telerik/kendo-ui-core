@@ -33,7 +33,7 @@ To enable the InCell Grid editing, set the `Mode()` option of the `Editable()` c
 
 The non-editable cells do not enter edit mode.
 
-Usually, the [`Batch()`](/api/kendo.mvc.ui.fluent.ajaxdatasourcebuilder-1#kendo_mvc_ui_fluent_ajaxdatasourcebuilder_1_batch_system_boolean_) option of the DataSource is enabled when the Grid is set up for InCell editing. This way, the `Create`, `Update`, and `Destroy` requests are sent in batches. For example, updating two data items triggers a single `Update` request instead of two.
+Usually, the [`Batch()`](/api/kendo.mvc.ui.fluent/ajaxdatasourcebuilder-1#kendo_mvc_ui_fluent_ajaxdatasourcebuilder_1_batch_system_boolean_) option of the DataSource is enabled when the Grid is set up for InCell editing. This way, the `Create`, `Update`, and `Destroy` requests are sent in batches. For example, updating two data items triggers a single `Update` request instead of two.
 
 ## Commands
 
@@ -44,7 +44,7 @@ InCell add, edit, and delete operations use the following [command buttons]({% s
 * **Save changes** (toolbar command)&mdash;Activated when a new row is added, a row is deleted, or at least one cell is edited.
 * **Cancel changes** (column command)&mdash;Activated when the Grid contains a pending change.
 
-In InCell edit mode, the Grid commands execute cell by cell, and the corresponding [Grid client-side events](/api/kendo.mvc.ui.fluent.grideventbuilder) also fire cell by cell.
+In InCell edit mode, the Grid commands execute cell by cell, and the corresponding [Grid client-side events](/api/kendo.mvc.ui.fluent/grideventbuilder) also fire cell by cell.
 
 ## Setting the InCell Edit Mode
 
@@ -359,5 +359,5 @@ For more use-cases and information on the column editor templates, refer to the 
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [InCell Editing by the Grid for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/editing)
-* [Server-Side HtmlHelper API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
-{% if site.core %}* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers.gridtaghelper){% endif %}
+* [Server-Side HtmlHelper API](/api/kendo.mvc.ui.fluent/gridbuilder-1)
+{% if site.core %}* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers/gridtaghelper){% endif %}

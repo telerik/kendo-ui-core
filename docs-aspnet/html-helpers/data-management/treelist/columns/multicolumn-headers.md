@@ -61,4 +61,4 @@ The previous example will present the following output.
 ## See Also
 
 * [Implementing Multi-Column Headers in the TreeList HtmlHelper for {{ site.framework }}](https://demos.telerik.com/{{ site.platform }}/treelist/multicolumnheaders)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/treelistbuilder-1)

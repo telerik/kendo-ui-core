@@ -13,7 +13,7 @@ The TreeView items support images and sprite icons.
 
 ## Images
 
-To enhance the appearance of the TreeView items, add the [`ImageUrl()`](/api/kendo.mvc.ui.fluent.treeviewitembuilder#kendo_mvc_ui_fluent_treeviewitembuilder_imageurl_system_string_) option with the image URL as a parameter to the respective item. The example below shows how to display each TreeView item with an image and text.
+To enhance the appearance of the TreeView items, add the [`ImageUrl()`](/api/kendo.mvc.ui.fluent/treeviewitembuilder#kendo_mvc_ui_fluent_treeviewitembuilder_imageurl_system_string_) option with the image URL as a parameter to the respective item. The example below shows how to display each TreeView item with an image and text.
 
 {% if site.core %}
 ```HtmlHelper
@@ -78,7 +78,7 @@ To enhance the appearance of the TreeView items, add the [`ImageUrl()`](/api/ken
 ```
 {% endif %}
 
-When the TreeView is configured for [remote data binding]({% slug htmlhelpers_treeview_binding_aspnetcore %}#remote-data-binding), you can define a field that holds the image URL for the data item and use the [`DataImageUrlField()`](/api/kendo.mvc.ui.fluent.treeviewbuilder#kendo_mvc_ui_fluent_treeviewbuilder_dataimageurlfield_system_string_) option to specify the name of that field.
+When the TreeView is configured for [remote data binding]({% slug htmlhelpers_treeview_binding_aspnetcore %}#remote-data-binding), you can define a field that holds the image URL for the data item and use the [`DataImageUrlField()`](/api/kendo.mvc.ui.fluent/treeviewbuilder#kendo_mvc_ui_fluent_treeviewbuilder_dataimageurlfield_system_string_) option to specify the name of that field.
 
 The following example shows how to display images in the TreeView items when the component retrieves the data from a remote endpoint.
 
@@ -235,7 +235,7 @@ To include sprites in the TreeView items, specify the respective sprite CSS clas
 ```
 {% endif %}
 
-When the TreeView is configured for [remote data binding]({% slug htmlhelpers_treeview_binding_aspnetcore %}#remote-data-binding), you can define a field that holds the sprite CSS class for the data item and use the [`DataSpriteCssClassField()`](/api/kendo.mvc.ui.fluent.treeviewbuilder#kendo_mvc_ui_fluent_treeviewbuilder_dataspritecssclassfield_system_string_) option to specify the name of that CSS class.
+When the TreeView is configured for [remote data binding]({% slug htmlhelpers_treeview_binding_aspnetcore %}#remote-data-binding), you can define a field that holds the sprite CSS class for the data item and use the [`DataSpriteCssClassField()`](/api/kendo.mvc.ui.fluent/treeviewbuilder#kendo_mvc_ui_fluent_treeviewbuilder_dataspritecssclassfield_system_string_) option to specify the name of that CSS class.
 
 The following example shows how to render sprites for the TreeView items when the component retrieves the data from a remote endpoint.
 
@@ -353,8 +353,8 @@ The following example shows how to render sprites for the TreeView items when th
 ## See Also
 
 * [Images in the TreeView HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/treeview/images)
-* [Server-Side API of the TreeView HtmlHelper](/api/kendo.mvc.ui.fluent.treeviewbuilder)
+* [Server-Side API of the TreeView HtmlHelper](/api/kendo.mvc.ui.fluent/treeviewbuilder)
 {% if site.core %}
-* [Server-Side API of the TreeView TagHelper](/api/kendo.mvc.taghelpers.treeviewtaghelper)
+* [Server-Side API of the TreeView TagHelper](/api/kendo.mvc.taghelpers/treeviewtaghelper)
 {% endif %}
 * [Client-Side API of the TreeView](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/treeview)

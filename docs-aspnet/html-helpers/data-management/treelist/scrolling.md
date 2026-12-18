@@ -52,4 +52,4 @@ The following configurations enable scrolling and set a fixed height for the Tre
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.treelistbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/treelistbuilder-1)

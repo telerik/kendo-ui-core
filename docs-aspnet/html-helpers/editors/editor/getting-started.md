@@ -223,5 +223,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the Editor for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/editor/api)
 * [Client-Side API of the Editor](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/editor)
-* [Server-Side API of the Editor](/api/kendo.mvc.ui.fluent.editorbuilder)
+* [Server-Side API of the Editor](/api/kendo.mvc.ui.fluent/editorbuilder)
 * [Knowledge Base Section](/knowledge-base)

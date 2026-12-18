@@ -246,5 +246,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the Breadcrumb for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/breadcrumb/api)
 * [Breadcrumb Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/breadcrumb)
-* [Server-Side API of the Breadcrumb](/api/kendo.mvc.ui.fluent.breadcrumbbuilder)
+* [Server-Side API of the Breadcrumb](/api/kendo.mvc.ui.fluent/breadcrumbbuilder)
 * [Knowledge Base Section](/knowledge-base)

@@ -179,8 +179,8 @@ To review the rendering of the component, refer to the HTML specifications in th
 ## See Also
 
 * [Appearance of the SplitButton HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/splitbutton/appearance)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.splitbuttonbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/splitbuttonbuilder)
 {% if site.core %}
-* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers.splitbuttontaghelper)
+* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers/splitbuttontaghelper)
 {% endif %}
 * [Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/splitbutton)

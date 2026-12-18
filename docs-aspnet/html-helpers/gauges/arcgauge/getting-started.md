@@ -182,8 +182,8 @@ You can continue experimenting with the code sample above by running it in the T
 ## See Also
 
 * [Client-Side API of the ArcGauge](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/arcgauge)
-* [Server-Side API of the ArcGauge HtmlHelper](/api/kendo.mvc.ui.fluent.arcgaugebuilder)
+* [Server-Side API of the ArcGauge HtmlHelper](/api/kendo.mvc.ui.fluent/arcgaugebuilder)
 {% if site.core %}
-* [Server-Side API of the ArcGauge TagHelper](/api/kendo.mvc.taghelpers.arcgaugetaghelper)
+* [Server-Side API of the ArcGauge TagHelper](/api/kendo.mvc.taghelpers/arcgaugetaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

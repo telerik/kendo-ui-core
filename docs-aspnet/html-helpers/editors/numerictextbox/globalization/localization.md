@@ -20,4 +20,4 @@ You can change the messages that are displayed in the NumericTextBox by includin
 ## See Also
 
 * [Globalization Support by the NumericTextBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/numerictextbox/globalization)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.numerictextboxbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/numerictextboxbuilder-1)

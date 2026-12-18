@@ -184,5 +184,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Basic Usage of the Sparkline for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/sparklines)
 * [Client-Side API of the Sparkline](https://www.telerik.com/kendo-jquery-ui/documentation/api/dataviz/ui/sparkline)
-* [Server-Side API of the Sparkline](/api/kendo.mvc.ui.fluent.sparklinebuilder-1)
+* [Server-Side API of the Sparkline](/api/kendo.mvc.ui.fluent/sparklinebuilder-1)
 * [Knowledge Base Section](/knowledge-base)

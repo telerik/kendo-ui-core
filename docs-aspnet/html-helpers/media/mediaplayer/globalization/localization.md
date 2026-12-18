@@ -12,7 +12,7 @@ position: 2
 
 You can localize the tooltip texts from the MediaPlayer interface through the `Messages` configuration options.
 
-For a complete list of localizable messages, refer to the [MediaPlayer server-side API]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.{% if site.core %}mediaplayermessagessettingsbuilder{% else %}mediaplayermessagesbuilder{% endif %}).
+For a complete list of localizable messages, refer to the [MediaPlayer server-side API]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/{% if site.core %}mediaplayermessagessettingsbuilder{% else %}mediaplayermessagesbuilder{% endif %}).
 
 ```HtmlHelper
     @(Html.Kendo().MediaPlayer()
@@ -43,4 +43,4 @@ For a complete list of localizable messages, refer to the [MediaPlayer server-si
 ## See Also
 
 * [Globalization in {{ site.product }}]({% slug overview_globalization_core %})
-* [Server-Side API](/api/kendo.mvc.ui.fluent.mediaplayerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/mediaplayerbuilder)

@@ -316,5 +316,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the TabStrip for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/tabstrip/api)
 * [TabStrip Client-Side API](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/tabstrip)
-* [Server-Side API of the TabStrip](/api/kendo.mvc.ui.fluent.tabstripbuilder)
+* [Server-Side API of the TabStrip](/api/kendo.mvc.ui.fluent/tabstripbuilder)
 * [Knowledge Base Section](/knowledge-base)

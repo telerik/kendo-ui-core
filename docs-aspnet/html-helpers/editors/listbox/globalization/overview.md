@@ -21,4 +21,4 @@ For more information on using localization and right-to-left languages with {{ s
 
 * [RTL Support by the ListBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/listbox/right-to-left-support)
 * [Globalization in {{ site.product }}]({% slug overview_globalization_core %})
-* [Server-Side API](/api/kendo.mvc.ui.fluent.listboxbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/listboxbuilder)

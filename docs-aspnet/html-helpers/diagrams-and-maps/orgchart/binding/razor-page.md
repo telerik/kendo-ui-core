@@ -189,6 +189,6 @@ To connect the OrgChart to a data set retrieved from a remote endpoint in a Razo
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the OrgChart](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/orgchart)
-* [Server-Side HtmlHelper API of the OrgChart](/api/kendo.mvc.ui.fluent.orgchartbuilder-1)
-* [Server-Side TagHelper API of the OrgChart](/api/kendo.mvc.taghelpers.orgcharttaghelper)
+* [Server-Side HtmlHelper API of the OrgChart](/api/kendo.mvc.ui.fluent/orgchartbuilder-1)
+* [Server-Side TagHelper API of the OrgChart](/api/kendo.mvc.taghelpers/orgcharttaghelper)
 * [Knowledge Base Section](/knowledge-base)

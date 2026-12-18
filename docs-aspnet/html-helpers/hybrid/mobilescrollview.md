@@ -108,4 +108,4 @@ You can reference a hybrid ScrollView instance by using the code from the follow
 
 ## See Also
 
-* [Hybrid ScrollViewBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.mobilescrollviewbuilder)
+* [Hybrid ScrollViewBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo/mvc/ui/fluent/mobilescrollviewbuilder)

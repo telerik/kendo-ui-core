@@ -87,4 +87,4 @@ The following example demonstrates how to customize the `.Template()`, `.HeaderT
 ## See Also
 
 * [Customizing Templates in the MultiColumnComboBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/multicolumncombobox/template)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.multicolumncomboboxbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/multicolumncomboboxbuilder)

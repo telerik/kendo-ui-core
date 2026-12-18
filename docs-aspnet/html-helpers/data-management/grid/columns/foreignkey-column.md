@@ -20,7 +20,7 @@ You can supply the foreign values for the columns of the Grid using the followin
 
 ### Binding to Local Data
 
-To implement a ForeignKey column in the Grid that binds to a local data collection of items, pass a valid `IEnumerable` collection to the [`ForeignKey()`](/api/kendo.mvc.ui.fluent.gridcolumnfactory#kendo_mvc_ui_fluent_gridcolumnfactory_foreignkeysystemlinqexpressionsexpressionsystemcollectionsienumerable_system_string_system_string_) column configuration.
+To implement a ForeignKey column in the Grid that binds to a local data collection of items, pass a valid `IEnumerable` collection to the [`ForeignKey()`](/api/kendo.mvc.ui.fluent/gridcolumnfactory#kendo_mvc_ui_fluent_gridcolumnfactory_foreignkeysystemlinqexpressionsexpressionsystemcollectionsienumerable_system_string_system_string_) column configuration.
 
 The example below shows the following ForeignKey column declaration:
 
@@ -106,7 +106,7 @@ For a live example, visit the [ForeignKey Column Demo of the Grid](https://demos
 
 To bind the Grid column to a remote collection of items, specify a URL to the remote endpoint that returns the data instead of a static collection. You must supply the `dataFieldValue` and `dataFieldText` parameters so the column binds to the correct foreign key value.
 
-The example below shows the following [`ForeignKey()`](/api/kendo.mvc.ui.fluent.gridcolumnfactory#kendo_mvc_ui_fluent_gridcolumnfactory_foreignkeysystemlinqexpressionsexpressionsystemaction_system_string_system_string_) column configuration:
+The example below shows the following [`ForeignKey()`](/api/kendo.mvc.ui.fluent/gridcolumnfactory#kendo_mvc_ui_fluent_gridcolumnfactory_foreignkeysystemlinqexpressionsexpressionsystemaction_system_string_system_string_) column configuration:
 
 * The column binds to the `CategoryID` field.
 * The column uses a DataSource, which requests the data from the `Categories` action method on the server.
@@ -231,7 +231,7 @@ When the Grid is set up for [Inline]({% slug inlineediting_grid_aspnetcore %}) o
 
 ### Custom Editor
 
-To use a custom editor for the ForeignKey column, use the [`ForeignKey()` overload](/api/kendo.mvc.ui.fluent.gridcolumnfactory#kendo_mvc_ui_fluent_gridcolumnfactory_foreignkeysystemlinqexpressionsexpressionsystemactionsystemstringsystemstring_system_boolean_) and set its `useServerEditor` argument to `true` to indicate that a custom editor must be used.
+To use a custom editor for the ForeignKey column, use the [`ForeignKey()` overload](/api/kendo.mvc.ui.fluent/gridcolumnfactory#kendo_mvc_ui_fluent_gridcolumnfactory_foreignkeysystemlinqexpressionsexpressionsystemactionsystemstringsystemstring_system_boolean_) and set its `useServerEditor` argument to `true` to indicate that a custom editor must be used.
 
 >note To use a custom editor for the ForeignKey column in HtmlHelper Grid, configure the column for [remote data binding](#binding-to-remote-data).
 
@@ -292,7 +292,7 @@ The following example shows how to create a custom editor for a ForeignKey colum
     }
     ```
 
-1. If the Grid is set up for InCell or Popup editing, decorate the `ProductId` property with the `UIHint` data attribute and specify the name of the view that contains the custom editor (**CustomFKeyEditor**). If the Grid is configured for Inline editing, use the [`EditorTemplateName()`](/api/kendo.mvc.ui.fluent.gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_editortemplatename_system_string_) option to specify the custom editor.
+1. If the Grid is set up for InCell or Popup editing, decorate the `ProductId` property with the `UIHint` data attribute and specify the name of the view that contains the custom editor (**CustomFKeyEditor**). If the Grid is configured for Inline editing, use the [`EditorTemplateName()`](/api/kendo.mvc.ui.fluent/gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_editortemplatename_system_string_) option to specify the custom editor.
 
     ```C# InCell_Popup_editing
     public class GridViewModel
@@ -351,5 +351,5 @@ function customFKeyEditor(container, options) {
 {% endif %}
 * [Foreign Key Column Local Binding (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/foreignkeycolumn)
 * [Foreign Key Column Remote Binding (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/foreignkeycolumnbinding)
-* [Server-Side HtmlHelper API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
-{% if site.core %}* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers.gridtaghelper){% endif %}
+* [Server-Side HtmlHelper API](/api/kendo.mvc.ui.fluent/gridbuilder-1)
+{% if site.core %}* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers/gridtaghelper){% endif %}

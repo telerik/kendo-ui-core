@@ -100,4 +100,4 @@ You can add icons with a span with the `k-icon` class combined with the desired 
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.drawerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/drawerbuilder)

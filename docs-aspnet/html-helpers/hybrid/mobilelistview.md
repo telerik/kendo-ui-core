@@ -168,4 +168,4 @@ You can reference a hybrid Layout instance by using the [`jQuery.data()`](http:/
     
 ## See Also
 
-* [Hybrid ListViewBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.mobilelistviewbuilder)
+* [Hybrid ListViewBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo/mvc/ui/fluent/mobilelistviewbuilder)

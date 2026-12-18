@@ -245,7 +245,7 @@ This section demonstrates how to use the `AddModelError()` method to add model e
     }
     ```
 
-1. Subscribe to the [`Error()`](/api/kendo.mvc.ui.fluent.datasourceeventbuilder#kendo_mvc_ui_fluent_datasourceeventbuilder_error_system_func_system_object_system_object_) event of the DataSource. The event fires when the response of the DataSource request contains errors (for example, `ModelState` errors).
+1. Subscribe to the [`Error()`](/api/kendo.mvc.ui.fluent/datasourceeventbuilder#kendo_mvc_ui_fluent_datasourceeventbuilder_error_system_func_system_object_system_object_) event of the DataSource. The event fires when the response of the DataSource request contains errors (for example, `ModelState` errors).
 
     ```HtmlHelper
     @(Html.Kendo().Grid<ProductViewModel>()
@@ -319,5 +319,5 @@ This section demonstrates how to use the `AddModelError()` method to add model e
 {% endif %}
 * [Custom Validator Editing by the Grid for {{ site.framework }} (Demos)](https://demos.telerik.com/{{ site.platform }}/grid/editing-custom-validation)
 * [Remote Validation by the Grid for {{ site.framework }} (Demos)](https://demos.telerik.com/{{ site.platform }}/grid/editing-remote-validation)
-* [Server-Side HtmlHelper API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
-{% if site.core %}* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers.gridtaghelper){% endif %}
+* [Server-Side HtmlHelper API](/api/kendo.mvc.ui.fluent/gridbuilder-1)
+{% if site.core %}* [Server-Side TagHelper API](/api/kendo.mvc.taghelpers/gridtaghelper){% endif %}

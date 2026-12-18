@@ -76,7 +76,7 @@ When selecting a data binding approach for the ComboBox, evaluate the following 
 
 ## See Also
 
-* [Server-Side API of the ComboBox HtmlHelper](/api/kendo.mvc.ui.fluent.comboboxbuilder)
+* [Server-Side API of the ComboBox HtmlHelper](/api/kendo.mvc.ui.fluent/comboboxbuilder)
 {% if site.core %}
-* [Server-Side API of the ComboBox TagHelper](/api/kendo.mvc.taghelpers.comboboxtaghelper)
+* [Server-Side API of the ComboBox TagHelper](/api/kendo.mvc.taghelpers/comboboxtaghelper)
 {% endif %}

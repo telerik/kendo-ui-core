@@ -42,4 +42,4 @@ The following example demonstrates how to enable and disable the ButtonGroup ove
 
 ## See Also
 
-* [Server-Side API of the ButtonGroup for {{ site.framework }}](/api/kendo.mvc.ui.fluent.buttongroupbuilder)
+* [Server-Side API of the ButtonGroup for {{ site.framework }}](/api/kendo.mvc.ui.fluent/buttongroupbuilder)

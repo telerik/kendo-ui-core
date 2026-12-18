@@ -72,8 +72,8 @@ The next example shows how to add a separator in the form of a function handler 
 
 ## See Also
 
-* [Server-Side API of the OTPInput HtmlHelper](/api/kendo.mvc.ui.fluent.otpinputbuilder)
+* [Server-Side API of the OTPInput HtmlHelper](/api/kendo.mvc.ui.fluent/otpinputbuilder)
 {% if site.core %}
-* [Server-Side API of the OTPInput TagHelper](/api/kendo.mvc.taghelpers.otpinputtaghelper)
+* [Server-Side API of the OTPInput TagHelper](/api/kendo.mvc.taghelpers/otpinputtaghelper)
 {% endif %}
 * [Client-Side API of the OTPInput](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/otpinput)

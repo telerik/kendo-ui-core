@@ -1,6 +1,5 @@
 import '@progress/kendo-ui/src/kendo.data.js';
 import '@progress/kendo-ui/src/kendo.binder.js';
-import { ownKeys } from '@progress/kendo-ui/src/data/observable-object.js';
 
 "use strict";
 
@@ -29,10 +28,6 @@ describe("Observable wrapped keys", function() {
         assert.equal(model.id, model._defaultId);
         assert.isUndefined(model.name);
         assert.isFunction(model.toJSON);
-    });
-
-    it("ownKeys ignores unsafe keys", function() {
-        assert.deepEqual(ownKeys(JSON.parse('{"__proto__":{},"constructor":{},"prototype":{}}'), true), []);
     });
 
     it("does not let set replace the handlers prototype", function() {

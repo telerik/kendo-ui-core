@@ -74,4 +74,4 @@ For a runnable example, refer to the [demo on customizing the data source of the
 ## See Also
 
 * [Customizing the Data Source of the ComboBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/combobox/custom-datasource)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.comboboxbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/comboboxbuilder)

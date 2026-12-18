@@ -107,4 +107,4 @@ You can reference a hybrid Layout instance by using the code from the following 
 
 ## See Also
 
-* [Hybrid LayoutBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo.mvc.ui.fluent.mobilelayoutbuilder)
+* [Hybrid LayoutBuilder Server-Side API](https://www.telerik.com/aspnet-mvc/documentation/api/kendo/mvc/ui/fluent/mobilelayoutbuilder)

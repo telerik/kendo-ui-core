@@ -64,7 +64,7 @@ Use the ProgressBar HtmlHelper {% if site.core %}or TagHelper{% endif %} to conf
 
 ## 3. Handle the ProgressBar Events
 
-The ProgressBar exposes [events](/api/kendo.mvc.ui.fluent.progressbareventbuilder) that you can handle and trigger specific actions. In this tutorial, you will use the [`Complete Event`](/api/kendo.mvc.ui.fluent.progressbareventbuilder#kendo_mvc_ui_fluent_progressbareventbuilder_complete_system_func_system_object_system_object_) of the ProgressBar.
+The ProgressBar exposes [events](/api/kendo.mvc.ui.fluent/progressbareventbuilder) that you can handle and trigger specific actions. In this tutorial, you will use the [`Complete Event`](/api/kendo.mvc.ui.fluent/progressbareventbuilder#kendo_mvc_ui_fluent_progressbareventbuilder_complete_system_func_system_object_system_object_) of the ProgressBar.
 
 ```HtmlHelper
     @using Kendo.Mvc.UI
@@ -144,5 +144,5 @@ You can continue experimenting with the code sample above by running it in the T
 
 * [Using the API of the ProgressBar for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/progressbar/api)
 * [Client-Side API of the ProgressBar](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/progressbar)
-* [Server-Side API of the ProgressBar](/api/kendo.mvc.ui.fluent.progressbarbuilder)
+* [Server-Side API of the ProgressBar](/api/kendo.mvc.ui.fluent/progressbarbuilder)
 * [Knowledge Base Section](/knowledge-base)

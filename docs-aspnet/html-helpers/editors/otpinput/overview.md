@@ -41,8 +41,8 @@ The OTPInput is a UI component that allows the user to enter a one-time password
 
 * [Overview of the {{ site.product }} OTPInput (Demo)](https://demos.telerik.com/aspnet-core/otpinput/index) 
 * [Using the API of the {{ site.product }} OTPInput (Demo)](https://demos.telerik.com/aspnet-core/otpinput/api)
-* [Server-Side API of the OTPInput HtmlHelper](/api/kendo.mvc.ui.fluent.otpinputbuilder)
+* [Server-Side API of the OTPInput HtmlHelper](/api/kendo.mvc.ui.fluent/otpinputbuilder)
 {% if site.core %}
-* [Server-Side API of the OTPInput TagHelper](/api/kendo.mvc.taghelpers.otpinputtaghelper)
+* [Server-Side API of the OTPInput TagHelper](/api/kendo.mvc.taghelpers/otpinputtaghelper)
 {% endif %}
 * [Client-Side API of the OTPInput](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/otpinput)

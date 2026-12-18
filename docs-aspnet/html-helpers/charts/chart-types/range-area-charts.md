@@ -95,4 +95,4 @@ The configuration from the previous example results in the following Range Area 
 * [Basic Usage of the Range Area TagHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/range-area-charts/tag-helper)
 {% endif %}
 * [Remote Binding of the Telerik UI for {{ site.framework }} Range Area Chart (Demo)](https://demos.telerik.com/{{ site.platform }}/range-area-charts/remote-data-binding)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.chartbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/chartbuilder-1)

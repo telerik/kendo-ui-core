@@ -14,12 +14,12 @@ The {{ site.product }} Grid includes built-in options that show or hide columns 
 For a runnable example, refer to the [demo on Responsive Columns for the Grid component](https://demos.telerik.com/{{ site.platform }}/grid/responsive-columns).
 
 >important
-> - The [`Hidden()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_hidden_system_boolean_) configuration method takes precedence over `Media()`.
-> - The [`Media()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_media_system_string_) configuration method cannot be used together with [`MinScreenWidth()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_minscreenwidth_system_int32_).
+> - The [`Hidden()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_hidden_system_boolean_) configuration method takes precedence over `Media()`.
+> - The [`Media()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_media_system_string_) configuration method cannot be used together with [`MinScreenWidth()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_minscreenwidth_system_int32_).
 
 ## Configuration
 
-Set the [`Media()`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_media_system_string_) configuration method of the column to a [supported value](#accepted-values). When the media query matches, the column stays visible.
+Set the [`Media()`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/gridboundcolumnbuilder-1#kendo_mvc_ui_fluent_gridboundcolumnbuilder_1_media_system_string_) configuration method of the column to a [supported value](#accepted-values). When the media query matches, the column stays visible.
 
 ```HtmlHelper
     @(Html.Kendo().Grid<Kendo.Mvc.Examples.Models.Customer>()
@@ -183,4 +183,4 @@ The content in the `Template()` method is displayed when the `Media()` condition
 * [ASP.NET Core DataGrid Homepage](https://www.telerik.com/aspnet-core-ui/grid)
 {% endif %}
 * [Responsive Columns for the Grid HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/grid/responsive-columns)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.gridbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/gridbuilder-1)

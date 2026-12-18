@@ -7,9 +7,9 @@ slug: dateinputintegration_datetimepicker_aspnetcore
 position: 9
 ---
 {% if site.core %}
-    {% assign DateInput = "/api/kendo.mvc.ui.fluent.datetimepickerbuilder#kendo_mvc_ui_fluent_datetimepickerbuilder_dateinput_system_boolean_" %}
+    {% assign DateInput = "/api/kendo.mvc.ui.fluent/datetimepickerbuilder#kendo_mvc_ui_fluent_datetimepickerbuilder_dateinput_system_boolean_" %}
 {% else %}
-    {% assign DateInput = "/api/kendo.mvc.ui.fluent.datepickerbuilderbase#kendo_mvc_ui_fluent_datepickerbuilderbase_dateinput_system_boolean_" %}
+    {% assign DateInput = "/api/kendo.mvc.ui.fluent/datepickerbuilderbase#kendo_mvc_ui_fluent_datepickerbuilderbase_dateinput_system_boolean_" %}
 {% endif %}
 
 # DateInput Integration
@@ -31,7 +31,7 @@ To use the DateInput as the input element in a DateTimePicker, enable the [`Date
 ```
 {% endif %}
 
-To customize the placeholders of the DateInput use the [`Messages`](/api/kendo.mvc.ui.fluent.datepickerbasemessagessettingsbuilder) configuration and set the desired DateInput messages.
+To customize the placeholders of the DateInput use the [`Messages`]({% if site.core %}/api/kendo.mvc.ui.fluent/datetimepickermessagessettingsbuilder{% else %}/api/kendo.mvc.ui.fluent/datepickerbasemessagessettingsbuilder{% endif %}) configuration and set the desired DateInput messages.
 
 ## AutoFill functionality
 
@@ -56,4 +56,4 @@ When the AutoFill functionality is enabled you can complete any of the date segm
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.datetimepickerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/datetimepickerbuilder)

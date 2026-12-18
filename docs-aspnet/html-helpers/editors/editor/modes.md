@@ -59,4 +59,4 @@ Editors that are instantiated from a `contentEditable` element will not post the
 ## See Also
 
 * [Inline Mode by the Editor HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/editor/inline-editing)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.editorbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/editorbuilder)

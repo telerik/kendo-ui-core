@@ -310,4 +310,4 @@ namespace Telerik.Examples.RazorPages.Pages.Drawer
 }
 ```
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.drawerbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/drawerbuilder)

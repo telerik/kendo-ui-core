@@ -273,4 +273,4 @@ The fields which can be used in the template are:
 ## See Also
 
 * [Templates in the Telerik UI PivotGridV2 HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/pivotgridv2/templates)
-* [Server-side API](/api/kendo.mvc.ui.fluent.pivotgridv2builder-1)
+* [Server-side API](/api/kendo.mvc.ui.fluent/pivotgridv2builder-1)

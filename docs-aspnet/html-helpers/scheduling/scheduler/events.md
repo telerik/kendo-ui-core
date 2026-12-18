@@ -9,7 +9,7 @@ position: 9
 
 # Events
 
-The Telerik UI Scheduler for {{ site.framework }} [exposes multiple events](/api/kendo.mvc.ui.fluent.schedulereventbuilder) like `Add`, `Edit`, `Resize`, and more, that allows you to control the behavior of the UI component.
+The Telerik UI Scheduler for {{ site.framework }} [exposes multiple events](/api/kendo.mvc.ui.fluent/schedulereventbuilder) like `Add`, `Edit`, `Resize`, and more, that allows you to control the behavior of the UI component.
 
 For a complete example of how to handle all Scheduler events triggered by user interaction, refer to the [demo on using the events of the  Scheduler ](https://demos.telerik.com/{{ site.platform }}/scheduler/events). For a runnable example on the `Move` and `Resize` events, refer to the [demo on handling the specific events](https://demos.telerik.com/{{ site.platform }}/scheduler/move-resize).
 
@@ -239,7 +239,7 @@ By handling the client-side events of the Scheduler, you can restrict the creati
 * [Using the API of the Scheduler for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/scheduler/api)
 * [Assigning predefined resources to the Scheduler (Demo)](https://demos.telerik.com/{{ site.platform }}/scheduler/resources)
 * [Client-Side API of the Scheduler](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/scheduler)
-* [Server-Side API of the Scheduler](/api/kendo.mvc.ui.fluent.schedulerbuilder-1)
+* [Server-Side API of the Scheduler](/api/kendo.mvc.ui.fluent/schedulerbuilder-1)
 {% if site.core %}
-* [Server-Side API of the Scheduler TagHelper](/api/kendo.mvc.taghelpers.schedulertaghelper)
+* [Server-Side API of the Scheduler TagHelper](/api/kendo.mvc.taghelpers/schedulertaghelper)
 {% endif %}

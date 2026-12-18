@@ -94,6 +94,6 @@ For the complete project, refer to the [Switch in Razor Pages example](https://g
 
 * [Using Telerik UI for ASP.NET Core in Razor Pages](https://www.telerik.com/aspnet-core-ui/documentation/getting-started/razor-pages#using-telerik-ui-for-aspnet-core-in-razor-pages)
 * [Client-Side API of the Switch](https://www.telerik.com/kendo-jquery-ui/documentation/api/ui/switch)
-* [Server-Side HtmlHelper API of the Switch](/api/kendo.mvc.ui.fluent.switchbuilder)
-* [Server-Side TagHelper API of the Switch](/api/kendo.mvc.taghelpers.switchtaghelper)
+* [Server-Side HtmlHelper API of the Switch](/api/kendo.mvc.ui.fluent/switchbuilder)
+* [Server-Side TagHelper API of the Switch](/api/kendo.mvc.taghelpers/switchtaghelper)
 * [Knowledge Base Section](/knowledge-base)

@@ -14,9 +14,59 @@ The Loader is accessible by screen readers and provides WAI-ARIA, Section 508 an
 For more information, refer to:
 * [Accessibility in Kendo UI for jQuery]({% slug overview_accessibility_support_kendoui %})
 
+Out of the box, the Kendo UI for jQuery Loader provides extensive accessibility support and enables users with disabilities to acquire complete control over its features.
+
+The Loader is compliant with the [Web Content Accessibility Guidelines (WCAG) 2.2 AA](https://www.w3.org/TR/WCAG22/) standards and [Section 508](https://www.section508.gov/) requirements, follows the [Web Accessibility Initiative - Accessible Rich Internet Applications (WAI-ARIA)](https://www.w3.org/WAI/ARIA/apg/) best practices for implementing the keyboard navigation, provides options for managing its focus and is tested against the most popular screen readers.
+
 ## WAI-ARIA
 
-The component follows the WAI-ARIA Authoring Practices is tested against the popular screen readers. For more information, refer to the article on [WAI-ARIA support in Kendo UI for jQuery]({% slug overview_accessibility_support_kendoui %}#wai-aria).
+This section lists the attributes and behavior patterns supported by the component and its composite elements, if any.
+
+### Loader
+
+Root element: `.k-loader`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `role="status"` | Live region that announces the loading state to assistive technologies. |
+| `aria-label` | Accessible name for the loader (default: "Loading"). |
+| `aria-live="polite"` | Polite announcements of loading state changes. |
+
+### Loader Container
+
+Root element: `.k-loader-container`
+
+| Attribute | Usage |
+| --------- | ----- |
+| `role="status"` | Live region for loading state. |
+| `aria-live="polite"` | Polite announcements of loading state changes. |
+| `aria-label` | Accessible name for the loader container. |
+
+## Resources
+
+* [WCAG 4.1.3 Status Messages — loading states announced via live region](https://www.w3.org/WAI/WCAG22/Understanding/status-messages.html)
+
+## Section 508
+
+The Loader is fully compliant with the [Section 508 requirements](http://www.section508.gov/).
+
+## Testing
+
+The Loader has been extensively tested automatically with [axe-core](https://github.com/dequelabs/axe-core) and manually with the most popular screen readers.
+
+> To report any accessibility issues, contact the team through the [Telerik Support System](https://www.telerik.com/account/support-center).
+
+### Screen Readers
+
+The Loader has been tested with the following screen readers and browsers combinations:
+
+| Environment | Tool |
+| ----------- | ---- |
+| Firefox | NVDA |
+| Chrome | JAWS |
+| Microsoft Edge | JAWS |
+
+## Announcing the Loader State
 
 If the component is initially visible, you can add `aria-busy="true"` to the container so that its aria-label text would be read:
 
@@ -42,15 +92,9 @@ If the text should be read while dynamically showing/hiding the loader, you can 
 </script>
 ```
 
-## Section 508
+### Test Example
 
-The Loader is compliant with the Section 508 requirements. For more information, refer to the article on [Accessibility Compliance in Kendo UI for jQuery]({% slug section508_wcag21_accessibility_support %}).
-
-## WCAG 2.2
-
-The Loader supports the standards for providing accessible web content which are set by the [Web Content Accessibility Guidelines 2.1](https://www.w3.org/TR/WCAG/). For more information, refer to the article on [WCAG 2.2 compliance in Kendo UI for jQuery]({% slug section508_wcag21_accessibility_support %})
-
-##
+For a live test example, see the [Loader accessibility demo](https://demos.telerik.com/kendo-ui/accessibility/loader).
 
 ## See Also
 

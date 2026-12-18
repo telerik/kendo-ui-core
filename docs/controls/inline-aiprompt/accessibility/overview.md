@@ -27,6 +27,10 @@ The InlineAIPrompt is compliant with the Section 508 requirements. For more info
 
 The InlineAIPrompt supports the standards for providing accessible web content which are set by the [Web Content Accessibility Guidelines 2.1](https://www.w3.org/TR/WCAG/). For more information, refer to the article on [WCAG 2.2 compliance in Kendo UI for jQuery]({% slug section508_wcag21_accessibility_support %})
 
+### Test Example
+
+For a live test example, see the [InlineAIPrompt accessibility demo](https://demos.telerik.com/kendo-ui/accessibility/inlineaiprompt).
+
 ## See Also
 
 * [Keyboard Navigation by the InlineAIPrompt (Demo)](https://demos.telerik.com/kendo-ui/inline-aiprompt/keyboard-navigation)

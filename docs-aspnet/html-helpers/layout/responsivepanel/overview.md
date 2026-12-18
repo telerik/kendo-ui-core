@@ -107,7 +107,7 @@ The following example demonstrates a basic configuration of the Responsive Panel
 
 ## CSP Compliance
 
-The Responsive Panel relies on inline styles to create dynamic media queries. If strict [CSP mode]({% slug troubleshooting_content_security_policy_aspnetmvc %}) is enabled for the applicaiton you can use the [`.Nonce`](/api/kendo.mvc.ui.fluent.responsivepanelbuilder#kendo_mvc_ui_fluent_responsivepanelbuilder_nonce_system_string_) configuration option and specify a nonce attribute that will be set to the inline style injected in the `head` tag, containing the dynamic media query styles.
+The Responsive Panel relies on inline styles to create dynamic media queries. If strict [CSP mode]({% slug troubleshooting_content_security_policy_aspnetmvc %}) is enabled for the applicaiton you can use the [`.Nonce`](/api/kendo.mvc.ui.fluent/responsivepanelbuilder#kendo_mvc_ui_fluent_responsivepanelbuilder_nonce_system_string_) configuration option and specify a nonce attribute that will be set to the inline style injected in the `head` tag, containing the dynamic media query styles.
 
 ## Next Steps
 
@@ -119,8 +119,8 @@ The Responsive Panel relies on inline styles to create dynamic media queries. If
 
 ## See Also
 
-* [Server-Side API of the Responsive Panel](/api/kendo.mvc.ui.fluent.responsivepanelbuilder)
+* [Server-Side API of the Responsive Panel](/api/kendo.mvc.ui.fluent/responsivepanelbuilder)
 {% if site.core %}
-* [Server-Side API of the Responsive Panel TagHelper](/api/kendo.mvc.taghelpers.responsivepaneltaghelper)
+* [Server-Side API of the Responsive Panel TagHelper](/api/kendo.mvc.taghelpers/responsivepaneltaghelper)
 {% endif %}
 * [Knowledge Base Section](/knowledge-base)

@@ -42,4 +42,4 @@ The following example demonstrates how to configure the DropDownButton items.
 ## See Also
 
 * [Items of the DropDownButton (Demo)](https://demos.telerik.com/{{site.platform}}/dropdownbutton/items)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.dropdownbuttonbuilder)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/dropdownbuttonbuilder)

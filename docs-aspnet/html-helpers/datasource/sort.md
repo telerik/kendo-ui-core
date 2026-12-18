@@ -43,4 +43,4 @@ To request sorted data on initial load, configure the sort options in the `DataS
 
 ## See Also
 
-* [Server-Side API](/api/kendo.mvc.ui.fluent.datasourcewidgetbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/datasourcewidgetbuilder-1)

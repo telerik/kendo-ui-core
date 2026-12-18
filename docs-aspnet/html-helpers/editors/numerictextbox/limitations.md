@@ -17,7 +17,7 @@ To keep its value, the NumericTextBox uses a JavaScript `Number` object which ha
 
 This limitation comes from JavaScript and cannot be worked around in a feasible way. You are recommended to use an `<input>` element with server validation because some server languages can parse long numbers.
 
-On the other hand, if the user enters a number with a greater precision than is currently configured through the `decimals` property, the widget value will be rounded. For more details and examples, refer to the [API documentation on `Decimals`]({{ site.product_url }}/documentation/api/kendo.mvc.ui.fluent.numerictextboxbuilder-1#kendo_mvc_ui_fluent_numerictextboxbuilder_1_decimals_system_int32_).
+On the other hand, if the user enters a number with a greater precision than is currently configured through the `decimals` property, the widget value will be rounded. For more details and examples, refer to the [API documentation on `Decimals`]({{ site.product_url }}/documentation/api/kendo/mvc/ui/fluent/numerictextboxbuilder-1#kendo_mvc_ui_fluent_numerictextboxbuilder_1_decimals_system_int32_).
 
 ## Input Type
 
@@ -48,4 +48,4 @@ To render a numeric software keyboard, use either of the following workarounds:
 ## See Also
 
 * [Using the API of the NumericTextBox HtmlHelper for {{ site.framework }} (Demo)](https://demos.telerik.com/{{ site.platform }}/numerictextbox/api)
-* [Server-Side API](/api/kendo.mvc.ui.fluent.numerictextboxbuilder-1)
+* [Server-Side API](/api/kendo.mvc.ui.fluent/numerictextboxbuilder-1)
