@@ -82,9 +82,40 @@ export const Node = Model.define({
             children.parent = function () {
                 return that;
             };
+            const dispatch = function (e) {
+                that._propagatingDepth = (that._propagatingDepth || 0) + 1;
+                that._propagatingChange = true;
+                try {
+                    that.trigger(CHANGE, e);
+                }
+                finally {
+                    that._propagatingDepth--;
+                    that._propagatingChange = that._propagatingDepth > 0;
+                }
+            };
             children.bind(CHANGE, function (e) {
-                e.node = e.node || that;
-                that.trigger(CHANGE, e);
+                const origin = (e.node = e.node || that);
+                const action = e.action;
+                const structural = action === "add" || action === "remove";
+                if (that._propagatingChange && !structural && action !== "itemchange" && origin._dispatchingLoad) {
+                    (that._pendingChanges = that._pendingChanges || []).push(e);
+                    return;
+                }
+                if (that._pendingChanges) {
+                    for (const pending of that._pendingChanges) {
+                        if (pending.node === origin && origin.children instanceof HierarchicalDataSource) {
+                            pending.items = origin.children.view();
+                        }
+                    }
+                }
+                dispatch(e);
+                if (!that._propagatingDepth && that._pendingChanges) {
+                    while (that._pendingChanges.length) {
+                        const pending = that._pendingChanges.shift();
+                        pending.preserveRendered = true;
+                        dispatch(pending);
+                    }
+                }
             });
             children.bind(ERROR, function (e) {
                 const collection = that.parent();
@@ -152,7 +183,13 @@ export const Node = Model.define({
                     value: true
                 };
             }
-            promise = children[method](options);
+            this._dispatchingLoad = true;
+            try {
+                promise = children[method](options);
+            }
+            finally {
+                this._dispatchingLoad = false;
+            }
             if (!this._loaded) {
                 this._loadingPromise = promise;
                 this.trigger(ITEMLOAD, {
@@ -188,7 +225,7 @@ export const Node = Model.define({
         }
     },
     shouldSerialize: function (field) {
-        return modelFn.shouldSerialize.call(this, field) && field !== "children" && field !== "_loaded" && field !== "hasChildren" && field !== "_childrenOptions";
+        return modelFn.shouldSerialize.call(this, field) && field !== "children" && field !== "_loaded" && field !== "hasChildren" && field !== "_childrenOptions" && field !== "_propagatingChange" && field !== "_propagatingDepth" && field !== "_pendingChanges" && field !== "_dispatchingLoad";
     }
 });
 export function dataMethod(name) {

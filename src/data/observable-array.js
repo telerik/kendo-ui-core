@@ -69,6 +69,7 @@ export class ObservableArray extends Observable {
                     field: event.field,
                     node: event.node,
                     index: event.index,
+                    preserveRendered: event.preserveRendered,
                     items: event.items || [wrappedObject],
                     action: event.node || isGroup ? event.action || "itemloaded" : "itemchange"
                 });

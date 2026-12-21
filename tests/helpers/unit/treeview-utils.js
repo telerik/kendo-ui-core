@@ -1,5 +1,31 @@
 import '@progress/kendo-ui/src/kendo.treeview.js';
 
+export function buildDeepTree(depth) {
+    if (depth === 0) {
+        return { text: "leaf-" + depth, items: [] };
+    }
+    return { text: "node-" + depth, items: [buildDeepTree(depth - 1)] };
+}
+
+export function buildDeepCheckboxTree(depth) {
+    if (depth === 0) {
+        return {
+            text: "leaf-parent", items: [
+                { text: "checked-leaf", checked: true },
+                { text: "unchecked-leaf" }
+            ]
+        };
+    }
+    return { text: "node-" + depth, items: [buildDeepCheckboxTree(depth - 1)] };
+}
+
+export function buildChain(depth) {
+    if (depth === 0) {
+        return { text: "target", items: [] };
+    }
+    return { text: "chain-" + depth, items: [buildChain(depth - 1)] };
+}
+
 export const TreeViewHelpers = {
     fromOptions: function(treeviewOptions, options) {
         let container = Mocha.fixture;
