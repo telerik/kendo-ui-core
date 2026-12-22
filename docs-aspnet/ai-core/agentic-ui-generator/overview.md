@@ -23,7 +23,7 @@ The Telerik ASP.NET Core MCP Server is a local MCP server that is distributed th
 
 The Agentic UI Generator uses an orchestration-first model. Use the full generator for a complete page or select a specialized assistant when you need focused help. The following cards describe the available assistants:
 
-<div className="agentic-request-banner">
+<Component className="agentic-request-banner" href="#use-the-right-assistant-for-your-task">
     <img className="agentic-request-banner-art" src="./images/agentic-ui-banner-background.png" alt="" />
     <svg className="agentic-request-banner-icon agentic-assistant-card-icon k-svg-icon k-svg-i-sparkles" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 1.5V6m4.5.75v3m-6.75-6h4.5m.75 4.5h3M7.9 16.0994l-5.1646-1.9031a.7422.7422 0 0 1-.352-1.121.742.742 0 0 1 .352-.2721L7.9 10.9001l1.9031-5.1647a.7423.7423 0 0 1 1.1211-.352.742.742 0 0 1 .272.352L13.0994 10.9l5.1647 1.9031a.7426.7426 0 0 1 0 1.3931l-5.1647 1.9031-1.9031 5.1647a.7424.7424 0 0 1-1.3931 0z" fill="none" stroke-width="var(--kendo-icon-stroke-width, 1.5)"></path></svg>
     <div className="agentic-request-banner-content">
@@ -31,7 +31,7 @@ The Agentic UI Generator uses an orchestration-first model. Use the full generat
         <div className="agentic-request-banner-title">UI Generator</div>
         <div>Coordinates the assistants that are relevant to your request. It can build pages and components, apply styling and theming, and follow the design system in one request.</div>
     </div>
-</div>
+</Component>
 
 <div className="agentic-assistant-card-grid">
 <Row>
@@ -608,9 +608,14 @@ p:has(> img[alt="MCP Server Assistants Diagram"]) {
     position: relative;
     isolation: isolate;
     overflow: hidden;
+    box-sizing: border-box;
     display: flex;
     align-items: flex-start;
     gap: 12px;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    max-height: none;
     margin-top: 24px;
     margin-bottom: 32px;
     padding: 12px;
@@ -620,6 +625,34 @@ p:has(> img[alt="MCP Server Assistants Diagram"]) {
         linear-gradient(#f5f5f5, #f5f5f5) padding-box,
         linear-gradient(90deg, #4b5ffa, #a25ae9) border-box;
     color: #3d3d3d;
+    text-align: left;
+    text-decoration: none;
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.agentic-request-banner:hover,
+.agentic-request-banner:focus {
+    color: #3d3d3d;
+    text-decoration: none;
+}
+
+.agentic-request-banner:hover {
+    box-shadow: 0 6px 16px rgb(34 42 57 / 18%);
+    transform: translateY(-2px);
+}
+
+.agentic-request-banner:focus-visible {
+    outline: 2px solid #5147c8;
+    outline-offset: 3px;
+}
+
+body.t-dark .agentic-request-banner:hover,
+body.t-dark .agentic-request-banner:focus {
+    color: #fff;
+}
+
+body.t-dark .agentic-request-banner:focus-visible {
+    outline-color: #c8b3ff;
 }
 
 .agentic-request-banner img.agentic-request-banner-art {
@@ -837,6 +870,7 @@ body.t-dark .agentic-assistant-card-grid .card-icon:focus-visible {
 }
 
 @media (prefers-reduced-motion: reduce) {
+    .agentic-request-banner,
     .agentic-assistant-card-grid .card-icon {
         transition: none;
     }
