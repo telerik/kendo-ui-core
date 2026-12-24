@@ -153,6 +153,7 @@ The following example demonstrates how to specify the operator for the field tha
 ## Known Limitations
 
 * When filtering is enabled, the filter textboxes for all Grid columns will be populated with the value entered in the search textbox.
+* The Search Panel filters DataSource field values, not the rendered output of column templates. To search computed template text, provide it as a DataSource field and include that field in the search configuration. For server operations, make the field available to server-side filtering.
 
 {% if site.core %}
 ## Troubleshoot Filter Parsing Exceptions

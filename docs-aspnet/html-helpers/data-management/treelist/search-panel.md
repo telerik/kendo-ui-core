@@ -54,6 +54,7 @@ You can also customize which fields to search through the data when a value is e
 
 * When filtering is enabled in the filter textboxes for all TreeList columns will be populated with the value entered in the search textbox.
 * When the server operations are enabled, you can search only by using string fields. Using the `Contains` filter operation is available only for string types.
+* The Search Panel filters DataSource field values, not the rendered output of column templates. To search computed template text, provide it as a DataSource field and include that field in the search configuration. For server operations, make the field available to server-side filtering.
 
 ## See Also
 
