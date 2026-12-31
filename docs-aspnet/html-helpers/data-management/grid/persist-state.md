@@ -24,6 +24,8 @@ The example below shows how to retrieve and set the options of the Grid columns.
     grid.setOptions({ columns: JSON.parse(columnOptionsForSaving)}); // Call the "setOptions()" method to apply the stored column options of the Grid.
 ```
 
+> The state that you pass to `setOptions()` is applied as Grid configuration, including options such as column templates and DataSource settings. Load the state only from a trusted source, for example, from storage that your application controls, and do not apply state that users can share or import without validating it first.
+
 ## See Also
 
 {% if site.core %}

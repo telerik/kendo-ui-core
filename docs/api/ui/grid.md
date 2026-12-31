@@ -26175,6 +26175,7 @@ When `setOptions` is called, the Grid widget will be destroyed and recreated. If
 > Grid object client-side. As a result, the templates will be lost once the `setOptions()` method is invoked.
 > There are two options to avoid the issue - use JavaScript initialization instead of an MVC wrapper, or add template configuration to the retrieved Grid state with the JavaScript
 > equivalent syntax (e.g. [`headerTemplate`](/api/ui/grid/configuration/columns#columnsheadertemplate) and [`toolbar`](/api/ui/grid/configuration/toolbar)).
+> * The options passed to [`setOptions`](/api/ui/grid/methods/setoptions#setoptions) are applied as Grid configuration, including templates and [DataSource settings](/api/data/datasource#kendodatadatasource). Load a stored state only from a trusted source, and do not apply state that users can share or import without validating it first.
 
 
 <div class="meta-api-description">
